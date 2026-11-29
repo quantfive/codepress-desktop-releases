@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "8beafa4ff9eeb4836660f81845f7655fb267fdba",
+  "cursorSha": "badb774d6331ff098b93068a9abc8419a201ba64",
   "highWaterVersion": "1.633.7",
   "rows": [
     {
@@ -206509,6 +206509,13 @@
       "sourceSha": "8beafa4ff9eeb4836660f81845f7655fb267fdba",
       "sourcePackageVersion": "1.633.6",
       "intentIds": []
+    },
+    {
+      "sourceSha": "badb774d6331ff098b93068a9abc8419a201ba64",
+      "sourcePackageVersion": "1.633.6",
+      "intentIds": [
+        "handoff-auto-destination:2f707f1ff914ca504f2391bcb62030c148a744ee87592c4e278b607c551ed9c6"
+      ]
     }
   ],
   "intents": [
@@ -221663,6 +221670,14 @@
       "summary": "The background service now remembers where it was in the pull-request event stream across restarts, so it no longer replays and re-logs every unmatched delivery each time it starts. A workflow attached later still receives the delivery it owns.",
       "sourceSha": "85c81707f11139b88a376224986eab41f3ccd9c8",
       "identity": "pr-events-persisted-cursor:6eb5db528a5ff20160f9d52659dab18096294f1eeabd6c59193d6df1f014f4ee"
+    },
+    {
+      "id": "handoff-auto-destination",
+      "digest": "2f707f1ff914ca504f2391bcb62030c148a744ee87592c4e278b607c551ed9c6",
+      "type": "minor",
+      "summary": "Project Hand off now starts on an Auto tile that picks the best machine for you (or Cloud when no machine is a better fit), names the pick and why, and hands off to it with one press.",
+      "sourceSha": "badb774d6331ff098b93068a9abc8419a201ba64",
+      "identity": "handoff-auto-destination:2f707f1ff914ca504f2391bcb62030c148a744ee87592c4e278b607c551ed9c6"
     }
   ],
   "consumedIntentIds": [
