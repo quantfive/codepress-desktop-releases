@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "b2918473457c2684742201020b30f231dc6f28b3",
-  "highWaterVersion": "1.635.4",
+  "highWaterVersion": "1.635.5",
   "rows": [
     {
       "schemaVersion": 1,
@@ -113439,6 +113439,49 @@
         "dispatch": null,
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:b2918473457c2684742201020b30f231dc6f28b3",
+      "kind": "main",
+      "sequence": 2753,
+      "sourceSha": "b2918473457c2684742201020b30f231dc6f28b3",
+      "sourcePackageVersion": "1.635.3",
+      "version": "1.635.5",
+      "batch": {
+        "intentIds": [
+          "mcp-sign-in-server-dormant:1df03dc4b2a3a20a9178ab56f104dcc18db71976d0853ec3e70b6886a54184ab"
+        ],
+        "notesIntentIds": [
+          "mcp-sign-in-server-dormant:1df03dc4b2a3a20a9178ab56f104dcc18db71976d0853ec3e70b6886a54184ab"
+        ],
+        "throughSourceSha": "b2918473457c2684742201020b30f231dc6f28b3",
+        "previousThroughSourceSha": "8809439b1f24a29e189580392d2a26abea5b5d3e",
+        "baselineVersion": "1.635.4",
+        "type": "patch"
+      },
+      "publicationDate": "2026-11-29T11:45:17.820Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "46258725258",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-11-30T11:45:08.571Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -224262,7 +224305,8 @@
     "terminal-cpu-profile-capture:b3be89d70571347ece8c91a224092dbe5021e37eb723ca8f3e3ae17357ad6b3c",
     "cleanup-lock-diet:f00a48e191168a1e9941dce7851ec1c22aadacfbdf2fc5e1c26bfa8ea0a60993",
     "dev-data-folder-isolation:5e4a933a7ebc7f464e34277d85a379a7ba2107796310d518ecf4c9791389c61d",
-    "dev-origin-trust:39d7fc417801f24f5bba208212fc18d070cb217f9ca50ff1e9222dea77d9f726"
+    "dev-origin-trust:39d7fc417801f24f5bba208212fc18d070cb217f9ca50ff1e9222dea77d9f726",
+    "mcp-sign-in-server-dormant:1df03dc4b2a3a20a9178ab56f104dcc18db71976d0853ec3e70b6886a54184ab"
   ],
-  "consumedThroughSha": "8809439b1f24a29e189580392d2a26abea5b5d3e"
+  "consumedThroughSha": "b2918473457c2684742201020b30f231dc6f28b3"
 }
