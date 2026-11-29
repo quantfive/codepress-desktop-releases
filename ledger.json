@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "50056a2f69550232ecfe72f3b49727adcbb4e996",
+  "cursorSha": "020662d9e10d8eee205bef27cf5aa63526276ce6",
   "highWaterVersion": "1.633.6",
   "rows": [
     {
@@ -206400,6 +206400,13 @@
       "sourceSha": "50056a2f69550232ecfe72f3b49727adcbb4e996",
       "sourcePackageVersion": "1.633.5",
       "intentIds": []
+    },
+    {
+      "sourceSha": "020662d9e10d8eee205bef27cf5aa63526276ce6",
+      "sourcePackageVersion": "1.633.5",
+      "intentIds": [
+        "terminal-spawn-diet:5fab0332ff5a48b38442af134e82228e68940a0b21eade83958977adce4bff10"
+      ]
     }
   ],
   "intents": [
@@ -221538,6 +221545,14 @@
       "summary": "The edge relay now drops two local-only credential headers before passing a viewer's request on to this machine's Terminal.",
       "sourceSha": "84b6d51516e26c054ddd5b5b741bb85523a6e4e3",
       "identity": "edge-relay-drop-local-credential-headers:c2d050a8030e4f16ca33dcd383591b009a308d023d11339a1b42ab5fa31a77a0"
+    },
+    {
+      "id": "terminal-spawn-diet",
+      "digest": "5fab0332ff5a48b38442af134e82228e68940a0b21eade83958977adce4bff10",
+      "type": "patch",
+      "summary": "The background service starts far fewer helper processes with many agents running: a repository's origin is read once for all its worktrees and kept across commits and pushes, Computer Use launches share one process check, tab wrapper checks reuse a fresh answer, and port scans run at most every ten seconds.\n\nOn a shared computer, Terminal now runs one `lsof` at a time to check loopback connections, instead of one per connection, so agent hooks no longer time out under load.",
+      "sourceSha": "020662d9e10d8eee205bef27cf5aa63526276ce6",
+      "identity": "terminal-spawn-diet:5fab0332ff5a48b38442af134e82228e68940a0b21eade83958977adce4bff10"
     }
   ],
   "consumedIntentIds": [
