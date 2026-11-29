@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "3f3148766f8812dd0ae0ae66a152466edfbe3e69",
-  "highWaterVersion": "1.636.1",
+  "highWaterVersion": "1.636.2",
   "rows": [
     {
       "schemaVersion": 1,
@@ -113604,6 +113604,49 @@
         "dispatch": null,
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:3f3148766f8812dd0ae0ae66a152466edfbe3e69",
+      "kind": "main",
+      "sequence": 2756,
+      "sourceSha": "3f3148766f8812dd0ae0ae66a152466edfbe3e69",
+      "sourcePackageVersion": "1.636.0",
+      "version": "1.636.2",
+      "batch": {
+        "intentIds": [
+          "handoff-worker-recovery-give-up:c0f1ecb7a32ed7fe2e8b5dd468b5933c6b41f8c66fbf5128dfc9d6b3d3f255c0"
+        ],
+        "notesIntentIds": [
+          "handoff-worker-recovery-give-up:c0f1ecb7a32ed7fe2e8b5dd468b5933c6b41f8c66fbf5128dfc9d6b3d3f255c0"
+        ],
+        "throughSourceSha": "3f3148766f8812dd0ae0ae66a152466edfbe3e69",
+        "previousThroughSourceSha": "7985a25ca8fe09b678327624ebdf2f0e250de6aa",
+        "baselineVersion": "1.636.1",
+        "type": "patch"
+      },
+      "publicationDate": "2026-11-29T13:47:17.033Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "46269238374",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-11-30T13:47:07.615Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -224515,7 +224558,8 @@
     "dev-origin-trust:39d7fc417801f24f5bba208212fc18d070cb217f9ca50ff1e9222dea77d9f726",
     "mcp-sign-in-server-dormant:1df03dc4b2a3a20a9178ab56f104dcc18db71976d0853ec3e70b6886a54184ab",
     "initiative-remote-link:f8f0b504589263492090c1626bba28e60a967825595ae5ca8249d3f443192ce7",
-    "local-client-routing-fields:0a8441f4094818535098b12dffc62d1cbda6a48aa11bf2203c0ef0fafd1bef7f"
+    "local-client-routing-fields:0a8441f4094818535098b12dffc62d1cbda6a48aa11bf2203c0ef0fafd1bef7f",
+    "handoff-worker-recovery-give-up:c0f1ecb7a32ed7fe2e8b5dd468b5933c6b41f8c66fbf5128dfc9d6b3d3f255c0"
   ],
-  "consumedThroughSha": "7985a25ca8fe09b678327624ebdf2f0e250de6aa"
+  "consumedThroughSha": "3f3148766f8812dd0ae0ae66a152466edfbe3e69"
 }
