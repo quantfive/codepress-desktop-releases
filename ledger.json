@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "dbb8b15f59dc9ddc47dc191606c65868a9424137",
-  "highWaterVersion": "1.636.3",
+  "highWaterVersion": "1.636.4",
   "rows": [
     {
       "schemaVersion": 1,
@@ -113722,6 +113722,49 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:dbb8b15f59dc9ddc47dc191606c65868a9424137",
+      "kind": "main",
+      "sequence": 2758,
+      "sourceSha": "dbb8b15f59dc9ddc47dc191606c65868a9424137",
+      "sourcePackageVersion": "1.636.3",
+      "version": "1.636.4",
+      "batch": {
+        "intentIds": [
+          "local-client-this-machine-aliases:114b924ea4920672e1d2b7dfb5fb0e03457f6655d176da89d1da6e7fcc9844c3"
+        ],
+        "notesIntentIds": [
+          "local-client-this-machine-aliases:114b924ea4920672e1d2b7dfb5fb0e03457f6655d176da89d1da6e7fcc9844c3"
+        ],
+        "throughSourceSha": "dbb8b15f59dc9ddc47dc191606c65868a9424137",
+        "previousThroughSourceSha": "612d8ea6986242fbac10a5c3c7774e11cdde828a",
+        "baselineVersion": "1.636.3",
+        "type": "patch"
+      },
+      "publicationDate": "2026-11-29T15:05:04.020Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "46276311394",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-11-30T15:04:55.883Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -224690,7 +224733,8 @@
     "initiative-remote-link:f8f0b504589263492090c1626bba28e60a967825595ae5ca8249d3f443192ce7",
     "local-client-routing-fields:0a8441f4094818535098b12dffc62d1cbda6a48aa11bf2203c0ef0fafd1bef7f",
     "handoff-worker-recovery-give-up:c0f1ecb7a32ed7fe2e8b5dd468b5933c6b41f8c66fbf5128dfc9d6b3d3f255c0",
-    "dev-server-loopback-control:9295b0257e1ecd2b833fbf2da147438cf6946283b6bed72b9ebcbdc8b355d6e7"
+    "dev-server-loopback-control:9295b0257e1ecd2b833fbf2da147438cf6946283b6bed72b9ebcbdc8b355d6e7",
+    "local-client-this-machine-aliases:114b924ea4920672e1d2b7dfb5fb0e03457f6655d176da89d1da6e7fcc9844c3"
   ],
-  "consumedThroughSha": "612d8ea6986242fbac10a5c3c7774e11cdde828a"
+  "consumedThroughSha": "dbb8b15f59dc9ddc47dc191606c65868a9424137"
 }
