@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "1c07bd7083b3512be677c1020b792aff42f8b9c4",
+  "cursorSha": "08a3984aa33b30e13c2e7afe69e9e3656c22c5ca",
   "highWaterVersion": "1.634.0",
   "rows": [
     {
@@ -206688,6 +206688,13 @@
       "sourceSha": "1c07bd7083b3512be677c1020b792aff42f8b9c4",
       "sourcePackageVersion": "1.633.6",
       "intentIds": []
+    },
+    {
+      "sourceSha": "08a3984aa33b30e13c2e7afe69e9e3656c22c5ca",
+      "sourcePackageVersion": "1.633.6",
+      "intentIds": [
+        "handoff-journal-read-cache:623669cc3f54e5e4aca47363088f2b93462636e1d01bf7b1f611c5c38579d564"
+      ]
     }
   ],
   "intents": [
@@ -221898,6 +221905,14 @@
       "summary": "A parent project or initiative in the Orchestrator feed rail now has a \"⌄ N projects\" line under its card whenever its running projects are nested under it. Pressing it folds the whole family into that one line, which then says how many need you and how many landed; pressing it again unfolds it. The choice is remembered on this machine for each organization, and opening a project inside a folded family unfolds it.",
       "sourceSha": "5ea67ff0335b01a0a5b72a67bb70f8d133a82b9a",
       "identity": "fold-parent-projects:dbf79660babaf416c1810e468f7a9187795036512c17ca0642fb401ecd2f62f2"
+    },
+    {
+      "id": "handoff-journal-read-cache",
+      "digest": "623669cc3f54e5e4aca47363088f2b93462636e1d01bf7b1f611c5c38579d564",
+      "type": "patch",
+      "summary": "Terminal uses much less CPU when projects have been handed off to another machine: the Orchestrator project list and home screen no longer re-read and re-parse each moved project's handoff record on every refresh, and the saved Orchestrator instructions are no longer re-read on every check.",
+      "sourceSha": "08a3984aa33b30e13c2e7afe69e9e3656c22c5ca",
+      "identity": "handoff-journal-read-cache:623669cc3f54e5e4aca47363088f2b93462636e1d01bf7b1f611c5c38579d564"
     }
   ],
   "consumedIntentIds": [
