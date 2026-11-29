@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "3642b33ef8d0e86e4ade40369cb6a6cb00518437",
+  "cursorSha": "48b03b69348d7df7afadee56b15f35c5d7dd94bf",
   "highWaterVersion": "1.634.0",
   "rows": [
     {
@@ -206656,6 +206656,13 @@
       "sourceSha": "3642b33ef8d0e86e4ade40369cb6a6cb00518437",
       "sourcePackageVersion": "1.633.6",
       "intentIds": []
+    },
+    {
+      "sourceSha": "48b03b69348d7df7afadee56b15f35c5d7dd94bf",
+      "sourcePackageVersion": "1.633.6",
+      "intentIds": [
+        "snapshot-revision-reads:126291c4a0d485116417fb847db471a22647cefb541c81cc130528d568d89d89"
+      ]
     }
   ],
   "intents": [
@@ -221850,6 +221857,14 @@
       "summary": "Settings open faster and Terminal uses less CPU: the settings read keeps the importable MCP servers and the native Computer Use status until something they depend on changes, and concurrent settings reads share one read of each.",
       "sourceSha": "32b57df07d4acb64b5aa2848878ef84f3461339f",
       "identity": "terminal-settings-read-cache:cb23ae207fd4cfe40a26ae77c9d5952f68c17ec8cd2882d208e288bf4ea09ef2"
+    },
+    {
+      "id": "snapshot-revision-reads",
+      "digest": "126291c4a0d485116417fb847db471a22647cefb541c81cc130528d568d89d89",
+      "type": "patch",
+      "summary": "Orchestrator windows use less CPU while a project is quiet: when nothing in a project has changed, a poll gets a short \"unchanged\" answer instead of rebuilding and resending the whole project.",
+      "sourceSha": "48b03b69348d7df7afadee56b15f35c5d7dd94bf",
+      "identity": "snapshot-revision-reads:126291c4a0d485116417fb847db471a22647cefb541c81cc130528d568d89d89"
     }
   ],
   "consumedIntentIds": [
