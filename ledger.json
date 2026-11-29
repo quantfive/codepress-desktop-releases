@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "8939aac31328e35d1ca4c1bbddede84914155047",
-  "highWaterVersion": "1.632.8",
+  "highWaterVersion": "1.633.0",
   "rows": [
     {
       "schemaVersion": 1,
@@ -112656,6 +112656,49 @@
         "dispatch": null,
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:8939aac31328e35d1ca4c1bbddede84914155047",
+      "kind": "main",
+      "sequence": 2739,
+      "sourceSha": "8939aac31328e35d1ca4c1bbddede84914155047",
+      "sourcePackageVersion": "1.632.8",
+      "version": "1.633.0",
+      "batch": {
+        "intentIds": [
+          "initiative-start-default:90fea6c95a587984692c157fa2d1ed4a4beae7630c91d793b67d0a34184e432d"
+        ],
+        "notesIntentIds": [
+          "initiative-start-default:90fea6c95a587984692c157fa2d1ed4a4beae7630c91d793b67d0a34184e432d"
+        ],
+        "throughSourceSha": "8939aac31328e35d1ca4c1bbddede84914155047",
+        "previousThroughSourceSha": "d20e363fb688c396706ca35c033d94cb4d1bd793",
+        "baselineVersion": "1.632.8",
+        "type": "minor"
+      },
+      "publicationDate": "2026-11-29T03:27:25.941Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "46220390158",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-11-30T03:27:17.814Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -222763,7 +222806,8 @@
     "initiative-decides-itself:60bcd6e901b593763a18ad567ce82bb02f9c1c1064335b13342e281c5d104be5",
     "handoff-origin-trailing-slash:967a596a6b190637a8e4a3a8ab0ee48efc74cab102961a6f62495eeffa0da0bd",
     "handoff-listing-no-per-org-flag-reads:b4c09c8c8f761548fd03fe01540c5a62995973f279073c1e007944a1ec593049",
-    "initiatives-keep-moving:d930213af588652b8b7f24a6b070148d12c1b7fa37e10fd8ad98de30a5770d6e"
+    "initiatives-keep-moving:d930213af588652b8b7f24a6b070148d12c1b7fa37e10fd8ad98de30a5770d6e",
+    "initiative-start-default:90fea6c95a587984692c157fa2d1ed4a4beae7630c91d793b67d0a34184e432d"
   ],
-  "consumedThroughSha": "d20e363fb688c396706ca35c033d94cb4d1bd793"
+  "consumedThroughSha": "8939aac31328e35d1ca4c1bbddede84914155047"
 }
