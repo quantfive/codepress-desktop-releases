@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "1a8e2b4707f55a83553d882a905a5e097fe8c964",
-  "highWaterVersion": "1.636.4",
+  "highWaterVersion": "1.637.0",
   "rows": [
     {
       "schemaVersion": 1,
@@ -113777,6 +113777,49 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:1a8e2b4707f55a83553d882a905a5e097fe8c964",
+      "kind": "main",
+      "sequence": 2759,
+      "sourceSha": "1a8e2b4707f55a83553d882a905a5e097fe8c964",
+      "sourcePackageVersion": "1.636.4",
+      "version": "1.637.0",
+      "batch": {
+        "intentIds": [
+          "initiative-machine-choice:8ccd45b90a06bf3d52376a523c6dd578296aa936d771e5931b79577780a97e36"
+        ],
+        "notesIntentIds": [
+          "initiative-machine-choice:8ccd45b90a06bf3d52376a523c6dd578296aa936d771e5931b79577780a97e36"
+        ],
+        "throughSourceSha": "1a8e2b4707f55a83553d882a905a5e097fe8c964",
+        "previousThroughSourceSha": "dbb8b15f59dc9ddc47dc191606c65868a9424137",
+        "baselineVersion": "1.636.4",
+        "type": "minor"
+      },
+      "publicationDate": "2026-11-29T15:48:52.803Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "46280441582",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-11-30T15:48:45.209Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -224771,7 +224814,8 @@
     "local-client-routing-fields:0a8441f4094818535098b12dffc62d1cbda6a48aa11bf2203c0ef0fafd1bef7f",
     "handoff-worker-recovery-give-up:c0f1ecb7a32ed7fe2e8b5dd468b5933c6b41f8c66fbf5128dfc9d6b3d3f255c0",
     "dev-server-loopback-control:9295b0257e1ecd2b833fbf2da147438cf6946283b6bed72b9ebcbdc8b355d6e7",
-    "local-client-this-machine-aliases:114b924ea4920672e1d2b7dfb5fb0e03457f6655d176da89d1da6e7fcc9844c3"
+    "local-client-this-machine-aliases:114b924ea4920672e1d2b7dfb5fb0e03457f6655d176da89d1da6e7fcc9844c3",
+    "initiative-machine-choice:8ccd45b90a06bf3d52376a523c6dd578296aa936d771e5931b79577780a97e36"
   ],
-  "consumedThroughSha": "dbb8b15f59dc9ddc47dc191606c65868a9424137"
+  "consumedThroughSha": "1a8e2b4707f55a83553d882a905a5e097fe8c964"
 }
