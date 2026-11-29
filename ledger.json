@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "bcaa17fcd64be01b92ccb73c3fe3e8179a4eff0e",
+  "cursorSha": "19ad840401ecef81531ded93553ea9bdfcf7cc8f",
   "highWaterVersion": "1.640.4",
   "rows": [
     {
@@ -208696,6 +208696,13 @@
       "sourceSha": "bcaa17fcd64be01b92ccb73c3fe3e8179a4eff0e",
       "sourcePackageVersion": "1.640.2",
       "intentIds": []
+    },
+    {
+      "sourceSha": "19ad840401ecef81531ded93553ea9bdfcf7cc8f",
+      "sourcePackageVersion": "1.640.2",
+      "intentIds": [
+        "terminal-control-socket-handshake:2ac0b0d42effbe61d1f75a58001cff200da9ca5c9bdabb5a52362a430eaf2fe1"
+      ]
     }
   ],
   "intents": [
@@ -224122,6 +224129,14 @@
       "summary": "Render linked and embedded images, videos, and audio inline in local and remote Orchestrator threads and local chats, and document inline media rendering in the Orchestrator prompt.",
       "sourceSha": "faa2bfd521bb4ba4b5d03d0fc0c15b6d26468aa0",
       "identity": "inline-media-hosts:17d0dbee6919f30aba5d48f0a57daf17326eadf057e8d57069e0fa095a9d2cf8"
+    },
+    {
+      "id": "terminal-control-socket-handshake",
+      "digest": "2ac0b0d42effbe61d1f75a58001cff200da9ca5c9bdabb5a52362a430eaf2fe1",
+      "type": "patch",
+      "summary": "Terminal now refuses unverified local control-socket upgrade requests during the HTTP handshake and waits until remote WebSocket authentication completes before sending connection identity or cancelling the idle watchdog.",
+      "sourceSha": "19ad840401ecef81531ded93553ea9bdfcf7cc8f",
+      "identity": "terminal-control-socket-handshake:2ac0b0d42effbe61d1f75a58001cff200da9ca5c9bdabb5a52362a430eaf2fe1"
     }
   ],
   "consumedIntentIds": [
