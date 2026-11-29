@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "419f23906a2199238d4001731ccdf8f0182b8afd",
+  "cursorSha": "71949b6344380d9a8cc68cb11e533d8a2adaf3a8",
   "highWaterVersion": "1.640.4",
   "rows": [
     {
@@ -208713,6 +208713,13 @@
       "sourceSha": "419f23906a2199238d4001731ccdf8f0182b8afd",
       "sourcePackageVersion": "1.640.3",
       "intentIds": []
+    },
+    {
+      "sourceSha": "71949b6344380d9a8cc68cb11e533d8a2adaf3a8",
+      "sourcePackageVersion": "1.640.3",
+      "intentIds": [
+        "initiatives-safe-credentials:ed36c1d8fe74eb8acfde4c83acde807e79d77fd6abfcfae428de6e13e457bdf4"
+      ]
     }
   ],
   "intents": [
@@ -224147,6 +224154,14 @@
       "summary": "Terminal now refuses unverified local control-socket upgrade requests during the HTTP handshake and waits until remote WebSocket authentication completes before sending connection identity or cancelling the idle watchdog.",
       "sourceSha": "19ad840401ecef81531ded93553ea9bdfcf7cc8f",
       "identity": "terminal-control-socket-handshake:2ac0b0d42effbe61d1f75a58001cff200da9ca5c9bdabb5a52362a430eaf2fe1"
+    },
+    {
+      "id": "initiatives-safe-credentials",
+      "digest": "ed36c1d8fe74eb8acfde4c83acde807e79d77fd6abfcfae428de6e13e457bdf4",
+      "type": "patch",
+      "summary": "When an initiative's credential may be exposed, its projects now find what uses it from code, configuration and the service's own metadata and audit views, without reading other secrets, connecting to production databases or reading customer data, and ask you when that isn't enough. Limits stated in a plan you approved now stay in force until you change them.",
+      "sourceSha": "71949b6344380d9a8cc68cb11e533d8a2adaf3a8",
+      "identity": "initiatives-safe-credentials:ed36c1d8fe74eb8acfde4c83acde807e79d77fd6abfcfae428de6e13e457bdf4"
     }
   ],
   "consumedIntentIds": [
