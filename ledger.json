@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "f1cda4248e76dc370c219b5a01caaf0e227c8802",
+  "cursorSha": "51a52684dc7d744fb02f9d3e78454a2386256149",
   "highWaterVersion": "1.640.1",
   "rows": [
     {
@@ -208416,6 +208416,13 @@
       "sourceSha": "f1cda4248e76dc370c219b5a01caaf0e227c8802",
       "sourcePackageVersion": "1.640.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "51a52684dc7d744fb02f9d3e78454a2386256149",
+      "sourcePackageVersion": "1.640.0",
+      "intentIds": [
+        "terminal-redaction-gaps:c2e1015b05553d7f796cb089d3a610c4554f41e186b759c8b5078f8a24c00567"
+      ]
     }
   ],
   "intents": [
@@ -223810,6 +223817,14 @@
       "summary": "Show inline image, video, and audio previews on uploaded media cards in chat threads, with click-to-enlarge image lightbox and size-cap fallbacks.",
       "sourceSha": "a06534d1c5464298497c20ba1f4b66c0dbc7ad5d",
       "identity": "inline-media-core:5cd96f7a1fe6c14c3a0607c1f1221937ccffea39bd40d861b5f7beee8fd16ef2"
+    },
+    {
+      "id": "terminal-redaction-gaps",
+      "digest": "c2e1015b05553d7f796cb089d3a610c4554f41e186b759c8b5078f8a24c00567",
+      "type": "patch",
+      "summary": "Terminal now masks another open window's host secret when it appears in output shared from this window, and a tab's cloud copy waits for a line to finish before sending it, so a value is never sent half-written.",
+      "sourceSha": "51a52684dc7d744fb02f9d3e78454a2386256149",
+      "identity": "terminal-redaction-gaps:c2e1015b05553d7f796cb089d3a610c4554f41e186b759c8b5078f8a24c00567"
     }
   ],
   "consumedIntentIds": [
