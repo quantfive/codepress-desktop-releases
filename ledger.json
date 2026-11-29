@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "31218b0250799060ff9fe8df0699c7961abf2ede",
+  "cursorSha": "e1abe7c4f267de372a466df523b653f0d75ece61",
   "highWaterVersion": "1.635.1",
   "rows": [
     {
@@ -206868,6 +206868,13 @@
       "sourceSha": "31218b0250799060ff9fe8df0699c7961abf2ede",
       "sourcePackageVersion": "1.635.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "e1abe7c4f267de372a466df523b653f0d75ece61",
+      "sourcePackageVersion": "1.635.0",
+      "intentIds": [
+        "cleanup-lock-diet:f00a48e191168a1e9941dce7851ec1c22aadacfbdf2fc5e1c26bfa8ea0a60993"
+      ]
     }
   ],
   "intents": [
@@ -222094,6 +222101,14 @@
       "summary": "Agents can now take a short CPU profile of the running Terminal server without restarting it (`capture_terminal_cpu_profile`). It shows which functions use the CPU, along with memory and garbage-collection counts, so slowdowns can be traced to their cause.",
       "sourceSha": "4a001c43d4807dafceec61c52bf90637ac0a0080",
       "identity": "terminal-cpu-profile-capture:b3be89d70571347ece8c91a224092dbe5021e37eb723ca8f3e3ae17357ad6b3c"
+    },
+    {
+      "id": "cleanup-lock-diet",
+      "digest": "f00a48e191168a1e9941dce7851ec1c22aadacfbdf2fc5e1c26bfa8ea0a60993",
+      "type": "patch",
+      "summary": "Terminal uses less CPU while it cleans up after finished workers: it no longer holds the machine-wide worktree lock while it checks which processes are still running, retries a kept worker folder less and less often until something about it changes, and resends the tab list without re-encoding tabs that did not change.",
+      "sourceSha": "e1abe7c4f267de372a466df523b653f0d75ece61",
+      "identity": "cleanup-lock-diet:f00a48e191168a1e9941dce7851ec1c22aadacfbdf2fc5e1c26bfa8ea0a60993"
     }
   ],
   "consumedIntentIds": [
