@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "396f98ea634b67695d5993142a3454c1a4890fe7",
-  "highWaterVersion": "1.632.6",
+  "highWaterVersion": "1.632.7",
   "rows": [
     {
       "schemaVersion": 1,
@@ -112552,6 +112552,49 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:396f98ea634b67695d5993142a3454c1a4890fe7",
+      "kind": "main",
+      "sequence": 2737,
+      "sourceSha": "396f98ea634b67695d5993142a3454c1a4890fe7",
+      "sourcePackageVersion": "1.632.6",
+      "version": "1.632.7",
+      "batch": {
+        "intentIds": [
+          "handoff-origin-trailing-slash:967a596a6b190637a8e4a3a8ab0ee48efc74cab102961a6f62495eeffa0da0bd"
+        ],
+        "notesIntentIds": [
+          "handoff-origin-trailing-slash:967a596a6b190637a8e4a3a8ab0ee48efc74cab102961a6f62495eeffa0da0bd"
+        ],
+        "throughSourceSha": "396f98ea634b67695d5993142a3454c1a4890fe7",
+        "previousThroughSourceSha": "0c50161218817830b225303f2b6a6e3f32d00742",
+        "baselineVersion": "1.632.6",
+        "type": "patch"
+      },
+      "publicationDate": "2026-11-29T02:31:13.186Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "46216122622",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-11-30T02:31:04.957Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -222596,7 +222639,8 @@
     "initiative-requester-approves:9ead51076f2f6cfbe5c3f40c0945cf15f088433b57a2267de2ddbf9b37554a24",
     "initiative-acts-on-landing:68d4a8d074018e2ad4f3b0e9da25f93fd2d800e9a892534b1a91da741c9ab9c7",
     "initiatives-tab-projects:0cf523138b5343664fb3620fccd63c754b22b72b44af48d47f47e758a4c985f6",
-    "initiative-decides-itself:60bcd6e901b593763a18ad567ce82bb02f9c1c1064335b13342e281c5d104be5"
+    "initiative-decides-itself:60bcd6e901b593763a18ad567ce82bb02f9c1c1064335b13342e281c5d104be5",
+    "handoff-origin-trailing-slash:967a596a6b190637a8e4a3a8ab0ee48efc74cab102961a6f62495eeffa0da0bd"
   ],
-  "consumedThroughSha": "0c50161218817830b225303f2b6a6e3f32d00742"
+  "consumedThroughSha": "396f98ea634b67695d5993142a3454c1a4890fe7"
 }
