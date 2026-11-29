@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "0c50161218817830b225303f2b6a6e3f32d00742",
-  "highWaterVersion": "1.632.5",
+  "highWaterVersion": "1.632.6",
   "rows": [
     {
       "schemaVersion": 1,
@@ -112497,6 +112497,49 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:0c50161218817830b225303f2b6a6e3f32d00742",
+      "kind": "main",
+      "sequence": 2736,
+      "sourceSha": "0c50161218817830b225303f2b6a6e3f32d00742",
+      "sourcePackageVersion": "1.632.5",
+      "version": "1.632.6",
+      "batch": {
+        "intentIds": [
+          "initiative-decides-itself:60bcd6e901b593763a18ad567ce82bb02f9c1c1064335b13342e281c5d104be5"
+        ],
+        "notesIntentIds": [
+          "initiative-decides-itself:60bcd6e901b593763a18ad567ce82bb02f9c1c1064335b13342e281c5d104be5"
+        ],
+        "throughSourceSha": "0c50161218817830b225303f2b6a6e3f32d00742",
+        "previousThroughSourceSha": "3430b59c40763711b7055f904e52d1404b3f61cd",
+        "baselineVersion": "1.632.5",
+        "type": "patch"
+      },
+      "publicationDate": "2026-11-29T01:03:30.030Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "46209314930",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-11-30T01:03:20.999Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -222510,7 +222553,8 @@
     "initiative-titled-by-name:e1bb5601d32a759a7188049bc4b19d6bc339093eaf22b740c09a7e6010f5e3ca",
     "initiative-requester-approves:9ead51076f2f6cfbe5c3f40c0945cf15f088433b57a2267de2ddbf9b37554a24",
     "initiative-acts-on-landing:68d4a8d074018e2ad4f3b0e9da25f93fd2d800e9a892534b1a91da741c9ab9c7",
-    "initiatives-tab-projects:0cf523138b5343664fb3620fccd63c754b22b72b44af48d47f47e758a4c985f6"
+    "initiatives-tab-projects:0cf523138b5343664fb3620fccd63c754b22b72b44af48d47f47e758a4c985f6",
+    "initiative-decides-itself:60bcd6e901b593763a18ad567ce82bb02f9c1c1064335b13342e281c5d104be5"
   ],
-  "consumedThroughSha": "3430b59c40763711b7055f904e52d1404b3f61cd"
+  "consumedThroughSha": "0c50161218817830b225303f2b6a6e3f32d00742"
 }
