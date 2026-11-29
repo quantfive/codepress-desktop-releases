@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "ca249a8942ca7332e25b748a5bd3ce2fefdf459c",
-  "highWaterVersion": "1.635.1",
+  "highWaterVersion": "1.635.2",
   "rows": [
     {
       "schemaVersion": 1,
@@ -113274,6 +113274,49 @@
         "dispatch": null,
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:ca249a8942ca7332e25b748a5bd3ce2fefdf459c",
+      "kind": "main",
+      "sequence": 2750,
+      "sourceSha": "ca249a8942ca7332e25b748a5bd3ce2fefdf459c",
+      "sourcePackageVersion": "1.635.0",
+      "version": "1.635.2",
+      "batch": {
+        "intentIds": [
+          "cleanup-lock-diet:f00a48e191168a1e9941dce7851ec1c22aadacfbdf2fc5e1c26bfa8ea0a60993"
+        ],
+        "notesIntentIds": [
+          "cleanup-lock-diet:f00a48e191168a1e9941dce7851ec1c22aadacfbdf2fc5e1c26bfa8ea0a60993"
+        ],
+        "throughSourceSha": "ca249a8942ca7332e25b748a5bd3ce2fefdf459c",
+        "previousThroughSourceSha": "c6bfb2c711624174cf9743f21f78f5483a1e3e2b",
+        "baselineVersion": "1.635.1",
+        "type": "patch"
+      },
+      "publicationDate": "2026-11-29T10:17:51.677Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "46251563258",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-11-30T10:17:43.584Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -224019,7 +224062,8 @@
     "snapshot-revision-reads:126291c4a0d485116417fb847db471a22647cefb541c81cc130528d568d89d89",
     "fold-parent-projects:dbf79660babaf416c1810e468f7a9187795036512c17ca0642fb401ecd2f62f2",
     "handoff-journal-read-cache:623669cc3f54e5e4aca47363088f2b93462636e1d01bf7b1f611c5c38579d564",
-    "terminal-cpu-profile-capture:b3be89d70571347ece8c91a224092dbe5021e37eb723ca8f3e3ae17357ad6b3c"
+    "terminal-cpu-profile-capture:b3be89d70571347ece8c91a224092dbe5021e37eb723ca8f3e3ae17357ad6b3c",
+    "cleanup-lock-diet:f00a48e191168a1e9941dce7851ec1c22aadacfbdf2fc5e1c26bfa8ea0a60993"
   ],
-  "consumedThroughSha": "c6bfb2c711624174cf9743f21f78f5483a1e3e2b"
+  "consumedThroughSha": "ca249a8942ca7332e25b748a5bd3ce2fefdf459c"
 }
