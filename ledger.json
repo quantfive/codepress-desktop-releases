@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "8532f6e7ca2ba91b5cca5b75f19ac05b600388b9",
+  "cursorSha": "49046a5240f5d91a5db0c24325f3ad26eb980f11",
   "highWaterVersion": "1.635.2",
   "rows": [
     {
@@ -206940,6 +206940,13 @@
       "sourceSha": "8532f6e7ca2ba91b5cca5b75f19ac05b600388b9",
       "sourcePackageVersion": "1.635.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "49046a5240f5d91a5db0c24325f3ad26eb980f11",
+      "sourcePackageVersion": "1.635.1",
+      "intentIds": [
+        "dev-data-folder-isolation:5e4a933a7ebc7f464e34277d85a379a7ba2107796310d518ecf4c9791389c61d"
+      ]
     }
   ],
   "intents": [
@@ -222174,6 +222181,14 @@
       "summary": "Terminal uses less CPU while it cleans up after finished workers: it no longer holds the machine-wide worktree lock while it checks which processes are still running, retries a kept worker folder less and less often until something about it changes, and resends the tab list without re-encoding tabs that did not change.",
       "sourceSha": "e1abe7c4f267de372a466df523b653f0d75ece61",
       "identity": "cleanup-lock-diet:f00a48e191168a1e9941dce7851ec1c22aadacfbdf2fc5e1c26bfa8ea0a60993"
+    },
+    {
+      "id": "dev-data-folder-isolation",
+      "digest": "5e4a933a7ebc7f464e34277d85a379a7ba2107796310d518ecf4c9791389c61d",
+      "type": "patch",
+      "summary": "Development builds of Terminal now always run on their own data folder and sign with their own credential key, so they never share the installed app's.",
+      "sourceSha": "49046a5240f5d91a5db0c24325f3ad26eb980f11",
+      "identity": "dev-data-folder-isolation:5e4a933a7ebc7f464e34277d85a379a7ba2107796310d518ecf4c9791389c61d"
     }
   ],
   "consumedIntentIds": [
