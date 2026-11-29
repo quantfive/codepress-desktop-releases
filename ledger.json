@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "a642c9ad1f9199b179595d80bc7078ae5df27001",
+  "cursorSha": "0e11338b68e1f23ce0836cfb88d7edbf668bfbe6",
   "highWaterVersion": "1.640.2",
   "rows": [
     {
@@ -208526,6 +208526,13 @@
       "sourceSha": "a642c9ad1f9199b179595d80bc7078ae5df27001",
       "sourcePackageVersion": "1.640.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "0e11338b68e1f23ce0836cfb88d7edbf668bfbe6",
+      "sourcePackageVersion": "1.640.1",
+      "intentIds": [
+        "host-secret-registry-salt-lock:7bfcd7a06ffc8a0d960ac0b5fd1f3eccfdf7320a23d9bef6ea64ff79eb90adc1"
+      ]
     }
   ],
   "intents": [
@@ -223928,6 +223935,14 @@
       "summary": "Terminal now masks another open window's host secret when it appears in output shared from this window, and a tab's cloud copy waits for a line to finish before sending it, so a value is never sent half-written.",
       "sourceSha": "51a52684dc7d744fb02f9d3e78454a2386256149",
       "identity": "terminal-redaction-gaps:c2e1015b05553d7f796cb089d3a610c4554f41e186b759c8b5078f8a24c00567"
+    },
+    {
+      "id": "host-secret-registry-salt-lock",
+      "digest": "7bfcd7a06ffc8a0d960ac0b5fd1f3eccfdf7320a23d9bef6ea64ff79eb90adc1",
+      "type": "patch",
+      "summary": "Recover automatically from an incomplete host-secret registry salt file under a file lock so concurrent Terminal windows agree on one shared salt at startup.",
+      "sourceSha": "0e11338b68e1f23ce0836cfb88d7edbf668bfbe6",
+      "identity": "host-secret-registry-salt-lock:7bfcd7a06ffc8a0d960ac0b5fd1f3eccfdf7320a23d9bef6ea64ff79eb90adc1"
     }
   ],
   "consumedIntentIds": [
