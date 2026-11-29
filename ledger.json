@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "08cdf9e93c576452edaaf96e18b6b947f0b6dc1f",
+  "cursorSha": "1952bd759563099639a773610f672dbe3a016781",
   "highWaterVersion": "1.633.0",
   "rows": [
     {
@@ -205914,6 +205914,13 @@
       "sourceSha": "08cdf9e93c576452edaaf96e18b6b947f0b6dc1f",
       "sourcePackageVersion": "1.633.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "1952bd759563099639a773610f672dbe3a016781",
+      "sourcePackageVersion": "1.633.0",
+      "intentIds": [
+        "app-bridge-refusals-are-errors:1d8bd6eee55e894ece17f52ab442ded4bc3ffc2bb1e47ab9ca678bbb039af463"
+      ]
     }
   ],
   "intents": [
@@ -221004,6 +221011,14 @@
       "summary": "New initiatives can start in Auto. Turn on Settings → Orchestrator → New initiatives → Start projects on its own, and each new initiative on your machines starts its projects without asking you first. It is off by default and follows your account, and you can still change each initiative on its own. The switch shows when Initiatives is on for your organization.",
       "sourceSha": "727680c1cd81d2d1234aa989cd91832e86f2e974",
       "identity": "initiative-start-default:90fea6c95a587984692c157fa2d1ed4a4beae7630c91d793b67d0a34184e432d"
+    },
+    {
+      "id": "app-bridge-refusals-are-errors",
+      "digest": "1d8bd6eee55e894ece17f52ab442ded4bc3ffc2bb1e47ab9ca678bbb039af463",
+      "type": "patch",
+      "summary": "When CodePress refuses an App's data call, for example because the viewer's role can't make that change, the App now gets an error instead of a result. An App that saves through CodePress no longer treats a refused save as saved.",
+      "sourceSha": "1952bd759563099639a773610f672dbe3a016781",
+      "identity": "app-bridge-refusals-are-errors:1d8bd6eee55e894ece17f52ab442ded4bc3ffc2bb1e47ab9ca678bbb039af463"
     }
   ],
   "consumedIntentIds": [
