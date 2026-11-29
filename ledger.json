@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "81044931acad34bb52465be125f9cd509ca805c4",
+  "cursorSha": "faa2bfd521bb4ba4b5d03d0fc0c15b6d26468aa0",
   "highWaterVersion": "1.640.3",
   "rows": [
     {
@@ -208617,6 +208617,13 @@
       "sourceSha": "81044931acad34bb52465be125f9cd509ca805c4",
       "sourcePackageVersion": "1.640.2",
       "intentIds": []
+    },
+    {
+      "sourceSha": "faa2bfd521bb4ba4b5d03d0fc0c15b6d26468aa0",
+      "sourcePackageVersion": "1.640.2",
+      "intentIds": [
+        "inline-media-hosts:17d0dbee6919f30aba5d48f0a57daf17326eadf057e8d57069e0fa095a9d2cf8"
+      ]
     }
   ],
   "intents": [
@@ -224035,6 +224042,14 @@
       "summary": "Skip daemon control path prefixes (`/api`, `/ws`, `/language-server`, and `/browser-live`) in Terminal's development Vite-forward middleware so unmatched requests return `404` directly instead of looping through Vite back to the daemon.",
       "sourceSha": "db46268b4c29ce69d0c160ea8186f504ee23de02",
       "identity": "terminal-dev-proxy-control-paths:779979bf438b824fb71b9732f646fc12215332c5aeb963dcae1a587bb140d746"
+    },
+    {
+      "id": "inline-media-hosts",
+      "digest": "17d0dbee6919f30aba5d48f0a57daf17326eadf057e8d57069e0fa095a9d2cf8",
+      "type": "patch",
+      "summary": "Render linked and embedded images, videos, and audio inline in local and remote Orchestrator threads and local chats, and document inline media rendering in the Orchestrator prompt.",
+      "sourceSha": "faa2bfd521bb4ba4b5d03d0fc0c15b6d26468aa0",
+      "identity": "inline-media-hosts:17d0dbee6919f30aba5d48f0a57daf17326eadf057e8d57069e0fa095a9d2cf8"
     }
   ],
   "consumedIntentIds": [
