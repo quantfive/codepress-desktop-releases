@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "61def6e3c3627ef530b79670f35b6783817324ec",
+  "cursorSha": "3b37f1c5dc3739665bb1d4ee1520872c69b29352",
   "highWaterVersion": "1.633.2",
   "rows": [
     {
@@ -206093,6 +206093,13 @@
       "sourceSha": "61def6e3c3627ef530b79670f35b6783817324ec",
       "sourcePackageVersion": "1.633.2",
       "intentIds": []
+    },
+    {
+      "sourceSha": "3b37f1c5dc3739665bb1d4ee1520872c69b29352",
+      "sourcePackageVersion": "1.633.2",
+      "intentIds": [
+        "handoff-picker-layout:12c1ce2ab78d88f882cf110264bc583f0d9f97684dedc1b916df77fb781fb4f7"
+      ]
     }
   ],
   "intents": [
@@ -221199,6 +221206,14 @@
       "summary": "Handing off a local Orchestrator project to another machine no longer stops with \"The bundle carries a foreign delegation row in pr_signal_state\" when a pull request is linked to a work item no worker holds. The project's check, review and judge history for that pull request now moves with it, so the new machine does not send the same wakes again.",
       "sourceSha": "4c5e3d36319ac158a68f790351bf3299fcae8c52",
       "identity": "bundle-linked-pr-signals:775304cc69b8ff1df7d1a3d8e8ebcaea88b060fefed6053f2c9aed57aa102661"
+    },
+    {
+      "id": "handoff-picker-layout",
+      "digest": "12c1ce2ab78d88f882cf110264bc583f0d9f97684dedc1b916df77fb781fb4f7",
+      "type": "patch",
+      "summary": "Hand off looks tidier: machine names stay on one line, the picker no longer leaves an empty gap above its buttons, the moving ring stays clear of the machine name, and every handoff step is listed while it runs instead of hiding behind Steps.",
+      "sourceSha": "3b37f1c5dc3739665bb1d4ee1520872c69b29352",
+      "identity": "handoff-picker-layout:12c1ce2ab78d88f882cf110264bc583f0d9f97684dedc1b916df77fb781fb4f7"
     }
   ],
   "consumedIntentIds": [
