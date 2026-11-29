@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "823751ccf8650df80cc3879d331e3f40b1df81a1",
+  "cursorSha": "fc25eace3cd177f14acfb8310fdb75294a64d178",
   "highWaterVersion": "1.637.2",
   "rows": [
     {
@@ -207816,6 +207816,25 @@
       "sourceSha": "823751ccf8650df80cc3879d331e3f40b1df81a1",
       "sourcePackageVersion": "1.637.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "be41d33e18d555a120290801c6d67e8ce8ca171b",
+      "sourcePackageVersion": "1.637.1",
+      "intentIds": [
+        "orchestrator-background-work-close:9838719a2710ada1ccd48b62902e9eefac3ab68a06189c07cf26e250b4124d5f"
+      ]
+    },
+    {
+      "sourceSha": "adb49c6046148093b61a589833c9e070ef88c96c",
+      "sourcePackageVersion": "1.637.1",
+      "intentIds": [
+        "moved-project-messaging:f1dd511c0e663562cfb531113891760ae1c59cf790dac3c9c3ce0ad759c3f19d"
+      ]
+    },
+    {
+      "sourceSha": "fc25eace3cd177f14acfb8310fdb75294a64d178",
+      "sourcePackageVersion": "1.637.1",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -223146,6 +223165,22 @@
       "summary": "You can now cancel one tab's local Terminal credentials from Settings without affecting any other tab, and \"Restart Tab Session\" in a tab's menu restarts its shell with fresh credentials while a Claude or Codex conversation resumes. On its first start this version replaces the local credential key once. Tabs already running keep working from inside their own tab.",
       "sourceSha": "7cb29d0bb62c438e40326b917c6e6aaea4399790",
       "identity": "cancel-one-tab-credentials:6c7091c1cad734142797b35e07c3378896d4302bf51aa1597c08947dae16a55b"
+    },
+    {
+      "id": "orchestrator-background-work-close",
+      "digest": "9838719a2710ada1ccd48b62902e9eefac3ab68a06189c07cf26e250b4124d5f",
+      "type": "patch",
+      "summary": "Quitting Terminal right after it starts, or right after an Orchestrator lands a project, no longer leaves the restart check or the landed project's cleanup writing to the Orchestrator's record after it has closed: quitting now waits for them, and stopping an Orchestrator waits for its provider process to exit.",
+      "sourceSha": "be41d33e18d555a120290801c6d67e8ce8ca171b",
+      "identity": "orchestrator-background-work-close:9838719a2710ada1ccd48b62902e9eefac3ab68a06189c07cf26e250b4124d5f"
+    },
+    {
+      "id": "moved-project-messaging",
+      "digest": "f1dd511c0e663562cfb531113891760ae1c59cf790dac3c9c3ce0ad759c3f19d",
+      "type": "patch",
+      "summary": "An Orchestrator messaging a project that moved to another of your machines now reaches it there, and if that machine refuses, the answer names the address it tried and how to find the project. A project whose parent Orchestrator stops answering looks for it on your other machines before asking you.",
+      "sourceSha": "adb49c6046148093b61a589833c9e070ef88c96c",
+      "identity": "moved-project-messaging:f1dd511c0e663562cfb531113891760ae1c59cf790dac3c9c3ce0ad759c3f19d"
     }
   ],
   "consumedIntentIds": [
