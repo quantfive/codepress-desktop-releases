@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "77f18d83d7c59383f9d1ef69ccba613e628d4b75",
+  "cursorSha": "84b6d51516e26c054ddd5b5b741bb85523a6e4e3",
   "highWaterVersion": "1.633.5",
   "rows": [
     {
@@ -206321,6 +206321,13 @@
       "intentIds": [
         "terminal-body-parse-errors:7e5df0abfc2e9cc6acc8f6d00a358dabf68d257096b1ebbc32af63fd7956009a"
       ]
+    },
+    {
+      "sourceSha": "84b6d51516e26c054ddd5b5b741bb85523a6e4e3",
+      "sourcePackageVersion": "1.633.4",
+      "intentIds": [
+        "edge-relay-drop-local-credential-headers:c2d050a8030e4f16ca33dcd383591b009a308d023d11339a1b42ab5fa31a77a0"
+      ]
     }
   ],
   "intents": [
@@ -221451,6 +221458,14 @@
       "summary": "A request whose sender hung up, sent too large a body or used an unsupported encoding now gets a 400, 413 or 415 with a one-line warning naming the route, instead of a 500 and a stack trace in the background service log.",
       "sourceSha": "77f18d83d7c59383f9d1ef69ccba613e628d4b75",
       "identity": "terminal-body-parse-errors:7e5df0abfc2e9cc6acc8f6d00a358dabf68d257096b1ebbc32af63fd7956009a"
+    },
+    {
+      "id": "edge-relay-drop-local-credential-headers",
+      "digest": "c2d050a8030e4f16ca33dcd383591b009a308d023d11339a1b42ab5fa31a77a0",
+      "type": "patch",
+      "summary": "The edge relay now drops two local-only credential headers before passing a viewer's request on to this machine's Terminal.",
+      "sourceSha": "84b6d51516e26c054ddd5b5b741bb85523a6e4e3",
+      "identity": "edge-relay-drop-local-credential-headers:c2d050a8030e4f16ca33dcd383591b009a308d023d11339a1b42ab5fa31a77a0"
     }
   ],
   "consumedIntentIds": [
