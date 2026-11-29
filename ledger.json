@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "dd665c2879b0103b1a4e1943461db3e34c60541c",
+  "cursorSha": "d3c351d80853384add1b3773353f48fce6119855",
   "highWaterVersion": "1.636.2",
   "rows": [
     {
@@ -207387,6 +207387,13 @@
       "sourceSha": "dd665c2879b0103b1a4e1943461db3e34c60541c",
       "sourcePackageVersion": "1.636.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "d3c351d80853384add1b3773353f48fce6119855",
+      "sourcePackageVersion": "1.636.1",
+      "intentIds": [
+        "dev-server-loopback-control:9295b0257e1ecd2b833fbf2da147438cf6946283b6bed72b9ebcbdc8b355d6e7"
+      ]
     }
   ],
   "intents": [
@@ -222669,6 +222676,14 @@
       "summary": "A failed project handoff no longer stays stuck while it brings its workers back: a worker whose agent never confirms it started is left stopped on this machine after 10 minutes (at once if its tab is gone or you press Resume here), with its worktree, branch and transcript kept. The project then reopens here, and the handoff card and status name the worker that was stopped and why, so its Orchestrator can relaunch it.",
       "sourceSha": "3f3148766f8812dd0ae0ae66a152466edfbe3e69",
       "identity": "handoff-worker-recovery-give-up:c0f1ecb7a32ed7fe2e8b5dd468b5933c6b41f8c66fbf5128dfc9d6b3d3f255c0"
+    },
+    {
+      "id": "dev-server-loopback-control",
+      "digest": "9295b0257e1ecd2b833fbf2da147438cf6946283b6bed72b9ebcbdc8b355d6e7",
+      "type": "patch",
+      "summary": "The development server for Terminal now answers its control routes only to this machine; another device on the network can still load the interface but cannot control it.",
+      "sourceSha": "d3c351d80853384add1b3773353f48fce6119855",
+      "identity": "dev-server-loopback-control:9295b0257e1ecd2b833fbf2da147438cf6946283b6bed72b9ebcbdc8b355d6e7"
     }
   ],
   "consumedIntentIds": [
