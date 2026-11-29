@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "b3c82fa7dcfeae128b619483deee68724e44d701",
+  "cursorSha": "0c50161218817830b225303f2b6a6e3f32d00742",
   "highWaterVersion": "1.632.5",
   "rows": [
     {
@@ -205562,6 +205562,13 @@
       "sourceSha": "b3c82fa7dcfeae128b619483deee68724e44d701",
       "sourcePackageVersion": "1.632.5",
       "intentIds": []
+    },
+    {
+      "sourceSha": "0c50161218817830b225303f2b6a6e3f32d00742",
+      "sourcePackageVersion": "1.632.5",
+      "intentIds": [
+        "initiative-decides-itself:60bcd6e901b593763a18ad567ce82bb02f9c1c1064335b13342e281c5d104be5"
+      ]
     }
   ],
   "intents": [
@@ -220612,6 +220619,14 @@
       "summary": "The Initiatives tab now shows each initiative's projects nested under its card, as the Projects tab does: running projects as cards, landed ones folded into \"✓ N landed\", and their own projects inside.",
       "sourceSha": "193141ddbe883a6d4bc28d15b2c6004728ac8e63",
       "identity": "initiatives-tab-projects:0cf523138b5343664fb3620fccd63c754b22b72b44af48d47f47e758a4c985f6"
+    },
+    {
+      "id": "initiative-decides-itself",
+      "digest": "60bcd6e901b593763a18ad567ce82bb02f9c1c1064335b13342e281c5d104be5",
+      "type": "patch",
+      "summary": "Initiatives now answer their projects' questions and approve their plans themselves, and record why in their journal, instead of asking you. They ask only for things you alone can provide, such as a secret or a second factor. Anything that would contact or publish to others in your name, touch customers' data or accounts, spend money or make a legal commitment waits as a recommendation for you to start. Existing initiatives get the new rules the next time their conversation resumes.",
+      "sourceSha": "0c50161218817830b225303f2b6a6e3f32d00742",
+      "identity": "initiative-decides-itself:60bcd6e901b593763a18ad567ce82bb02f9c1c1064335b13342e281c5d104be5"
     }
   ],
   "consumedIntentIds": [
