@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "5fd4e59149466e8459217695bb6cb56c2eafcbb9",
+  "cursorSha": "42da07b6155ae14fca6ce029dd3a0c117cf841b9",
   "highWaterVersion": "1.637.0",
   "rows": [
     {
@@ -207618,6 +207618,13 @@
       "sourceSha": "5fd4e59149466e8459217695bb6cb56c2eafcbb9",
       "sourcePackageVersion": "1.636.4",
       "intentIds": []
+    },
+    {
+      "sourceSha": "42da07b6155ae14fca6ce029dd3a0c117cf841b9",
+      "sourcePackageVersion": "1.636.4",
+      "intentIds": [
+        "resume-here-waits-for-move:19d0ab0f62a715af5bcb055c9f405a380cb971b5ad5bfbf8af4c32a6892f8b97"
+      ]
     }
   ],
   "intents": [
@@ -222924,6 +222931,14 @@
       "summary": "An initiative's new projects can start on another of your machines. Auto picks among your machines, the initiative's agent can name one with a reason you can check, and you can limit an initiative to one machine with Projects run on.",
       "sourceSha": "1a8e2b4707f55a83553d882a905a5e097fe8c964",
       "identity": "initiative-machine-choice:8ccd45b90a06bf3d52376a523c6dd578296aa936d771e5931b79577780a97e36"
+    },
+    {
+      "id": "resume-here-waits-for-move",
+      "digest": "19d0ab0f62a715af5bcb055c9f405a380cb971b5ad5bfbf8af4c32a6892f8b97",
+      "type": "patch",
+      "summary": "Pressing Resume here on a failed project move at the same moment as starting a new move no longer makes the new move fail with \"This project already has a handoff in progress\" or \"Another project handoff already owns this source\". The second one waits for the first and then continues.",
+      "sourceSha": "42da07b6155ae14fca6ce029dd3a0c117cf841b9",
+      "identity": "resume-here-waits-for-move:19d0ab0f62a715af5bcb055c9f405a380cb971b5ad5bfbf8af4c32a6892f8b97"
     }
   ],
   "consumedIntentIds": [
