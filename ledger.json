@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "7985a25ca8fe09b678327624ebdf2f0e250de6aa",
-  "highWaterVersion": "1.636.0",
+  "highWaterVersion": "1.636.1",
   "rows": [
     {
       "schemaVersion": 1,
@@ -113557,6 +113557,49 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:7985a25ca8fe09b678327624ebdf2f0e250de6aa",
+      "kind": "main",
+      "sequence": 2755,
+      "sourceSha": "7985a25ca8fe09b678327624ebdf2f0e250de6aa",
+      "sourcePackageVersion": "1.636.0",
+      "version": "1.636.1",
+      "batch": {
+        "intentIds": [
+          "local-client-routing-fields:0a8441f4094818535098b12dffc62d1cbda6a48aa11bf2203c0ef0fafd1bef7f"
+        ],
+        "notesIntentIds": [
+          "local-client-routing-fields:0a8441f4094818535098b12dffc62d1cbda6a48aa11bf2203c0ef0fafd1bef7f"
+        ],
+        "throughSourceSha": "7985a25ca8fe09b678327624ebdf2f0e250de6aa",
+        "previousThroughSourceSha": "9d64ed444eec38cf097050896563fc34c3c05f95",
+        "baselineVersion": "1.636.0",
+        "type": "patch"
+      },
+      "publicationDate": "2026-11-29T13:18:14.621Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "46266675921",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-11-30T13:18:06.049Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -224442,7 +224485,8 @@
     "dev-data-folder-isolation:5e4a933a7ebc7f464e34277d85a379a7ba2107796310d518ecf4c9791389c61d",
     "dev-origin-trust:39d7fc417801f24f5bba208212fc18d070cb217f9ca50ff1e9222dea77d9f726",
     "mcp-sign-in-server-dormant:1df03dc4b2a3a20a9178ab56f104dcc18db71976d0853ec3e70b6886a54184ab",
-    "initiative-remote-link:f8f0b504589263492090c1626bba28e60a967825595ae5ca8249d3f443192ce7"
+    "initiative-remote-link:f8f0b504589263492090c1626bba28e60a967825595ae5ca8249d3f443192ce7",
+    "local-client-routing-fields:0a8441f4094818535098b12dffc62d1cbda6a48aa11bf2203c0ef0fafd1bef7f"
   ],
-  "consumedThroughSha": "9d64ed444eec38cf097050896563fc34c3c05f95"
+  "consumedThroughSha": "7985a25ca8fe09b678327624ebdf2f0e250de6aa"
 }
