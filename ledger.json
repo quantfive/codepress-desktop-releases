@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "9b6e28c5e4a4e6c457aed66a872ce4702627f723",
+  "cursorSha": "77f18d83d7c59383f9d1ef69ccba613e628d4b75",
   "highWaterVersion": "1.633.4",
   "rows": [
     {
@@ -206267,6 +206267,13 @@
       "sourceSha": "9b6e28c5e4a4e6c457aed66a872ce4702627f723",
       "sourcePackageVersion": "1.633.4",
       "intentIds": []
+    },
+    {
+      "sourceSha": "77f18d83d7c59383f9d1ef69ccba613e628d4b75",
+      "sourcePackageVersion": "1.633.4",
+      "intentIds": [
+        "terminal-body-parse-errors:7e5df0abfc2e9cc6acc8f6d00a358dabf68d257096b1ebbc32af63fd7956009a"
+      ]
     }
   ],
   "intents": [
@@ -221389,6 +221396,14 @@
       "summary": "On Windows, the version list and the Dev channel now offer only releases that include a Windows installer. Windows builds ship about once a day, so most releases have no Windows files, and choosing one of those failed to install.",
       "sourceSha": "9a9b7acbf8d5e0346afa56963c8d96ab67b0f858",
       "identity": "windows-version-picker-own-builds:edf218a294d36f32fb23b63ef6fcb81b25b06e7044f1c23306186c26836fa89f"
+    },
+    {
+      "id": "terminal-body-parse-errors",
+      "digest": "7e5df0abfc2e9cc6acc8f6d00a358dabf68d257096b1ebbc32af63fd7956009a",
+      "type": "patch",
+      "summary": "A request whose sender hung up, sent too large a body or used an unsupported encoding now gets a 400, 413 or 415 with a one-line warning naming the route, instead of a 500 and a stack trace in the background service log.",
+      "sourceSha": "77f18d83d7c59383f9d1ef69ccba613e628d4b75",
+      "identity": "terminal-body-parse-errors:7e5df0abfc2e9cc6acc8f6d00a358dabf68d257096b1ebbc32af63fd7956009a"
     }
   ],
   "consumedIntentIds": [
