@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "3642b33ef8d0e86e4ade40369cb6a6cb00518437",
-  "highWaterVersion": "1.633.7",
+  "highWaterVersion": "1.634.0",
   "rows": [
     {
       "schemaVersion": 1,
@@ -113103,6 +113103,59 @@
         "dispatch": null,
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:3642b33ef8d0e86e4ade40369cb6a6cb00518437",
+      "kind": "main",
+      "sequence": 2747,
+      "sourceSha": "3642b33ef8d0e86e4ade40369cb6a6cb00518437",
+      "sourcePackageVersion": "1.633.6",
+      "version": "1.634.0",
+      "batch": {
+        "intentIds": [
+          "handoff-auto-destination:2f707f1ff914ca504f2391bcb62030c148a744ee87592c4e278b607c551ed9c6",
+          "terminal-masks-local-credentials:d5870632c9acf98f3dcc7a2acd9a90f3db0287dbf29245b51ec991f4f7d57edf",
+          "db-housekeeping:5b41414cb32acafb51d484e3b90d1725e797ad082523828af5d20e9ebb6e17cd",
+          "initiatives-tab-stays-selected:7402e5267bcd79607e2cc57fef96d36c69fd95adf5a89d0e688774b12de2f1ad",
+          "terminal-settings-read-cache:cb23ae207fd4cfe40a26ae77c9d5952f68c17ec8cd2882d208e288bf4ea09ef2"
+        ],
+        "notesIntentIds": [
+          "terminal-spawn-diet:5fab0332ff5a48b38442af134e82228e68940a0b21eade83958977adce4bff10",
+          "pr-events-persisted-cursor:6eb5db528a5ff20160f9d52659dab18096294f1eeabd6c59193d6df1f014f4ee",
+          "handoff-auto-destination:2f707f1ff914ca504f2391bcb62030c148a744ee87592c4e278b607c551ed9c6",
+          "terminal-masks-local-credentials:d5870632c9acf98f3dcc7a2acd9a90f3db0287dbf29245b51ec991f4f7d57edf",
+          "db-housekeeping:5b41414cb32acafb51d484e3b90d1725e797ad082523828af5d20e9ebb6e17cd",
+          "initiatives-tab-stays-selected:7402e5267bcd79607e2cc57fef96d36c69fd95adf5a89d0e688774b12de2f1ad",
+          "terminal-settings-read-cache:cb23ae207fd4cfe40a26ae77c9d5952f68c17ec8cd2882d208e288bf4ea09ef2"
+        ],
+        "throughSourceSha": "3642b33ef8d0e86e4ade40369cb6a6cb00518437",
+        "previousThroughSourceSha": "cdcda5bf2172ef7b99282ee112a3a667cf519cec",
+        "baselineVersion": "1.633.7",
+        "type": "minor"
+      },
+      "publicationDate": "2026-11-29T08:58:34.614Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "46245065571",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-11-30T08:58:27.243Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -223689,7 +223742,12 @@
     "terminal-body-parse-errors:7e5df0abfc2e9cc6acc8f6d00a358dabf68d257096b1ebbc32af63fd7956009a",
     "edge-relay-drop-local-credential-headers:c2d050a8030e4f16ca33dcd383591b009a308d023d11339a1b42ab5fa31a77a0",
     "terminal-spawn-diet:5fab0332ff5a48b38442af134e82228e68940a0b21eade83958977adce4bff10",
-    "pr-events-persisted-cursor:6eb5db528a5ff20160f9d52659dab18096294f1eeabd6c59193d6df1f014f4ee"
+    "pr-events-persisted-cursor:6eb5db528a5ff20160f9d52659dab18096294f1eeabd6c59193d6df1f014f4ee",
+    "handoff-auto-destination:2f707f1ff914ca504f2391bcb62030c148a744ee87592c4e278b607c551ed9c6",
+    "terminal-masks-local-credentials:d5870632c9acf98f3dcc7a2acd9a90f3db0287dbf29245b51ec991f4f7d57edf",
+    "db-housekeeping:5b41414cb32acafb51d484e3b90d1725e797ad082523828af5d20e9ebb6e17cd",
+    "initiatives-tab-stays-selected:7402e5267bcd79607e2cc57fef96d36c69fd95adf5a89d0e688774b12de2f1ad",
+    "terminal-settings-read-cache:cb23ae207fd4cfe40a26ae77c9d5952f68c17ec8cd2882d208e288bf4ea09ef2"
   ],
-  "consumedThroughSha": "cdcda5bf2172ef7b99282ee112a3a667cf519cec"
+  "consumedThroughSha": "3642b33ef8d0e86e4ade40369cb6a6cb00518437"
 }
