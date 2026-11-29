@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "e61a1cf435d268273ac0d48aee9a8cbe92347b86",
-  "highWaterVersion": "1.637.3",
+  "highWaterVersion": "1.638.0",
   "rows": [
     {
       "schemaVersion": 1,
@@ -113993,6 +113993,51 @@
         "dispatch": null,
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:e61a1cf435d268273ac0d48aee9a8cbe92347b86",
+      "kind": "main",
+      "sequence": 2763,
+      "sourceSha": "e61a1cf435d268273ac0d48aee9a8cbe92347b86",
+      "sourcePackageVersion": "1.637.2",
+      "version": "1.638.0",
+      "batch": {
+        "intentIds": [
+          "terminal-mcp-sign-in-prompt:7ad5500cf7b2107c2b592791d3d07503943cb5cf17c0e368eeb96cd4d79de6fb",
+          "relink-moved-initiative-child:0747721445f93c9a488c08119ad0db66f3827b56d002e37213e8ffe25403869b"
+        ],
+        "notesIntentIds": [
+          "terminal-mcp-sign-in-prompt:7ad5500cf7b2107c2b592791d3d07503943cb5cf17c0e368eeb96cd4d79de6fb",
+          "relink-moved-initiative-child:0747721445f93c9a488c08119ad0db66f3827b56d002e37213e8ffe25403869b"
+        ],
+        "throughSourceSha": "e61a1cf435d268273ac0d48aee9a8cbe92347b86",
+        "previousThroughSourceSha": "fc25eace3cd177f14acfb8310fdb75294a64d178",
+        "baselineVersion": "1.637.3",
+        "type": "minor"
+      },
+      "publicationDate": "2026-11-29T19:00:58.777Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "46298318806",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-11-30T19:00:50.244Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -225203,7 +225248,9 @@
     "pm-inbox-test-teardown:1717b47c74187cb2ccebd5ea6f929e9c9e054b093ecfd5de509dd7569934d139",
     "cancel-one-tab-credentials:6c7091c1cad734142797b35e07c3378896d4302bf51aa1597c08947dae16a55b",
     "orchestrator-background-work-close:9838719a2710ada1ccd48b62902e9eefac3ab68a06189c07cf26e250b4124d5f",
-    "moved-project-messaging:f1dd511c0e663562cfb531113891760ae1c59cf790dac3c9c3ce0ad759c3f19d"
+    "moved-project-messaging:f1dd511c0e663562cfb531113891760ae1c59cf790dac3c9c3ce0ad759c3f19d",
+    "terminal-mcp-sign-in-prompt:7ad5500cf7b2107c2b592791d3d07503943cb5cf17c0e368eeb96cd4d79de6fb",
+    "relink-moved-initiative-child:0747721445f93c9a488c08119ad0db66f3827b56d002e37213e8ffe25403869b"
   ],
-  "consumedThroughSha": "fc25eace3cd177f14acfb8310fdb75294a64d178"
+  "consumedThroughSha": "e61a1cf435d268273ac0d48aee9a8cbe92347b86"
 }
