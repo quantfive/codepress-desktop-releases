@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "51a52684dc7d744fb02f9d3e78454a2386256149",
-  "highWaterVersion": "1.640.1",
+  "highWaterVersion": "1.640.2",
   "rows": [
     {
       "schemaVersion": 1,
@@ -114270,6 +114270,49 @@
         "dispatch": null,
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:51a52684dc7d744fb02f9d3e78454a2386256149",
+      "kind": "main",
+      "sequence": 2768,
+      "sourceSha": "51a52684dc7d744fb02f9d3e78454a2386256149",
+      "sourcePackageVersion": "1.640.0",
+      "version": "1.640.2",
+      "batch": {
+        "intentIds": [
+          "terminal-redaction-gaps:c2e1015b05553d7f796cb089d3a610c4554f41e186b759c8b5078f8a24c00567"
+        ],
+        "notesIntentIds": [
+          "terminal-redaction-gaps:c2e1015b05553d7f796cb089d3a610c4554f41e186b759c8b5078f8a24c00567"
+        ],
+        "throughSourceSha": "51a52684dc7d744fb02f9d3e78454a2386256149",
+        "previousThroughSourceSha": "a06534d1c5464298497c20ba1f4b66c0dbc7ad5d",
+        "baselineVersion": "1.640.1",
+        "type": "patch"
+      },
+      "publicationDate": "2026-11-29T22:09:34.770Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "46316141027",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-11-30T22:09:26.958Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -225751,7 +225794,8 @@
     "handoff-shutdown-waits-for-move:2964ea7e73c90cd7323a78da5d603d86bff472af9b5a96998b5e7f5d0d71a863",
     "initiative-machines-on-screen:ac03e2b277eb6ad5de111de240cf71721115f282ce1e87a72cb2ce167e3e8392",
     "orchestrator-at-menu-org-references:0dd8efde86fa58bc421733afe850a2aaf28a611d1fe3a1415541ee02341dc2b8",
-    "inline-media-core:5cd96f7a1fe6c14c3a0607c1f1221937ccffea39bd40d861b5f7beee8fd16ef2"
+    "inline-media-core:5cd96f7a1fe6c14c3a0607c1f1221937ccffea39bd40d861b5f7beee8fd16ef2",
+    "terminal-redaction-gaps:c2e1015b05553d7f796cb089d3a610c4554f41e186b759c8b5078f8a24c00567"
   ],
-  "consumedThroughSha": "a06534d1c5464298497c20ba1f4b66c0dbc7ad5d"
+  "consumedThroughSha": "51a52684dc7d744fb02f9d3e78454a2386256149"
 }
