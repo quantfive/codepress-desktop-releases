@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "fc25eace3cd177f14acfb8310fdb75294a64d178",
-  "highWaterVersion": "1.637.2",
+  "highWaterVersion": "1.637.3",
   "rows": [
     {
       "schemaVersion": 1,
@@ -113936,6 +113936,51 @@
         "dispatch": null,
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:fc25eace3cd177f14acfb8310fdb75294a64d178",
+      "kind": "main",
+      "sequence": 2762,
+      "sourceSha": "fc25eace3cd177f14acfb8310fdb75294a64d178",
+      "sourcePackageVersion": "1.637.1",
+      "version": "1.637.3",
+      "batch": {
+        "intentIds": [
+          "orchestrator-background-work-close:9838719a2710ada1ccd48b62902e9eefac3ab68a06189c07cf26e250b4124d5f",
+          "moved-project-messaging:f1dd511c0e663562cfb531113891760ae1c59cf790dac3c9c3ce0ad759c3f19d"
+        ],
+        "notesIntentIds": [
+          "orchestrator-background-work-close:9838719a2710ada1ccd48b62902e9eefac3ab68a06189c07cf26e250b4124d5f",
+          "moved-project-messaging:f1dd511c0e663562cfb531113891760ae1c59cf790dac3c9c3ce0ad759c3f19d"
+        ],
+        "throughSourceSha": "fc25eace3cd177f14acfb8310fdb75294a64d178",
+        "previousThroughSourceSha": "7cb29d0bb62c438e40326b917c6e6aaea4399790",
+        "baselineVersion": "1.637.2",
+        "type": "patch"
+      },
+      "publicationDate": "2026-11-29T18:35:47.264Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "46296086227",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-11-30T18:35:39.258Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -225099,7 +225144,9 @@
     "initiative-machine-choice:8ccd45b90a06bf3d52376a523c6dd578296aa936d771e5931b79577780a97e36",
     "resume-here-waits-for-move:19d0ab0f62a715af5bcb055c9f405a380cb971b5ad5bfbf8af4c32a6892f8b97",
     "pm-inbox-test-teardown:1717b47c74187cb2ccebd5ea6f929e9c9e054b093ecfd5de509dd7569934d139",
-    "cancel-one-tab-credentials:6c7091c1cad734142797b35e07c3378896d4302bf51aa1597c08947dae16a55b"
+    "cancel-one-tab-credentials:6c7091c1cad734142797b35e07c3378896d4302bf51aa1597c08947dae16a55b",
+    "orchestrator-background-work-close:9838719a2710ada1ccd48b62902e9eefac3ab68a06189c07cf26e250b4124d5f",
+    "moved-project-messaging:f1dd511c0e663562cfb531113891760ae1c59cf790dac3c9c3ce0ad759c3f19d"
   ],
-  "consumedThroughSha": "7cb29d0bb62c438e40326b917c6e6aaea4399790"
+  "consumedThroughSha": "fc25eace3cd177f14acfb8310fdb75294a64d178"
 }
