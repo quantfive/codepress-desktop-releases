@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "565675f404a03edfb1d694fabfc7dde27d4b44ea",
+  "cursorSha": "e61a1cf435d268273ac0d48aee9a8cbe92347b86",
   "highWaterVersion": "1.637.3",
   "rows": [
     {
@@ -207909,6 +207909,18 @@
       "sourceSha": "565675f404a03edfb1d694fabfc7dde27d4b44ea",
       "sourcePackageVersion": "1.637.2",
       "intentIds": []
+    },
+    {
+      "sourceSha": "62ca16d49bbf070afc8c93471b5af7bcfec012bf",
+      "sourcePackageVersion": "1.637.2",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "e61a1cf435d268273ac0d48aee9a8cbe92347b86",
+      "sourcePackageVersion": "1.637.2",
+      "intentIds": [
+        "relink-moved-initiative-child:0747721445f93c9a488c08119ad0db66f3827b56d002e37213e8ffe25403869b"
+      ]
     }
   ],
   "intents": [
@@ -223263,6 +223275,14 @@
       "summary": "Agents outside a Terminal tab, such as Claude Code started from a plain shell, can now sign in to CodePress Terminal: their MCP list offers Authenticate, and Terminal comes to the front with a prompt to Allow or Deny them and posts a notification. Settings → MCPs lists signed-in agents, each with Revoke.",
       "sourceSha": "1073f9cc309585b2b5a12450459cd7c0fe5a9fef",
       "identity": "terminal-mcp-sign-in-prompt:7ad5500cf7b2107c2b592791d3d07503943cb5cf17c0e368eeb96cd4d79de6fb"
+    },
+    {
+      "id": "relink-moved-initiative-child",
+      "digest": "0747721445f93c9a488c08119ad0db66f3827b56d002e37213e8ffe25403869b",
+      "type": "patch",
+      "summary": "A project an initiative started on this machine that moves to another machine now keeps answering to its initiative there: the initiative counts it once, hears its reports and landing, and its replies still approve the project's plan. Projects that already moved this way are relinked automatically at the initiative's next check-in.",
+      "sourceSha": "e61a1cf435d268273ac0d48aee9a8cbe92347b86",
+      "identity": "relink-moved-initiative-child:0747721445f93c9a488c08119ad0db66f3827b56d002e37213e8ffe25403869b"
     }
   ],
   "consumedIntentIds": [
