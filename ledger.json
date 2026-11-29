@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "08a3984aa33b30e13c2e7afe69e9e3656c22c5ca",
+  "cursorSha": "d987197705a58749f72e191eb26c82ac2a0c601b",
   "highWaterVersion": "1.635.0",
   "rows": [
     {
@@ -206746,6 +206746,18 @@
       "intentIds": [
         "handoff-journal-read-cache:623669cc3f54e5e4aca47363088f2b93462636e1d01bf7b1f611c5c38579d564"
       ]
+    },
+    {
+      "sourceSha": "4a001c43d4807dafceec61c52bf90637ac0a0080",
+      "sourcePackageVersion": "1.633.6",
+      "intentIds": [
+        "terminal-cpu-profile-capture:b3be89d70571347ece8c91a224092dbe5021e37eb723ca8f3e3ae17357ad6b3c"
+      ]
+    },
+    {
+      "sourceSha": "d987197705a58749f72e191eb26c82ac2a0c601b",
+      "sourcePackageVersion": "1.633.6",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -221964,6 +221976,14 @@
       "summary": "Terminal uses much less CPU when projects have been handed off to another machine: the Orchestrator project list and home screen no longer re-read and re-parse each moved project's handoff record on every refresh, and the saved Orchestrator instructions are no longer re-read on every check.",
       "sourceSha": "08a3984aa33b30e13c2e7afe69e9e3656c22c5ca",
       "identity": "handoff-journal-read-cache:623669cc3f54e5e4aca47363088f2b93462636e1d01bf7b1f611c5c38579d564"
+    },
+    {
+      "id": "terminal-cpu-profile-capture",
+      "digest": "b3be89d70571347ece8c91a224092dbe5021e37eb723ca8f3e3ae17357ad6b3c",
+      "type": "patch",
+      "summary": "Agents can now take a short CPU profile of the running Terminal server without restarting it (`capture_terminal_cpu_profile`). It shows which functions use the CPU, along with memory and garbage-collection counts, so slowdowns can be traced to their cause.",
+      "sourceSha": "4a001c43d4807dafceec61c52bf90637ac0a0080",
+      "identity": "terminal-cpu-profile-capture:b3be89d70571347ece8c91a224092dbe5021e37eb723ca8f3e3ae17357ad6b3c"
     }
   ],
   "consumedIntentIds": [
