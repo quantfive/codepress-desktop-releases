@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "34b0516d8de10414857e1b70a5382dfac09d947e",
+  "cursorSha": "7a0f78642fcdfe5c92fbf6ef3939315b0aa0f27d",
   "highWaterVersion": "1.635.3",
   "rows": [
     {
@@ -207017,6 +207017,13 @@
       "sourceSha": "34b0516d8de10414857e1b70a5382dfac09d947e",
       "sourcePackageVersion": "1.635.2",
       "intentIds": []
+    },
+    {
+      "sourceSha": "7a0f78642fcdfe5c92fbf6ef3939315b0aa0f27d",
+      "sourcePackageVersion": "1.635.2",
+      "intentIds": [
+        "dev-origin-trust:39d7fc417801f24f5bba208212fc18d070cb217f9ca50ff1e9222dea77d9f726"
+      ]
     }
   ],
   "intents": [
@@ -222259,6 +222266,14 @@
       "summary": "Development builds of Terminal now always run on their own data folder and sign with their own credential key, so they never share the installed app's.",
       "sourceSha": "49046a5240f5d91a5db0c24325f3ad26eb980f11",
       "identity": "dev-data-folder-isolation:5e4a933a7ebc7f464e34277d85a379a7ba2107796310d518ecf4c9791389c61d"
+    },
+    {
+      "id": "dev-origin-trust",
+      "digest": "39d7fc417801f24f5bba208212fc18d070cb217f9ca50ff1e9222dea77d9f726",
+      "type": "patch",
+      "summary": "Development builds of Terminal no longer give a page local access because of its address alone; the development window keeps working by proving itself to its server the way the installed app does.",
+      "sourceSha": "7a0f78642fcdfe5c92fbf6ef3939315b0aa0f27d",
+      "identity": "dev-origin-trust:39d7fc417801f24f5bba208212fc18d070cb217f9ca50ff1e9222dea77d9f726"
     }
   ],
   "consumedIntentIds": [
