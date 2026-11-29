@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "0e11338b68e1f23ce0836cfb88d7edbf668bfbe6",
-  "highWaterVersion": "1.640.2",
+  "highWaterVersion": "1.640.3",
   "rows": [
     {
       "schemaVersion": 1,
@@ -114333,6 +114333,49 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:0e11338b68e1f23ce0836cfb88d7edbf668bfbe6",
+      "kind": "main",
+      "sequence": 2769,
+      "sourceSha": "0e11338b68e1f23ce0836cfb88d7edbf668bfbe6",
+      "sourcePackageVersion": "1.640.1",
+      "version": "1.640.3",
+      "batch": {
+        "intentIds": [
+          "host-secret-registry-salt-lock:7bfcd7a06ffc8a0d960ac0b5fd1f3eccfdf7320a23d9bef6ea64ff79eb90adc1"
+        ],
+        "notesIntentIds": [
+          "host-secret-registry-salt-lock:7bfcd7a06ffc8a0d960ac0b5fd1f3eccfdf7320a23d9bef6ea64ff79eb90adc1"
+        ],
+        "throughSourceSha": "0e11338b68e1f23ce0836cfb88d7edbf668bfbe6",
+        "previousThroughSourceSha": "51a52684dc7d744fb02f9d3e78454a2386256149",
+        "baselineVersion": "1.640.2",
+        "type": "patch"
+      },
+      "publicationDate": "2026-11-29T22:39:20.264Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "46318820666",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-11-30T22:39:12.768Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -225870,7 +225913,8 @@
     "initiative-machines-on-screen:ac03e2b277eb6ad5de111de240cf71721115f282ce1e87a72cb2ce167e3e8392",
     "orchestrator-at-menu-org-references:0dd8efde86fa58bc421733afe850a2aaf28a611d1fe3a1415541ee02341dc2b8",
     "inline-media-core:5cd96f7a1fe6c14c3a0607c1f1221937ccffea39bd40d861b5f7beee8fd16ef2",
-    "terminal-redaction-gaps:c2e1015b05553d7f796cb089d3a610c4554f41e186b759c8b5078f8a24c00567"
+    "terminal-redaction-gaps:c2e1015b05553d7f796cb089d3a610c4554f41e186b759c8b5078f8a24c00567",
+    "host-secret-registry-salt-lock:7bfcd7a06ffc8a0d960ac0b5fd1f3eccfdf7320a23d9bef6ea64ff79eb90adc1"
   ],
-  "consumedThroughSha": "51a52684dc7d744fb02f9d3e78454a2386256149"
+  "consumedThroughSha": "0e11338b68e1f23ce0836cfb88d7edbf668bfbe6"
 }
