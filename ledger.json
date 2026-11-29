@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "26ae055fd0275b4608d64e572d52fe8a4ae94039",
+  "cursorSha": "377264a55cf631cabbba7903a230cdddbdd97778",
   "highWaterVersion": "1.633.7",
   "rows": [
     {
@@ -206536,6 +206536,18 @@
       "sourceSha": "26ae055fd0275b4608d64e572d52fe8a4ae94039",
       "sourcePackageVersion": "1.633.6",
       "intentIds": []
+    },
+    {
+      "sourceSha": "b724443ac7bf10639d87f1d2e627c5d6eb172899",
+      "sourcePackageVersion": "1.633.6",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "377264a55cf631cabbba7903a230cdddbdd97778",
+      "sourcePackageVersion": "1.633.6",
+      "intentIds": [
+        "terminal-masks-local-credentials:d5870632c9acf98f3dcc7a2acd9a90f3db0287dbf29245b51ec991f4f7d57edf"
+      ]
     }
   ],
   "intents": [
@@ -221698,6 +221710,14 @@
       "summary": "Project Hand off now starts on an Auto tile that picks the best machine for you (or Cloud when no machine is a better fit), names the pick and why, and hands off to it with one press.",
       "sourceSha": "badb774d6331ff098b93068a9abc8419a201ba64",
       "identity": "handoff-auto-destination:2f707f1ff914ca504f2391bcb62030c148a744ee87592c4e278b607c551ed9c6"
+    },
+    {
+      "id": "terminal-masks-local-credentials",
+      "digest": "d5870632c9acf98f3dcc7a2acd9a90f3db0287dbf29245b51ec991f4f7d57edf",
+      "type": "patch",
+      "summary": "Terminal masks its local credential values in output it shares.",
+      "sourceSha": "377264a55cf631cabbba7903a230cdddbdd97778",
+      "identity": "terminal-masks-local-credentials:d5870632c9acf98f3dcc7a2acd9a90f3db0287dbf29245b51ec991f4f7d57edf"
     }
   ],
   "consumedIntentIds": [
