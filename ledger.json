@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "a79774a894e4d5edbfa3274e7f58c7fb9c6d5ce3",
+  "cursorSha": "7cb29d0bb62c438e40326b917c6e6aaea4399790",
   "highWaterVersion": "1.637.1",
   "rows": [
     {
@@ -207747,6 +207747,13 @@
       "sourceSha": "a79774a894e4d5edbfa3274e7f58c7fb9c6d5ce3",
       "sourcePackageVersion": "1.637.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "7cb29d0bb62c438e40326b917c6e6aaea4399790",
+      "sourcePackageVersion": "1.637.1",
+      "intentIds": [
+        "cancel-one-tab-credentials:6c7091c1cad734142797b35e07c3378896d4302bf51aa1597c08947dae16a55b"
+      ]
     }
   ],
   "intents": [
@@ -223069,6 +223076,14 @@
       "summary": "No change to how Terminal behaves: the Orchestrator's inbox poll reports each poll it starts to an internal hook that only Terminal's own tests use, so they can stop it.",
       "sourceSha": "64a6282484e2686e8ca7954512350a7db46dd72c",
       "identity": "pm-inbox-test-teardown:1717b47c74187cb2ccebd5ea6f929e9c9e054b093ecfd5de509dd7569934d139"
+    },
+    {
+      "id": "cancel-one-tab-credentials",
+      "digest": "6c7091c1cad734142797b35e07c3378896d4302bf51aa1597c08947dae16a55b",
+      "type": "patch",
+      "summary": "You can now cancel one tab's local Terminal credentials from Settings without affecting any other tab, and \"Restart Tab Session\" in a tab's menu restarts its shell with fresh credentials while a Claude or Codex conversation resumes. On its first start this version replaces the local credential key once. Tabs already running keep working from inside their own tab.",
+      "sourceSha": "7cb29d0bb62c438e40326b917c6e6aaea4399790",
+      "identity": "cancel-one-tab-credentials:6c7091c1cad734142797b35e07c3378896d4302bf51aa1597c08947dae16a55b"
     }
   ],
   "consumedIntentIds": [
