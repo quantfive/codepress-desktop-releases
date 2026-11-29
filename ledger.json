@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "e8b77769321059243e596cb307b33f9355887cc5",
-  "highWaterVersion": "1.640.4",
+  "highWaterVersion": "1.640.5",
   "rows": [
     {
       "schemaVersion": 1,
@@ -114437,6 +114437,51 @@
         "dispatch": null,
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:e8b77769321059243e596cb307b33f9355887cc5",
+      "kind": "main",
+      "sequence": 2771,
+      "sourceSha": "e8b77769321059243e596cb307b33f9355887cc5",
+      "sourcePackageVersion": "1.640.4",
+      "version": "1.640.5",
+      "batch": {
+        "intentIds": [
+          "terminal-control-socket-handshake:2ac0b0d42effbe61d1f75a58001cff200da9ca5c9bdabb5a52362a430eaf2fe1",
+          "initiatives-safe-credentials:ed36c1d8fe74eb8acfde4c83acde807e79d77fd6abfcfae428de6e13e457bdf4"
+        ],
+        "notesIntentIds": [
+          "terminal-control-socket-handshake:2ac0b0d42effbe61d1f75a58001cff200da9ca5c9bdabb5a52362a430eaf2fe1",
+          "initiatives-safe-credentials:ed36c1d8fe74eb8acfde4c83acde807e79d77fd6abfcfae428de6e13e457bdf4"
+        ],
+        "throughSourceSha": "e8b77769321059243e596cb307b33f9355887cc5",
+        "previousThroughSourceSha": "7a0fd4a11d550e3b5cfc5f1ef9ed1065c760bed2",
+        "baselineVersion": "1.640.4",
+        "type": "patch"
+      },
+      "publicationDate": "2026-11-29T23:28:12.824Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "46323428236",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-11-30T23:28:04.705Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -226107,7 +226152,9 @@
     "terminal-redaction-gaps:c2e1015b05553d7f796cb089d3a610c4554f41e186b759c8b5078f8a24c00567",
     "host-secret-registry-salt-lock:7bfcd7a06ffc8a0d960ac0b5fd1f3eccfdf7320a23d9bef6ea64ff79eb90adc1",
     "terminal-dev-proxy-control-paths:779979bf438b824fb71b9732f646fc12215332c5aeb963dcae1a587bb140d746",
-    "inline-media-hosts:17d0dbee6919f30aba5d48f0a57daf17326eadf057e8d57069e0fa095a9d2cf8"
+    "inline-media-hosts:17d0dbee6919f30aba5d48f0a57daf17326eadf057e8d57069e0fa095a9d2cf8",
+    "terminal-control-socket-handshake:2ac0b0d42effbe61d1f75a58001cff200da9ca5c9bdabb5a52362a430eaf2fe1",
+    "initiatives-safe-credentials:ed36c1d8fe74eb8acfde4c83acde807e79d77fd6abfcfae428de6e13e457bdf4"
   ],
-  "consumedThroughSha": "7a0fd4a11d550e3b5cfc5f1ef9ed1065c760bed2"
+  "consumedThroughSha": "e8b77769321059243e596cb307b33f9355887cc5"
 }
