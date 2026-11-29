@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "0c52ad8b669cb2fb75569766d564829f80ffc732",
+  "cursorSha": "4c5e3d36319ac158a68f790351bf3299fcae8c52",
   "highWaterVersion": "1.633.1",
   "rows": [
     {
@@ -205998,6 +205998,13 @@
       "sourceSha": "0c52ad8b669cb2fb75569766d564829f80ffc732",
       "sourcePackageVersion": "1.633.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "4c5e3d36319ac158a68f790351bf3299fcae8c52",
+      "sourcePackageVersion": "1.633.0",
+      "intentIds": [
+        "bundle-linked-pr-signals:775304cc69b8ff1df7d1a3d8e8ebcaea88b060fefed6053f2c9aed57aa102661"
+      ]
     }
   ],
   "intents": [
@@ -221096,6 +221103,14 @@
       "summary": "When CodePress refuses an App's data call, for example because the viewer's role can't make that change, the App now gets an error instead of a result. An App that saves through CodePress no longer treats a refused save as saved.",
       "sourceSha": "1952bd759563099639a773610f672dbe3a016781",
       "identity": "app-bridge-refusals-are-errors:1d8bd6eee55e894ece17f52ab442ded4bc3ffc2bb1e47ab9ca678bbb039af463"
+    },
+    {
+      "id": "bundle-linked-pr-signals",
+      "digest": "775304cc69b8ff1df7d1a3d8e8ebcaea88b060fefed6053f2c9aed57aa102661",
+      "type": "patch",
+      "summary": "Handing off a local Orchestrator project to another machine no longer stops with \"The bundle carries a foreign delegation row in pr_signal_state\" when a pull request is linked to a work item no worker holds. The project's check, review and judge history for that pull request now moves with it, so the new machine does not send the same wakes again.",
+      "sourceSha": "4c5e3d36319ac158a68f790351bf3299fcae8c52",
+      "identity": "bundle-linked-pr-signals:775304cc69b8ff1df7d1a3d8e8ebcaea88b060fefed6053f2c9aed57aa102661"
     }
   ],
   "consumedIntentIds": [
