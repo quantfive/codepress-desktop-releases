@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "a6e3c722bb8cd4513c238fcbc6e305137d9b590c",
+  "cursorSha": "1073f9cc309585b2b5a12450459cd7c0fe5a9fef",
   "highWaterVersion": "1.637.3",
   "rows": [
     {
@@ -207897,6 +207897,13 @@
       "sourceSha": "a6e3c722bb8cd4513c238fcbc6e305137d9b590c",
       "sourcePackageVersion": "1.637.2",
       "intentIds": []
+    },
+    {
+      "sourceSha": "1073f9cc309585b2b5a12450459cd7c0fe5a9fef",
+      "sourcePackageVersion": "1.637.2",
+      "intentIds": [
+        "terminal-mcp-sign-in-prompt:7ad5500cf7b2107c2b592791d3d07503943cb5cf17c0e368eeb96cd4d79de6fb"
+      ]
     }
   ],
   "intents": [
@@ -223243,6 +223250,14 @@
       "summary": "An Orchestrator messaging a project that moved to another of your machines now reaches it there, and if that machine refuses, the answer names the address it tried and how to find the project. A project whose parent Orchestrator stops answering looks for it on your other machines before asking you.",
       "sourceSha": "adb49c6046148093b61a589833c9e070ef88c96c",
       "identity": "moved-project-messaging:f1dd511c0e663562cfb531113891760ae1c59cf790dac3c9c3ce0ad759c3f19d"
+    },
+    {
+      "id": "terminal-mcp-sign-in-prompt",
+      "digest": "7ad5500cf7b2107c2b592791d3d07503943cb5cf17c0e368eeb96cd4d79de6fb",
+      "type": "minor",
+      "summary": "Agents outside a Terminal tab, such as Claude Code started from a plain shell, can now sign in to CodePress Terminal: their MCP list offers Authenticate, and Terminal comes to the front with a prompt to Allow or Deny them and posts a notification. Settings → MCPs lists signed-in agents, each with Revoke.",
+      "sourceSha": "1073f9cc309585b2b5a12450459cd7c0fe5a9fef",
+      "identity": "terminal-mcp-sign-in-prompt:7ad5500cf7b2107c2b592791d3d07503943cb5cf17c0e368eeb96cd4d79de6fb"
     }
   ],
   "consumedIntentIds": [
