@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "48b03b69348d7df7afadee56b15f35c5d7dd94bf",
+  "cursorSha": "5ea67ff0335b01a0a5b72a67bb70f8d133a82b9a",
   "highWaterVersion": "1.634.0",
   "rows": [
     {
@@ -206663,6 +206663,13 @@
       "intentIds": [
         "snapshot-revision-reads:126291c4a0d485116417fb847db471a22647cefb541c81cc130528d568d89d89"
       ]
+    },
+    {
+      "sourceSha": "5ea67ff0335b01a0a5b72a67bb70f8d133a82b9a",
+      "sourcePackageVersion": "1.633.6",
+      "intentIds": [
+        "fold-parent-projects:dbf79660babaf416c1810e468f7a9187795036512c17ca0642fb401ecd2f62f2"
+      ]
     }
   ],
   "intents": [
@@ -221865,6 +221872,14 @@
       "summary": "Orchestrator windows use less CPU while a project is quiet: when nothing in a project has changed, a poll gets a short \"unchanged\" answer instead of rebuilding and resending the whole project.",
       "sourceSha": "48b03b69348d7df7afadee56b15f35c5d7dd94bf",
       "identity": "snapshot-revision-reads:126291c4a0d485116417fb847db471a22647cefb541c81cc130528d568d89d89"
+    },
+    {
+      "id": "fold-parent-projects",
+      "digest": "dbf79660babaf416c1810e468f7a9187795036512c17ca0642fb401ecd2f62f2",
+      "type": "minor",
+      "summary": "A parent project or initiative in the Orchestrator feed rail now has a \"⌄ N projects\" line under its card whenever its running projects are nested under it. Pressing it folds the whole family into that one line, which then says how many need you and how many landed; pressing it again unfolds it. The choice is remembered on this machine for each organization, and opening a project inside a folded family unfolds it.",
+      "sourceSha": "5ea67ff0335b01a0a5b72a67bb70f8d133a82b9a",
+      "identity": "fold-parent-projects:dbf79660babaf416c1810e468f7a9187795036512c17ca0642fb401ecd2f62f2"
     }
   ],
   "consumedIntentIds": [
