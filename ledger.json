@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "33192c2c38dde3fb6ccdf0612680cbe762acbcb2",
+  "cursorSha": "81a9cb148f49e05e24300d072292971289a4b614",
   "highWaterVersion": "1.639.0",
   "rows": [
     {
@@ -208162,6 +208162,18 @@
       "sourceSha": "33192c2c38dde3fb6ccdf0612680cbe762acbcb2",
       "sourcePackageVersion": "1.638.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "17c5f4379391e33bb70123857a5e6c72fad0010a",
+      "sourcePackageVersion": "1.638.1",
+      "intentIds": [
+        "orchestrator-at-menu-org-references:0dd8efde86fa58bc421733afe850a2aaf28a611d1fe3a1415541ee02341dc2b8"
+      ]
+    },
+    {
+      "sourceSha": "81a9cb148f49e05e24300d072292971289a4b614",
+      "sourcePackageVersion": "1.638.1",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -223540,6 +223552,14 @@
       "summary": "Initiatives: see where each project runs and why, and set Projects run on to Auto or one of your machines from Overview in Terminal, on the web and on phones. Offline and outdated machines are listed but can't be picked, and each says why.",
       "sourceSha": "36b4e8d5f2187b605455b5dc11dfb7cd6246eeaf",
       "identity": "initiative-machines-on-screen:ac03e2b277eb6ad5de111de240cf71721115f282ce1e87a72cb2ce167e3e8392"
+    },
+    {
+      "id": "orchestrator-at-menu-org-references",
+      "digest": "0dd8efde86fa58bc421733afe850a2aaf28a611d1fe3a1415541ee02341dc2b8",
+      "type": "minor",
+      "summary": "Typing @ in an Orchestrator composer now also offers the organization's Members, Apps and Automations. The menu shows three rows per section until you type, then up to six matches, and stays a usable height on desktop and above the keyboard on a phone. The Orchestrator gets each pick's id and reads it with `get_app` or `get_automation`.",
+      "sourceSha": "17c5f4379391e33bb70123857a5e6c72fad0010a",
+      "identity": "orchestrator-at-menu-org-references:0dd8efde86fa58bc421733afe850a2aaf28a611d1fe3a1415541ee02341dc2b8"
     }
   ],
   "consumedIntentIds": [
