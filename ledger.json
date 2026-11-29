@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "f7ccdf808e198baf8c1d4a32ea436dddc3c114d9",
-  "highWaterVersion": "1.638.1",
+  "highWaterVersion": "1.639.0",
   "rows": [
     {
       "schemaVersion": 1,
@@ -114105,6 +114105,49 @@
         "dispatch": null,
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:f7ccdf808e198baf8c1d4a32ea436dddc3c114d9",
+      "kind": "main",
+      "sequence": 2765,
+      "sourceSha": "f7ccdf808e198baf8c1d4a32ea436dddc3c114d9",
+      "sourcePackageVersion": "1.638.1",
+      "version": "1.639.0",
+      "batch": {
+        "intentIds": [
+          "initiative-machines-on-screen:ac03e2b277eb6ad5de111de240cf71721115f282ce1e87a72cb2ce167e3e8392"
+        ],
+        "notesIntentIds": [
+          "initiative-machines-on-screen:ac03e2b277eb6ad5de111de240cf71721115f282ce1e87a72cb2ce167e3e8392"
+        ],
+        "throughSourceSha": "f7ccdf808e198baf8c1d4a32ea436dddc3c114d9",
+        "previousThroughSourceSha": "cd035d5710fd311d14828d3ae16cd0e3bce39109",
+        "baselineVersion": "1.638.1",
+        "type": "minor"
+      },
+      "publicationDate": "2026-11-29T19:56:47.651Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "46303644787",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-11-30T19:56:39.696Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -225393,7 +225436,8 @@
     "moved-project-messaging:f1dd511c0e663562cfb531113891760ae1c59cf790dac3c9c3ce0ad759c3f19d",
     "terminal-mcp-sign-in-prompt:7ad5500cf7b2107c2b592791d3d07503943cb5cf17c0e368eeb96cd4d79de6fb",
     "relink-moved-initiative-child:0747721445f93c9a488c08119ad0db66f3827b56d002e37213e8ffe25403869b",
-    "handoff-shutdown-waits-for-move:2964ea7e73c90cd7323a78da5d603d86bff472af9b5a96998b5e7f5d0d71a863"
+    "handoff-shutdown-waits-for-move:2964ea7e73c90cd7323a78da5d603d86bff472af9b5a96998b5e7f5d0d71a863",
+    "initiative-machines-on-screen:ac03e2b277eb6ad5de111de240cf71721115f282ce1e87a72cb2ce167e3e8392"
   ],
-  "consumedThroughSha": "cd035d5710fd311d14828d3ae16cd0e3bce39109"
+  "consumedThroughSha": "f7ccdf808e198baf8c1d4a32ea436dddc3c114d9"
 }
