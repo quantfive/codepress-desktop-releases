@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "377264a55cf631cabbba7903a230cdddbdd97778",
+  "cursorSha": "ea9dfae1e80fea280f1f8ca8ca81948e1c054201",
   "highWaterVersion": "1.633.7",
   "rows": [
     {
@@ -206548,6 +206548,13 @@
       "intentIds": [
         "terminal-masks-local-credentials:d5870632c9acf98f3dcc7a2acd9a90f3db0287dbf29245b51ec991f4f7d57edf"
       ]
+    },
+    {
+      "sourceSha": "ea9dfae1e80fea280f1f8ca8ca81948e1c054201",
+      "sourcePackageVersion": "1.633.6",
+      "intentIds": [
+        "db-housekeeping:5b41414cb32acafb51d484e3b90d1725e797ad082523828af5d20e9ebb6e17cd"
+      ]
     }
   ],
   "intents": [
@@ -221718,6 +221725,14 @@
       "summary": "Terminal masks its local credential values in output it shares.",
       "sourceSha": "377264a55cf631cabbba7903a230cdddbdd97778",
       "identity": "terminal-masks-local-credentials:d5870632c9acf98f3dcc7a2acd9a90f3db0287dbf29245b51ec991f4f7d57edf"
+    },
+    {
+      "id": "db-housekeeping",
+      "digest": "5b41414cb32acafb51d484e3b90d1725e797ad082523828af5d20e9ebb6e17cd",
+      "type": "patch",
+      "summary": "Terminal's local databases stop growing without bound: old operation receipts and usage rows the server already has are cleared in the background every few hours, and the freed space is given back to the disk. Conversations, messages and usage history are kept.",
+      "sourceSha": "ea9dfae1e80fea280f1f8ca8ca81948e1c054201",
+      "identity": "db-housekeeping:5b41414cb32acafb51d484e3b90d1725e797ad082523828af5d20e9ebb6e17cd"
     }
   ],
   "consumedIntentIds": [
