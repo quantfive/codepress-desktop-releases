@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "afe588a482450e5a975220a4d56b754a2b33f58e",
+  "cursorSha": "b2918473457c2684742201020b30f231dc6f28b3",
   "highWaterVersion": "1.635.4",
   "rows": [
     {
@@ -207089,6 +207089,13 @@
       "sourceSha": "afe588a482450e5a975220a4d56b754a2b33f58e",
       "sourcePackageVersion": "1.635.3",
       "intentIds": []
+    },
+    {
+      "sourceSha": "b2918473457c2684742201020b30f231dc6f28b3",
+      "sourcePackageVersion": "1.635.3",
+      "intentIds": [
+        "mcp-sign-in-server-dormant:1df03dc4b2a3a20a9178ab56f104dcc18db71976d0853ec3e70b6886a54184ab"
+      ]
     }
   ],
   "intents": [
@@ -222339,6 +222346,14 @@
       "summary": "Development builds of Terminal no longer give a page local access because of its address alone; the development window keeps working by proving itself to its server the way the installed app does.",
       "sourceSha": "7a0f78642fcdfe5c92fbf6ef3939315b0aa0f27d",
       "identity": "dev-origin-trust:39d7fc417801f24f5bba208212fc18d070cb217f9ca50ff1e9222dea77d9f726"
+    },
+    {
+      "id": "mcp-sign-in-server-dormant",
+      "digest": "1df03dc4b2a3a20a9178ab56f104dcc18db71976d0853ec3e70b6886a54184ab",
+      "type": "patch",
+      "summary": "An agent started outside a Terminal tab on this machine now gets a plain message from codepress-terminal (\"codepress-terminal only answers agents in a CodePress Terminal tab on this machine.\") instead of a \"needs sign-in\" prompt whose Authenticate could never work.",
+      "sourceSha": "b2918473457c2684742201020b30f231dc6f28b3",
+      "identity": "mcp-sign-in-server-dormant:1df03dc4b2a3a20a9178ab56f104dcc18db71976d0853ec3e70b6886a54184ab"
     }
   ],
   "consumedIntentIds": [
