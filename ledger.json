@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "15da8a9e2454b2e782b94deda9b663d7bc1db8bd",
+  "cursorSha": "1e918d0820d73fe1af1cb73b7abf865c6ff37f10",
   "highWaterVersion": "1.640.24",
   "rows": [
     {
@@ -210491,6 +210491,13 @@
       "intentIds": [
         "browser-mcp-upload-file:4d538db52cadf9cf978b6f3cd59c9c549b7ee9873102acb4f4fb390cedc9176c"
       ]
+    },
+    {
+      "sourceSha": "1e918d0820d73fe1af1cb73b7abf865c6ff37f10",
+      "sourcePackageVersion": "1.640.23",
+      "intentIds": [
+        "orchestrator-thread-virtualization-flag:78ecd38bfb42466516853b3b086e27a438d2a557b8217a8f20f36de751646c58"
+      ]
     }
   ],
   "intents": [
@@ -226117,6 +226124,14 @@
       "summary": "Add a local `upload_file` tool to the `codepress-browser` MCP server so local agents can attach one or more local files to `<input type=\"file\">` elements (including hidden inputs and inputs inside open shadow roots) without opening a native OS file picker, while refusing remote callers and files inside Terminal's private data folder outside safe agent-owned subtrees.",
       "sourceSha": "15da8a9e2454b2e782b94deda9b663d7bc1db8bd",
       "identity": "browser-mcp-upload-file:4d538db52cadf9cf978b6f3cd59c9c549b7ee9873102acb4f4fb390cedc9176c"
+    },
+    {
+      "id": "orchestrator-thread-virtualization-flag",
+      "digest": "78ecd38bfb42466516853b3b086e27a438d2a557b8217a8f20f36de751646c58",
+      "type": "patch",
+      "summary": "Orchestrator threads read the organization's new \"Virtualized Orchestrator threads\" flag when they open. The flag is off by default and changes nothing yet.",
+      "sourceSha": "1e918d0820d73fe1af1cb73b7abf865c6ff37f10",
+      "identity": "orchestrator-thread-virtualization-flag:78ecd38bfb42466516853b3b086e27a438d2a557b8217a8f20f36de751646c58"
     }
   ],
   "consumedIntentIds": [
