@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "3deb1e232e22ef82b5f3c4dd0cba23ddead57ab4",
+  "cursorSha": "c5b65435e1a26aa93ef33a257b0f0c3dacd803b8",
   "highWaterVersion": "1.640.14",
   "rows": [
     {
@@ -209622,6 +209622,13 @@
       "sourceSha": "3deb1e232e22ef82b5f3c4dd0cba23ddead57ab4",
       "sourcePackageVersion": "1.640.13",
       "intentIds": []
+    },
+    {
+      "sourceSha": "c5b65435e1a26aa93ef33a257b0f0c3dacd803b8",
+      "sourcePackageVersion": "1.640.13",
+      "intentIds": [
+        "replica-owner-lookup:7dd3d96f877a6da7b08195591fb979cb9f932a60a14e2055b4bf4b3cd9a79d5e"
+      ]
     }
   ],
   "intents": [
@@ -225160,6 +225167,14 @@
       "summary": "The Orchestrator composer now always shows one model chip for the Orchestrator and Workers models. The older ORCHESTRATE | BUILD pair of chips no longer flashes while a project opens, and synced copies, the kickoff and App chats use the one chip too.",
       "sourceSha": "f6c2e8991658a951bc4735debc1ea34d3a2004a5",
       "identity": "one-model-chip-only:aa172c48032de25eee837f38ad55e7c2015c25add4b8f5a73565328450ca069c"
+    },
+    {
+      "id": "replica-owner-lookup",
+      "digest": "7dd3d96f877a6da7b08195591fb979cb9f932a60a14e2055b4bf4b3cd9a79d5e",
+      "type": "patch",
+      "summary": "The background upload of Synced projects' artifacts no longer reads every worker tab to find one tab's project, which cut the CPU spike it caused every 10 minutes.",
+      "sourceSha": "c5b65435e1a26aa93ef33a257b0f0c3dacd803b8",
+      "identity": "replica-owner-lookup:7dd3d96f877a6da7b08195591fb979cb9f932a60a14e2055b4bf4b3cd9a79d5e"
     }
   ],
   "consumedIntentIds": [
