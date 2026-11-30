@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "66cb676c7ef2e81251407cfc731dc954989ef8de",
+  "cursorSha": "bf92a61e8f84225b7fc859c4b36eabc388e29a9c",
   "highWaterVersion": "1.640.12",
   "rows": [
     {
@@ -209458,6 +209458,13 @@
       "sourceSha": "66cb676c7ef2e81251407cfc731dc954989ef8de",
       "sourcePackageVersion": "1.640.11",
       "intentIds": []
+    },
+    {
+      "sourceSha": "bf92a61e8f84225b7fc859c4b36eabc388e29a9c",
+      "sourcePackageVersion": "1.640.11",
+      "intentIds": [
+        "port-aliases-survive-restart:f96c961cff8b16ff47559c4a884fb4f81ae6c30dd9388785e401022eea5af920"
+      ]
     }
   ],
   "intents": [
@@ -224980,6 +224987,14 @@
       "summary": "On a phone, the Orchestrator's Files view now swipes between open tabs, and images from another machine's project pinch, double-tap and Ctrl/Cmd+scroll to zoom, like artifacts.",
       "sourceSha": "7cead36cc2f6cb0b057fa4d4b4acb52b2bfdf8fb",
       "identity": "files-swipe-and-zoom:4d6a343b014c5bf12a833bd0dd6fe8823a3d52223badb0a9885703bf81a63f07"
+    },
+    {
+      "id": "port-aliases-survive-restart",
+      "digest": "f96c961cff8b16ff47559c4a884fb4f81ae6c30dd9388785e401022eea5af920",
+      "type": "patch",
+      "summary": "Agents in Terminal tabs keep reaching Terminal's tools after the background service restarts. When a restart moves the service to a different port, it now also keeps answering on the port each open tab was started with, so a running agent no longer gets \"connection refused\" until it is relaunched.",
+      "sourceSha": "bf92a61e8f84225b7fc859c4b36eabc388e29a9c",
+      "identity": "port-aliases-survive-restart:f96c961cff8b16ff47559c4a884fb4f81ae6c30dd9388785e401022eea5af920"
     }
   ],
   "consumedIntentIds": [
