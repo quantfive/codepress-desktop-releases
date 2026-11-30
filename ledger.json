@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "a105c918c105b24f3d1aec1e9afd3e413931b7f5",
-  "highWaterVersion": "1.640.19",
+  "highWaterVersion": "1.640.20",
   "rows": [
     {
       "schemaVersion": 1,
@@ -115280,6 +115280,49 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:a105c918c105b24f3d1aec1e9afd3e413931b7f5",
+      "kind": "main",
+      "sequence": 2786,
+      "sourceSha": "a105c918c105b24f3d1aec1e9afd3e413931b7f5",
+      "sourcePackageVersion": "1.640.19",
+      "version": "1.640.20",
+      "batch": {
+        "intentIds": [
+          "feed-tabs-scroll:ce599bbed6cbe837f39de04d273620418211f9a192f31ffa5c7449a4592124d4"
+        ],
+        "notesIntentIds": [
+          "feed-tabs-scroll:ce599bbed6cbe837f39de04d273620418211f9a192f31ffa5c7449a4592124d4"
+        ],
+        "throughSourceSha": "a105c918c105b24f3d1aec1e9afd3e413931b7f5",
+        "previousThroughSourceSha": "45d95381cd22fa9310d90d203dbaaf3ab1cd9fb5",
+        "baselineVersion": "1.640.19",
+        "type": "patch"
+      },
+      "publicationDate": "2026-11-30T12:45:34.246Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "46421560097",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-01T12:45:22.227Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -227595,7 +227638,8 @@
     "sweeps-reuse-reads:ffaeffbb41614f793ad4928efa6dc87bd353cafeccd4fecdfe614d10495f7ddf",
     "artifacts-refresh:7076ffd2b2d22946028f5ec35732af26132febd6a5e93bcaa6c06ea8a7833a48",
     "git-init-seen-same-tick:7e7d740f0999444768bca182990ace78c6843bd7f5c68bb09e09b10842c628be",
-    "home-rebuilds-on-home-changes:02594e381dddcd58fcc0ec599329d2b502908532fbc32e1bf5aa8ec603f863f3"
+    "home-rebuilds-on-home-changes:02594e381dddcd58fcc0ec599329d2b502908532fbc32e1bf5aa8ec603f863f3",
+    "feed-tabs-scroll:ce599bbed6cbe837f39de04d273620418211f9a192f31ffa5c7449a4592124d4"
   ],
-  "consumedThroughSha": "45d95381cd22fa9310d90d203dbaaf3ab1cd9fb5"
+  "consumedThroughSha": "a105c918c105b24f3d1aec1e9afd3e413931b7f5"
 }
