@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "9738a5eee3d9054fbf4e65e08af5c0176bc6d3c0",
+  "cursorSha": "682e91cbaafb39f057f6de91aa6734b66559bb33",
   "highWaterVersion": "1.640.21",
   "rows": [
     {
@@ -210253,6 +210253,13 @@
       "sourceSha": "9738a5eee3d9054fbf4e65e08af5c0176bc6d3c0",
       "sourcePackageVersion": "1.640.21",
       "intentIds": []
+    },
+    {
+      "sourceSha": "682e91cbaafb39f057f6de91aa6734b66559bb33",
+      "sourcePackageVersion": "1.640.21",
+      "intentIds": [
+        "question-buttons-any-name:9c48d55866c491a3209cc76b5021a5809a32f38720d3e0a87d21c910e732d390"
+      ]
     }
   ],
   "intents": [
@@ -225855,6 +225862,14 @@
       "summary": "The Linux headless service unit now sets `OOMPolicy=continue`, so the kernel OOM-killing one child process no longer makes systemd stop CodePress Terminal.",
       "sourceSha": "45e330e57ece482ae81b5c9a64c9db05a2c65494",
       "identity": "terminal-oom-continue:0931e3c88b9e694d82636e6783a6cbc39f58fa5c6fbe412d200345625b94a74f"
+    },
+    {
+      "id": "question-buttons-any-name",
+      "digest": "9c48d55866c491a3209cc76b5021a5809a32f38720d3e0a87d21c910e732d390",
+      "type": "patch",
+      "summary": "A local Orchestrator's question keeps its answer buttons and explanation when it is sent with `choices`, `detail` or `context` instead of `options` and `body`. Any other argument the question can't use no longer disappears silently: the question is still asked, and the Orchestrator is told what was left out.",
+      "sourceSha": "682e91cbaafb39f057f6de91aa6734b66559bb33",
+      "identity": "question-buttons-any-name:9c48d55866c491a3209cc76b5021a5809a32f38720d3e0a87d21c910e732d390"
     }
   ],
   "consumedIntentIds": [
