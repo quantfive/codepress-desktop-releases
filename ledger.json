@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "2987776673bb31d65c794eb3139e191b8ef06261",
-  "highWaterVersion": "1.640.6",
+  "highWaterVersion": "1.640.7",
   "rows": [
     {
       "schemaVersion": 1,
@@ -114557,6 +114557,55 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:2987776673bb31d65c794eb3139e191b8ef06261",
+      "kind": "main",
+      "sequence": 2773,
+      "sourceSha": "2987776673bb31d65c794eb3139e191b8ef06261",
+      "sourcePackageVersion": "1.640.5",
+      "version": "1.640.7",
+      "batch": {
+        "intentIds": [
+          "janitor-stale-lock-takeover:9ba4e0c221384344c9ad69244bd3deaa98626ab668cb8cef146eaedaafdd8eb7",
+          "chat-composer-shared-at-menu:c5e561813b0105e8e428206503461e0a0378cec63bf2c6d7505d97790ad7a0e8",
+          "terminal-pr-lookup-batching:baee83aafafd7080c4da1dbcb787964a34560b0a2da046258c38a98aae67f661",
+          "artifact-swipe-and-zoom:79d983b8f4a1e0f3bb337a42a590f86cbd9bc279c1187403ed2b1b5776719ac4"
+        ],
+        "notesIntentIds": [
+          "janitor-stale-lock-takeover:9ba4e0c221384344c9ad69244bd3deaa98626ab668cb8cef146eaedaafdd8eb7",
+          "chat-composer-shared-at-menu:c5e561813b0105e8e428206503461e0a0378cec63bf2c6d7505d97790ad7a0e8",
+          "terminal-pr-lookup-batching:baee83aafafd7080c4da1dbcb787964a34560b0a2da046258c38a98aae67f661",
+          "artifact-swipe-and-zoom:79d983b8f4a1e0f3bb337a42a590f86cbd9bc279c1187403ed2b1b5776719ac4"
+        ],
+        "throughSourceSha": "2987776673bb31d65c794eb3139e191b8ef06261",
+        "previousThroughSourceSha": "0ee84167176596c3cbab47ce21ef0e7abbadd8f2",
+        "baselineVersion": "1.640.6",
+        "type": "patch"
+      },
+      "publicationDate": "2026-11-30T00:38:27.274Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "46329867212",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-01T00:38:19.133Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -226375,7 +226424,11 @@
     "inline-media-hosts:17d0dbee6919f30aba5d48f0a57daf17326eadf057e8d57069e0fa095a9d2cf8",
     "terminal-control-socket-handshake:2ac0b0d42effbe61d1f75a58001cff200da9ca5c9bdabb5a52362a430eaf2fe1",
     "initiatives-safe-credentials:ed36c1d8fe74eb8acfde4c83acde807e79d77fd6abfcfae428de6e13e457bdf4",
-    "inventory-spawn-coalescing:df4ba44f267749dc6f5e2c512928124ca15831a74d14f62657db2b9d76ab3ef6"
+    "inventory-spawn-coalescing:df4ba44f267749dc6f5e2c512928124ca15831a74d14f62657db2b9d76ab3ef6",
+    "janitor-stale-lock-takeover:9ba4e0c221384344c9ad69244bd3deaa98626ab668cb8cef146eaedaafdd8eb7",
+    "chat-composer-shared-at-menu:c5e561813b0105e8e428206503461e0a0378cec63bf2c6d7505d97790ad7a0e8",
+    "terminal-pr-lookup-batching:baee83aafafd7080c4da1dbcb787964a34560b0a2da046258c38a98aae67f661",
+    "artifact-swipe-and-zoom:79d983b8f4a1e0f3bb337a42a590f86cbd9bc279c1187403ed2b1b5776719ac4"
   ],
-  "consumedThroughSha": "0ee84167176596c3cbab47ce21ef0e7abbadd8f2"
+  "consumedThroughSha": "2987776673bb31d65c794eb3139e191b8ef06261"
 }
