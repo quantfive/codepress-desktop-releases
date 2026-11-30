@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "418e5fbdb04f7a66599a8b841ea28fb987daa0cd",
+  "cursorSha": "c2688ec3bdd46a752f0d8c17c408a8351f86d6e7",
   "highWaterVersion": "1.640.7",
   "rows": [
     {
@@ -209056,6 +209056,18 @@
       "sourceSha": "418e5fbdb04f7a66599a8b841ea28fb987daa0cd",
       "sourcePackageVersion": "1.640.6",
       "intentIds": []
+    },
+    {
+      "sourceSha": "49badc13c2490e32808e2e7af20cc487c51e8a4d",
+      "sourcePackageVersion": "1.640.7",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "c2688ec3bdd46a752f0d8c17c408a8351f86d6e7",
+      "sourcePackageVersion": "1.640.7",
+      "intentIds": [
+        "terminal-store-read-caches:c58ad50ad387774eee30a1ec3cde040782ed6256d5c0ab05b87a9b7bdfaae1f3"
+      ]
     }
   ],
   "intents": [
@@ -224538,6 +224550,14 @@
       "summary": "Add touch swipe navigation with adjacent previews and image/SVG pinch-to-zoom, panning, and double-tap zoom in the shared Artifacts viewer.",
       "sourceSha": "011064fec406263b53e7939e92b589e22a09e122",
       "identity": "artifact-swipe-and-zoom:79d983b8f4a1e0f3bb337a42a590f86cbd9bc279c1187403ed2b1b5776719ac4"
+    },
+    {
+      "id": "terminal-store-read-caches",
+      "digest": "c58ad50ad387774eee30a1ec3cde040782ed6256d5c0ab05b87a9b7bdfaae1f3",
+      "type": "patch",
+      "summary": "Terminal's background service uses less CPU while nothing changes: Home, the project feed, project sync's repair pass, the pull request matcher, the Orchestrator lifecycle check and the Orchestrator host connection reuse their last answer until something they read changes, and an unmatched pull request delivery is logged once per pull request instead of once per delivery.",
+      "sourceSha": "c2688ec3bdd46a752f0d8c17c408a8351f86d6e7",
+      "identity": "terminal-store-read-caches:c58ad50ad387774eee30a1ec3cde040782ed6256d5c0ab05b87a9b7bdfaae1f3"
     }
   ],
   "consumedIntentIds": [
