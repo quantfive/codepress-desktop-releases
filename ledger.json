@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "15da8a9e2454b2e782b94deda9b663d7bc1db8bd",
-  "highWaterVersion": "1.640.23",
+  "highWaterVersion": "1.640.24",
   "rows": [
     {
       "schemaVersion": 1,
@@ -115505,6 +115505,49 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:15da8a9e2454b2e782b94deda9b663d7bc1db8bd",
+      "kind": "main",
+      "sequence": 2790,
+      "sourceSha": "15da8a9e2454b2e782b94deda9b663d7bc1db8bd",
+      "sourcePackageVersion": "1.640.23",
+      "version": "1.640.24",
+      "batch": {
+        "intentIds": [
+          "browser-mcp-upload-file:4d538db52cadf9cf978b6f3cd59c9c549b7ee9873102acb4f4fb390cedc9176c"
+        ],
+        "notesIntentIds": [
+          "browser-mcp-upload-file:4d538db52cadf9cf978b6f3cd59c9c549b7ee9873102acb4f4fb390cedc9176c"
+        ],
+        "throughSourceSha": "15da8a9e2454b2e782b94deda9b663d7bc1db8bd",
+        "previousThroughSourceSha": "598e9becd22e78c73b3e953d12329d7c3d72f9d2",
+        "baselineVersion": "1.640.23",
+        "type": "patch"
+      },
+      "publicationDate": "2026-11-30T23:02:01.192Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "46532711526",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-01T23:01:51.923Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -228024,7 +228067,8 @@
     "feed-tabs-scroll:ce599bbed6cbe837f39de04d273620418211f9a192f31ffa5c7449a4592124d4",
     "terminal-oom-continue:0931e3c88b9e694d82636e6783a6cbc39f58fa5c6fbe412d200345625b94a74f",
     "question-buttons-any-name:9c48d55866c491a3209cc76b5021a5809a32f38720d3e0a87d21c910e732d390",
-    "readable-reclaimed-folder-sizes:193523a7a8df068c608904badcfd92ef277f46c4284dc44b33deff2d3a2d5ec9"
+    "readable-reclaimed-folder-sizes:193523a7a8df068c608904badcfd92ef277f46c4284dc44b33deff2d3a2d5ec9",
+    "browser-mcp-upload-file:4d538db52cadf9cf978b6f3cd59c9c549b7ee9873102acb4f4fb390cedc9176c"
   ],
-  "consumedThroughSha": "598e9becd22e78c73b3e953d12329d7c3d72f9d2"
+  "consumedThroughSha": "15da8a9e2454b2e782b94deda9b663d7bc1db8bd"
 }
