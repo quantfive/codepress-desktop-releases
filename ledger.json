@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "f5f0077b1698a90603b18d6318af5074d20fbedb",
+  "cursorSha": "c40f49f28ad1400a893b9d76b528f958e962ee53",
   "highWaterVersion": "1.640.6",
   "rows": [
     {
@@ -208906,6 +208906,13 @@
       "intentIds": [
         "janitor-stale-lock-takeover:9ba4e0c221384344c9ad69244bd3deaa98626ab668cb8cef146eaedaafdd8eb7"
       ]
+    },
+    {
+      "sourceSha": "c40f49f28ad1400a893b9d76b528f958e962ee53",
+      "sourcePackageVersion": "1.640.5",
+      "intentIds": [
+        "chat-composer-shared-at-menu:c5e561813b0105e8e428206503461e0a0378cec63bf2c6d7505d97790ad7a0e8"
+      ]
     }
   ],
   "intents": [
@@ -224364,6 +224371,14 @@
       "summary": "Storage cleanup no longer stalls behind a lock left by a closed Terminal: a lock whose owner is no longer running, or whose process ID now belongs to another program, is taken over at once, and the \"lock held\" log line for a running holder is written at most once every 10 minutes.",
       "sourceSha": "f5f0077b1698a90603b18d6318af5074d20fbedb",
       "identity": "janitor-stale-lock-takeover:9ba4e0c221384344c9ad69244bd3deaa98626ab668cb8cef146eaedaafdd8eb7"
+    },
+    {
+      "id": "chat-composer-shared-at-menu",
+      "digest": "c5e561813b0105e8e428206503461e0a0378cec63bf2c6d7505d97790ad7a0e8",
+      "type": "patch",
+      "summary": "A cloud chat's `@` menu now lists your chats and projects on this machine and your other machines (as their synced copies), your Cloud chats and your Terminal agent chats, the same as an Orchestrator's. Sending a chat a Terminal agent chat, or a project with no synced copy, is held with the reason, and your message stays in the box.",
+      "sourceSha": "c40f49f28ad1400a893b9d76b528f958e962ee53",
+      "identity": "chat-composer-shared-at-menu:c5e561813b0105e8e428206503461e0a0378cec63bf2c6d7505d97790ad7a0e8"
     }
   ],
   "consumedIntentIds": [
