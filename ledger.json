@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "e7c2574861e7cfe8a29bcb33e149165f0f501b86",
+  "cursorSha": "278e1ac571eaa6cf6096937f8387437ab9f718cd",
   "highWaterVersion": "1.640.10",
   "rows": [
     {
@@ -209309,6 +209309,13 @@
       "sourceSha": "e7c2574861e7cfe8a29bcb33e149165f0f501b86",
       "sourcePackageVersion": "1.640.9",
       "intentIds": []
+    },
+    {
+      "sourceSha": "278e1ac571eaa6cf6096937f8387437ab9f718cd",
+      "sourcePackageVersion": "1.640.9",
+      "intentIds": [
+        "git-stamp-spawn-diet:1b723c4363dcafad8d90cf742e3142f8b9454e4b6492c891f6dfc5b6c87d4457"
+      ]
     }
   ],
   "intents": [
@@ -224815,6 +224822,14 @@
       "summary": "New chat now keeps a separate model for Chat and for Orchestrator. Picking a model in Chat no longer changes the Orchestrator's model, and the Orchestrator's pick or saved default no longer shows up in Chat.",
       "sourceSha": "64b0aeeeb5e79aebde66428df0d571a7a9136467",
       "identity": "split-chat-orchestrator-model-picks:fe7fb247df1ecbdb57bd7ef8cfd7c2c8acf0a8e114861d0b8a31d70680b1b4d7"
+    },
+    {
+      "id": "git-stamp-spawn-diet",
+      "digest": "1b723c4363dcafad8d90cf742e3142f8b9454e4b6492c891f6dfc5b6c87d4457",
+      "type": "patch",
+      "summary": "Terminal runs far fewer background `git` processes. A folder holding an emptied `.git` directory no longer makes every branch and origin check start `git`, commits and pushes no longer make every worktree of the repository re-read its branch, repository-root checks are answered from disk while nothing changed, and simultaneous Orchestrator repository scans of the same folders now share one scan.",
+      "sourceSha": "278e1ac571eaa6cf6096937f8387437ab9f718cd",
+      "identity": "git-stamp-spawn-diet:1b723c4363dcafad8d90cf742e3142f8b9454e4b6492c891f6dfc5b6c87d4457"
     }
   ],
   "consumedIntentIds": [
