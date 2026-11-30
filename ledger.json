@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "05959f3ab53d15f51e61f6328cb66b4689ed6a6a",
+  "cursorSha": "64b0aeeeb5e79aebde66428df0d571a7a9136467",
   "highWaterVersion": "1.640.9",
   "rows": [
     {
@@ -209245,6 +209245,13 @@
       "sourceSha": "05959f3ab53d15f51e61f6328cb66b4689ed6a6a",
       "sourcePackageVersion": "1.640.9",
       "intentIds": []
+    },
+    {
+      "sourceSha": "64b0aeeeb5e79aebde66428df0d571a7a9136467",
+      "sourcePackageVersion": "1.640.9",
+      "intentIds": [
+        "split-chat-orchestrator-model-picks:fe7fb247df1ecbdb57bd7ef8cfd7c2c8acf0a8e114861d0b8a31d70680b1b4d7"
+      ]
     }
   ],
   "intents": [
@@ -224743,6 +224750,14 @@
       "summary": "Inline `.codepress/required-checks.json` into Terminal's Orchestrator PR detail GraphQL query to eliminate per-base-SHA REST calls, and batch `merge-watch` PR detail reads per repository into aliased GraphQL queries (up to 5 PRs per query) to reduce `pr-observation` GraphQL volume.",
       "sourceSha": "be504c0c490473b10989fa5f4c162a0a9b6a18ac",
       "identity": "terminal-pr-observation-batching:d55c854b5b9e4d20ff9444e5dee9f21afbaf840c3331c9de804e7ded02fa3a94"
+    },
+    {
+      "id": "split-chat-orchestrator-model-picks",
+      "digest": "fe7fb247df1ecbdb57bd7ef8cfd7c2c8acf0a8e114861d0b8a31d70680b1b4d7",
+      "type": "patch",
+      "summary": "New chat now keeps a separate model for Chat and for Orchestrator. Picking a model in Chat no longer changes the Orchestrator's model, and the Orchestrator's pick or saved default no longer shows up in Chat.",
+      "sourceSha": "64b0aeeeb5e79aebde66428df0d571a7a9136467",
+      "identity": "split-chat-orchestrator-model-picks:fe7fb247df1ecbdb57bd7ef8cfd7c2c8acf0a8e114861d0b8a31d70680b1b4d7"
     }
   ],
   "consumedIntentIds": [
