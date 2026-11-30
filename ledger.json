@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "0ee84167176596c3cbab47ce21ef0e7abbadd8f2",
-  "highWaterVersion": "1.640.5",
+  "highWaterVersion": "1.640.6",
   "rows": [
     {
       "schemaVersion": 1,
@@ -114502,6 +114502,49 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:0ee84167176596c3cbab47ce21ef0e7abbadd8f2",
+      "kind": "main",
+      "sequence": 2772,
+      "sourceSha": "0ee84167176596c3cbab47ce21ef0e7abbadd8f2",
+      "sourcePackageVersion": "1.640.5",
+      "version": "1.640.6",
+      "batch": {
+        "intentIds": [
+          "inventory-spawn-coalescing:df4ba44f267749dc6f5e2c512928124ca15831a74d14f62657db2b9d76ab3ef6"
+        ],
+        "notesIntentIds": [
+          "inventory-spawn-coalescing:df4ba44f267749dc6f5e2c512928124ca15831a74d14f62657db2b9d76ab3ef6"
+        ],
+        "throughSourceSha": "0ee84167176596c3cbab47ce21ef0e7abbadd8f2",
+        "previousThroughSourceSha": "e8b77769321059243e596cb307b33f9355887cc5",
+        "baselineVersion": "1.640.5",
+        "type": "patch"
+      },
+      "publicationDate": "2026-11-30T00:14:30.925Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "46327596501",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-01T00:14:22.797Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -226229,7 +226272,8 @@
     "terminal-dev-proxy-control-paths:779979bf438b824fb71b9732f646fc12215332c5aeb963dcae1a587bb140d746",
     "inline-media-hosts:17d0dbee6919f30aba5d48f0a57daf17326eadf057e8d57069e0fa095a9d2cf8",
     "terminal-control-socket-handshake:2ac0b0d42effbe61d1f75a58001cff200da9ca5c9bdabb5a52362a430eaf2fe1",
-    "initiatives-safe-credentials:ed36c1d8fe74eb8acfde4c83acde807e79d77fd6abfcfae428de6e13e457bdf4"
+    "initiatives-safe-credentials:ed36c1d8fe74eb8acfde4c83acde807e79d77fd6abfcfae428de6e13e457bdf4",
+    "inventory-spawn-coalescing:df4ba44f267749dc6f5e2c512928124ca15831a74d14f62657db2b9d76ab3ef6"
   ],
-  "consumedThroughSha": "e8b77769321059243e596cb307b33f9355887cc5"
+  "consumedThroughSha": "0ee84167176596c3cbab47ce21ef0e7abbadd8f2"
 }
