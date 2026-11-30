@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "f358629f68d06f4bbead3991474dbf3dda0f8d98",
+  "cursorSha": "598e9becd22e78c73b3e953d12329d7c3d72f9d2",
   "highWaterVersion": "1.640.22",
   "rows": [
     {
@@ -210320,6 +210320,13 @@
       "sourceSha": "f358629f68d06f4bbead3991474dbf3dda0f8d98",
       "sourcePackageVersion": "1.640.22",
       "intentIds": []
+    },
+    {
+      "sourceSha": "598e9becd22e78c73b3e953d12329d7c3d72f9d2",
+      "sourcePackageVersion": "1.640.22",
+      "intentIds": [
+        "readable-reclaimed-folder-sizes:193523a7a8df068c608904badcfd92ef277f46c4284dc44b33deff2d3a2d5ec9"
+      ]
     }
   ],
   "intents": [
@@ -225930,6 +225937,14 @@
       "summary": "A local Orchestrator's question keeps its answer buttons and explanation when it is sent with `choices`, `detail` or `context` instead of `options` and `body`. Any other argument the question can't use no longer disappears silently: the question is still asked, and the Orchestrator is told what was left out.",
       "sourceSha": "682e91cbaafb39f057f6de91aa6734b66559bb33",
       "identity": "question-buttons-any-name:9c48d55866c491a3209cc76b5021a5809a32f38720d3e0a87d21c910e732d390"
+    },
+    {
+      "id": "readable-reclaimed-folder-sizes",
+      "digest": "193523a7a8df068c608904badcfd92ef277f46c4284dc44b33deff2d3a2d5ec9",
+      "type": "patch",
+      "summary": "The \"Reclaimed worker folders\" notice now shows each folder's size in readable units (for example \"67 MB\" or \"18 GB\") instead of a raw byte count, including notices already in your threads.",
+      "sourceSha": "598e9becd22e78c73b3e953d12329d7c3d72f9d2",
+      "identity": "readable-reclaimed-folder-sizes:193523a7a8df068c608904badcfd92ef277f46c4284dc44b33deff2d3a2d5ec9"
     }
   ],
   "consumedIntentIds": [
