@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "eec16b48e57816afd4aea3837b2bc50151243a5e",
+  "cursorSha": "f5f0077b1698a90603b18d6318af5074d20fbedb",
   "highWaterVersion": "1.640.6",
   "rows": [
     {
@@ -208899,6 +208899,13 @@
       "sourceSha": "eec16b48e57816afd4aea3837b2bc50151243a5e",
       "sourcePackageVersion": "1.640.5",
       "intentIds": []
+    },
+    {
+      "sourceSha": "f5f0077b1698a90603b18d6318af5074d20fbedb",
+      "sourcePackageVersion": "1.640.5",
+      "intentIds": [
+        "janitor-stale-lock-takeover:9ba4e0c221384344c9ad69244bd3deaa98626ab668cb8cef146eaedaafdd8eb7"
+      ]
     }
   ],
   "intents": [
@@ -224349,6 +224356,14 @@
       "summary": "Terminal now starts far fewer background `ps`, `lsof`, `vm_stat` and `sysctl` processes: identical process-list reads that arrive together share one scan, a process's working directory is looked up once per short window, the agent-credential check reuses ancestors it has already confirmed, and the Activity Monitor and the capacity sampler share one memory sample.",
       "sourceSha": "0ee84167176596c3cbab47ce21ef0e7abbadd8f2",
       "identity": "inventory-spawn-coalescing:df4ba44f267749dc6f5e2c512928124ca15831a74d14f62657db2b9d76ab3ef6"
+    },
+    {
+      "id": "janitor-stale-lock-takeover",
+      "digest": "9ba4e0c221384344c9ad69244bd3deaa98626ab668cb8cef146eaedaafdd8eb7",
+      "type": "patch",
+      "summary": "Storage cleanup no longer stalls behind a lock left by a closed Terminal: a lock whose owner is no longer running, or whose process ID now belongs to another program, is taken over at once, and the \"lock held\" log line for a running holder is written at most once every 10 minutes.",
+      "sourceSha": "f5f0077b1698a90603b18d6318af5074d20fbedb",
+      "identity": "janitor-stale-lock-takeover:9ba4e0c221384344c9ad69244bd3deaa98626ab668cb8cef146eaedaafdd8eb7"
     }
   ],
   "consumedIntentIds": [
