@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "729f267a4a8849cabcc655df76d148a25a643302",
+  "cursorSha": "15da8a9e2454b2e782b94deda9b663d7bc1db8bd",
   "highWaterVersion": "1.640.23",
   "rows": [
     {
@@ -210437,6 +210437,13 @@
       "sourceSha": "729f267a4a8849cabcc655df76d148a25a643302",
       "sourcePackageVersion": "1.640.23",
       "intentIds": []
+    },
+    {
+      "sourceSha": "15da8a9e2454b2e782b94deda9b663d7bc1db8bd",
+      "sourcePackageVersion": "1.640.23",
+      "intentIds": [
+        "browser-mcp-upload-file:4d538db52cadf9cf978b6f3cd59c9c549b7ee9873102acb4f4fb390cedc9176c"
+      ]
     }
   ],
   "intents": [
@@ -226055,6 +226062,14 @@
       "summary": "The \"Reclaimed worker folders\" notice now shows each folder's size in readable units (for example \"67 MB\" or \"18 GB\") instead of a raw byte count, including notices already in your threads.",
       "sourceSha": "598e9becd22e78c73b3e953d12329d7c3d72f9d2",
       "identity": "readable-reclaimed-folder-sizes:193523a7a8df068c608904badcfd92ef277f46c4284dc44b33deff2d3a2d5ec9"
+    },
+    {
+      "id": "browser-mcp-upload-file",
+      "digest": "4d538db52cadf9cf978b6f3cd59c9c549b7ee9873102acb4f4fb390cedc9176c",
+      "type": "patch",
+      "summary": "Add a local `upload_file` tool to the `codepress-browser` MCP server so local agents can attach one or more local files to `<input type=\"file\">` elements (including hidden inputs and inputs inside open shadow roots) without opening a native OS file picker, while refusing remote callers and files inside Terminal's private data folder outside safe agent-owned subtrees.",
+      "sourceSha": "15da8a9e2454b2e782b94deda9b663d7bc1db8bd",
+      "identity": "browser-mcp-upload-file:4d538db52cadf9cf978b6f3cd59c9c549b7ee9873102acb4f4fb390cedc9176c"
     }
   ],
   "consumedIntentIds": [
