@@ -115304,7 +115304,7 @@
       "publicationDate": "2026-11-30T12:45:34.246Z",
       "releaseId": null,
       "mac": {
-        "status": "claimed",
+        "status": "failed",
         "generation": 1,
         "owner": {
           "ownerId": "terminal-macos-delivery",
@@ -115313,7 +115313,12 @@
         },
         "leaseUntil": "2026-12-01T12:46:16.836Z",
         "dispatch": null,
-        "failures": []
+        "failures": [
+          {
+            "code": "dispatch_failed",
+            "at": "2026-11-30T12:46:23.783Z"
+          }
+        ]
       },
       "linux": {
         "status": "pending",
