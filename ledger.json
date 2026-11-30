@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "e10b83e99f387369c27269d2a2433e1e7e87b66d",
-  "highWaterVersion": "1.640.24",
+  "highWaterVersion": "1.640.25",
   "rows": [
     {
       "schemaVersion": 1,
@@ -115552,6 +115552,49 @@
         "dispatch": null,
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:e10b83e99f387369c27269d2a2433e1e7e87b66d",
+      "kind": "main",
+      "sequence": 2791,
+      "sourceSha": "e10b83e99f387369c27269d2a2433e1e7e87b66d",
+      "sourcePackageVersion": "1.640.24",
+      "version": "1.640.25",
+      "batch": {
+        "intentIds": [
+          "orchestrator-thread-virtualization-flag:78ecd38bfb42466516853b3b086e27a438d2a557b8217a8f20f36de751646c58"
+        ],
+        "notesIntentIds": [
+          "orchestrator-thread-virtualization-flag:78ecd38bfb42466516853b3b086e27a438d2a557b8217a8f20f36de751646c58"
+        ],
+        "throughSourceSha": "e10b83e99f387369c27269d2a2433e1e7e87b66d",
+        "previousThroughSourceSha": "15da8a9e2454b2e782b94deda9b663d7bc1db8bd",
+        "baselineVersion": "1.640.24",
+        "type": "patch"
+      },
+      "publicationDate": "2026-11-30T23:31:25.396Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "46537256320",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-01T23:31:16.422Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -228097,7 +228140,8 @@
     "terminal-oom-continue:0931e3c88b9e694d82636e6783a6cbc39f58fa5c6fbe412d200345625b94a74f",
     "question-buttons-any-name:9c48d55866c491a3209cc76b5021a5809a32f38720d3e0a87d21c910e732d390",
     "readable-reclaimed-folder-sizes:193523a7a8df068c608904badcfd92ef277f46c4284dc44b33deff2d3a2d5ec9",
-    "browser-mcp-upload-file:4d538db52cadf9cf978b6f3cd59c9c549b7ee9873102acb4f4fb390cedc9176c"
+    "browser-mcp-upload-file:4d538db52cadf9cf978b6f3cd59c9c549b7ee9873102acb4f4fb390cedc9176c",
+    "orchestrator-thread-virtualization-flag:78ecd38bfb42466516853b3b086e27a438d2a557b8217a8f20f36de751646c58"
   ],
-  "consumedThroughSha": "15da8a9e2454b2e782b94deda9b663d7bc1db8bd"
+  "consumedThroughSha": "e10b83e99f387369c27269d2a2433e1e7e87b66d"
 }
