@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "585846580ff898307fb3c9909da6b53a9a7a1d9b",
+  "cursorSha": "f6c2e8991658a951bc4735debc1ea34d3a2004a5",
   "highWaterVersion": "1.640.13",
   "rows": [
     {
@@ -209563,6 +209563,13 @@
       "sourceSha": "585846580ff898307fb3c9909da6b53a9a7a1d9b",
       "sourcePackageVersion": "1.640.13",
       "intentIds": []
+    },
+    {
+      "sourceSha": "f6c2e8991658a951bc4735debc1ea34d3a2004a5",
+      "sourcePackageVersion": "1.640.13",
+      "intentIds": [
+        "one-model-chip-only:aa172c48032de25eee837f38ad55e7c2015c25add4b8f5a73565328450ca069c"
+      ]
     }
   ],
   "intents": [
@@ -225093,6 +225100,14 @@
       "summary": "Agents in Terminal tabs keep reaching Terminal's tools after the background service restarts. When a restart moves the service to a different port, it now also keeps answering on the port each open tab was started with, so a running agent no longer gets \"connection refused\" until it is relaunched.",
       "sourceSha": "bf92a61e8f84225b7fc859c4b36eabc388e29a9c",
       "identity": "port-aliases-survive-restart:f96c961cff8b16ff47559c4a884fb4f81ae6c30dd9388785e401022eea5af920"
+    },
+    {
+      "id": "one-model-chip-only",
+      "digest": "aa172c48032de25eee837f38ad55e7c2015c25add4b8f5a73565328450ca069c",
+      "type": "patch",
+      "summary": "The Orchestrator composer now always shows one model chip for the Orchestrator and Workers models. The older ORCHESTRATE | BUILD pair of chips no longer flashes while a project opens, and synced copies, the kickoff and App chats use the one chip too.",
+      "sourceSha": "f6c2e8991658a951bc4735debc1ea34d3a2004a5",
+      "identity": "one-model-chip-only:aa172c48032de25eee837f38ad55e7c2015c25add4b8f5a73565328450ca069c"
     }
   ],
   "consumedIntentIds": [
