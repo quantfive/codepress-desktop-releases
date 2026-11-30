@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "9d1782b9d6a712027d5fa508891d8effee646c92",
+  "cursorSha": "be504c0c490473b10989fa5f4c162a0a9b6a18ac",
   "highWaterVersion": "1.640.8",
   "rows": [
     {
@@ -209148,6 +209148,13 @@
       "sourceSha": "9d1782b9d6a712027d5fa508891d8effee646c92",
       "sourcePackageVersion": "1.640.7",
       "intentIds": []
+    },
+    {
+      "sourceSha": "be504c0c490473b10989fa5f4c162a0a9b6a18ac",
+      "sourcePackageVersion": "1.640.7",
+      "intentIds": [
+        "terminal-pr-observation-batching:d55c854b5b9e4d20ff9444e5dee9f21afbaf840c3331c9de804e7ded02fa3a94"
+      ]
     }
   ],
   "intents": [
@@ -224638,6 +224645,14 @@
       "summary": "Terminal's background service uses less CPU while nothing changes: Home, the project feed, project sync's repair pass, the pull request matcher, the Orchestrator lifecycle check and the Orchestrator host connection reuse their last answer until something they read changes, and an unmatched pull request delivery is logged once per pull request instead of once per delivery.",
       "sourceSha": "c2688ec3bdd46a752f0d8c17c408a8351f86d6e7",
       "identity": "terminal-store-read-caches:c58ad50ad387774eee30a1ec3cde040782ed6256d5c0ab05b87a9b7bdfaae1f3"
+    },
+    {
+      "id": "terminal-pr-observation-batching",
+      "digest": "d55c854b5b9e4d20ff9444e5dee9f21afbaf840c3331c9de804e7ded02fa3a94",
+      "type": "patch",
+      "summary": "Inline `.codepress/required-checks.json` into Terminal's Orchestrator PR detail GraphQL query to eliminate per-base-SHA REST calls, and batch `merge-watch` PR detail reads per repository into aliased GraphQL queries (up to 5 PRs per query) to reduce `pr-observation` GraphQL volume.",
+      "sourceSha": "be504c0c490473b10989fa5f4c162a0a9b6a18ac",
+      "identity": "terminal-pr-observation-batching:d55c854b5b9e4d20ff9444e5dee9f21afbaf840c3331c9de804e7ded02fa3a94"
     }
   ],
   "consumedIntentIds": [
