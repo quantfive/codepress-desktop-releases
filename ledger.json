@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "fc19c8bf72c3ae9df54de92d6d0177ccd443fdb3",
+  "cursorSha": "835a53539c848f24e6356d8e3994fc1a85ca7376",
   "highWaterVersion": "1.640.14",
   "rows": [
     {
@@ -209644,6 +209644,18 @@
       "sourceSha": "fc19c8bf72c3ae9df54de92d6d0177ccd443fdb3",
       "sourcePackageVersion": "1.640.13",
       "intentIds": []
+    },
+    {
+      "sourceSha": "7ac407a51d06e02b81b58741810722ecdb0bf35a",
+      "sourcePackageVersion": "1.640.14",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "835a53539c848f24e6356d8e3994fc1a85ca7376",
+      "sourcePackageVersion": "1.640.14",
+      "intentIds": [
+        "hook-peer-check-credential:70dd31b6d294a31e92485f8be18be76d1230d6181e2afd97446b37f50285674f"
+      ]
     }
   ],
   "intents": [
@@ -225190,6 +225202,14 @@
       "summary": "The background upload of Synced projects' artifacts no longer reads every worker tab to find one tab's project, which cut the CPU spike it caused every 10 minutes.",
       "sourceSha": "c5b65435e1a26aa93ef33a257b0f0c3dacd803b8",
       "identity": "replica-owner-lookup:7dd3d96f877a6da7b08195591fb979cb9f932a60a14e2055b4bf4b3cd9a79d5e"
+    },
+    {
+      "id": "hook-peer-check-credential",
+      "digest": "70dd31b6d294a31e92485f8be18be76d1230d6181e2afd97446b37f50285674f",
+      "type": "patch",
+      "summary": "Agent hook requests no longer run an `lsof` peer check on every connection. A hook's own credential, which only this account's tabs hold, now stands in for the check on the hook routes; a hook posting as another tab is logged. Shell hooks now hand the credential to `curl` on stdin instead of on its command line, where other accounts could read it.",
+      "sourceSha": "835a53539c848f24e6356d8e3994fc1a85ca7376",
+      "identity": "hook-peer-check-credential:70dd31b6d294a31e92485f8be18be76d1230d6181e2afd97446b37f50285674f"
     }
   ],
   "consumedIntentIds": [
