@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "ff34b17822e53145ec4e852da3a9a0e701a03ba0",
+  "cursorSha": "45e330e57ece482ae81b5c9a64c9db05a2c65494",
   "highWaterVersion": "1.640.20",
   "rows": [
     {
@@ -210146,6 +210146,13 @@
       "sourceSha": "ff34b17822e53145ec4e852da3a9a0e701a03ba0",
       "sourcePackageVersion": "1.640.20",
       "intentIds": []
+    },
+    {
+      "sourceSha": "45e330e57ece482ae81b5c9a64c9db05a2c65494",
+      "sourcePackageVersion": "1.640.20",
+      "intentIds": [
+        "terminal-oom-continue:0931e3c88b9e694d82636e6783a6cbc39f58fa5c6fbe412d200345625b94a74f"
+      ]
     }
   ],
   "intents": [
@@ -225740,6 +225747,14 @@
       "summary": "The Agents sidebar's tab row (All, Chats, Projects, Initiatives and the rest) no longer hides tabs under a ⋯ More button when the sidebar is narrow. Every tab stays in the row, and the row scrolls sideways by swipe, trackpad or mouse wheel. The selected tab is always scrolled fully into view, the filter button stays at the end of the row, a soft fade marks the cut edge, and an amber dot on that edge shows when a hidden tab has something waiting on you.",
       "sourceSha": "a105c918c105b24f3d1aec1e9afd3e413931b7f5",
       "identity": "feed-tabs-scroll:ce599bbed6cbe837f39de04d273620418211f9a192f31ffa5c7449a4592124d4"
+    },
+    {
+      "id": "terminal-oom-continue",
+      "digest": "0931e3c88b9e694d82636e6783a6cbc39f58fa5c6fbe412d200345625b94a74f",
+      "type": "patch",
+      "summary": "The Linux headless service unit now sets `OOMPolicy=continue`, so the kernel OOM-killing one child process no longer makes systemd stop CodePress Terminal.",
+      "sourceSha": "45e330e57ece482ae81b5c9a64c9db05a2c65494",
+      "identity": "terminal-oom-continue:0931e3c88b9e694d82636e6783a6cbc39f58fa5c6fbe412d200345625b94a74f"
     }
   ],
   "consumedIntentIds": [
