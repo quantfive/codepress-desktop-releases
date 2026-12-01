@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "a636d9a8df391376ae1b84b339970358eeecf22f",
+  "cursorSha": "ed8cb0353f26cbc7e336915d86f326d8f6909d58",
   "highWaterVersion": "1.640.25",
   "rows": [
     {
@@ -210631,6 +210631,13 @@
       "sourceSha": "a636d9a8df391376ae1b84b339970358eeecf22f",
       "sourcePackageVersion": "1.640.25",
       "intentIds": []
+    },
+    {
+      "sourceSha": "ed8cb0353f26cbc7e336915d86f326d8f6909d58",
+      "sourcePackageVersion": "1.640.25",
+      "intentIds": [
+        "thread-virtualize-on-demand:6fad7bc9c71e3bfdfbea7a4b3638fb947b9c1ca2de9aff80aef5307189c99654"
+      ]
     }
   ],
   "intents": [
@@ -226265,6 +226272,14 @@
       "summary": "Orchestrator threads read the organization's new \"Virtualized Orchestrator threads\" flag when they open. The flag is off by default and changes nothing yet.",
       "sourceSha": "1e918d0820d73fe1af1cb73b7abf865c6ff37f10",
       "identity": "orchestrator-thread-virtualization-flag:78ecd38bfb42466516853b3b086e27a438d2a557b8217a8f20f36de751646c58"
+    },
+    {
+      "id": "thread-virtualize-on-demand",
+      "digest": "6fad7bc9c71e3bfdfbea7a4b3638fb947b9c1ca2de9aff80aef5307189c99654",
+      "type": "patch",
+      "summary": "With the staff-only \"Virtualized Orchestrator threads\" flag on, a long thread loads older messages only as you scroll up to them, or when Find or the conversation map needs one. Find also counts messages that have not loaded yet.",
+      "sourceSha": "ed8cb0353f26cbc7e336915d86f326d8f6909d58",
+      "identity": "thread-virtualize-on-demand:6fad7bc9c71e3bfdfbea7a4b3638fb947b9c1ca2de9aff80aef5307189c99654"
     }
   ],
   "consumedIntentIds": [
