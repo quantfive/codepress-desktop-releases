@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "4faac02a8414312933ad90ed2a4feb897b0a5086",
+  "cursorSha": "cb510406bec027970de3594526c63a6229c4e3da",
   "highWaterVersion": "1.640.28",
   "rows": [
     {
@@ -210934,6 +210934,13 @@
       "sourceSha": "4faac02a8414312933ad90ed2a4feb897b0a5086",
       "sourcePackageVersion": "1.640.27",
       "intentIds": []
+    },
+    {
+      "sourceSha": "cb510406bec027970de3594526c63a6229c4e3da",
+      "sourcePackageVersion": "1.640.27",
+      "intentIds": [
+        "landed-remote-send:35a4d0084dbffde3a6fac6a6411e99b9183f2464794a2cbe5e9df846757fbcb6"
+      ]
     }
   ],
   "intents": [
@@ -226592,6 +226599,14 @@
       "summary": "An Orchestrator now hears when a project it started lands on another machine, including a project that moved away from it, and follows the Orchestrator if it moved.",
       "sourceSha": "9b6f63292f328002250b45f124c45296f77dcafe",
       "identity": "landed-child-notice-remote-parent:1b6fdda7eb28dca3da53c3fd23ae248fadfd301fe92e5781e99071976b1dc32a"
+    },
+    {
+      "id": "landed-remote-send",
+      "digest": "35a4d0084dbffde3a6fac6a6411e99b9183f2464794a2cbe5e9df846757fbcb6",
+      "type": "patch",
+      "summary": "A landed Orchestrator project can now find, read and message Orchestrators on your other machines, so it can answer a parent project there. A message sent to another machine now says whether the receiving project has landed.",
+      "sourceSha": "cb510406bec027970de3594526c63a6229c4e3da",
+      "identity": "landed-remote-send:35a4d0084dbffde3a6fac6a6411e99b9183f2464794a2cbe5e9df846757fbcb6"
     }
   ],
   "consumedIntentIds": [
