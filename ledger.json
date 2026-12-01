@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "0fc5929de36275d8f5e44a34db36292f0cc61426",
-  "highWaterVersion": "1.642.2",
+  "highWaterVersion": "1.642.3",
   "rows": [
     {
       "schemaVersion": 1,
@@ -116224,6 +116224,51 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:0fc5929de36275d8f5e44a34db36292f0cc61426",
+      "kind": "main",
+      "sequence": 2803,
+      "sourceSha": "0fc5929de36275d8f5e44a34db36292f0cc61426",
+      "sourcePackageVersion": "1.642.1",
+      "version": "1.642.3",
+      "batch": {
+        "intentIds": [
+          "check-pr-lists-linked:0851e4145cace5f7580e3d03f01be7729a31a1112a5c59037ce931313397a4d0",
+          "required-checks-missing-file:df2c5498ac6fbd93a8158a9c4e0a7ffabab819837cfcb7c7fdb007caa7d70fe2"
+        ],
+        "notesIntentIds": [
+          "check-pr-lists-linked:0851e4145cace5f7580e3d03f01be7729a31a1112a5c59037ce931313397a4d0",
+          "required-checks-missing-file:df2c5498ac6fbd93a8158a9c4e0a7ffabab819837cfcb7c7fdb007caa7d70fe2"
+        ],
+        "throughSourceSha": "0fc5929de36275d8f5e44a34db36292f0cc61426",
+        "previousThroughSourceSha": "9c9c4abc364cfd7d539ece36a51a835e86544f10",
+        "baselineVersion": "1.642.2",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-01T19:42:07.001Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "46729172236",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-02T19:41:57.516Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -229588,7 +229633,9 @@
     "two-factor-sign-in-terminal:33438f1c057aada780c0a9ec61580735f221b4ca2e4a8fdf940f798b9d3772f7",
     "org-two-factor-gate:23705eb9a7863aaa85dcccfd1ffddddad51bcc1a27c04ade773dc3945bd7ed00",
     "repository-merge-override-switch:1815c57661b750b5e878c6ddb6af5da4a17485c62309d91d6a7d11afb9882c41",
-    "host-window-credentials-all:0ddf87ff96eb7559fabe7a3475eac63b9f22c4a8909dcd0a777affabd76ed4f0"
+    "host-window-credentials-all:0ddf87ff96eb7559fabe7a3475eac63b9f22c4a8909dcd0a777affabd76ed4f0",
+    "check-pr-lists-linked:0851e4145cace5f7580e3d03f01be7729a31a1112a5c59037ce931313397a4d0",
+    "required-checks-missing-file:df2c5498ac6fbd93a8158a9c4e0a7ffabab819837cfcb7c7fdb007caa7d70fe2"
   ],
-  "consumedThroughSha": "9c9c4abc364cfd7d539ece36a51a835e86544f10"
+  "consumedThroughSha": "0fc5929de36275d8f5e44a34db36292f0cc61426"
 }
