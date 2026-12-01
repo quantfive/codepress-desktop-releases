@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "c003868c5c5c14a6f902fd24e4f8a86460b869c7",
+  "cursorSha": "90a34ce5d45a34085a47ecc4f1bc7fab71e9aeed",
   "highWaterVersion": "1.640.32",
   "rows": [
     {
@@ -211353,6 +211353,13 @@
       "sourceSha": "c003868c5c5c14a6f902fd24e4f8a86460b869c7",
       "sourcePackageVersion": "1.640.32",
       "intentIds": []
+    },
+    {
+      "sourceSha": "90a34ce5d45a34085a47ecc4f1bc7fab71e9aeed",
+      "sourcePackageVersion": "1.640.32",
+      "intentIds": [
+        "two-factor-sign-in-terminal:33438f1c057aada780c0a9ec61580735f221b4ca2e4a8fdf940f798b9d3772f7"
+      ]
     }
   ],
   "intents": [
@@ -227059,6 +227066,14 @@
       "summary": "A local Orchestrator project can now carry your exception to a repository's \"Always ask me\" rule: for the repositories you list in the project's settings, the Orchestrator merges on the project's merge authority instead of asking first. Only you can set the list; the Orchestrator's own settings tools refuse it, and each change shows in the project's thread. Nothing in the app sets it yet, so behavior is unchanged until it does.",
       "sourceSha": "6af9dba1bfaa9c43ae06e84b8bf27a7a47256b29",
       "identity": "repository-merge-override:094f246b4d83575a1684754bc9398a9a375e35f084ec925e7129176e02034df8"
+    },
+    {
+      "id": "two-factor-sign-in-terminal",
+      "digest": "33438f1c057aada780c0a9ec61580735f221b4ca2e4a8fdf940f798b9d3772f7",
+      "type": "minor",
+      "summary": "Two-factor sign-in: when your account uses it, signing in to CodePress (password, GitHub or Google) now asks for your authenticator or recovery code before finishing. Settings → Account shows a Two-factor sign-in section where you set it up, and a one-time suggestion offers to turn it on.",
+      "sourceSha": "90a34ce5d45a34085a47ecc4f1bc7fab71e9aeed",
+      "identity": "two-factor-sign-in-terminal:33438f1c057aada780c0a9ec61580735f221b4ca2e4a8fdf940f798b9d3772f7"
     }
   ],
   "consumedIntentIds": [
