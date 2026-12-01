@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "9657d5973b6cc1cf3e1210be193cd0b48bdd2253",
-  "highWaterVersion": "1.642.6",
+  "highWaterVersion": "1.642.7",
   "rows": [
     {
       "schemaVersion": 1,
@@ -116446,6 +116446,49 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:9657d5973b6cc1cf3e1210be193cd0b48bdd2253",
+      "kind": "main",
+      "sequence": 2807,
+      "sourceSha": "9657d5973b6cc1cf3e1210be193cd0b48bdd2253",
+      "sourcePackageVersion": "1.642.6",
+      "version": "1.642.7",
+      "batch": {
+        "intentIds": [
+          "teammate-setup-refusal:8d306c42bfad36c9a35099847a6f728ecf1ceca002f7759467aacdc32392cd6e"
+        ],
+        "notesIntentIds": [
+          "teammate-setup-refusal:8d306c42bfad36c9a35099847a6f728ecf1ceca002f7759467aacdc32392cd6e"
+        ],
+        "throughSourceSha": "9657d5973b6cc1cf3e1210be193cd0b48bdd2253",
+        "previousThroughSourceSha": "9b623e192f5059af1b40db9ea3d668dc0c2d9e0f",
+        "baselineVersion": "1.642.6",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-01T22:43:21.314Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "46762576756",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-02T22:43:11.422Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -229945,7 +229988,8 @@
     "required-checks-missing-file:df2c5498ac6fbd93a8158a9c4e0a7ffabab819837cfcb7c7fdb007caa7d70fe2",
     "linked-pr-checks-from-merge-watch:f080ff6c3127d0d34cafbe82109ead6b45b07d0537b11e99963f2cc382126a63",
     "platform-mcp-fewer-token-mints:c4fbfc3352920f51b39f443e0e064735fce67d4e554efe74eac9e92acc1109f9",
-    "full-window-titles-clear-window-buttons:02f558d4574e9f8af75ad186cad9058fe31b964b310e95789c63bea6166e2982"
+    "full-window-titles-clear-window-buttons:02f558d4574e9f8af75ad186cad9058fe31b964b310e95789c63bea6166e2982",
+    "teammate-setup-refusal:8d306c42bfad36c9a35099847a6f728ecf1ceca002f7759467aacdc32392cd6e"
   ],
-  "consumedThroughSha": "9b623e192f5059af1b40db9ea3d668dc0c2d9e0f"
+  "consumedThroughSha": "9657d5973b6cc1cf3e1210be193cd0b48bdd2253"
 }
