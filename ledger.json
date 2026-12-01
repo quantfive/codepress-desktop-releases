@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "bf09a1a3aea6ce45168d69bd1460f6dae7c3ba3b",
-  "highWaterVersion": "1.641.0",
+  "highWaterVersion": "1.642.0",
   "rows": [
     {
       "schemaVersion": 1,
@@ -116059,6 +116059,49 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:bf09a1a3aea6ce45168d69bd1460f6dae7c3ba3b",
+      "kind": "main",
+      "sequence": 2800,
+      "sourceSha": "bf09a1a3aea6ce45168d69bd1460f6dae7c3ba3b",
+      "sourcePackageVersion": "1.641.0",
+      "version": "1.642.0",
+      "batch": {
+        "intentIds": [
+          "org-two-factor-gate:23705eb9a7863aaa85dcccfd1ffddddad51bcc1a27c04ade773dc3945bd7ed00"
+        ],
+        "notesIntentIds": [
+          "org-two-factor-gate:23705eb9a7863aaa85dcccfd1ffddddad51bcc1a27c04ade773dc3945bd7ed00"
+        ],
+        "throughSourceSha": "bf09a1a3aea6ce45168d69bd1460f6dae7c3ba3b",
+        "previousThroughSourceSha": "90a34ce5d45a34085a47ecc4f1bc7fab71e9aeed",
+        "baselineVersion": "1.641.0",
+        "type": "minor"
+      },
+      "publicationDate": "2026-12-01T13:54:20.295Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "46661167206",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-02T13:54:08.381Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -229195,7 +229238,8 @@
     "orchestrators-restart-after-terminal-restart:c54b6b08b0225d8c9a4f15b275dd7fbef28f2897fa4bdf0236e910f26b2e16b5",
     "thread-row-parking:3ade7c4ad100807306de84475ce132c4e9256b3b1c0140f3a16d2609c6397769",
     "repository-merge-override:094f246b4d83575a1684754bc9398a9a375e35f084ec925e7129176e02034df8",
-    "two-factor-sign-in-terminal:33438f1c057aada780c0a9ec61580735f221b4ca2e4a8fdf940f798b9d3772f7"
+    "two-factor-sign-in-terminal:33438f1c057aada780c0a9ec61580735f221b4ca2e4a8fdf940f798b9d3772f7",
+    "org-two-factor-gate:23705eb9a7863aaa85dcccfd1ffddddad51bcc1a27c04ade773dc3945bd7ed00"
   ],
-  "consumedThroughSha": "90a34ce5d45a34085a47ecc4f1bc7fab71e9aeed"
+  "consumedThroughSha": "bf09a1a3aea6ce45168d69bd1460f6dae7c3ba3b"
 }
