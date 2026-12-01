@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "039544f08a2cb3aa00f2be68e39cc0493e276cd6",
+  "cursorSha": "9c9c4abc364cfd7d539ece36a51a835e86544f10",
   "highWaterVersion": "1.642.1",
   "rows": [
     {
@@ -211759,6 +211759,13 @@
       "sourceSha": "039544f08a2cb3aa00f2be68e39cc0493e276cd6",
       "sourcePackageVersion": "1.642.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "9c9c4abc364cfd7d539ece36a51a835e86544f10",
+      "sourcePackageVersion": "1.642.1",
+      "intentIds": [
+        "host-window-credentials-all:0ddf87ff96eb7559fabe7a3475eac63b9f22c4a8909dcd0a777affabd76ed4f0"
+      ]
     }
   ],
   "intents": [
@@ -227489,6 +227496,14 @@
       "summary": "Project settings now let you lift a repository's \"Always ask me\" rule for one Orchestrator project: under each such rule, tick \"Let the Orchestrator merge in <repository> for this project\" and that project's Orchestrator merges there on its merge authority, while every other project keeps asking. The box is disabled until Merging is on, and the Merging note says which repositories you lifted.",
       "sourceSha": "0ecfc34139d97b525f6eaa8ec7258e7e3ba81796",
       "identity": "repository-merge-override-switch:1815c57661b750b5e878c6ddb6af5da4a17485c62309d91d6a7d11afb9882c41"
+    },
+    {
+      "id": "host-window-credentials-all",
+      "digest": "0ddf87ff96eb7559fabe7a3475eac63b9f22c4a8909dcd0a777affabd76ed4f0",
+      "type": "patch",
+      "summary": "With the Orchestrators-survive-updates feature flag on, GLM, MiniMax, Mistral Vibe, Qwen, GitHub Copilot, Cursor and Kiro Orchestrators, and Claude or Codex on the account pool, now run in the background Orchestrator host on its own relays, so a Terminal update no longer stops them. Team accounts still run in a Terminal window.",
+      "sourceSha": "9c9c4abc364cfd7d539ece36a51a835e86544f10",
+      "identity": "host-window-credentials-all:0ddf87ff96eb7559fabe7a3475eac63b9f22c4a8909dcd0a777affabd76ed4f0"
     }
   ],
   "consumedIntentIds": [
