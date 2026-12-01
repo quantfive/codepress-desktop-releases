@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "356524c2c856b034fcaf31c19502e1c802e38bb0",
-  "highWaterVersion": "1.640.31",
+  "highWaterVersion": "1.640.32",
   "rows": [
     {
       "schemaVersion": 1,
@@ -115939,6 +115939,51 @@
         "dispatch": null,
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:356524c2c856b034fcaf31c19502e1c802e38bb0",
+      "kind": "main",
+      "sequence": 2798,
+      "sourceSha": "356524c2c856b034fcaf31c19502e1c802e38bb0",
+      "sourcePackageVersion": "1.640.31",
+      "version": "1.640.32",
+      "batch": {
+        "intentIds": [
+          "thread-row-parking:3ade7c4ad100807306de84475ce132c4e9256b3b1c0140f3a16d2609c6397769",
+          "repository-merge-override:094f246b4d83575a1684754bc9398a9a375e35f084ec925e7129176e02034df8"
+        ],
+        "notesIntentIds": [
+          "thread-row-parking:3ade7c4ad100807306de84475ce132c4e9256b3b1c0140f3a16d2609c6397769",
+          "repository-merge-override:094f246b4d83575a1684754bc9398a9a375e35f084ec925e7129176e02034df8"
+        ],
+        "throughSourceSha": "356524c2c856b034fcaf31c19502e1c802e38bb0",
+        "previousThroughSourceSha": "a854975fd14f177d8ca69e50caeeba18411a55aa",
+        "baselineVersion": "1.640.31",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-01T08:06:50.009Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "46603911796",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-02T08:06:40.613Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -228947,7 +228992,9 @@
     "landed-remote-send:35a4d0084dbffde3a6fac6a6411e99b9183f2464794a2cbe5e9df846757fbcb6",
     "resume-cut-off-orchestrator-turn:f7eca943520d724a260f846a6de362f794249d8c1b0b72ebe0c633a6c25cc0e1",
     "host-gemini-relay:5718a24018c04a46bf02953dad5184459c0ede104464f7cabb6abbef66c5be54",
-    "orchestrators-restart-after-terminal-restart:c54b6b08b0225d8c9a4f15b275dd7fbef28f2897fa4bdf0236e910f26b2e16b5"
+    "orchestrators-restart-after-terminal-restart:c54b6b08b0225d8c9a4f15b275dd7fbef28f2897fa4bdf0236e910f26b2e16b5",
+    "thread-row-parking:3ade7c4ad100807306de84475ce132c4e9256b3b1c0140f3a16d2609c6397769",
+    "repository-merge-override:094f246b4d83575a1684754bc9398a9a375e35f084ec925e7129176e02034df8"
   ],
-  "consumedThroughSha": "a854975fd14f177d8ca69e50caeeba18411a55aa"
+  "consumedThroughSha": "356524c2c856b034fcaf31c19502e1c802e38bb0"
 }
