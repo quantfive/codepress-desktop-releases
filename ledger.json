@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "35abf837e11bb97a1e1645af61dbbf396ce4f845",
+  "cursorSha": "0e52e7e6c23af491fcd5f1177468cd6507f7a6f7",
   "highWaterVersion": "1.640.26",
   "rows": [
     {
@@ -210738,6 +210738,13 @@
       "sourceSha": "35abf837e11bb97a1e1645af61dbbf396ce4f845",
       "sourcePackageVersion": "1.640.26",
       "intentIds": []
+    },
+    {
+      "sourceSha": "0e52e7e6c23af491fcd5f1177468cd6507f7a6f7",
+      "sourcePackageVersion": "1.640.26",
+      "intentIds": [
+        "annotate-native-webview-snapshot:2b6d36f816ffb45cbda8e1a291d6829568f05c0ee111b30d4ef526f9749c241c"
+      ]
     }
   ],
   "intents": [
@@ -226380,6 +226387,14 @@
       "summary": "With the staff-only \"Virtualized Orchestrator threads\" flag on, a long thread loads older messages only as you scroll up to them, or when Find or the conversation map needs one. Find also counts messages that have not loaded yet.",
       "sourceSha": "ed8cb0353f26cbc7e336915d86f326d8f6909d58",
       "identity": "thread-virtualize-on-demand:6fad7bc9c71e3bfdfbea7a4b3638fb947b9c1ca2de9aff80aef5307189c99654"
+    },
+    {
+      "id": "annotate-native-webview-snapshot",
+      "digest": "2b6d36f816ffb45cbda8e1a291d6829568f05c0ee111b30d4ef526f9749c241c",
+      "type": "patch",
+      "summary": "Annotate in the desktop app on macOS now snapshots the window's real pixels for each pin, at full Retina resolution, instead of re-rendering the page. On Windows and Linux, and if the native snapshot fails, Annotate keeps using its page rendering.",
+      "sourceSha": "0e52e7e6c23af491fcd5f1177468cd6507f7a6f7",
+      "identity": "annotate-native-webview-snapshot:2b6d36f816ffb45cbda8e1a291d6829568f05c0ee111b30d4ef526f9749c241c"
     }
   ],
   "consumedIntentIds": [
