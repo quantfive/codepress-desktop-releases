@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "6816b09dedf4abbf5c8c62f834f70c179db829f3",
+  "cursorSha": "0746d05fc122ec920c99d771d78b83a9ebac58fe",
   "highWaterVersion": "1.642.3",
   "rows": [
     {
@@ -211932,6 +211932,13 @@
       "sourceSha": "6816b09dedf4abbf5c8c62f834f70c179db829f3",
       "sourcePackageVersion": "1.642.3",
       "intentIds": []
+    },
+    {
+      "sourceSha": "0746d05fc122ec920c99d771d78b83a9ebac58fe",
+      "sourcePackageVersion": "1.642.3",
+      "intentIds": [
+        "linked-pr-checks-from-merge-watch:f080ff6c3127d0d34cafbe82109ead6b45b07d0537b11e99963f2cc382126a63"
+      ]
     }
   ],
   "intents": [
@@ -227686,6 +227693,14 @@
       "summary": "Pull-request reads and merge-readiness checks work again in repositories without a `.codepress/required-checks.json` file, so Orchestrators get `pr_ready` notices there; the missing file now just means no configured checks.",
       "sourceSha": "c0c34929e0d766880f65c5b02a85e0bb6e0fe9e2",
       "identity": "required-checks-missing-file:df2c5498ac6fbd93a8158a9c4e0a7ffabab819837cfcb7c7fdb007caa7d70fe2"
+    },
+    {
+      "id": "linked-pr-checks-from-merge-watch",
+      "digest": "f080ff6c3127d0d34cafbe82109ead6b45b07d0537b11e99963f2cc382126a63",
+      "type": "patch",
+      "summary": "The Orchestrator now hears when checks pass or fail on a pull request it opened and linked itself, even in a repository whose GitHub events don't reach Terminal. Its own merge-readiness reads of that pull request record one checks message per change, and checks only count as passed once at least one check has finished at the head.",
+      "sourceSha": "0746d05fc122ec920c99d771d78b83a9ebac58fe",
+      "identity": "linked-pr-checks-from-merge-watch:f080ff6c3127d0d34cafbe82109ead6b45b07d0537b11e99963f2cc382126a63"
     }
   ],
   "consumedIntentIds": [
