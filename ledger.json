@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "63663a4e881a50731001da77d58f12dc05cc33e9",
+  "cursorSha": "c0c34929e0d766880f65c5b02a85e0bb6e0fe9e2",
   "highWaterVersion": "1.642.2",
   "rows": [
     {
@@ -211835,6 +211835,18 @@
       "sourceSha": "63663a4e881a50731001da77d58f12dc05cc33e9",
       "sourcePackageVersion": "1.642.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "caf7618cf4523563497bb7393eee2e52e8c94772",
+      "sourcePackageVersion": "1.642.1",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "c0c34929e0d766880f65c5b02a85e0bb6e0fe9e2",
+      "sourcePackageVersion": "1.642.1",
+      "intentIds": [
+        "required-checks-missing-file:df2c5498ac6fbd93a8158a9c4e0a7ffabab819837cfcb7c7fdb007caa7d70fe2"
+      ]
     }
   ],
   "intents": [
@@ -227581,6 +227593,14 @@
       "summary": "The Orchestrator's check_pull_request now also lists pull requests linked on running work items that no worker opened, with their state and head, and reports a failed read of one as an error instead of leaving it out.",
       "sourceSha": "faf81b039027a112ae3b607a281389b849911733",
       "identity": "check-pr-lists-linked:0851e4145cace5f7580e3d03f01be7729a31a1112a5c59037ce931313397a4d0"
+    },
+    {
+      "id": "required-checks-missing-file",
+      "digest": "df2c5498ac6fbd93a8158a9c4e0a7ffabab819837cfcb7c7fdb007caa7d70fe2",
+      "type": "patch",
+      "summary": "Pull-request reads and merge-readiness checks work again in repositories without a `.codepress/required-checks.json` file, so Orchestrators get `pr_ready` notices there; the missing file now just means no configured checks.",
+      "sourceSha": "c0c34929e0d766880f65c5b02a85e0bb6e0fe9e2",
+      "identity": "required-checks-missing-file:df2c5498ac6fbd93a8158a9c4e0a7ffabab819837cfcb7c7fdb007caa7d70fe2"
     }
   ],
   "consumedIntentIds": [
