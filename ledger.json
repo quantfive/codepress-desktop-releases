@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "90a34ce5d45a34085a47ecc4f1bc7fab71e9aeed",
-  "highWaterVersion": "1.640.32",
+  "highWaterVersion": "1.641.0",
   "rows": [
     {
       "schemaVersion": 1,
@@ -116004,6 +116004,49 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:90a34ce5d45a34085a47ecc4f1bc7fab71e9aeed",
+      "kind": "main",
+      "sequence": 2799,
+      "sourceSha": "90a34ce5d45a34085a47ecc4f1bc7fab71e9aeed",
+      "sourcePackageVersion": "1.640.32",
+      "version": "1.641.0",
+      "batch": {
+        "intentIds": [
+          "two-factor-sign-in-terminal:33438f1c057aada780c0a9ec61580735f221b4ca2e4a8fdf940f798b9d3772f7"
+        ],
+        "notesIntentIds": [
+          "two-factor-sign-in-terminal:33438f1c057aada780c0a9ec61580735f221b4ca2e4a8fdf940f798b9d3772f7"
+        ],
+        "throughSourceSha": "90a34ce5d45a34085a47ecc4f1bc7fab71e9aeed",
+        "previousThroughSourceSha": "356524c2c856b034fcaf31c19502e1c802e38bb0",
+        "baselineVersion": "1.640.32",
+        "type": "minor"
+      },
+      "publicationDate": "2026-12-01T08:33:44.373Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "46607933079",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-02T08:33:34.294Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -229039,7 +229082,8 @@
     "host-gemini-relay:5718a24018c04a46bf02953dad5184459c0ede104464f7cabb6abbef66c5be54",
     "orchestrators-restart-after-terminal-restart:c54b6b08b0225d8c9a4f15b275dd7fbef28f2897fa4bdf0236e910f26b2e16b5",
     "thread-row-parking:3ade7c4ad100807306de84475ce132c4e9256b3b1c0140f3a16d2609c6397769",
-    "repository-merge-override:094f246b4d83575a1684754bc9398a9a375e35f084ec925e7129176e02034df8"
+    "repository-merge-override:094f246b4d83575a1684754bc9398a9a375e35f084ec925e7129176e02034df8",
+    "two-factor-sign-in-terminal:33438f1c057aada780c0a9ec61580735f221b4ca2e4a8fdf940f798b9d3772f7"
   ],
-  "consumedThroughSha": "356524c2c856b034fcaf31c19502e1c802e38bb0"
+  "consumedThroughSha": "90a34ce5d45a34085a47ecc4f1bc7fab71e9aeed"
 }
