@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "6d6efb3b9d980e6e3f18ea9feaecf7f7a7542f49",
+  "cursorSha": "a5e643a72725738daa51b8851991b952533be1b3",
   "highWaterVersion": "1.642.5",
   "rows": [
     {
@@ -212078,6 +212078,13 @@
       "sourceSha": "6d6efb3b9d980e6e3f18ea9feaecf7f7a7542f49",
       "sourcePackageVersion": "1.642.4",
       "intentIds": []
+    },
+    {
+      "sourceSha": "a5e643a72725738daa51b8851991b952533be1b3",
+      "sourcePackageVersion": "1.642.4",
+      "intentIds": [
+        "full-window-titles-clear-window-buttons:02f558d4574e9f8af75ad186cad9058fe31b964b310e95789c63bea6166e2982"
+      ]
     }
   ],
   "intents": [
@@ -227848,6 +227855,14 @@
       "summary": "Terminal mints far fewer CodePress connection tokens, so it no longer hits the hourly token limit. A dropped and restored connection to CodePress no longer throws away the token agents are using, and an organization settings change only replaces it when the change affects what the token may do.",
       "sourceSha": "393779fd66fd081869120c6fac1f04a756b65ff5",
       "identity": "platform-mcp-fewer-token-mints:c4fbfc3352920f51b39f443e0e064735fce67d4e554efe74eac9e92acc1109f9"
+    },
+    {
+      "id": "full-window-titles-clear-window-buttons",
+      "digest": "02f558d4574e9f8af75ad186cad9058fe31b964b310e95789c63bea6166e2982",
+      "type": "patch",
+      "summary": "On macOS, full-window views (the image viewer, artifact full screen, proposals, the prompt update review, the expanded Desktop view, shared projects and side sheets) keep their title in the top row but start it to the right of the red, yellow and green window buttons, and that row drags the window.",
+      "sourceSha": "a5e643a72725738daa51b8851991b952533be1b3",
+      "identity": "full-window-titles-clear-window-buttons:02f558d4574e9f8af75ad186cad9058fe31b964b310e95789c63bea6166e2982"
     }
   ],
   "consumedIntentIds": [
