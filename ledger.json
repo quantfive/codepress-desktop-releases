@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "73c830b40a93d6588f9cedec0a5d0bc54c67fce2",
+  "cursorSha": "9657d5973b6cc1cf3e1210be193cd0b48bdd2253",
   "highWaterVersion": "1.642.6",
   "rows": [
     {
@@ -212178,6 +212178,13 @@
       "sourceSha": "73c830b40a93d6588f9cedec0a5d0bc54c67fce2",
       "sourcePackageVersion": "1.642.6",
       "intentIds": []
+    },
+    {
+      "sourceSha": "9657d5973b6cc1cf3e1210be193cd0b48bdd2253",
+      "sourcePackageVersion": "1.642.6",
+      "intentIds": [
+        "teammate-setup-refusal:8d306c42bfad36c9a35099847a6f728ecf1ceca002f7759467aacdc32392cd6e"
+      ]
     }
   ],
   "intents": [
@@ -227956,6 +227963,14 @@
       "summary": "On macOS, full-window views (the image viewer, artifact full screen, proposals, the prompt update review, the expanded Desktop view, shared projects and side sheets) keep their title in the top row but start it to the right of the red, yellow and green window buttons, and that row drags the window.",
       "sourceSha": "a5e643a72725738daa51b8851991b952533be1b3",
       "identity": "full-window-titles-clear-window-buttons:02f558d4574e9f8af75ad186cad9058fe31b964b310e95789c63bea6166e2982"
+    },
+    {
+      "id": "teammate-setup-refusal",
+      "digest": "8d306c42bfad36c9a35099847a6f728ecf1ceca002f7759467aacdc32392cd6e",
+      "type": "patch",
+      "summary": "A teammate's message to a cloud chat in a workspace that hasn't finished AI setup now says so: the sender sees why the agent can't run with a Finish setup link, and the chat's owner sees the message waiting on setup instead of a \"Starting a chat…\" line that never settles.",
+      "sourceSha": "9657d5973b6cc1cf3e1210be193cd0b48bdd2253",
+      "identity": "teammate-setup-refusal:8d306c42bfad36c9a35099847a6f728ecf1ceca002f7759467aacdc32392cd6e"
     }
   ],
   "consumedIntentIds": [
