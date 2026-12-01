@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "9b6f63292f328002250b45f124c45296f77dcafe",
-  "highWaterVersion": "1.640.27",
+  "highWaterVersion": "1.640.28",
   "rows": [
     {
       "schemaVersion": 1,
@@ -115725,6 +115725,49 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:9b6f63292f328002250b45f124c45296f77dcafe",
+      "kind": "main",
+      "sequence": 2794,
+      "sourceSha": "9b6f63292f328002250b45f124c45296f77dcafe",
+      "sourcePackageVersion": "1.640.27",
+      "version": "1.640.28",
+      "batch": {
+        "intentIds": [
+          "landed-child-notice-remote-parent:1b6fdda7eb28dca3da53c3fd23ae248fadfd301fe92e5781e99071976b1dc32a"
+        ],
+        "notesIntentIds": [
+          "landed-child-notice-remote-parent:1b6fdda7eb28dca3da53c3fd23ae248fadfd301fe92e5781e99071976b1dc32a"
+        ],
+        "throughSourceSha": "9b6f63292f328002250b45f124c45296f77dcafe",
+        "previousThroughSourceSha": "0e52e7e6c23af491fcd5f1177468cd6507f7a6f7",
+        "baselineVersion": "1.640.27",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-01T06:25:12.648Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "46590182488",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-02T06:25:03.263Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -228473,7 +228516,8 @@
     "browser-mcp-upload-file:4d538db52cadf9cf978b6f3cd59c9c549b7ee9873102acb4f4fb390cedc9176c",
     "orchestrator-thread-virtualization-flag:78ecd38bfb42466516853b3b086e27a438d2a557b8217a8f20f36de751646c58",
     "thread-virtualize-on-demand:6fad7bc9c71e3bfdfbea7a4b3638fb947b9c1ca2de9aff80aef5307189c99654",
-    "annotate-native-webview-snapshot:2b6d36f816ffb45cbda8e1a291d6829568f05c0ee111b30d4ef526f9749c241c"
+    "annotate-native-webview-snapshot:2b6d36f816ffb45cbda8e1a291d6829568f05c0ee111b30d4ef526f9749c241c",
+    "landed-child-notice-remote-parent:1b6fdda7eb28dca3da53c3fd23ae248fadfd301fe92e5781e99071976b1dc32a"
   ],
-  "consumedThroughSha": "0e52e7e6c23af491fcd5f1177468cd6507f7a6f7"
+  "consumedThroughSha": "9b6f63292f328002250b45f124c45296f77dcafe"
 }
