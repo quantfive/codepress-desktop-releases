@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "defff9d362cdf67a597935e1cbac0e9f79b2ea2e",
+  "cursorSha": "9b6f63292f328002250b45f124c45296f77dcafe",
   "highWaterVersion": "1.640.27",
   "rows": [
     {
@@ -210850,6 +210850,13 @@
       "sourceSha": "defff9d362cdf67a597935e1cbac0e9f79b2ea2e",
       "sourcePackageVersion": "1.640.27",
       "intentIds": []
+    },
+    {
+      "sourceSha": "9b6f63292f328002250b45f124c45296f77dcafe",
+      "sourcePackageVersion": "1.640.27",
+      "intentIds": [
+        "landed-child-notice-remote-parent:1b6fdda7eb28dca3da53c3fd23ae248fadfd301fe92e5781e99071976b1dc32a"
+      ]
     }
   ],
   "intents": [
@@ -226500,6 +226507,14 @@
       "summary": "Annotate in the desktop app on macOS now snapshots the window's real pixels for each pin, at full Retina resolution, instead of re-rendering the page. On Windows and Linux, and if the native snapshot fails, Annotate keeps using its page rendering.",
       "sourceSha": "0e52e7e6c23af491fcd5f1177468cd6507f7a6f7",
       "identity": "annotate-native-webview-snapshot:2b6d36f816ffb45cbda8e1a291d6829568f05c0ee111b30d4ef526f9749c241c"
+    },
+    {
+      "id": "landed-child-notice-remote-parent",
+      "digest": "1b6fdda7eb28dca3da53c3fd23ae248fadfd301fe92e5781e99071976b1dc32a",
+      "type": "patch",
+      "summary": "An Orchestrator now hears when a project it started lands on another machine, including a project that moved away from it, and follows the Orchestrator if it moved.",
+      "sourceSha": "9b6f63292f328002250b45f124c45296f77dcafe",
+      "identity": "landed-child-notice-remote-parent:1b6fdda7eb28dca3da53c3fd23ae248fadfd301fe92e5781e99071976b1dc32a"
     }
   ],
   "consumedIntentIds": [
