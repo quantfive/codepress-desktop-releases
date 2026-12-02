@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "a520e8d40098986a4bcafba5b60a6e2ac184fa98",
+  "cursorSha": "07e5c19cd4c6286a161e4c85268f9974c8459c42",
   "highWaterVersion": "1.645.9",
   "rows": [
     {
@@ -213833,6 +213833,13 @@
       "intentIds": [
         "gemini-usage-from-agy:955381854be29ac5c7b3f9ca2aa7f5c6bc3df7d1d50a685b5fdd36e93c7e6baf"
       ]
+    },
+    {
+      "sourceSha": "07e5c19cd4c6286a161e4c85268f9974c8459c42",
+      "sourcePackageVersion": "1.645.8",
+      "intentIds": [
+        "annotate-selects-element:b95ff53c2df6c68d7cc90ccbac49f306a655cd2922567314daef1457fe166a36"
+      ]
     }
   ],
   "intents": [
@@ -229779,6 +229786,14 @@
       "summary": "Gemini usage on Accounts → Google, in the Gemini status and in the model pickers now comes from Antigravity's own `agy /usage` command instead of Google's internal API, so Terminal no longer sends your Google sign-in to an unsupported endpoint. The plan name shown is the one your Terminal sign-in saved.",
       "sourceSha": "a520e8d40098986a4bcafba5b60a6e2ac184fa98",
       "identity": "gemini-usage-from-agy:955381854be29ac5c7b3f9ca2aa7f5c6bc3df7d1d50a685b5fdd36e93c7e6baf"
+    },
+    {
+      "id": "annotate-selects-element",
+      "digest": "b95ff53c2df6c68d7cc90ccbac49f306a655cd2922567314daef1457fe166a36",
+      "type": "patch",
+      "summary": "Annotate now selects the element under the pointer: Pin outlines what you will pick, the wheel scrolls inner panels while annotating, pins stay on their element when the page scrolls, and the toolbar moves out of the way of anything under it.",
+      "sourceSha": "07e5c19cd4c6286a161e4c85268f9974c8459c42",
+      "identity": "annotate-selects-element:b95ff53c2df6c68d7cc90ccbac49f306a655cd2922567314daef1457fe166a36"
     }
   ],
   "consumedIntentIds": [
