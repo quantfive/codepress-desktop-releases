@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "1a69e95a76b5313227c5fcc468fc841fb6dfc3e8",
+  "cursorSha": "566b8d584c692d82b5d7c0e97c010d4299ef1e27",
   "highWaterVersion": "1.646.2",
   "rows": [
     {
@@ -214684,6 +214684,13 @@
       "sourceSha": "1a69e95a76b5313227c5fcc468fc841fb6dfc3e8",
       "sourcePackageVersion": "1.646.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "566b8d584c692d82b5d7c0e97c010d4299ef1e27",
+      "sourcePackageVersion": "1.646.1",
+      "intentIds": [
+        "pinned-limit-strip:811083e0d761ad4dfec224876125c9a77bcddcbcc081376696eeb8e40def3e99"
+      ]
     }
   ],
   "intents": [
@@ -230710,6 +230717,14 @@
       "summary": "Orchestrator projects are stored and saved to disk exactly as before. This release only adds options that Terminal's own tests use to open their throwaway project databases faster.",
       "sourceSha": "0be7b2424cc46bbfa4fdde35f5924ca714edb101",
       "identity": "orchestrator-store-test-open-options:ca1d014e3711202ffac570dccbdbde08b463e7269aad9f7597e91c33d09790f3"
+    },
+    {
+      "id": "pinned-limit-strip",
+      "digest": "811083e0d761ad4dfec224876125c9a77bcddcbcc081376696eeb8e40def3e99",
+      "type": "patch",
+      "summary": "An Orchestrator a repository rule pins to an account now shows Continue on another account when it stops at that account's limit, including when Terminal refused the request because Allow extra usage is off. Its stop card names the account and when it resets, and no longer recommends starting it again on the same account.",
+      "sourceSha": "566b8d584c692d82b5d7c0e97c010d4299ef1e27",
+      "identity": "pinned-limit-strip:811083e0d761ad4dfec224876125c9a77bcddcbcc081376696eeb8e40def3e99"
     }
   ],
   "consumedIntentIds": [
