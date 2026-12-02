@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "2dcb1a3b8dcf96321702d7026116d75fb6e3d32e",
+  "cursorSha": "19ec88becf9a821642cbc3c6302cf344e04a6c06",
   "highWaterVersion": "1.645.2",
   "rows": [
     {
@@ -213212,6 +213212,18 @@
       "sourceSha": "2dcb1a3b8dcf96321702d7026116d75fb6e3d32e",
       "sourcePackageVersion": "1.645.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "3b0b8b89cf02e6d507c778e9d166cae0ac4e085c",
+      "sourcePackageVersion": "1.645.1",
+      "intentIds": [
+        "artifact-cap-5gb:7beb315db4684c6b5a6f9dd8d591fa5c040eaaf5f2f7fa7f2c59f1de4b73a817"
+      ]
+    },
+    {
+      "sourceSha": "19ec88becf9a821642cbc3c6302cf344e04a6c06",
+      "sourcePackageVersion": "1.645.1",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -229094,6 +229106,14 @@
       "summary": "Terminal's MCP server now uses MCP TypeScript SDK 1.32.2 and patched Express dependencies (body-parser, path-to-regexp, proxy-addr), which fix published request-size, denial-of-service and IP-spoofing advisories.",
       "sourceSha": "1d49075e56e50886ef3bc44c42b008c8bbd26a4a",
       "identity": "terminal-mcp-express-security:29c0f20f1ee24486ac0f76e0cdb0011901b2a911800be767c5c9583b1663f267"
+    },
+    {
+      "id": "artifact-cap-5gb",
+      "digest": "7beb315db4684c6b5a6f9dd8d591fa5c040eaaf5f2f7fa7f2c59f1de4b73a817",
+      "type": "patch",
+      "summary": "A chat or project can now hold 5 GB of published artifacts instead of 1 GB. The refusal past the cap names how much is used and says to delete superseded artifacts or publish smaller files.",
+      "sourceSha": "3b0b8b89cf02e6d507c778e9d166cae0ac4e085c",
+      "identity": "artifact-cap-5gb:7beb315db4684c6b5a6f9dd8d591fa5c040eaaf5f2f7fa7f2c59f1de4b73a817"
     }
   ],
   "consumedIntentIds": [
