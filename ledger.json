@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "59cb5fa1095aa303c9438c1074a854f04aeccbbb",
-  "highWaterVersion": "1.644.2",
+  "highWaterVersion": "1.644.3",
   "rows": [
     {
       "schemaVersion": 1,
@@ -116828,6 +116828,49 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:59cb5fa1095aa303c9438c1074a854f04aeccbbb",
+      "kind": "main",
+      "sequence": 2814,
+      "sourceSha": "59cb5fa1095aa303c9438c1074a854f04aeccbbb",
+      "sourcePackageVersion": "1.644.2",
+      "version": "1.644.3",
+      "batch": {
+        "intentIds": [
+          "app-chat-where-you-are:2f4f7b67f0a0ed908eaab137daf054bdac9bfd5054a114f4d92629f16a9bf31a"
+        ],
+        "notesIntentIds": [
+          "app-chat-where-you-are:2f4f7b67f0a0ed908eaab137daf054bdac9bfd5054a114f4d92629f16a9bf31a"
+        ],
+        "throughSourceSha": "59cb5fa1095aa303c9438c1074a854f04aeccbbb",
+        "previousThroughSourceSha": "93d9f9603cb2c651129141d81e85abb3ae242cd2",
+        "baselineVersion": "1.644.2",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-02T04:35:40.909Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "46810900375",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-03T04:35:31.866Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -230689,7 +230732,8 @@
     "steady-duo-tab-bar:491b0cc33d078038f077de12a3a957ebe7c8e288a32bfe98b200241072791cc5",
     "windows-native-passkeys:0699fbe8e58cecc2a80bc08a7d3fc4a3a9fadd46a94df8d9d635a0ab335eead9",
     "ready-waits-for-checks:5ab4b4094020c5de2319a7716508707d88bd3e2c166fd946ba20419ff8e88908",
-    "new-app-chooser:5f84d1c45d3e710ef47b7632c08c02a0663346a7a84a80234639e8c7fd88f261"
+    "new-app-chooser:5f84d1c45d3e710ef47b7632c08c02a0663346a7a84a80234639e8c7fd88f261",
+    "app-chat-where-you-are:2f4f7b67f0a0ed908eaab137daf054bdac9bfd5054a114f4d92629f16a9bf31a"
   ],
-  "consumedThroughSha": "93d9f9603cb2c651129141d81e85abb3ae242cd2"
+  "consumedThroughSha": "59cb5fa1095aa303c9438c1074a854f04aeccbbb"
 }
