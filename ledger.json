@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "91474c8f6732c6810319c09a19fcbe213f73f14f",
-  "highWaterVersion": "1.645.0",
+  "highWaterVersion": "1.645.1",
   "rows": [
     {
       "schemaVersion": 1,
@@ -116932,6 +116932,51 @@
         "dispatch": null,
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:91474c8f6732c6810319c09a19fcbe213f73f14f",
+      "kind": "main",
+      "sequence": 2816,
+      "sourceSha": "91474c8f6732c6810319c09a19fcbe213f73f14f",
+      "sourcePackageVersion": "1.645.0",
+      "version": "1.645.1",
+      "batch": {
+        "intentIds": [
+          "terminal-embed-isolation:4d5a0996954778c18cd2b063c8cb04f0fa43a3a529ae1817bcc4547256063d96",
+          "visual-save-confirm:374e77b37c985fe638e8531ce021b179b7d021a972779786a149a334458f7737"
+        ],
+        "notesIntentIds": [
+          "terminal-embed-isolation:4d5a0996954778c18cd2b063c8cb04f0fa43a3a529ae1817bcc4547256063d96",
+          "visual-save-confirm:374e77b37c985fe638e8531ce021b179b7d021a972779786a149a334458f7737"
+        ],
+        "throughSourceSha": "91474c8f6732c6810319c09a19fcbe213f73f14f",
+        "previousThroughSourceSha": "7626cef0a7e9c482b626b0d9ecc32ac645bda823",
+        "baselineVersion": "1.645.0",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-02T05:15:40.962Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "46815705422",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-03T05:15:32.501Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -230926,7 +230971,9 @@
     "new-app-chooser:5f84d1c45d3e710ef47b7632c08c02a0663346a7a84a80234639e8c7fd88f261",
     "app-chat-where-you-are:2f4f7b67f0a0ed908eaab137daf054bdac9bfd5054a114f4d92629f16a9bf31a",
     "proven-check-results:76a95a67fe8617fcaf6ecb1284fe85d73ed0813b1600c02ae27e19ff94811744",
-    "macos-native-passkeys:0b80dacac4a6d4a6249462561ebce1a0eb6becab0be05ea8ecd4a3ab84f944bb"
+    "macos-native-passkeys:0b80dacac4a6d4a6249462561ebce1a0eb6becab0be05ea8ecd4a3ab84f944bb",
+    "terminal-embed-isolation:4d5a0996954778c18cd2b063c8cb04f0fa43a3a529ae1817bcc4547256063d96",
+    "visual-save-confirm:374e77b37c985fe638e8531ce021b179b7d021a972779786a149a334458f7737"
   ],
-  "consumedThroughSha": "7626cef0a7e9c482b626b0d9ecc32ac645bda823"
+  "consumedThroughSha": "91474c8f6732c6810319c09a19fcbe213f73f14f"
 }
