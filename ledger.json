@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "d9014c21c164a7cf5aa2312487983650c43be5fc",
-  "highWaterVersion": "1.644.0",
+  "highWaterVersion": "1.644.1",
   "rows": [
     {
       "schemaVersion": 1,
@@ -116718,6 +116718,50 @@
         "dispatch": null,
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:d9014c21c164a7cf5aa2312487983650c43be5fc",
+      "kind": "main",
+      "sequence": 2812,
+      "sourceSha": "d9014c21c164a7cf5aa2312487983650c43be5fc",
+      "sourcePackageVersion": "1.643.1",
+      "version": "1.644.1",
+      "batch": {
+        "intentIds": [
+          "ready-waits-for-checks:5ab4b4094020c5de2319a7716508707d88bd3e2c166fd946ba20419ff8e88908"
+        ],
+        "notesIntentIds": [
+          "windows-native-passkeys:0699fbe8e58cecc2a80bc08a7d3fc4a3a9fadd46a94df8d9d635a0ab335eead9",
+          "ready-waits-for-checks:5ab4b4094020c5de2319a7716508707d88bd3e2c166fd946ba20419ff8e88908"
+        ],
+        "throughSourceSha": "d9014c21c164a7cf5aa2312487983650c43be5fc",
+        "previousThroughSourceSha": "8b217bcf1907f93f3cd1a2681fd49bd99e2c0832",
+        "baselineVersion": "1.644.0",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-02T03:01:01.908Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "46799293234",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-03T03:00:49.499Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -230417,7 +230461,8 @@
     "app-chat-on-screen-state:2abd39c05244d9ed66f432dc92da62989bb0dd9faf73e47f2d87c4a614d17391",
     "native-passkey-bridge:cca70879050f248d762f36fc8b8e7971432680e2f906de1f79ae397d9ede5161",
     "steady-duo-tab-bar:491b0cc33d078038f077de12a3a957ebe7c8e288a32bfe98b200241072791cc5",
-    "windows-native-passkeys:0699fbe8e58cecc2a80bc08a7d3fc4a3a9fadd46a94df8d9d635a0ab335eead9"
+    "windows-native-passkeys:0699fbe8e58cecc2a80bc08a7d3fc4a3a9fadd46a94df8d9d635a0ab335eead9",
+    "ready-waits-for-checks:5ab4b4094020c5de2319a7716508707d88bd3e2c166fd946ba20419ff8e88908"
   ],
-  "consumedThroughSha": "8b217bcf1907f93f3cd1a2681fd49bd99e2c0832"
+  "consumedThroughSha": "d9014c21c164a7cf5aa2312487983650c43be5fc"
 }
