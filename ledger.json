@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "d89fe5565bcec1176e9c0464202165601d2370fd",
+  "cursorSha": "d89671b00913fd83c411d9b84871e83cad2d85db",
   "highWaterVersion": "1.646.1",
   "rows": [
     {
@@ -214598,6 +214598,13 @@
       "sourceSha": "d89fe5565bcec1176e9c0464202165601d2370fd",
       "sourcePackageVersion": "1.646.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "d89671b00913fd83c411d9b84871e83cad2d85db",
+      "sourcePackageVersion": "1.646.1",
+      "intentIds": [
+        "initiative-card-menu:e98477035969fc99ed635abfb7c4704297caa058b84ed677114d4a3dd08a371c"
+      ]
     }
   ],
   "intents": [
@@ -230608,6 +230615,14 @@
       "summary": "When a synced copy sends a project setting this machine does not accept, the refusal now names the setting, so the copy's model menu says why the change was not saved instead of a generic line.",
       "sourceSha": "7b01eb663aa7a884fc3133f24c4c05f64f6c6b46",
       "identity": "synced-copy-model-refusal-reason:f14767c08cabdf2ac771555ea609e98da7b0ab2e44d8f85d59ac0c791de4f369"
+    },
+    {
+      "id": "initiative-card-menu",
+      "digest": "e98477035969fc99ed635abfb7c4704297caa058b84ed677114d4a3dd08a371c",
+      "type": "patch",
+      "summary": "Initiative cards in the Orchestrator feed now have the same ⋯ menu as projects: Share…, Copy link, Pin, Rename, Hand off…, Pause…/Resume, Archive and Delete, also on right-click and by long press on a phone. Hand off… shows Cloud as unavailable for an initiative, with the reason.",
+      "sourceSha": "d89671b00913fd83c411d9b84871e83cad2d85db",
+      "identity": "initiative-card-menu:e98477035969fc99ed635abfb7c4704297caa058b84ed677114d4a3dd08a371c"
     }
   ],
   "consumedIntentIds": [
