@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "67759c16f408d5a8058fdc172eac9ac7633accd3",
+  "cursorSha": "71ce5715f640b4f4fd9f4fd065cb9ddab99196f4",
   "highWaterVersion": "1.646.4",
   "rows": [
     {
@@ -214972,6 +214972,13 @@
       "sourceSha": "67759c16f408d5a8058fdc172eac9ac7633accd3",
       "sourcePackageVersion": "1.646.4",
       "intentIds": []
+    },
+    {
+      "sourceSha": "71ce5715f640b4f4fd9f4fd065cb9ddab99196f4",
+      "sourcePackageVersion": "1.646.4",
+      "intentIds": [
+        "land-initiative:3e1d02dd0b591f6ba5a5caef41de7ba8a6d806eb79cef96ed21cd617bde4299b"
+      ]
     }
   ],
   "intents": [
@@ -231022,6 +231029,14 @@
       "summary": "Keep the PTY cleanup grace anchored to when cleanup sends TERM, even if the request spent time waiting in the queue.",
       "sourceSha": "fd6c8c6402f7f7e6232a36c41b47290c04c99843",
       "identity": "quiet-broker-cleanup:a293d0d0e138ac8b89f6dc17711196ad075b4dd5c12c6922b28a69f603cec3e9"
+    },
+    {
+      "id": "land-initiative",
+      "digest": "3e1d02dd0b591f6ba5a5caef41de7ba8a6d806eb79cef96ed21cd617bde4299b",
+      "type": "patch",
+      "summary": "Initiatives can land: Land initiative… in an initiative card's ⋯ menu opens a dialog that lists its running projects as keeping running. Landing retires the initiative (no more check-ins or new projects) in the same step, and its projects keep running and stay linked. The Orchestrator may land an initiative when the person asks; it is no longer refused.",
+      "sourceSha": "71ce5715f640b4f4fd9f4fd065cb9ddab99196f4",
+      "identity": "land-initiative:3e1d02dd0b591f6ba5a5caef41de7ba8a6d806eb79cef96ed21cd617bde4299b"
     }
   ],
   "consumedIntentIds": [
