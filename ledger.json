@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "28d5dc0c36ddf0b21d3a087888a734f77715566e",
+  "cursorSha": "93d9f9603cb2c651129141d81e85abb3ae242cd2",
   "highWaterVersion": "1.644.1",
   "rows": [
     {
@@ -212765,6 +212765,13 @@
       "sourceSha": "28d5dc0c36ddf0b21d3a087888a734f77715566e",
       "sourcePackageVersion": "1.643.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "93d9f9603cb2c651129141d81e85abb3ae242cd2",
+      "sourcePackageVersion": "1.643.1",
+      "intentIds": [
+        "new-app-chooser:5f84d1c45d3e710ef47b7632c08c02a0663346a7a84a80234639e8c7fd88f261"
+      ]
     }
   ],
   "intents": [
@@ -228591,6 +228598,14 @@
       "summary": "An Orchestrator is no longer told a pull request looks ready to merge before its checks start. When no checks appear, Terminal waits 5 minutes and reads again. The message then says CI has not passed, and it never blocks the one sent after checks pass. Two pull request tooltips now say \"required checks satisfied\" instead of \"passing CI\".",
       "sourceSha": "d9014c21c164a7cf5aa2312487983650c43be5fc",
       "identity": "ready-waits-for-checks:5ab4b4094020c5de2319a7716508707d88bd3e2c166fd946ba20419ff8e88908"
+    },
+    {
+      "id": "new-app-chooser",
+      "digest": "5f84d1c45d3e710ef47b7632c08c02a0663346a7a84a80234639e8c7fd88f261",
+      "type": "patch",
+      "summary": "On the Apps page, New app now opens one window where you start from scratch or pick a template. Start from scratch is always first, and a template you add opens as its new App with the setup chat beside it. If you close the window while a template is being set up, you stay on the page you're on.",
+      "sourceSha": "93d9f9603cb2c651129141d81e85abb3ae242cd2",
+      "identity": "new-app-chooser:5f84d1c45d3e710ef47b7632c08c02a0663346a7a84a80234639e8c7fd88f261"
     }
   ],
   "consumedIntentIds": [
