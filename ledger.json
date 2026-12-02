@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "31611a4528d28b5998818410f18629ffb50c6de4",
+  "cursorSha": "50b6b3993d2a7de82973e3ec72ec2bd97ba352b9",
   "highWaterVersion": "1.645.9",
   "rows": [
     {
@@ -213855,6 +213855,13 @@
       "sourceSha": "31611a4528d28b5998818410f18629ffb50c6de4",
       "sourcePackageVersion": "1.645.8",
       "intentIds": []
+    },
+    {
+      "sourceSha": "50b6b3993d2a7de82973e3ec72ec2bd97ba352b9",
+      "sourcePackageVersion": "1.645.8",
+      "intentIds": [
+        "artifact-delete-viewer:7575adf86b605bf4b5ae16dd5c02f7a2f9c6c7f1740290c5aa0e79aaf424dcf9"
+      ]
     }
   ],
   "intents": [
@@ -229809,6 +229816,14 @@
       "summary": "Annotate now selects the element under the pointer: Pin outlines what you will pick, the wheel scrolls inner panels while annotating, pins stay on their element when the page scrolls, and the toolbar moves out of the way of anything under it.",
       "sourceSha": "07e5c19cd4c6286a161e4c85268f9974c8459c42",
       "identity": "annotate-selects-element:b95ff53c2df6c68d7cc90ccbac49f306a655cd2922567314daef1457fe166a36"
+    },
+    {
+      "id": "artifact-delete-viewer",
+      "digest": "7575adf86b605bf4b5ae16dd5c02f7a2f9c6c7f1740290c5aa0e79aaf424dcf9",
+      "type": "patch",
+      "summary": "Delete an artifact from the Artifacts tab of a chat, agent tab or project on this machine: the trash button in the viewer (Delete… in the ⋯ menu on a phone) asks to confirm, then removes it and its cloud copy, moves to the next artifact and says how much space was freed.",
+      "sourceSha": "50b6b3993d2a7de82973e3ec72ec2bd97ba352b9",
+      "identity": "artifact-delete-viewer:7575adf86b605bf4b5ae16dd5c02f7a2f9c6c7f1740290c5aa0e79aaf424dcf9"
     }
   ],
   "consumedIntentIds": [
