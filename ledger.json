@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "697416fcaec8f6a7c9bd90960f6dba0a337f38d3",
+  "cursorSha": "5b74621fe1948f708a31d7dac082651278236a70",
   "highWaterVersion": "1.645.12",
   "rows": [
     {
@@ -214236,6 +214236,107 @@
       "sourceSha": "697416fcaec8f6a7c9bd90960f6dba0a337f38d3",
       "sourcePackageVersion": "1.645.12",
       "intentIds": []
+    },
+    {
+      "sourceSha": "9d2862746c7d11009f482db5690e6d1cc8f414d8",
+      "sourcePackageVersion": "1.645.12",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "6b198f5c938261f16a7ffedff64e17b0a448734c",
+      "sourcePackageVersion": "1.645.12",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "c15f089a13bfe41c442509e6f573a0794491b3ba",
+      "sourcePackageVersion": "1.645.12",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "9b3b1c36ff236be8070a313228289f7f69726eea",
+      "sourcePackageVersion": "1.645.12",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "38471eb15ca1f96d6fdc8da4d08cbf625a2857f4",
+      "sourcePackageVersion": "1.645.12",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "61a4268283341503bcc7133fb6f6d6d591affaf2",
+      "sourcePackageVersion": "1.645.12",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "dbe584ce67e6c09f9b8ede467fd673a6c752559e",
+      "sourcePackageVersion": "1.645.12",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "f16b75ceb5dd9cb76209a1e2ccc6316e9f8b35a1",
+      "sourcePackageVersion": "1.645.12",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "93d7380a0dad899df0debf9866cb1f548517feb0",
+      "sourcePackageVersion": "1.645.12",
+      "intentIds": [
+        "terminal-warm-pinned-apps:a1b033af578f50dca5f17b7a590b6c843d45cef5b36f8ac306763fa29e736e1f"
+      ]
+    },
+    {
+      "sourceSha": "b9f520eebfc3e63e6a604d666f78b1a52c3ff24f",
+      "sourcePackageVersion": "1.645.12",
+      "intentIds": [
+        "pinned-app-no-back-arrow:607493067d4dfb96eeddc546f8f786ad344b7892706db435bba50d28c2a9b4ea"
+      ]
+    },
+    {
+      "sourceSha": "139cb273e12ffec659bc15f39644783e7fb8d930",
+      "sourcePackageVersion": "1.645.12",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "b5f357d5dec1580f2094664a48d5082b66e65b42",
+      "sourcePackageVersion": "1.645.12",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "4872de5d5adaa0203e93075513d6401fb3069437",
+      "sourcePackageVersion": "1.645.12",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "699966ef06e533c0e1cc39e2ee9419e4d155a2bc",
+      "sourcePackageVersion": "1.645.12",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "38031929d6979e1c8ca15ca533b7a3d39b511641",
+      "sourcePackageVersion": "1.645.12",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "1d403ba3f4629ec0899150890709336736d0cadf",
+      "sourcePackageVersion": "1.645.12",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "527d9562bfd3386ef0875cec30cd7e4652c6058a",
+      "sourcePackageVersion": "1.645.12",
+      "intentIds": [
+        "two-factor-security-link:ecd7a776c028e5a483457fbd484847e28ba7051266d7be59e9cad2a961d09a63"
+      ]
+    },
+    {
+      "sourceSha": "3138509bccb4f9f7f9009168ffd8d066c9313d43",
+      "sourcePackageVersion": "1.645.12",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "5b74621fe1948f708a31d7dac082651278236a70",
+      "sourcePackageVersion": "1.645.12",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -230214,6 +230315,30 @@
       "summary": "On macOS, an Orchestrator that stopped because Terminal's tab host couldn't reach your keychain now starts again by itself as soon as a fresh tab host is ready, unless you stopped or paused it. Its card offers \"Refresh and start again\" instead of a retry that would fail the same way, and says to quit and reopen CodePress only when the refresh could not help. Sending a message to a stopped Orchestrator now starts it again and delivers the message, or says plainly why it couldn't start.",
       "sourceSha": "9195c8f6867ad3527df8fbda19f52a8100722cb3",
       "identity": "orchestrator-keychain-self-recover:305e12b600129510a1e4680b80d39fad33e8bc33591d47d42d4da25ea15647ba"
+    },
+    {
+      "id": "terminal-warm-pinned-apps",
+      "digest": "a1b033af578f50dca5f17b7a590b6c843d45cef5b36f8ac306763fa29e736e1f",
+      "type": "minor",
+      "summary": "Pinned Apps stay loaded once opened: switching between them, or to Terminal or Agent and back, shows each App instantly where you left it, with no reload.",
+      "sourceSha": "93d7380a0dad899df0debf9866cb1f548517feb0",
+      "identity": "terminal-warm-pinned-apps:a1b033af578f50dca5f17b7a590b6c843d45cef5b36f8ac306763fa29e736e1f"
+    },
+    {
+      "id": "pinned-app-no-back-arrow",
+      "digest": "607493067d4dfb96eeddc546f8f786ad344b7892706db435bba50d28c2a9b4ea",
+      "type": "patch",
+      "summary": "An App you've added to the sidebar now opens without the arrow back to Apps. Its toolbar starts with the App's name, since the App has its own place in the sidebar. Apps that aren't in the sidebar still show the arrow.",
+      "sourceSha": "b9f520eebfc3e63e6a604d666f78b1a52c3ff24f",
+      "identity": "pinned-app-no-back-arrow:607493067d4dfb96eeddc546f8f786ad344b7892706db435bba50d28c2a9b4ea"
+    },
+    {
+      "id": "two-factor-security-link",
+      "digest": "ecd7a776c028e5a483457fbd484847e28ba7051266d7be59e9cad2a961d09a63",
+      "type": "patch",
+      "summary": "Settings → General → Security's \"Open Security settings\" link now opens Preferences → Account, where you set up two-factor sign-in.",
+      "sourceSha": "527d9562bfd3386ef0875cec30cd7e4652c6058a",
+      "identity": "two-factor-security-link:ecd7a776c028e5a483457fbd484847e28ba7051266d7be59e9cad2a961d09a63"
     }
   ],
   "consumedIntentIds": [
