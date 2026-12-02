@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "9f6859804fa95da5c70e5f65887f04a11d4b0037",
-  "highWaterVersion": "1.646.2",
+  "highWaterVersion": "1.646.3",
   "rows": [
     {
       "schemaVersion": 1,
@@ -117773,6 +117773,51 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:9f6859804fa95da5c70e5f65887f04a11d4b0037",
+      "kind": "main",
+      "sequence": 2831,
+      "sourceSha": "9f6859804fa95da5c70e5f65887f04a11d4b0037",
+      "sourcePackageVersion": "1.646.2",
+      "version": "1.646.3",
+      "batch": {
+        "intentIds": [
+          "orchestrator-store-test-open-options:ca1d014e3711202ffac570dccbdbde08b463e7269aad9f7597e91c33d09790f3",
+          "pinned-limit-strip:811083e0d761ad4dfec224876125c9a77bcddcbcc081376696eeb8e40def3e99"
+        ],
+        "notesIntentIds": [
+          "orchestrator-store-test-open-options:ca1d014e3711202ffac570dccbdbde08b463e7269aad9f7597e91c33d09790f3",
+          "pinned-limit-strip:811083e0d761ad4dfec224876125c9a77bcddcbcc081376696eeb8e40def3e99"
+        ],
+        "throughSourceSha": "9f6859804fa95da5c70e5f65887f04a11d4b0037",
+        "previousThroughSourceSha": "d89671b00913fd83c411d9b84871e83cad2d85db",
+        "baselineVersion": "1.646.2",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-02T22:18:07.131Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "46983404943",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-03T22:17:56.603Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -232752,7 +232797,9 @@
     "pinned-app-no-back-arrow:607493067d4dfb96eeddc546f8f786ad344b7892706db435bba50d28c2a9b4ea",
     "two-factor-security-link:ecd7a776c028e5a483457fbd484847e28ba7051266d7be59e9cad2a961d09a63",
     "synced-copy-model-refusal-reason:f14767c08cabdf2ac771555ea609e98da7b0ab2e44d8f85d59ac0c791de4f369",
-    "initiative-card-menu:e98477035969fc99ed635abfb7c4704297caa058b84ed677114d4a3dd08a371c"
+    "initiative-card-menu:e98477035969fc99ed635abfb7c4704297caa058b84ed677114d4a3dd08a371c",
+    "orchestrator-store-test-open-options:ca1d014e3711202ffac570dccbdbde08b463e7269aad9f7597e91c33d09790f3",
+    "pinned-limit-strip:811083e0d761ad4dfec224876125c9a77bcddcbcc081376696eeb8e40def3e99"
   ],
-  "consumedThroughSha": "d89671b00913fd83c411d9b84871e83cad2d85db"
+  "consumedThroughSha": "9f6859804fa95da5c70e5f65887f04a11d4b0037"
 }
