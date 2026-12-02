@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "d79b23dca67ed7afa0e914a193127268add84ed8",
+  "cursorSha": "e53a4da51f91fadf727a6003c4f8202fa88e97e7",
   "highWaterVersion": "1.645.4",
   "rows": [
     {
@@ -213386,6 +213386,13 @@
       "sourceSha": "d79b23dca67ed7afa0e914a193127268add84ed8",
       "sourcePackageVersion": "1.645.3",
       "intentIds": []
+    },
+    {
+      "sourceSha": "e53a4da51f91fadf727a6003c4f8202fa88e97e7",
+      "sourcePackageVersion": "1.645.3",
+      "intentIds": [
+        "app-chat-sections-on-screen:05cc1c173a045ab5705029a433964c11b795ec3f3a05ffc3d15b42db305c977f"
+      ]
     }
   ],
   "intents": [
@@ -229284,6 +229291,14 @@
       "summary": "Terminal can now delete a chat's or project's artifacts on this machine: the file and its row go at once, freeing that chat's space, every open Artifacts tab updates, and a Synced project's cloud copy is deleted too and never uploaded again. Nothing in the app offers the delete yet.",
       "sourceSha": "173001e5137e3a1f45cbeceef0d11e70a9cf05f8",
       "identity": "artifact-delete-store:d5084743c8aa699e43b6661a28693443d8b5996cfd0dfd47ab1664042dd5743c"
+    },
+    {
+      "id": "app-chat-sections-on-screen",
+      "digest": "05cc1c173a045ab5705029a433964c11b795ec3f3a05ffc3d15b42db305c977f",
+      "type": "patch",
+      "summary": "App chat now tells the agent which sections of the App are on screen when you send, and where each one is in the App's code, so \"make this section look better\" starts in the right file.",
+      "sourceSha": "e53a4da51f91fadf727a6003c4f8202fa88e97e7",
+      "identity": "app-chat-sections-on-screen:05cc1c173a045ab5705029a433964c11b795ec3f3a05ffc3d15b42db305c977f"
     }
   ],
   "consumedIntentIds": [
