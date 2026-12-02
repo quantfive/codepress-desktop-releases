@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "1fbdad99011428f5d41825da8288c49b23e5dde7",
+  "cursorSha": "334fa77ebb9a87a4a20aab6659057ae87c3ce770",
   "highWaterVersion": "1.645.8",
   "rows": [
     {
@@ -213762,6 +213762,13 @@
       "sourceSha": "1fbdad99011428f5d41825da8288c49b23e5dde7",
       "sourcePackageVersion": "1.645.8",
       "intentIds": []
+    },
+    {
+      "sourceSha": "334fa77ebb9a87a4a20aab6659057ae87c3ce770",
+      "sourcePackageVersion": "1.645.8",
+      "intentIds": [
+        "quiet-initiative-reads:7eb7ff9a7d1950100bf7cb1030c98dbdd9b02b33b45328123ad6944f51186194"
+      ]
     }
   ],
   "intents": [
@@ -229692,6 +229699,14 @@
       "summary": "Orchestrators and chats can now see how much space their artifacts use with `list_artifacts`, and remove superseded ones with `delete_artifact`; each deletion shows in the thread with what was removed and why. Agents in tabs can delete their own tab's artifacts too, so a publish refused for space no longer needs you to clean up first.",
       "sourceSha": "b5edab7053903a7e726cf8fbf7d79275c4bf07da",
       "identity": "artifact-agent-tools:0cdbc8465c71ffdb9c36e406637c405900b6053190243ad3fd195fb5e5f7407b"
+    },
+    {
+      "id": "quiet-initiative-reads",
+      "digest": "7eb7ff9a7d1950100bf7cb1030c98dbdd9b02b33b45328123ad6944f51186194",
+      "type": "patch",
+      "summary": "Stop initiative check-ins during Terminal shutdown so they cannot read from a closed database.",
+      "sourceSha": "334fa77ebb9a87a4a20aab6659057ae87c3ce770",
+      "identity": "quiet-initiative-reads:7eb7ff9a7d1950100bf7cb1030c98dbdd9b02b33b45328123ad6944f51186194"
     }
   ],
   "consumedIntentIds": [
