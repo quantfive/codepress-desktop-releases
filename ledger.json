@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "c261f6677af423a13dbf7d6efcc488412ca72830",
+  "cursorSha": "af85b7d4680521e82de0746bcd6dd06b6f117da0",
   "highWaterVersion": "1.644.3",
   "rows": [
     {
@@ -212918,6 +212918,18 @@
       "sourceSha": "c261f6677af423a13dbf7d6efcc488412ca72830",
       "sourcePackageVersion": "1.644.2",
       "intentIds": []
+    },
+    {
+      "sourceSha": "a4b2a7d8cfa89dae1579d11cb8fa3211cb05f1cb",
+      "sourcePackageVersion": "1.644.2",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "af85b7d4680521e82de0746bcd6dd06b6f117da0",
+      "sourcePackageVersion": "1.644.2",
+      "intentIds": [
+        "proven-check-results:76a95a67fe8617fcaf6ecb1284fe85d73ed0813b1600c02ae27e19ff94811744"
+      ]
     }
   ],
   "intents": [
@@ -228760,6 +228772,14 @@
       "summary": "An App's chat now tells the agent where you are in the App with every message: which App, which version is on screen, the preview's address and page, and the preview size. This includes repository Apps' dev previews.",
       "sourceSha": "59cb5fa1095aa303c9438c1074a854f04aeccbbb",
       "identity": "app-chat-where-you-are:2f4f7b67f0a0ed908eaab137daf054bdac9bfd5054a114f4d92629f16a9bf31a"
+    },
+    {
+      "id": "proven-check-results",
+      "digest": "76a95a67fe8617fcaf6ecb1284fe85d73ed0813b1600c02ae27e19ff94811744",
+      "type": "patch",
+      "summary": "The Orchestrator now hears \"checks passed\" only when a pull request's checks actually passed. With nothing required, an early success before any check ran no longer counts, a pass an older build recorded too early no longer hides the real one, and a worker's pass still reaches the Orchestrator when the final GitHub message is lost.",
+      "sourceSha": "af85b7d4680521e82de0746bcd6dd06b6f117da0",
+      "identity": "proven-check-results:76a95a67fe8617fcaf6ecb1284fe85d73ed0813b1600c02ae27e19ff94811744"
     }
   ],
   "consumedIntentIds": [
