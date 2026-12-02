@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "7626cef0a7e9c482b626b0d9ecc32ac645bda823",
-  "highWaterVersion": "1.644.3",
+  "highWaterVersion": "1.645.0",
   "rows": [
     {
       "schemaVersion": 1,
@@ -116883,6 +116883,51 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:7626cef0a7e9c482b626b0d9ecc32ac645bda823",
+      "kind": "main",
+      "sequence": 2815,
+      "sourceSha": "7626cef0a7e9c482b626b0d9ecc32ac645bda823",
+      "sourcePackageVersion": "1.644.2",
+      "version": "1.645.0",
+      "batch": {
+        "intentIds": [
+          "proven-check-results:76a95a67fe8617fcaf6ecb1284fe85d73ed0813b1600c02ae27e19ff94811744",
+          "macos-native-passkeys:0b80dacac4a6d4a6249462561ebce1a0eb6becab0be05ea8ecd4a3ab84f944bb"
+        ],
+        "notesIntentIds": [
+          "proven-check-results:76a95a67fe8617fcaf6ecb1284fe85d73ed0813b1600c02ae27e19ff94811744",
+          "macos-native-passkeys:0b80dacac4a6d4a6249462561ebce1a0eb6becab0be05ea8ecd4a3ab84f944bb"
+        ],
+        "throughSourceSha": "7626cef0a7e9c482b626b0d9ecc32ac645bda823",
+        "previousThroughSourceSha": "59cb5fa1095aa303c9438c1074a854f04aeccbbb",
+        "baselineVersion": "1.644.3",
+        "type": "minor"
+      },
+      "publicationDate": "2026-12-02T04:54:50.918Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "46813055832",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-03T04:54:42.807Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -230805,7 +230850,9 @@
     "windows-native-passkeys:0699fbe8e58cecc2a80bc08a7d3fc4a3a9fadd46a94df8d9d635a0ab335eead9",
     "ready-waits-for-checks:5ab4b4094020c5de2319a7716508707d88bd3e2c166fd946ba20419ff8e88908",
     "new-app-chooser:5f84d1c45d3e710ef47b7632c08c02a0663346a7a84a80234639e8c7fd88f261",
-    "app-chat-where-you-are:2f4f7b67f0a0ed908eaab137daf054bdac9bfd5054a114f4d92629f16a9bf31a"
+    "app-chat-where-you-are:2f4f7b67f0a0ed908eaab137daf054bdac9bfd5054a114f4d92629f16a9bf31a",
+    "proven-check-results:76a95a67fe8617fcaf6ecb1284fe85d73ed0813b1600c02ae27e19ff94811744",
+    "macos-native-passkeys:0b80dacac4a6d4a6249462561ebce1a0eb6becab0be05ea8ecd4a3ab84f944bb"
   ],
-  "consumedThroughSha": "59cb5fa1095aa303c9438c1074a854f04aeccbbb"
+  "consumedThroughSha": "7626cef0a7e9c482b626b0d9ecc32ac645bda823"
 }
