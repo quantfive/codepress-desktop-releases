@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "c219012ff95cff0b3afe084f65eb2e9c4b419cbd",
+  "cursorSha": "a520e8d40098986a4bcafba5b60a6e2ac184fa98",
   "highWaterVersion": "1.645.9",
   "rows": [
     {
@@ -213826,6 +213826,13 @@
       "sourceSha": "c219012ff95cff0b3afe084f65eb2e9c4b419cbd",
       "sourcePackageVersion": "1.645.8",
       "intentIds": []
+    },
+    {
+      "sourceSha": "a520e8d40098986a4bcafba5b60a6e2ac184fa98",
+      "sourcePackageVersion": "1.645.8",
+      "intentIds": [
+        "gemini-usage-from-agy:955381854be29ac5c7b3f9ca2aa7f5c6bc3df7d1d50a685b5fdd36e93c7e6baf"
+      ]
     }
   ],
   "intents": [
@@ -229764,6 +229771,14 @@
       "summary": "Stop initiative check-ins during Terminal shutdown so they cannot read from a closed database.",
       "sourceSha": "334fa77ebb9a87a4a20aab6659057ae87c3ce770",
       "identity": "quiet-initiative-reads:7eb7ff9a7d1950100bf7cb1030c98dbdd9b02b33b45328123ad6944f51186194"
+    },
+    {
+      "id": "gemini-usage-from-agy",
+      "digest": "955381854be29ac5c7b3f9ca2aa7f5c6bc3df7d1d50a685b5fdd36e93c7e6baf",
+      "type": "patch",
+      "summary": "Gemini usage on Accounts → Google, in the Gemini status and in the model pickers now comes from Antigravity's own `agy /usage` command instead of Google's internal API, so Terminal no longer sends your Google sign-in to an unsupported endpoint. The plan name shown is the one your Terminal sign-in saved.",
+      "sourceSha": "a520e8d40098986a4bcafba5b60a6e2ac184fa98",
+      "identity": "gemini-usage-from-agy:955381854be29ac5c7b3f9ca2aa7f5c6bc3df7d1d50a685b5fdd36e93c7e6baf"
     }
   ],
   "consumedIntentIds": [
