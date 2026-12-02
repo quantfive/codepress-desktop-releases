@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "5fa1dcc1e762c269e0a2cd07674613292ab4225b",
+  "cursorSha": "b91931fd7af16213a6c1d74f9eb4a694f1e7bf85",
   "highWaterVersion": "1.644.3",
   "rows": [
     {
@@ -212935,6 +212935,13 @@
       "sourceSha": "5fa1dcc1e762c269e0a2cd07674613292ab4225b",
       "sourcePackageVersion": "1.644.2",
       "intentIds": []
+    },
+    {
+      "sourceSha": "b91931fd7af16213a6c1d74f9eb4a694f1e7bf85",
+      "sourcePackageVersion": "1.644.2",
+      "intentIds": [
+        "macos-native-passkeys:0b80dacac4a6d4a6249462561ebce1a0eb6becab0be05ea8ecd4a3ab84f944bb"
+      ]
     }
   ],
   "intents": [
@@ -228785,6 +228792,14 @@
       "summary": "The Orchestrator now hears \"checks passed\" only when a pull request's checks actually passed. With nothing required, an early success before any check ran no longer counts, a pass an older build recorded too early no longer hides the real one, and a worker's pass still reaches the Orchestrator when the final GitHub message is lost.",
       "sourceSha": "af85b7d4680521e82de0746bcd6dd06b6f117da0",
       "identity": "proven-check-results:76a95a67fe8617fcaf6ecb1284fe85d73ed0813b1600c02ae27e19ff94811744"
+    },
+    {
+      "id": "macos-native-passkeys",
+      "digest": "0b80dacac4a6d4a6249462561ebce1a0eb6becab0be05ea8ecd4a3ab84f944bb",
+      "type": "minor",
+      "summary": "On macOS, Terminal can add and use your codepress.dev passkeys without leaving the app: **Add passkey** in Settings → Two-factor sign-in and the two-factor sign-in prompt open the system passkey sheet, where Touch ID, iCloud Keychain, your phone or a security key answer. This turns on once Terminal ships with Apple's passkey permission; until then those screens keep the **Open in browser** button.",
+      "sourceSha": "b91931fd7af16213a6c1d74f9eb4a694f1e7bf85",
+      "identity": "macos-native-passkeys:0b80dacac4a6d4a6249462561ebce1a0eb6becab0be05ea8ecd4a3ab84f944bb"
     }
   ],
   "consumedIntentIds": [
