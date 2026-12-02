@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "1d36efc8f1da972782ab2dce0122b126e0dca6f0",
+  "cursorSha": "2518a2c77dbe597f1d2b588683b581848d14af50",
   "highWaterVersion": "1.645.0",
   "rows": [
     {
@@ -213046,6 +213046,13 @@
       "sourceSha": "1d36efc8f1da972782ab2dce0122b126e0dca6f0",
       "sourcePackageVersion": "1.644.3",
       "intentIds": []
+    },
+    {
+      "sourceSha": "2518a2c77dbe597f1d2b588683b581848d14af50",
+      "sourcePackageVersion": "1.644.3",
+      "intentIds": [
+        "visual-save-confirm:374e77b37c985fe638e8531ce021b179b7d021a972779786a149a334458f7737"
+      ]
     }
   ],
   "intents": [
@@ -228912,6 +228919,14 @@
       "summary": "Pages other than the CodePress web app itself, such as App artifacts and previews, can no longer reach Terminal from the Cloud view. Signing in, opening Settings, reloading and opening links in your browser keep working from the dashboard.",
       "sourceSha": "a8ee51f9248a5dd6d9144da1378f66baa1af069d",
       "identity": "terminal-embed-isolation:4d5a0996954778c18cd2b063c8cb04f0fa43a3a529ae1817bcc4547256063d96"
+    },
+    {
+      "id": "visual-save-confirm",
+      "digest": "374e77b37c985fe638e8531ce021b179b7d021a972779786a149a334458f7737",
+      "type": "patch",
+      "summary": "On a Repo App, visual edits saved from a local preview now ask \"Send these edits to the agent?\" before anything reaches the agent, listing each file and change. Discard sends nothing.",
+      "sourceSha": "2518a2c77dbe597f1d2b588683b581848d14af50",
+      "identity": "visual-save-confirm:374e77b37c985fe638e8531ce021b179b7d021a972779786a149a334458f7737"
     }
   ],
   "consumedIntentIds": [
