@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "c200dde41ec544b9b371e24355f6d4999de018ab",
+  "cursorSha": "ee34c63d7deb6148b78333f89c2d42acb29fa0ea",
   "highWaterVersion": "1.645.5",
   "rows": [
     {
@@ -213506,6 +213506,18 @@
       "sourceSha": "c200dde41ec544b9b371e24355f6d4999de018ab",
       "sourcePackageVersion": "1.645.5",
       "intentIds": []
+    },
+    {
+      "sourceSha": "9bb9968fff7dd3214a5b8e25f60642cf1f03895d",
+      "sourcePackageVersion": "1.645.5",
+      "intentIds": [
+        "merging-one-section:40bfcc31a867e9660606133c7c80b48d08cf3ce161b8d3fb92676b37c1f61b47"
+      ]
+    },
+    {
+      "sourceSha": "ee34c63d7deb6148b78333f89c2d42acb29fa0ea",
+      "sourcePackageVersion": "1.645.5",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -229412,6 +229424,14 @@
       "summary": "App chat now tells the agent which sections of the App are on screen when you send, and where each one is in the App's code, so \"make this section look better\" starts in the right file.",
       "sourceSha": "e53a4da51f91fadf727a6003c4f8202fa88e97e7",
       "identity": "app-chat-sections-on-screen:05cc1c173a045ab5705029a433964c11b795ec3f3a05ffc3d15b42db305c977f"
+    },
+    {
+      "id": "merging-one-section",
+      "digest": "40bfcc31a867e9660606133c7c80b48d08cf3ce161b8d3fb92676b37c1f61b47",
+      "type": "patch",
+      "summary": "Project settings now show a repository's \"Always ask me\" rule as an \"Also merge in <repo>\" box inside the Merging section, instead of a separate Repository rule section, and a synced copy on another machine or the web can tick it.",
+      "sourceSha": "9bb9968fff7dd3214a5b8e25f60642cf1f03895d",
+      "identity": "merging-one-section:40bfcc31a867e9660606133c7c80b48d08cf3ce161b8d3fb92676b37c1f61b47"
     }
   ],
   "consumedIntentIds": [
