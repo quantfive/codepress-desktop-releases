@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "67138c7546ba284644ee48c1c8db9b175bafb040",
-  "highWaterVersion": "1.645.1",
+  "highWaterVersion": "1.645.2",
   "rows": [
     {
       "schemaVersion": 1,
@@ -116989,6 +116989,49 @@
         "dispatch": null,
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:67138c7546ba284644ee48c1c8db9b175bafb040",
+      "kind": "main",
+      "sequence": 2817,
+      "sourceSha": "67138c7546ba284644ee48c1c8db9b175bafb040",
+      "sourcePackageVersion": "1.645.0",
+      "version": "1.645.2",
+      "batch": {
+        "intentIds": [
+          "terminal-mcp-express-security:29c0f20f1ee24486ac0f76e0cdb0011901b2a911800be767c5c9583b1663f267"
+        ],
+        "notesIntentIds": [
+          "terminal-mcp-express-security:29c0f20f1ee24486ac0f76e0cdb0011901b2a911800be767c5c9583b1663f267"
+        ],
+        "throughSourceSha": "67138c7546ba284644ee48c1c8db9b175bafb040",
+        "previousThroughSourceSha": "91474c8f6732c6810319c09a19fcbe213f73f14f",
+        "baselineVersion": "1.645.1",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-02T05:31:31.430Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "46817652810",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-03T05:31:22.636Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -231010,7 +231053,8 @@
     "proven-check-results:76a95a67fe8617fcaf6ecb1284fe85d73ed0813b1600c02ae27e19ff94811744",
     "macos-native-passkeys:0b80dacac4a6d4a6249462561ebce1a0eb6becab0be05ea8ecd4a3ab84f944bb",
     "terminal-embed-isolation:4d5a0996954778c18cd2b063c8cb04f0fa43a3a529ae1817bcc4547256063d96",
-    "visual-save-confirm:374e77b37c985fe638e8531ce021b179b7d021a972779786a149a334458f7737"
+    "visual-save-confirm:374e77b37c985fe638e8531ce021b179b7d021a972779786a149a334458f7737",
+    "terminal-mcp-express-security:29c0f20f1ee24486ac0f76e0cdb0011901b2a911800be767c5c9583b1663f267"
   ],
-  "consumedThroughSha": "91474c8f6732c6810319c09a19fcbe213f73f14f"
+  "consumedThroughSha": "67138c7546ba284644ee48c1c8db9b175bafb040"
 }
