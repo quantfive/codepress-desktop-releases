@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "b05e086e51b7fc421b5c96b5497c0b093dfa0dec",
+  "cursorSha": "146d9cff428a5c88163d1483b6fea4489aa94f25",
   "highWaterVersion": "1.642.7",
   "rows": [
     {
@@ -212295,6 +212295,13 @@
       "sourceSha": "b05e086e51b7fc421b5c96b5497c0b093dfa0dec",
       "sourcePackageVersion": "1.642.7",
       "intentIds": []
+    },
+    {
+      "sourceSha": "146d9cff428a5c88163d1483b6fea4489aa94f25",
+      "sourcePackageVersion": "1.642.7",
+      "intentIds": [
+        "app-chat-on-screen-state:2abd39c05244d9ed66f432dc92da62989bb0dd9faf73e47f2d87c4a614d17391"
+      ]
     }
   ],
   "intents": [
@@ -228081,6 +228088,14 @@
       "summary": "A teammate's message to a cloud chat in a workspace that hasn't finished AI setup now says so: the sender sees why the agent can't run with a Finish setup link, and the chat's owner sees the message waiting on setup instead of a \"Starting a chat…\" line that never settles.",
       "sourceSha": "9657d5973b6cc1cf3e1210be193cd0b48bdd2253",
       "identity": "teammate-setup-refusal:8d306c42bfad36c9a35099847a6f728ecf1ceca002f7759467aacdc32392cd6e"
+    },
+    {
+      "id": "app-chat-on-screen-state",
+      "digest": "2abd39c05244d9ed66f432dc92da62989bb0dd9faf73e47f2d87c4a614d17391",
+      "type": "patch",
+      "summary": "An App's chat now tells its agent what the page shows when you send: the Analytics range, sections and tab, or the API paths and SQL a custom App's page ran (secrets masked). The agent can resolve \"this number\" or \"this chart\" without guessing.",
+      "sourceSha": "146d9cff428a5c88163d1483b6fea4489aa94f25",
+      "identity": "app-chat-on-screen-state:2abd39c05244d9ed66f432dc92da62989bb0dd9faf73e47f2d87c4a614d17391"
     }
   ],
   "consumedIntentIds": [
