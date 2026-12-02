@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "fd6c8c6402f7f7e6232a36c41b47290c04c99843",
-  "highWaterVersion": "1.646.3",
+  "highWaterVersion": "1.646.4",
   "rows": [
     {
       "schemaVersion": 1,
@@ -117822,6 +117822,51 @@
         "dispatch": null,
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:fd6c8c6402f7f7e6232a36c41b47290c04c99843",
+      "kind": "main",
+      "sequence": 2832,
+      "sourceSha": "fd6c8c6402f7f7e6232a36c41b47290c04c99843",
+      "sourcePackageVersion": "1.646.2",
+      "version": "1.646.4",
+      "batch": {
+        "intentIds": [
+          "codex-sdk-0173:9acfdbba755b0a22182d4aa7f2a2f65bf7e6c68a687f391f45e204c9c1491bfc",
+          "quiet-broker-cleanup:a293d0d0e138ac8b89f6dc17711196ad075b4dd5c12c6922b28a69f603cec3e9"
+        ],
+        "notesIntentIds": [
+          "codex-sdk-0173:9acfdbba755b0a22182d4aa7f2a2f65bf7e6c68a687f391f45e204c9c1491bfc",
+          "quiet-broker-cleanup:a293d0d0e138ac8b89f6dc17711196ad075b4dd5c12c6922b28a69f603cec3e9"
+        ],
+        "throughSourceSha": "fd6c8c6402f7f7e6232a36c41b47290c04c99843",
+        "previousThroughSourceSha": "9f6859804fa95da5c70e5f65887f04a11d4b0037",
+        "baselineVersion": "1.646.3",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-02T22:39:40.115Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "46987043832",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-03T22:39:29.597Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -232843,7 +232888,9 @@
     "synced-copy-model-refusal-reason:f14767c08cabdf2ac771555ea609e98da7b0ab2e44d8f85d59ac0c791de4f369",
     "initiative-card-menu:e98477035969fc99ed635abfb7c4704297caa058b84ed677114d4a3dd08a371c",
     "orchestrator-store-test-open-options:ca1d014e3711202ffac570dccbdbde08b463e7269aad9f7597e91c33d09790f3",
-    "pinned-limit-strip:811083e0d761ad4dfec224876125c9a77bcddcbcc081376696eeb8e40def3e99"
+    "pinned-limit-strip:811083e0d761ad4dfec224876125c9a77bcddcbcc081376696eeb8e40def3e99",
+    "codex-sdk-0173:9acfdbba755b0a22182d4aa7f2a2f65bf7e6c68a687f391f45e204c9c1491bfc",
+    "quiet-broker-cleanup:a293d0d0e138ac8b89f6dc17711196ad075b4dd5c12c6922b28a69f603cec3e9"
   ],
-  "consumedThroughSha": "9f6859804fa95da5c70e5f65887f04a11d4b0037"
+  "consumedThroughSha": "fd6c8c6402f7f7e6232a36c41b47290c04c99843"
 }
