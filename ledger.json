@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "173b455dae898a31c14628a972b57b644e28dc90",
+  "cursorSha": "4615272f43f4233188eb190b2850c17965dec884",
   "highWaterVersion": "1.643.1",
   "rows": [
     {
@@ -212503,6 +212503,13 @@
       "sourceSha": "173b455dae898a31c14628a972b57b644e28dc90",
       "sourcePackageVersion": "1.643.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "4615272f43f4233188eb190b2850c17965dec884",
+      "sourcePackageVersion": "1.643.0",
+      "intentIds": [
+        "windows-native-passkeys:0699fbe8e58cecc2a80bc08a7d3fc4a3a9fadd46a94df8d9d635a0ab335eead9"
+      ]
     }
   ],
   "intents": [
@@ -228313,6 +228320,14 @@
       "summary": "On the closed iPhone Duo, the tab bar down the right side keeps its full size on every project tab. It no longer shrinks on Thread when a question is open, and the menu below it stays in one place as you switch tabs.",
       "sourceSha": "6e0a15f8200812165dcc1342c27440aaddd53019",
       "identity": "steady-duo-tab-bar:491b0cc33d078038f077de12a3a957ebe7c8e288a32bfe98b200241072791cc5"
+    },
+    {
+      "id": "windows-native-passkeys",
+      "digest": "0699fbe8e58cecc2a80bc08a7d3fc4a3a9fadd46a94df8d9d635a0ab335eead9",
+      "type": "minor",
+      "summary": "On Windows, Terminal now adds and uses your codepress.dev passkeys in the app with Windows Hello, a phone or a security key, so two-factor sign-in and Settings → Two-factor no longer send you to the browser. Windows versions too old for this keep the **Open in browser** button.",
+      "sourceSha": "4615272f43f4233188eb190b2850c17965dec884",
+      "identity": "windows-native-passkeys:0699fbe8e58cecc2a80bc08a7d3fc4a3a9fadd46a94df8d9d635a0ab335eead9"
     }
   ],
   "consumedIntentIds": [
