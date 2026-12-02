@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "6cbd8ba9535051b205f7283fe82b9550e8944edd",
+  "cursorSha": "173001e5137e3a1f45cbeceef0d11e70a9cf05f8",
   "highWaterVersion": "1.645.3",
   "rows": [
     {
@@ -213309,6 +213309,13 @@
       "sourceSha": "6cbd8ba9535051b205f7283fe82b9550e8944edd",
       "sourcePackageVersion": "1.645.2",
       "intentIds": []
+    },
+    {
+      "sourceSha": "173001e5137e3a1f45cbeceef0d11e70a9cf05f8",
+      "sourcePackageVersion": "1.645.2",
+      "intentIds": [
+        "artifact-delete-store:d5084743c8aa699e43b6661a28693443d8b5996cfd0dfd47ab1664042dd5743c"
+      ]
     }
   ],
   "intents": [
@@ -229199,6 +229206,14 @@
       "summary": "A chat or project can now hold 5 GB of published artifacts instead of 1 GB. The refusal past the cap names how much is used and says to delete superseded artifacts or publish smaller files.",
       "sourceSha": "3b0b8b89cf02e6d507c778e9d166cae0ac4e085c",
       "identity": "artifact-cap-5gb:7beb315db4684c6b5a6f9dd8d591fa5c040eaaf5f2f7fa7f2c59f1de4b73a817"
+    },
+    {
+      "id": "artifact-delete-store",
+      "digest": "d5084743c8aa699e43b6661a28693443d8b5996cfd0dfd47ab1664042dd5743c",
+      "type": "patch",
+      "summary": "Terminal can now delete a chat's or project's artifacts on this machine: the file and its row go at once, freeing that chat's space, every open Artifacts tab updates, and a Synced project's cloud copy is deleted too and never uploaded again. Nothing in the app offers the delete yet.",
+      "sourceSha": "173001e5137e3a1f45cbeceef0d11e70a9cf05f8",
+      "identity": "artifact-delete-store:d5084743c8aa699e43b6661a28693443d8b5996cfd0dfd47ab1664042dd5743c"
     }
   ],
   "consumedIntentIds": [
