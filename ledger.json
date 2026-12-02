@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "ef4864e2c6eece78dcd376d3edbf2d2426c30c4b",
+  "cursorSha": "1d49075e56e50886ef3bc44c42b008c8bbd26a4a",
   "highWaterVersion": "1.645.1",
   "rows": [
     {
@@ -213130,6 +213130,13 @@
       "sourceSha": "ef4864e2c6eece78dcd376d3edbf2d2426c30c4b",
       "sourcePackageVersion": "1.645.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "1d49075e56e50886ef3bc44c42b008c8bbd26a4a",
+      "sourcePackageVersion": "1.645.0",
+      "intentIds": [
+        "terminal-mcp-express-security:29c0f20f1ee24486ac0f76e0cdb0011901b2a911800be767c5c9583b1663f267"
+      ]
     }
   ],
   "intents": [
@@ -229004,6 +229011,14 @@
       "summary": "On a Repo App, visual edits saved from a local preview now ask \"Send these edits to the agent?\" before anything reaches the agent, listing each file and change. Discard sends nothing.",
       "sourceSha": "2518a2c77dbe597f1d2b588683b581848d14af50",
       "identity": "visual-save-confirm:374e77b37c985fe638e8531ce021b179b7d021a972779786a149a334458f7737"
+    },
+    {
+      "id": "terminal-mcp-express-security",
+      "digest": "29c0f20f1ee24486ac0f76e0cdb0011901b2a911800be767c5c9583b1663f267",
+      "type": "patch",
+      "summary": "Terminal's MCP server now uses MCP TypeScript SDK 1.32.2 and patched Express dependencies (body-parser, path-to-regexp, proxy-addr), which fix published request-size, denial-of-service and IP-spoofing advisories.",
+      "sourceSha": "1d49075e56e50886ef3bc44c42b008c8bbd26a4a",
+      "identity": "terminal-mcp-express-security:29c0f20f1ee24486ac0f76e0cdb0011901b2a911800be767c5c9583b1663f267"
     }
   ],
   "consumedIntentIds": [
