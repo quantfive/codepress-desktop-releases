@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "334fa77ebb9a87a4a20aab6659057ae87c3ce770",
-  "highWaterVersion": "1.645.8",
+  "highWaterVersion": "1.645.9",
   "rows": [
     {
       "schemaVersion": 1,
@@ -117382,6 +117382,49 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:334fa77ebb9a87a4a20aab6659057ae87c3ce770",
+      "kind": "main",
+      "sequence": 2824,
+      "sourceSha": "334fa77ebb9a87a4a20aab6659057ae87c3ce770",
+      "sourcePackageVersion": "1.645.8",
+      "version": "1.645.9",
+      "batch": {
+        "intentIds": [
+          "quiet-initiative-reads:7eb7ff9a7d1950100bf7cb1030c98dbdd9b02b33b45328123ad6944f51186194"
+        ],
+        "notesIntentIds": [
+          "quiet-initiative-reads:7eb7ff9a7d1950100bf7cb1030c98dbdd9b02b33b45328123ad6944f51186194"
+        ],
+        "throughSourceSha": "334fa77ebb9a87a4a20aab6659057ae87c3ce770",
+        "previousThroughSourceSha": "b5edab7053903a7e726cf8fbf7d79275c4bf07da",
+        "baselineVersion": "1.645.8",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-02T08:28:45.867Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "46841501322",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-03T08:28:29.874Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -231700,7 +231743,8 @@
     "app-chat-sections-on-screen:05cc1c173a045ab5705029a433964c11b795ec3f3a05ffc3d15b42db305c977f",
     "merging-one-section:40bfcc31a867e9660606133c7c80b48d08cf3ce161b8d3fb92676b37c1f61b47",
     "broker-keychain-refresh:dba32cb8afeaafe15426008748dccaf23284a7bfc31af47021416aab9af4d5af",
-    "artifact-agent-tools:0cdbc8465c71ffdb9c36e406637c405900b6053190243ad3fd195fb5e5f7407b"
+    "artifact-agent-tools:0cdbc8465c71ffdb9c36e406637c405900b6053190243ad3fd195fb5e5f7407b",
+    "quiet-initiative-reads:7eb7ff9a7d1950100bf7cb1030c98dbdd9b02b33b45328123ad6944f51186194"
   ],
-  "consumedThroughSha": "b5edab7053903a7e726cf8fbf7d79275c4bf07da"
+  "consumedThroughSha": "334fa77ebb9a87a4a20aab6659057ae87c3ce770"
 }
