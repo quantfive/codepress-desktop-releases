@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "50b6b3993d2a7de82973e3ec72ec2bd97ba352b9",
-  "highWaterVersion": "1.645.9",
+  "highWaterVersion": "1.645.10",
   "rows": [
     {
       "schemaVersion": 1,
@@ -117434,6 +117434,54 @@
         "dispatch": null,
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:50b6b3993d2a7de82973e3ec72ec2bd97ba352b9",
+      "kind": "main",
+      "sequence": 2825,
+      "sourceSha": "50b6b3993d2a7de82973e3ec72ec2bd97ba352b9",
+      "sourcePackageVersion": "1.645.8",
+      "version": "1.645.10",
+      "batch": {
+        "intentIds": [
+          "gemini-usage-from-agy:955381854be29ac5c7b3f9ca2aa7f5c6bc3df7d1d50a685b5fdd36e93c7e6baf",
+          "annotate-selects-element:b95ff53c2df6c68d7cc90ccbac49f306a655cd2922567314daef1457fe166a36",
+          "artifact-delete-viewer:7575adf86b605bf4b5ae16dd5c02f7a2f9c6c7f1740290c5aa0e79aaf424dcf9"
+        ],
+        "notesIntentIds": [
+          "quiet-initiative-reads:7eb7ff9a7d1950100bf7cb1030c98dbdd9b02b33b45328123ad6944f51186194",
+          "gemini-usage-from-agy:955381854be29ac5c7b3f9ca2aa7f5c6bc3df7d1d50a685b5fdd36e93c7e6baf",
+          "annotate-selects-element:b95ff53c2df6c68d7cc90ccbac49f306a655cd2922567314daef1457fe166a36",
+          "artifact-delete-viewer:7575adf86b605bf4b5ae16dd5c02f7a2f9c6c7f1740290c5aa0e79aaf424dcf9"
+        ],
+        "throughSourceSha": "50b6b3993d2a7de82973e3ec72ec2bd97ba352b9",
+        "previousThroughSourceSha": "334fa77ebb9a87a4a20aab6659057ae87c3ce770",
+        "baselineVersion": "1.645.9",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-02T08:53:21.864Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "46845337970",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-03T08:53:11.759Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -231818,7 +231866,10 @@
     "merging-one-section:40bfcc31a867e9660606133c7c80b48d08cf3ce161b8d3fb92676b37c1f61b47",
     "broker-keychain-refresh:dba32cb8afeaafe15426008748dccaf23284a7bfc31af47021416aab9af4d5af",
     "artifact-agent-tools:0cdbc8465c71ffdb9c36e406637c405900b6053190243ad3fd195fb5e5f7407b",
-    "quiet-initiative-reads:7eb7ff9a7d1950100bf7cb1030c98dbdd9b02b33b45328123ad6944f51186194"
+    "quiet-initiative-reads:7eb7ff9a7d1950100bf7cb1030c98dbdd9b02b33b45328123ad6944f51186194",
+    "gemini-usage-from-agy:955381854be29ac5c7b3f9ca2aa7f5c6bc3df7d1d50a685b5fdd36e93c7e6baf",
+    "annotate-selects-element:b95ff53c2df6c68d7cc90ccbac49f306a655cd2922567314daef1457fe166a36",
+    "artifact-delete-viewer:7575adf86b605bf4b5ae16dd5c02f7a2f9c6c7f1740290c5aa0e79aaf424dcf9"
   ],
-  "consumedThroughSha": "334fa77ebb9a87a4a20aab6659057ae87c3ce770"
+  "consumedThroughSha": "50b6b3993d2a7de82973e3ec72ec2bd97ba352b9"
 }
