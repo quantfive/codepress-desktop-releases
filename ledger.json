@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "2f48937a61e4199408867ff34446798d392e6325",
+  "cursorSha": "d9014c21c164a7cf5aa2312487983650c43be5fc",
   "highWaterVersion": "1.644.0",
   "rows": [
     {
@@ -212605,6 +212605,13 @@
       "sourceSha": "2f48937a61e4199408867ff34446798d392e6325",
       "sourcePackageVersion": "1.643.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "d9014c21c164a7cf5aa2312487983650c43be5fc",
+      "sourcePackageVersion": "1.643.1",
+      "intentIds": [
+        "ready-waits-for-checks:5ab4b4094020c5de2319a7716508707d88bd3e2c166fd946ba20419ff8e88908"
+      ]
     }
   ],
   "intents": [
@@ -228423,6 +228430,14 @@
       "summary": "On Windows, Terminal now adds and uses your codepress.dev passkeys in the app with Windows Hello, a phone or a security key, so two-factor sign-in and Settings → Two-factor no longer send you to the browser. Windows versions too old for this keep the **Open in browser** button.",
       "sourceSha": "4615272f43f4233188eb190b2850c17965dec884",
       "identity": "windows-native-passkeys:0699fbe8e58cecc2a80bc08a7d3fc4a3a9fadd46a94df8d9d635a0ab335eead9"
+    },
+    {
+      "id": "ready-waits-for-checks",
+      "digest": "5ab4b4094020c5de2319a7716508707d88bd3e2c166fd946ba20419ff8e88908",
+      "type": "patch",
+      "summary": "An Orchestrator is no longer told a pull request looks ready to merge before its checks start. When no checks appear, Terminal waits 5 minutes and reads again. The message then says CI has not passed, and it never blocks the one sent after checks pass. Two pull request tooltips now say \"required checks satisfied\" instead of \"passing CI\".",
+      "sourceSha": "d9014c21c164a7cf5aa2312487983650c43be5fc",
+      "identity": "ready-waits-for-checks:5ab4b4094020c5de2319a7716508707d88bd3e2c166fd946ba20419ff8e88908"
     }
   ],
   "consumedIntentIds": [
