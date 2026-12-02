@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "31fba1b06b3930428e59ac547e6d99abb84118c1",
+  "cursorSha": "6e0a15f8200812165dcc1342c27440aaddd53019",
   "highWaterVersion": "1.643.0",
   "rows": [
     {
@@ -212431,6 +212431,18 @@
       "sourceSha": "31fba1b06b3930428e59ac547e6d99abb84118c1",
       "sourcePackageVersion": "1.642.8",
       "intentIds": []
+    },
+    {
+      "sourceSha": "ed62cf5c9e9fd28cba47ed1dc823f8bf109e57f5",
+      "sourcePackageVersion": "1.643.0",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "6e0a15f8200812165dcc1342c27440aaddd53019",
+      "sourcePackageVersion": "1.643.0",
+      "intentIds": [
+        "steady-duo-tab-bar:491b0cc33d078038f077de12a3a957ebe7c8e288a32bfe98b200241072791cc5"
+      ]
     }
   ],
   "intents": [
@@ -228233,6 +228245,14 @@
       "summary": "Two-factor sign-in in Terminal now has an **Open in browser** button where it used to say passkeys can't be used. The button opens codepress.dev's Two-factor sign-in in your browser so you can add or use a passkey there. Underneath, Terminal now has a native passkey bridge that later releases will use to show the passkey prompt in the app on macOS and Windows.",
       "sourceSha": "9805800a38b39d9b6bccea810a02822cc5fea72b",
       "identity": "native-passkey-bridge:cca70879050f248d762f36fc8b8e7971432680e2f906de1f79ae397d9ede5161"
+    },
+    {
+      "id": "steady-duo-tab-bar",
+      "digest": "491b0cc33d078038f077de12a3a957ebe7c8e288a32bfe98b200241072791cc5",
+      "type": "patch",
+      "summary": "On the closed iPhone Duo, the tab bar down the right side keeps its full size on every project tab. It no longer shrinks on Thread when a question is open, and the menu below it stays in one place as you switch tabs.",
+      "sourceSha": "6e0a15f8200812165dcc1342c27440aaddd53019",
+      "identity": "steady-duo-tab-bar:491b0cc33d078038f077de12a3a957ebe7c8e288a32bfe98b200241072791cc5"
     }
   ],
   "consumedIntentIds": [
