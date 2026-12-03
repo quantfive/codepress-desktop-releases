@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "533a0345e5ef48d97ef0096f14caed56ac3035f3",
-  "highWaterVersion": "1.647.12",
+  "highWaterVersion": "1.647.13",
   "rows": [
     {
       "schemaVersion": 1,
@@ -118761,6 +118761,49 @@
         "dispatch": null,
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:533a0345e5ef48d97ef0096f14caed56ac3035f3",
+      "kind": "main",
+      "sequence": 2849,
+      "sourceSha": "533a0345e5ef48d97ef0096f14caed56ac3035f3",
+      "sourcePackageVersion": "1.647.12",
+      "version": "1.647.13",
+      "batch": {
+        "intentIds": [
+          "finished-worker-tree-reclaim-minutes:9a307b2102915f9ba53bdc7a1dd0848eb644bd60712df00c7ff5b03cb87f3dbd"
+        ],
+        "notesIntentIds": [
+          "finished-worker-tree-reclaim-minutes:9a307b2102915f9ba53bdc7a1dd0848eb644bd60712df00c7ff5b03cb87f3dbd"
+        ],
+        "throughSourceSha": "533a0345e5ef48d97ef0096f14caed56ac3035f3",
+        "previousThroughSourceSha": "8da1ca6001486cd223db848727e24ff93879d660",
+        "baselineVersion": "1.647.12",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-03T10:58:37.869Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "47091265919",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-04T10:58:27.528Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -234801,7 +234844,8 @@
     "claude-agent-sdk-0-3-334:67087b0524cd9139682bf6e6685bd19437378eaeeefb7cf8f5d93e7f89f99339",
     "stale-input-count-27748:f7a2bf069a6e7ae77bb7fd0f6486606858d4a76681aad513c3f79da99579c242",
     "anthropic-sdk-0-3-335:f39d414e614b6410a7c682b51e5bf0b6f48f4f3bddc8348a7d286971972cf57d",
-    "relaunch-closed-worker-brief:04dd207c44a3795590ee10813bd398ebd4e0b29d4332d72e7c48dce18d73d987"
+    "relaunch-closed-worker-brief:04dd207c44a3795590ee10813bd398ebd4e0b29d4332d72e7c48dce18d73d987",
+    "finished-worker-tree-reclaim-minutes:9a307b2102915f9ba53bdc7a1dd0848eb644bd60712df00c7ff5b03cb87f3dbd"
   ],
-  "consumedThroughSha": "8da1ca6001486cd223db848727e24ff93879d660"
+  "consumedThroughSha": "533a0345e5ef48d97ef0096f14caed56ac3035f3"
 }
