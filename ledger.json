@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "9f3b7b36460219819790db22ed223294f1128f66",
+  "cursorSha": "904baa3b54706aad8d7ee06ffb134a620405c6ab",
   "highWaterVersion": "1.647.13",
   "rows": [
     {
@@ -216649,6 +216649,13 @@
       "sourceSha": "9f3b7b36460219819790db22ed223294f1128f66",
       "sourcePackageVersion": "1.647.12",
       "intentIds": []
+    },
+    {
+      "sourceSha": "904baa3b54706aad8d7ee06ffb134a620405c6ab",
+      "sourcePackageVersion": "1.647.12",
+      "intentIds": [
+        "gallery-install-runs-27713:b453ae9e2ea18899fd46fcfb9aff8265a107164e1ba9cba7b3ce18753831c419"
+      ]
     }
   ],
   "intents": [
@@ -232851,6 +232858,14 @@
       "summary": "Tag your projects and chats in the Orchestrator feed: a Tags item in each row's ⋯ menu finds or creates tags (colour optional), tagged rows show their tags under the title, Manage tags renames, recolours and deletes them, and the filter menu filters the feed by tag.",
       "sourceSha": "f094b3c9800202ed68b84a7e38ac386a24bbce3d",
       "identity": "feed-tags-rail:ed626b26e6efeecb6592251314cfce1cf3ae0c6ba2409a77b134986635423c36"
+    },
+    {
+      "id": "gallery-install-runs-27713",
+      "digest": "b453ae9e2ea18899fd46fcfb9aff8265a107164e1ba9cba7b3ce18753831c419",
+      "type": "patch",
+      "summary": "Adding an App template from the gallery now installs it without an agent. A template with setup questions shows them as a short form in its details (a question that asks for a secret says a secure card asks for it instead), and Add sends the answers. The App opens with an install progress card in place of \"Planning your app\": each step with its status and message, then Open app, or Try again and Fix it in chat when a step fails.\n\nPhone bottom sheets now follow the dark theme in Terminal: their panel, title, handle and close button use the theme's colours rather than fixed white and grey.",
+      "sourceSha": "904baa3b54706aad8d7ee06ffb134a620405c6ab",
+      "identity": "gallery-install-runs-27713:b453ae9e2ea18899fd46fcfb9aff8265a107164e1ba9cba7b3ce18753831c419"
     }
   ],
   "consumedIntentIds": [
