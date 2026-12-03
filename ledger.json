@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "525f8b75399ca51bd92a6c81cd3cc910eed77875",
+  "cursorSha": "3fc14312faad93c29b0e9c7f1775dd692edc4f18",
   "highWaterVersion": "1.646.7",
   "rows": [
     {
@@ -215255,6 +215255,18 @@
       "sourceSha": "525f8b75399ca51bd92a6c81cd3cc910eed77875",
       "sourcePackageVersion": "1.646.6",
       "intentIds": []
+    },
+    {
+      "sourceSha": "2a696cb8839c9ff1f82f14be9fc1502d457a87f5",
+      "sourcePackageVersion": "1.646.6",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "3fc14312faad93c29b0e9c7f1775dd692edc4f18",
+      "sourcePackageVersion": "1.646.6",
+      "intentIds": [
+        "terminal-preload-pinned-apps:2f1846d92ab5e3a618c76a35cc19d1ae7b9212d752f45e4a1edbd0d4922ac689"
+      ]
     }
   ],
   "intents": [
@@ -231329,6 +231341,14 @@
       "summary": "Agents and Orchestrators that start while Terminal is updating keep their `codepress-browser` and Terminal tools. Terminal tells an agent to retry instead of asking it to sign in, Claude Code in a tab sends its tab's credential to the browser, and an Orchestrator reconnects a Terminal server that failed when its session started.",
       "sourceSha": "b097d1a34f4e3b19c13957a06ed3560e8b5ba0d2",
       "identity": "browser-tools-survive-update:317e0b363cc7a77ee5f2c0d869e953dc221ee031258add067fc0396812875d99"
+    },
+    {
+      "id": "terminal-preload-pinned-apps",
+      "digest": "2f1846d92ab5e3a618c76a35cc19d1ae7b9212d752f45e4a1edbd0d4922ac689",
+      "type": "minor",
+      "summary": "A pinned App opens faster the first time: shortly after Terminal goes idle, it reads each pinned App (up to four) and fetches its build files, without running the App. Opening it then shows its name, toolbar and chat at once, with no loading page.",
+      "sourceSha": "3fc14312faad93c29b0e9c7f1775dd692edc4f18",
+      "identity": "terminal-preload-pinned-apps:2f1846d92ab5e3a618c76a35cc19d1ae7b9212d752f45e4a1edbd0d4922ac689"
     }
   ],
   "consumedIntentIds": [
