@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "533a0345e5ef48d97ef0096f14caed56ac3035f3",
+  "cursorSha": "f094b3c9800202ed68b84a7e38ac386a24bbce3d",
   "highWaterVersion": "1.647.13",
   "rows": [
     {
@@ -216637,6 +216637,13 @@
       "sourceSha": "533a0345e5ef48d97ef0096f14caed56ac3035f3",
       "sourcePackageVersion": "1.647.12",
       "intentIds": []
+    },
+    {
+      "sourceSha": "f094b3c9800202ed68b84a7e38ac386a24bbce3d",
+      "sourcePackageVersion": "1.647.12",
+      "intentIds": [
+        "feed-tags-rail:ed626b26e6efeecb6592251314cfce1cf3ae0c6ba2409a77b134986635423c36"
+      ]
     }
   ],
   "intents": [
@@ -232831,6 +232838,14 @@
       "summary": "A finished Orchestrator worker's worktree and temp folder are now removed about 15 minutes after its work item settles and its tab closes, while the project is still running, instead of a day later. Uncommitted and untracked files are saved to the worker's `refs/codepress-saved/…` ref first, and the project thread lists each reclaimed folder with that ref. A merged worker's tree kept over leftover files is reclaimed the same way, and the merge cleanup no longer retries it on every pull-request check. Trees with a relaunch pending, an open work item, a tab or a running process are kept. Turn off Reclaim finished worker folders in Settings → Storage to keep them.",
       "sourceSha": "968a47551d1519176c9b1151eea08b2c63b398f8",
       "identity": "finished-worker-tree-reclaim-minutes:9a307b2102915f9ba53bdc7a1dd0848eb644bd60712df00c7ff5b03cb87f3dbd"
+    },
+    {
+      "id": "feed-tags-rail",
+      "digest": "ed626b26e6efeecb6592251314cfce1cf3ae0c6ba2409a77b134986635423c36",
+      "type": "minor",
+      "summary": "Tag your projects and chats in the Orchestrator feed: a Tags item in each row's ⋯ menu finds or creates tags (colour optional), tagged rows show their tags under the title, Manage tags renames, recolours and deletes them, and the filter menu filters the feed by tag.",
+      "sourceSha": "f094b3c9800202ed68b84a7e38ac386a24bbce3d",
+      "identity": "feed-tags-rail:ed626b26e6efeecb6592251314cfce1cf3ae0c6ba2409a77b134986635423c36"
     }
   ],
   "consumedIntentIds": [
