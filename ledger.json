@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "a91b2bcfecc2cde561937d822cbbd1a1c71e6e02",
+  "cursorSha": "d897e225763018724d2cc9e202bbccc9ab981deb",
   "highWaterVersion": "1.646.5",
   "rows": [
     {
@@ -215099,6 +215099,13 @@
       "sourceSha": "a91b2bcfecc2cde561937d822cbbd1a1c71e6e02",
       "sourcePackageVersion": "1.646.5",
       "intentIds": []
+    },
+    {
+      "sourceSha": "d897e225763018724d2cc9e202bbccc9ab981deb",
+      "sourcePackageVersion": "1.646.5",
+      "intentIds": [
+        "browse-during-sign-in:adda4ff34d470cbc950a5a1da42893560375ab541e7630f5492f7782c89414ff"
+      ]
     }
   ],
   "intents": [
@@ -231157,6 +231164,14 @@
       "summary": "Initiatives can land: Land initiative… in an initiative card's ⋯ menu opens a dialog that lists its running projects as keeping running. Landing retires the initiative (no more check-ins or new projects) in the same step, and its projects keep running and stay linked. The Orchestrator may land an initiative when the person asks; it is no longer refused.",
       "sourceSha": "71ce5715f640b4f4fd9f4fd065cb9ddab99196f4",
       "identity": "land-initiative:3e1d02dd0b591f6ba5a5caef41de7ba8a6d806eb79cef96ed21cd617bde4299b"
+    },
+    {
+      "id": "browse-during-sign-in",
+      "digest": "adda4ff34d470cbc950a5a1da42893560375ab541e7630f5492f7782c89414ff",
+      "type": "patch",
+      "summary": "Agents keep using the shared browser, still signed in, while another project's sign-in window is open, instead of failing until that window closes. Sign-ins made in the window reach every agent once it closes.",
+      "sourceSha": "d897e225763018724d2cc9e202bbccc9ab981deb",
+      "identity": "browse-during-sign-in:adda4ff34d470cbc950a5a1da42893560375ab541e7630f5492f7782c89414ff"
     }
   ],
   "consumedIntentIds": [
