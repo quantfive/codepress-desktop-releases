@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "98d2b2357f3abf1590bc022aad018b75389ce9af",
+  "cursorSha": "ce4bfacf3901dbf6a8e1aaf8423168ec60e55388",
   "highWaterVersion": "1.647.7",
   "rows": [
     {
@@ -216178,6 +216178,13 @@
       "sourceSha": "98d2b2357f3abf1590bc022aad018b75389ce9af",
       "sourcePackageVersion": "1.647.7",
       "intentIds": []
+    },
+    {
+      "sourceSha": "ce4bfacf3901dbf6a8e1aaf8423168ec60e55388",
+      "sourcePackageVersion": "1.647.7",
+      "intentIds": [
+        "settled-worker-tab-close-default:311f0a38e686cd1fb0a7225017f26cceb3231abe0b1382d16131dccfacee177f"
+      ]
     }
   ],
   "intents": [
@@ -232324,6 +232331,14 @@
       "summary": "The built-in CI runners page offers owners and admins \"Make it my own\", which moves the organization into its own CI runners App with its job history; members see \"Ask an admin\". Settings has a new CI runners page for reporter tokens, tracked repositories, Slack alerts and image refreshes, and Apps are now told the organization's slug.",
       "sourceSha": "629357adb24af33adaea962c0f5046969c273d7d",
       "identity": "ci-runners-make-it-my-own:3c576c4b90faec81ca26be29528d4c4f829ba44f8a249683475ac0bdf1158ca2"
+    },
+    {
+      "id": "settled-worker-tab-close-default",
+      "digest": "311f0a38e686cd1fb0a7225017f26cceb3231abe0b1382d16131dccfacee177f",
+      "type": "patch",
+      "summary": "A finished Orchestrator worker's tab now closes while the project is still running. When its work item is done or cancelled with no open pull request and the worker's turn has ended, for Claude and Codex workers alike, Terminal closes its tab and its idle helper tabs within about a minute, keeping the conversation resumable and the worktree in place. This follows Reclaim Idle Agents, which is on by default; turn that off to keep the tabs open until the project lands.",
+      "sourceSha": "ce4bfacf3901dbf6a8e1aaf8423168ec60e55388",
+      "identity": "settled-worker-tab-close-default:311f0a38e686cd1fb0a7225017f26cceb3231abe0b1382d16131dccfacee177f"
     }
   ],
   "consumedIntentIds": [
