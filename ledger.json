@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "8da1ca6001486cd223db848727e24ff93879d660",
+  "cursorSha": "968a47551d1519176c9b1151eea08b2c63b398f8",
   "highWaterVersion": "1.647.12",
   "rows": [
     {
@@ -216547,6 +216547,18 @@
       "sourceSha": "8da1ca6001486cd223db848727e24ff93879d660",
       "sourcePackageVersion": "1.647.10",
       "intentIds": []
+    },
+    {
+      "sourceSha": "60c8127bb30ccfe327dd01d7aa5c4cd3aaa364a7",
+      "sourcePackageVersion": "1.647.11",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "968a47551d1519176c9b1151eea08b2c63b398f8",
+      "sourcePackageVersion": "1.647.11",
+      "intentIds": [
+        "finished-worker-tree-reclaim-minutes:9a307b2102915f9ba53bdc7a1dd0848eb644bd60712df00c7ff5b03cb87f3dbd"
+      ]
     }
   ],
   "intents": [
@@ -232733,6 +232745,14 @@
       "summary": "Relaunching an Orchestrator worker whose tab was closed after its work item settled now hands it the relaunch brief. The worker resumes its earlier conversation in a new tab and gets the brief as its next message, instead of sitting idle. If the resumed agent does not start, the relaunch says so and nothing is typed into the tab.",
       "sourceSha": "9c94fdaed819d043d0d28cdb9deb4e4c333feb91",
       "identity": "relaunch-closed-worker-brief:04dd207c44a3795590ee10813bd398ebd4e0b29d4332d72e7c48dce18d73d987"
+    },
+    {
+      "id": "finished-worker-tree-reclaim-minutes",
+      "digest": "9a307b2102915f9ba53bdc7a1dd0848eb644bd60712df00c7ff5b03cb87f3dbd",
+      "type": "patch",
+      "summary": "A finished Orchestrator worker's worktree and temp folder are now removed about 15 minutes after its work item settles and its tab closes, while the project is still running, instead of a day later. Uncommitted and untracked files are saved to the worker's `refs/codepress-saved/…` ref first, and the project thread lists each reclaimed folder with that ref. A merged worker's tree kept over leftover files is reclaimed the same way, and the merge cleanup no longer retries it on every pull-request check. Trees with a relaunch pending, an open work item, a tab or a running process are kept. Turn off Reclaim finished worker folders in Settings → Storage to keep them.",
+      "sourceSha": "968a47551d1519176c9b1151eea08b2c63b398f8",
+      "identity": "finished-worker-tree-reclaim-minutes:9a307b2102915f9ba53bdc7a1dd0848eb644bd60712df00c7ff5b03cb87f3dbd"
     }
   ],
   "consumedIntentIds": [
