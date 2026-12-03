@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "6acc2f4d27a87f7a0979bb64953569d564e53825",
+  "cursorSha": "2db61ead32717b7fb1fc7114ba731ac812107c6e",
   "highWaterVersion": "1.649.3",
   "rows": [
     {
@@ -217321,6 +217321,13 @@
       "sourceSha": "6acc2f4d27a87f7a0979bb64953569d564e53825",
       "sourcePackageVersion": "1.649.2",
       "intentIds": []
+    },
+    {
+      "sourceSha": "2db61ead32717b7fb1fc7114ba731ac812107c6e",
+      "sourcePackageVersion": "1.649.2",
+      "intentIds": [
+        "claude-sweep-short-lock-hold:586a8c66dd9bca5203f643d438f0ca106bc8c0cd4bfc94d93bb83801b322c33b"
+      ]
     }
   ],
   "intents": [
@@ -233563,6 +233570,14 @@
       "summary": "Capacity coordination no longer stalls when the oldest waiting job needs more cores than its fair share: it starts as soon as the machine has room for it, a reservation that still cannot start is dropped after 10 minutes so other work runs, and waiting commands now say what they are waiting for.",
       "sourceSha": "5c6835a73440af7861efa29f15b3df60ee15287c",
       "identity": "capacity-reserved-head-deadlock:d0eac080422c9610ddad2434cab210e6343713c9258be0c687f8c4a34bcd1ca0"
+    },
+    {
+      "id": "claude-sweep-short-lock-hold",
+      "digest": "586a8c66dd9bca5203f643d438f0ca106bc8c0cd4bfc94d93bb83801b322c33b",
+      "type": "patch",
+      "summary": "Launching a Claude tab no longer waits behind the background refresh of the active account's login. The refresh used to hold the machine-wide Claude login lock while it waited on Anthropic's token server, so a launch could time out after 35 seconds. The lock is now held only while Terminal reads or writes the login on this machine. A login Claude Code renewed during the refresh is kept instead of being overwritten. A Move to Personal upload that gets no answer now ends after 30 seconds and finishes once CodePress confirms it.",
+      "sourceSha": "2db61ead32717b7fb1fc7114ba731ac812107c6e",
+      "identity": "claude-sweep-short-lock-hold:586a8c66dd9bca5203f643d438f0ca106bc8c0cd4bfc94d93bb83801b322c33b"
     }
   ],
   "consumedIntentIds": [
