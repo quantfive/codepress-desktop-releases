@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "a1aae68ac0404346a3aecd11875787ae5911d411",
+  "cursorSha": "5821bd86719171c3b1690a091971aa0b9a5b15d7",
   "highWaterVersion": "1.647.0",
   "rows": [
     {
@@ -215329,6 +215329,18 @@
       "sourceSha": "a1aae68ac0404346a3aecd11875787ae5911d411",
       "sourcePackageVersion": "1.646.7",
       "intentIds": []
+    },
+    {
+      "sourceSha": "21efae41c4f40ddaa3a3d808a727cda8b5a1ac03",
+      "sourcePackageVersion": "1.646.7",
+      "intentIds": [
+        "app-chat-cloud-when-no-repository:2e69c9dafd6210a0e742e0db2a6d08f869cbb209f26c45331c05250d0a3e694f"
+      ]
+    },
+    {
+      "sourceSha": "5821bd86719171c3b1690a091971aa0b9a5b15d7",
+      "sourcePackageVersion": "1.646.7",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -231411,6 +231423,14 @@
       "summary": "A pinned App opens faster the first time: shortly after Terminal goes idle, it reads each pinned App (up to four) and fetches its build files, without running the App. Opening it then shows its name, toolbar and chat at once, with no loading page.",
       "sourceSha": "3fc14312faad93c29b0e9c7f1775dd692edc4f18",
       "identity": "terminal-preload-pinned-apps:2f1846d92ab5e3a618c76a35cc19d1ae7b9212d752f45e4a1edbd0d4922ac689"
+    },
+    {
+      "id": "app-chat-cloud-when-no-repository",
+      "digest": "2e69c9dafd6210a0e742e0db2a6d08f869cbb209f26c45331c05250d0a3e694f",
+      "type": "patch",
+      "summary": "A new chat on an App with no repository (a built-in App such as CI runners, a linked App, or one whose repository can't be found) now starts in Cloud on Auto instead of failing with \"Choose a folder on this computer\". Your machines are shown disabled in Runs on with the reason.",
+      "sourceSha": "21efae41c4f40ddaa3a3d808a727cda8b5a1ac03",
+      "identity": "app-chat-cloud-when-no-repository:2e69c9dafd6210a0e742e0db2a6d08f869cbb209f26c45331c05250d0a3e694f"
     }
   ],
   "consumedIntentIds": [
