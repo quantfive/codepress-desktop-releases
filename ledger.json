@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "ae273ef0d9887245432c5874291a0cc77ea2e5da",
+  "cursorSha": "e3327139b0bd445a81a116e5048b19589ba1bc56",
   "highWaterVersion": "1.647.5",
   "rows": [
     {
@@ -215841,6 +215841,13 @@
       "sourceSha": "ae273ef0d9887245432c5874291a0cc77ea2e5da",
       "sourcePackageVersion": "1.647.4",
       "intentIds": []
+    },
+    {
+      "sourceSha": "e3327139b0bd445a81a116e5048b19589ba1bc56",
+      "sourcePackageVersion": "1.647.4",
+      "intentIds": [
+        "steady-capacity-client:47a9b260dc8137221142d5937df103d284a07b0417996e55961112ffbeea60fa"
+      ]
     }
   ],
   "intents": [
@@ -231971,6 +231978,14 @@
       "summary": "Agents' background browser now runs as a normal Google Chrome instead of headless Chrome, so sites with bot checks such as Reddit and Upwork load instead of blocking it. Its windows stay minimized and never take focus or appear on your screen. On a Linux machine with no display it runs on a private virtual display, and it falls back to headless when neither works.",
       "sourceSha": "5778c55bfef76857a725a8cf6f5b95de68a22c8f",
       "identity": "headed-background-browser:27795b8e2e314a1f1ea22614c65d86c8f533ddc7a7840a15960e07fb386dceef"
+    },
+    {
+      "id": "steady-capacity-client",
+      "digest": "47a9b260dc8137221142d5937df103d284a07b0417996e55961112ffbeea60fa",
+      "type": "patch",
+      "summary": "Expose Terminal's packaged capacity runner to heavy commands in other managed repositories.",
+      "sourceSha": "e3327139b0bd445a81a116e5048b19589ba1bc56",
+      "identity": "steady-capacity-client:47a9b260dc8137221142d5937df103d284a07b0417996e55961112ffbeea60fa"
     }
   ],
   "consumedIntentIds": [
