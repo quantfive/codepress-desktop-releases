@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "67297a5d5c4d5c8d7f059bf1a19da5538755f429",
+  "cursorSha": "629357adb24af33adaea962c0f5046969c273d7d",
   "highWaterVersion": "1.647.6",
   "rows": [
     {
@@ -215976,6 +215976,13 @@
       "sourceSha": "67297a5d5c4d5c8d7f059bf1a19da5538755f429",
       "sourcePackageVersion": "1.647.6",
       "intentIds": []
+    },
+    {
+      "sourceSha": "629357adb24af33adaea962c0f5046969c273d7d",
+      "sourcePackageVersion": "1.647.6",
+      "intentIds": [
+        "ci-runners-make-it-my-own:3c576c4b90faec81ca26be29528d4c4f829ba44f8a249683475ac0bdf1158ca2"
+      ]
     }
   ],
   "intents": [
@@ -232114,6 +232121,14 @@
       "summary": "Expose Terminal's packaged capacity runner to heavy commands in other managed repositories.",
       "sourceSha": "e3327139b0bd445a81a116e5048b19589ba1bc56",
       "identity": "steady-capacity-client:47a9b260dc8137221142d5937df103d284a07b0417996e55961112ffbeea60fa"
+    },
+    {
+      "id": "ci-runners-make-it-my-own",
+      "digest": "3c576c4b90faec81ca26be29528d4c4f829ba44f8a249683475ac0bdf1158ca2",
+      "type": "patch",
+      "summary": "The built-in CI runners page offers owners and admins \"Make it my own\", which moves the organization into its own CI runners App with its job history; members see \"Ask an admin\". Settings has a new CI runners page for reporter tokens, tracked repositories, Slack alerts and image refreshes, and Apps are now told the organization's slug.",
+      "sourceSha": "629357adb24af33adaea962c0f5046969c273d7d",
+      "identity": "ci-runners-make-it-my-own:3c576c4b90faec81ca26be29528d4c4f829ba44f8a249683475ac0bdf1158ca2"
     }
   ],
   "consumedIntentIds": [
