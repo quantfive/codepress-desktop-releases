@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "ce4bfacf3901dbf6a8e1aaf8423168ec60e55388",
-  "highWaterVersion": "1.647.7",
+  "highWaterVersion": "1.647.8",
   "rows": [
     {
       "schemaVersion": 1,
@@ -118494,6 +118494,49 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:ce4bfacf3901dbf6a8e1aaf8423168ec60e55388",
+      "kind": "main",
+      "sequence": 2844,
+      "sourceSha": "ce4bfacf3901dbf6a8e1aaf8423168ec60e55388",
+      "sourcePackageVersion": "1.647.7",
+      "version": "1.647.8",
+      "batch": {
+        "intentIds": [
+          "settled-worker-tab-close-default:311f0a38e686cd1fb0a7225017f26cceb3231abe0b1382d16131dccfacee177f"
+        ],
+        "notesIntentIds": [
+          "settled-worker-tab-close-default:311f0a38e686cd1fb0a7225017f26cceb3231abe0b1382d16131dccfacee177f"
+        ],
+        "throughSourceSha": "ce4bfacf3901dbf6a8e1aaf8423168ec60e55388",
+        "previousThroughSourceSha": "629357adb24af33adaea962c0f5046969c273d7d",
+        "baselineVersion": "1.647.7",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-03T08:24:25.781Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "47066103125",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-04T08:24:16.027Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -234359,7 +234402,8 @@
     "kickoff-held-press-provider-switch:2012cf343c95d894e88240df0877951d7096c4a4d89aa9bab8745e16dbc7c7fc",
     "headed-background-browser:27795b8e2e314a1f1ea22614c65d86c8f533ddc7a7840a15960e07fb386dceef",
     "steady-capacity-client:47a9b260dc8137221142d5937df103d284a07b0417996e55961112ffbeea60fa",
-    "ci-runners-make-it-my-own:3c576c4b90faec81ca26be29528d4c4f829ba44f8a249683475ac0bdf1158ca2"
+    "ci-runners-make-it-my-own:3c576c4b90faec81ca26be29528d4c4f829ba44f8a249683475ac0bdf1158ca2",
+    "settled-worker-tab-close-default:311f0a38e686cd1fb0a7225017f26cceb3231abe0b1382d16131dccfacee177f"
   ],
-  "consumedThroughSha": "629357adb24af33adaea962c0f5046969c273d7d"
+  "consumedThroughSha": "ce4bfacf3901dbf6a8e1aaf8423168ec60e55388"
 }
