@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "25ff5889c28dda0102d978dd811f6448cb0aab19",
+  "cursorSha": "2fd113f545a9676530478e96ba97567786950ce8",
   "highWaterVersion": "1.647.2",
   "rows": [
     {
@@ -215551,6 +215551,13 @@
       "sourceSha": "25ff5889c28dda0102d978dd811f6448cb0aab19",
       "sourcePackageVersion": "1.647.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "2fd113f545a9676530478e96ba97567786950ce8",
+      "sourcePackageVersion": "1.647.1",
+      "intentIds": [
+        "ui-section-warms-once:da21080539e3ad9a1a9f964a473a7b12048f327c5f32dbea2cec2a368683346f"
+      ]
     }
   ],
   "intents": [
@@ -231649,6 +231656,14 @@
       "summary": "Two projects can now each have a sign-in window open at the same time. A second project's sign-in opens a new window in the browser that is already open, where before it was refused with \"Browser interaction belongs to another runtime session\". The browser stays open until the last project finishes. Agents then see every sign-in made in it.",
       "sourceSha": "578b49d7ae3e19209f87dddc3a524d9d19f45ad6",
       "identity": "several-sign-in-windows:35f65d31f83bd9aef0e996a99b2ed31285b4eeae2715277ae0fdc9b37fafce94"
+    },
+    {
+      "id": "ui-section-warms-once",
+      "digest": "da21080539e3ad9a1a9f964a473a7b12048f327c5f32dbea2cec2a368683346f",
+      "type": "patch",
+      "summary": "Terminal loads the sections' background warm-up reads once per session, instead of starting a new load each time the shell mounts.",
+      "sourceSha": "2fd113f545a9676530478e96ba97567786950ce8",
+      "identity": "ui-section-warms-once:da21080539e3ad9a1a9f964a473a7b12048f327c5f32dbea2cec2a368683346f"
     }
   ],
   "consumedIntentIds": [
