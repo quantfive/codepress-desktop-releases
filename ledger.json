@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "1dcd129ed5da692d869a5de87404079b0a5e1ce6",
+  "cursorSha": "c4799efaa830ab37e6e402eea2981539e2f3ef99",
   "highWaterVersion": "1.649.4",
   "rows": [
     {
@@ -217436,6 +217436,13 @@
       "sourceSha": "1dcd129ed5da692d869a5de87404079b0a5e1ce6",
       "sourcePackageVersion": "1.649.4",
       "intentIds": []
+    },
+    {
+      "sourceSha": "c4799efaa830ab37e6e402eea2981539e2f3ef99",
+      "sourcePackageVersion": "1.649.4",
+      "intentIds": [
+        "bound-limit-card-host:50f159a1ef419ef989a10f765134ef9b860939c98985ee6ae1caf4b16cdb782d"
+      ]
     }
   ],
   "intents": [
@@ -233686,6 +233693,14 @@
       "summary": "Launching a Claude tab no longer waits behind the background refresh of the active account's login. The refresh used to hold the machine-wide Claude login lock while it waited on Anthropic's token server, so a launch could time out after 35 seconds. The lock is now held only while Terminal reads or writes the login on this machine. A login Claude Code renewed during the refresh is kept instead of being overwritten. A Move to Personal upload that gets no answer now ends after 30 seconds and finishes once CodePress confirms it.",
       "sourceSha": "2db61ead32717b7fb1fc7114ba731ac812107c6e",
       "identity": "claude-sweep-short-lock-hold:586a8c66dd9bca5203f643d438f0ca106bc8c0cd4bfc94d93bb83801b322c33b"
+    },
+    {
+      "id": "bound-limit-card-host",
+      "digest": "50f159a1ef419ef989a10f765134ef9b860939c98985ee6ae1caf4b16cdb782d",
+      "type": "patch",
+      "summary": "An Orchestrator bound to an account by a repository rule that stops at that account's usage limit now offers Continue on another account on its stop card when it runs in the Orchestrator host, and not only when it runs in a window. Picking an account restarts it on that account until the reset; the rule stays.",
+      "sourceSha": "c4799efaa830ab37e6e402eea2981539e2f3ef99",
+      "identity": "bound-limit-card-host:50f159a1ef419ef989a10f765134ef9b860939c98985ee6ae1caf4b16cdb782d"
     }
   ],
   "consumedIntentIds": [
