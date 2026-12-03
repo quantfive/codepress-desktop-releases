@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "8fe75f1122d3f621400f154fa7550ddab1322ba5",
+  "cursorSha": "4c7f455aa9af4fdf9fa6e929c06b779a5697e577",
   "highWaterVersion": "1.647.9",
   "rows": [
     {
@@ -216324,6 +216324,13 @@
       "intentIds": [
         "claude-agent-sdk-0-3-334:67087b0524cd9139682bf6e6685bd19437378eaeeefb7cf8f5d93e7f89f99339"
       ]
+    },
+    {
+      "sourceSha": "4c7f455aa9af4fdf9fa6e929c06b779a5697e577",
+      "sourcePackageVersion": "1.647.8",
+      "intentIds": [
+        "stale-input-count-27748:f7a2bf069a6e7ae77bb7fd0f6486606858d4a76681aad513c3f79da99579c242"
+      ]
     }
   ],
   "intents": [
@@ -232486,6 +232493,14 @@
       "summary": "Update the bundled Claude Agent SDK to 0.3.334, which includes Claude Code 2.1.334.",
       "sourceSha": "8fe75f1122d3f621400f154fa7550ddab1322ba5",
       "identity": "claude-agent-sdk-0-3-334:67087b0524cd9139682bf6e6685bd19437378eaeeefb7cf8f5d93e7f89f99339"
+    },
+    {
+      "id": "stale-input-count-27748",
+      "digest": "f7a2bf069a6e7ae77bb7fd0f6486606858d4a76681aad513c3f79da99579c242",
+      "type": "patch",
+      "summary": "A finished worker's tab now closes once its work item settles even after someone viewed it or typed into it and cleared the line. Terminal replies from a viewing window are no longer counted as typed text, and clearing the prompt line (Ctrl-U) or starting a turn resets the count.",
+      "sourceSha": "4c7f455aa9af4fdf9fa6e929c06b779a5697e577",
+      "identity": "stale-input-count-27748:f7a2bf069a6e7ae77bb7fd0f6486606858d4a76681aad513c3f79da99579c242"
     }
   ],
   "consumedIntentIds": [
