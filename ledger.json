@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "c4799efaa830ab37e6e402eea2981539e2f3ef99",
-  "highWaterVersion": "1.649.4",
+  "highWaterVersion": "1.649.5",
   "rows": [
     {
       "schemaVersion": 1,
@@ -119156,6 +119156,49 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:c4799efaa830ab37e6e402eea2981539e2f3ef99",
+      "kind": "main",
+      "sequence": 2856,
+      "sourceSha": "c4799efaa830ab37e6e402eea2981539e2f3ef99",
+      "sourcePackageVersion": "1.649.4",
+      "version": "1.649.5",
+      "batch": {
+        "intentIds": [
+          "bound-limit-card-host:50f159a1ef419ef989a10f765134ef9b860939c98985ee6ae1caf4b16cdb782d"
+        ],
+        "notesIntentIds": [
+          "bound-limit-card-host:50f159a1ef419ef989a10f765134ef9b860939c98985ee6ae1caf4b16cdb782d"
+        ],
+        "throughSourceSha": "c4799efaa830ab37e6e402eea2981539e2f3ef99",
+        "previousThroughSourceSha": "2db61ead32717b7fb1fc7114ba731ac812107c6e",
+        "baselineVersion": "1.649.4",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-03T23:08:57.819Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "47224473532",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-04T23:08:46.439Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -235734,7 +235777,8 @@
     "muse-sdk-1-4-25:49a12931efb9a494fdc2d79e7778dfff1f0f857b571a2791fc7448a42ee58598",
     "claude-lock-holder-diagnostics:e5c7ff82507da67c71b66d6211bc31a416b66f148f12cb7088b5c99c15cf2851",
     "capacity-reserved-head-deadlock:d0eac080422c9610ddad2434cab210e6343713c9258be0c687f8c4a34bcd1ca0",
-    "claude-sweep-short-lock-hold:586a8c66dd9bca5203f643d438f0ca106bc8c0cd4bfc94d93bb83801b322c33b"
+    "claude-sweep-short-lock-hold:586a8c66dd9bca5203f643d438f0ca106bc8c0cd4bfc94d93bb83801b322c33b",
+    "bound-limit-card-host:50f159a1ef419ef989a10f765134ef9b860939c98985ee6ae1caf4b16cdb782d"
   ],
-  "consumedThroughSha": "2db61ead32717b7fb1fc7114ba731ac812107c6e"
+  "consumedThroughSha": "c4799efaa830ab37e6e402eea2981539e2f3ef99"
 }
