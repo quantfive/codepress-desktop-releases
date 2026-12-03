@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "c0e1c5a40a6aba3d56620f1da417eee7bc0786f3",
+  "cursorSha": "5c6835a73440af7861efa29f15b3df60ee15287c",
   "highWaterVersion": "1.649.2",
   "rows": [
     {
@@ -217252,6 +217252,13 @@
       "sourceSha": "c0e1c5a40a6aba3d56620f1da417eee7bc0786f3",
       "sourcePackageVersion": "1.649.2",
       "intentIds": []
+    },
+    {
+      "sourceSha": "5c6835a73440af7861efa29f15b3df60ee15287c",
+      "sourcePackageVersion": "1.649.2",
+      "intentIds": [
+        "capacity-reserved-head-deadlock:d0eac080422c9610ddad2434cab210e6343713c9258be0c687f8c4a34bcd1ca0"
+      ]
     }
   ],
   "intents": [
@@ -233486,6 +233493,14 @@
       "summary": "When Claude's credential lock times out, Terminal now logs which process held it, what it was doing and for how long, and warns when a hold runs unusually long. A tab launch refused because the credential was busy now says to try again instead of pointing to Settings.",
       "sourceSha": "ed95cc373cb68976e17123908d96367fba77e469",
       "identity": "claude-lock-holder-diagnostics:e5c7ff82507da67c71b66d6211bc31a416b66f148f12cb7088b5c99c15cf2851"
+    },
+    {
+      "id": "capacity-reserved-head-deadlock",
+      "digest": "d0eac080422c9610ddad2434cab210e6343713c9258be0c687f8c4a34bcd1ca0",
+      "type": "patch",
+      "summary": "Capacity coordination no longer stalls when the oldest waiting job needs more cores than its fair share: it starts as soon as the machine has room for it, a reservation that still cannot start is dropped after 10 minutes so other work runs, and waiting commands now say what they are waiting for.",
+      "sourceSha": "5c6835a73440af7861efa29f15b3df60ee15287c",
+      "identity": "capacity-reserved-head-deadlock:d0eac080422c9610ddad2434cab210e6343713c9258be0c687f8c4a34bcd1ca0"
     }
   ],
   "consumedIntentIds": [
