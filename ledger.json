@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "80f082ed8b790f07ce9525a0178332f1b46606d7",
+  "cursorSha": "8fe75f1122d3f621400f154fa7550ddab1322ba5",
   "highWaterVersion": "1.647.8",
   "rows": [
     {
@@ -216270,6 +216270,13 @@
       "sourceSha": "80f082ed8b790f07ce9525a0178332f1b46606d7",
       "sourcePackageVersion": "1.647.8",
       "intentIds": []
+    },
+    {
+      "sourceSha": "8fe75f1122d3f621400f154fa7550ddab1322ba5",
+      "sourcePackageVersion": "1.647.8",
+      "intentIds": [
+        "claude-agent-sdk-0-3-334:67087b0524cd9139682bf6e6685bd19437378eaeeefb7cf8f5d93e7f89f99339"
+      ]
     }
   ],
   "intents": [
@@ -232424,6 +232431,14 @@
       "summary": "A finished Orchestrator worker's tab now closes while the project is still running. When its work item is done or cancelled with no open pull request and the worker's turn has ended, for Claude and Codex workers alike, Terminal closes its tab and its idle helper tabs within about a minute, keeping the conversation resumable and the worktree in place. This follows Reclaim Idle Agents, which is on by default; turn that off to keep the tabs open until the project lands.",
       "sourceSha": "ce4bfacf3901dbf6a8e1aaf8423168ec60e55388",
       "identity": "settled-worker-tab-close-default:311f0a38e686cd1fb0a7225017f26cceb3231abe0b1382d16131dccfacee177f"
+    },
+    {
+      "id": "claude-agent-sdk-0-3-334",
+      "digest": "67087b0524cd9139682bf6e6685bd19437378eaeeefb7cf8f5d93e7f89f99339",
+      "type": "patch",
+      "summary": "Update the bundled Claude Agent SDK to 0.3.334, which includes Claude Code 2.1.334.",
+      "sourceSha": "8fe75f1122d3f621400f154fa7550ddab1322ba5",
+      "identity": "claude-agent-sdk-0-3-334:67087b0524cd9139682bf6e6685bd19437378eaeeefb7cf8f5d93e7f89f99339"
     }
   ],
   "consumedIntentIds": [
