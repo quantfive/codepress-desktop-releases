@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "54913eda926149b6b6cbcb21a0374e847e9c3b5b",
+  "cursorSha": "2ae1c683a927830a1b92f83385aed9d6602c607e",
   "highWaterVersion": "1.651.0",
   "rows": [
     {
@@ -218557,6 +218557,13 @@
       "sourceSha": "54913eda926149b6b6cbcb21a0374e847e9c3b5b",
       "sourcePackageVersion": "1.651.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "2ae1c683a927830a1b92f83385aed9d6602c607e",
+      "sourcePackageVersion": "1.651.0",
+      "intentIds": [
+        "run-agents-in-your-cloud:9e3087aabcad180ed67857c1171e3d83920ddade98d15f4d738860029e3d8e5b"
+      ]
     }
   ],
   "intents": [
@@ -234871,6 +234878,14 @@
       "summary": "Linux servers can join a runner pool unattended with a pool join key: `codepress-terminal host join` reads the key from `CODEPRESS_HOST_JOIN_KEY` or stdin and uses the backend's pinned runner image, so `--runner-image` is optional. With `--ephemeral`, stopping the host service drains it for up to 10 minutes (`CODEPRESS_HOST_SHUTDOWN_DRAIN_SECONDS`) and then leaves the pool, and a server the pool retired joins again with its stored key when it next starts. `codepress.dev/terminal/host-bootstrap.sh` installs the CLI and joins in one step from cloud-init.",
       "sourceSha": "cb0f884543c7f964240b83b153a349ed48f7fa9c",
       "identity": "capacity-host-join-key:ecd3e68d4509b1162c70e5447ab7ba43e5d2ec4788d9b5beddcd3c4f81c07647"
+    },
+    {
+      "id": "run-agents-in-your-cloud",
+      "digest": "9e3087aabcad180ed67857c1171e3d83920ddade98d15f4d738860029e3d8e5b",
+      "type": "minor",
+      "summary": "Organization → Team computers has a new \"Run agents in your cloud\" block at the end of the Runner pool section, for owners and admins of organizations with Self-hosted runners turned on. Connect an AWS account by pasting the Terraform module's connection output. The account's row shows its status and module updates, with Check again and Disconnect. For Google Cloud and any Linux server, create join keys: each key is shown once with its Terraform module or cloud-init file, and you can revoke it later.",
+      "sourceSha": "2ae1c683a927830a1b92f83385aed9d6602c607e",
+      "identity": "run-agents-in-your-cloud:9e3087aabcad180ed67857c1171e3d83920ddade98d15f4d738860029e3d8e5b"
     }
   ],
   "consumedIntentIds": [
