@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "116fca562e1840f645a98aace27991b25d33aee1",
+  "cursorSha": "4a7ebd5eb8b0c096cefbffd001b45876bebc4115",
   "highWaterVersion": "1.652.7",
   "rows": [
     {
@@ -219386,6 +219386,13 @@
       "sourceSha": "116fca562e1840f645a98aace27991b25d33aee1",
       "sourcePackageVersion": "1.652.6",
       "intentIds": []
+    },
+    {
+      "sourceSha": "4a7ebd5eb8b0c096cefbffd001b45876bebc4115",
+      "sourcePackageVersion": "1.652.6",
+      "intentIds": [
+        "storage-janitor-batched-landings:668e3827485d91b7e4122364c88bdc5aa079aa57c0e93ce2b2828c8e1e2349cf"
+      ]
     }
   ],
   "intents": [
@@ -235780,6 +235787,14 @@
       "summary": "Automations list: each automation is now a card with a trigger tile tinted by state and a strip of its last five runs, so it no longer looks like a chat row. Active filters show as removable chips under the status chips, with + Filter and an \"N of M\" count, and a new Last run filter (Failed, Succeeded, Never run).",
       "sourceSha": "75ceb0af7be3930974f2cd41f183b2082640bb68",
       "identity": "automation-sidebar-cards:24b86def9b6f553e1b62212ab69d940f581543d369951aaa3415b2840202ee83"
+    },
+    {
+      "id": "storage-janitor-batched-landings",
+      "digest": "668e3827485d91b7e4122364c88bdc5aa079aa57c0e93ce2b2828c8e1e2349cf",
+      "type": "patch",
+      "summary": "Storage cleanup after several projects land now runs once for all of them instead of once per project, and it only checks which processes are using folders when one of those projects still has a folder left. This stops the background cleanup from repeatedly scanning the whole machine and keeping the CPU busy.",
+      "sourceSha": "4a7ebd5eb8b0c096cefbffd001b45876bebc4115",
+      "identity": "storage-janitor-batched-landings:668e3827485d91b7e4122364c88bdc5aa079aa57c0e93ce2b2828c8e1e2349cf"
     }
   ],
   "consumedIntentIds": [
