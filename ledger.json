@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "769b61ca2722c4a1f6424f4ec7908681a1cd3301",
+  "cursorSha": "72e0a74042906ee636660064485ff356e53851ac",
   "highWaterVersion": "1.649.5",
   "rows": [
     {
@@ -217663,6 +217663,13 @@
       "sourceSha": "769b61ca2722c4a1f6424f4ec7908681a1cd3301",
       "sourcePackageVersion": "1.649.5",
       "intentIds": []
+    },
+    {
+      "sourceSha": "72e0a74042906ee636660064485ff356e53851ac",
+      "sourcePackageVersion": "1.649.5",
+      "intentIds": [
+        "token-repositories-apps:d04a992f66657899121c9939684a93072d49631d9982ac1883318484ee4b5988"
+      ]
     }
   ],
   "intents": [
@@ -233921,6 +233928,14 @@
       "summary": "An Orchestrator bound to an account by a repository rule that stops at that account's usage limit now offers Continue on another account on its stop card when it runs in the Orchestrator host, and not only when it runs in a window. Picking an account restarts it on that account until the reset; the rule stays.",
       "sourceSha": "c4799efaa830ab37e6e402eea2981539e2f3ef99",
       "identity": "bound-limit-card-host:50f159a1ef419ef989a10f765134ef9b860939c98985ee6ae1caf4b16cdb782d"
+    },
+    {
+      "id": "token-repositories-apps",
+      "digest": "d04a992f66657899121c9939684a93072d49631d9982ac1883318484ee4b5988",
+      "type": "patch",
+      "summary": "Apps: repositories read with members' own GitHub tokens now say so in Add from a repository, Host this repo and Manage hosting. They offer Add your GitHub token, Update your token or Install the GitHub App instead of \"no longer has access\", and they offer production builds only.",
+      "sourceSha": "72e0a74042906ee636660064485ff356e53851ac",
+      "identity": "token-repositories-apps:d04a992f66657899121c9939684a93072d49631d9982ac1883318484ee4b5988"
     }
   ],
   "consumedIntentIds": [
