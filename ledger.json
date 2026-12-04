@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "ebb53452d252d69612470a80bc77cdfa72491f8d",
+  "cursorSha": "cc8a537ef082f8b3a0163d2696f24757a400660c",
   "highWaterVersion": "1.652.9",
   "rows": [
     {
@@ -219586,6 +219586,13 @@
       "sourceSha": "ebb53452d252d69612470a80bc77cdfa72491f8d",
       "sourcePackageVersion": "1.652.8",
       "intentIds": []
+    },
+    {
+      "sourceSha": "cc8a537ef082f8b3a0163d2696f24757a400660c",
+      "sourcePackageVersion": "1.652.8",
+      "intentIds": [
+        "automation-flow-graph:8752e56c4cd6c488b026ed50c5aad94c2a6e50e7616339912f3f020f13e37418"
+      ]
     }
   ],
   "intents": [
@@ -236012,6 +236019,14 @@
       "summary": "An Orchestrator project that starts with no Project folder and no session worktree is now told where it runs, and gets the Design kit (and Apps) section for the repositories it recorded when this machine has a checkout of them.\n\nWhen the project's session worktree checkout is cut off partway on a busy machine, the half-made folder is removed, so the next time the Orchestrator opens it gets its worktree instead of staying in its own folder for good.",
       "sourceSha": "3530dc58f82ad2334a845e497ef8dcbb48a472af",
       "identity": "orchestrator-own-folder-design-kit:a94b18f30b3fd146b67146664b756f0df84b52487627a643642f56580c519037"
+    },
+    {
+      "id": "automation-flow-graph",
+      "digest": "8752e56c4cd6c488b026ed50c5aad94c2a6e50e7616339912f3f020f13e37418",
+      "type": "patch",
+      "summary": "Redraw an automation's flow on the Overview tab as a laid-out graph: triggers fan in, outputs fan out, steps that run in parallel sit side by side in a labelled group, and a narrow pane shows the flow as a vertical list.",
+      "sourceSha": "cc8a537ef082f8b3a0163d2696f24757a400660c",
+      "identity": "automation-flow-graph:8752e56c4cd6c488b026ed50c5aad94c2a6e50e7616339912f3f020f13e37418"
     }
   ],
   "consumedIntentIds": [
