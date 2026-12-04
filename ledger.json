@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "f36bbf1f4aad43959f864c8dd54d5ecf06b46ee4",
+  "cursorSha": "93cc3e887caab21b9808791328c8899cc9418b74",
   "highWaterVersion": "1.652.0",
   "rows": [
     {
@@ -218709,6 +218709,13 @@
       "sourceSha": "f36bbf1f4aad43959f864c8dd54d5ecf06b46ee4",
       "sourcePackageVersion": "1.652.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "93cc3e887caab21b9808791328c8899cc9418b74",
+      "sourcePackageVersion": "1.652.0",
+      "intentIds": [
+        "passkey-names-browser:059fcfeb13232873fb7319ad37176d0d46c68aeb1d72c04a247c0f5805dd9e57"
+      ]
     }
   ],
   "intents": [
@@ -235031,6 +235038,14 @@
       "summary": "Organization → Team computers has a new \"Run agents in your cloud\" block at the end of the Runner pool section, for owners and admins of organizations with Self-hosted runners turned on. Connect an AWS account by pasting the Terraform module's connection output. The account's row shows its status and module updates, with Check again and Disconnect. For Google Cloud and any Linux server, create join keys: each key is shown once with its Terraform module or cloud-init file, and you can revoke it later.",
       "sourceSha": "2ae1c683a927830a1b92f83385aed9d6602c607e",
       "identity": "run-agents-in-your-cloud:9e3087aabcad180ed67857c1171e3d83920ddade98d15f4d738860029e3d8e5b"
+    },
+    {
+      "id": "passkey-names-browser",
+      "digest": "059fcfeb13232873fb7319ad37176d0d46c68aeb1d72c04a247c0f5805dd9e57",
+      "type": "patch",
+      "summary": "New passkeys are named for the browser actually used: Chrome, Firefox, Edge and Opera on iPhone and iPad, Brave, Opera and Samsung Internet everywhere, \"iPhone\" or \"iPad\" alone when the browser can't be told apart from Safari, and \"CodePress Terminal on macOS\" or \"on Windows\" for passkeys made through Terminal's own prompt.",
+      "sourceSha": "93cc3e887caab21b9808791328c8899cc9418b74",
+      "identity": "passkey-names-browser:059fcfeb13232873fb7319ad37176d0d46c68aeb1d72c04a247c0f5805dd9e57"
     }
   ],
   "consumedIntentIds": [
