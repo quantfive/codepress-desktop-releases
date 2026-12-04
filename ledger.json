@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "0f25b9b78d9ed1f5a2568ee105ac83053bd9b099",
-  "highWaterVersion": "1.652.4",
+  "highWaterVersion": "1.652.5",
   "rows": [
     {
       "schemaVersion": 1,
@@ -119871,6 +119871,51 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:0f25b9b78d9ed1f5a2568ee105ac83053bd9b099",
+      "kind": "main",
+      "sequence": 2869,
+      "sourceSha": "0f25b9b78d9ed1f5a2568ee105ac83053bd9b099",
+      "sourcePackageVersion": "1.652.4",
+      "version": "1.652.5",
+      "batch": {
+        "intentIds": [
+          "two-factor-sign-in-again:5f8320b8ee960f963b87d85763c5e47dabd03da508c9494cdd3f7cf22222b8ad",
+          "fix-app-chat-image-drop:3eae5cf3f49b9be62d86199c83027be23f3caff96a534529e9adcbc99e5c7e97"
+        ],
+        "notesIntentIds": [
+          "two-factor-sign-in-again:5f8320b8ee960f963b87d85763c5e47dabd03da508c9494cdd3f7cf22222b8ad",
+          "fix-app-chat-image-drop:3eae5cf3f49b9be62d86199c83027be23f3caff96a534529e9adcbc99e5c7e97"
+        ],
+        "throughSourceSha": "0f25b9b78d9ed1f5a2568ee105ac83053bd9b099",
+        "previousThroughSourceSha": "a48e1957e70d9c1df26568c56ce53ac5749fca8d",
+        "baselineVersion": "1.652.4",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-04T18:59:35.990Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "47403434636",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-05T18:59:26.803Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -237522,7 +237567,9 @@
     "passkey-names-browser:059fcfeb13232873fb7319ad37176d0d46c68aeb1d72c04a247c0f5805dd9e57",
     "two-factor-steps-in-row:90348b27583a4b80614e3cf0cec7398bb87c8e91611a60bd71d64871644d993d",
     "linux-host-bundled-libatomic:8725700abd7e33b71b2d454aeba7030799007b35ee9a4c6f0b2e52614d25ce4e",
-    "rejoined-pool-host-network:904fe2da861f9106e51463594617fe4a977bd0eea26ffe6c752a1fb2f0b3dde4"
+    "rejoined-pool-host-network:904fe2da861f9106e51463594617fe4a977bd0eea26ffe6c752a1fb2f0b3dde4",
+    "two-factor-sign-in-again:5f8320b8ee960f963b87d85763c5e47dabd03da508c9494cdd3f7cf22222b8ad",
+    "fix-app-chat-image-drop:3eae5cf3f49b9be62d86199c83027be23f3caff96a534529e9adcbc99e5c7e97"
   ],
-  "consumedThroughSha": "a48e1957e70d9c1df26568c56ce53ac5749fca8d"
+  "consumedThroughSha": "0f25b9b78d9ed1f5a2568ee105ac83053bd9b099"
 }
