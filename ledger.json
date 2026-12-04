@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "93b830d7f359cf10a1e576e34684ac963e4821a9",
+  "cursorSha": "3530dc58f82ad2334a845e497ef8dcbb48a472af",
   "highWaterVersion": "1.652.9",
   "rows": [
     {
@@ -219564,6 +219564,18 @@
       "sourceSha": "93b830d7f359cf10a1e576e34684ac963e4821a9",
       "sourcePackageVersion": "1.652.8",
       "intentIds": []
+    },
+    {
+      "sourceSha": "8c51b81c60a06e5949021af76fe801b9a0af7cb6",
+      "sourcePackageVersion": "1.652.8",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "3530dc58f82ad2334a845e497ef8dcbb48a472af",
+      "sourcePackageVersion": "1.652.8",
+      "intentIds": [
+        "orchestrator-own-folder-design-kit:a94b18f30b3fd146b67146664b756f0df84b52487627a643642f56580c519037"
+      ]
     }
   ],
   "intents": [
@@ -235982,6 +235994,14 @@
       "summary": "A landed project whose cleanup is stuck is retried less and less often (10 minutes, then 20, 40 and so on, up to 6 hours) instead of every 10 minutes, and a retry that changed nothing no longer asks the storage cleanup to run again. Clean up on the project still retries it at once.",
       "sourceSha": "5aca904e3a4a87de5b2da4124be3b41afc0745e3",
       "identity": "land-retry-backoff:29efb7504e5adb7c31b935ae20b5f7441cb10787d5c12801cb61519d6176f1d5"
+    },
+    {
+      "id": "orchestrator-own-folder-design-kit",
+      "digest": "a94b18f30b3fd146b67146664b756f0df84b52487627a643642f56580c519037",
+      "type": "patch",
+      "summary": "An Orchestrator project that starts with no Project folder and no session worktree is now told where it runs, and gets the Design kit (and Apps) section for the repositories it recorded when this machine has a checkout of them.\n\nWhen the project's session worktree checkout is cut off partway on a busy machine, the half-made folder is removed, so the next time the Orchestrator opens it gets its worktree instead of staying in its own folder for good.",
+      "sourceSha": "3530dc58f82ad2334a845e497ef8dcbb48a472af",
+      "identity": "orchestrator-own-folder-design-kit:a94b18f30b3fd146b67146664b756f0df84b52487627a643642f56580c519037"
     }
   ],
   "consumedIntentIds": [
