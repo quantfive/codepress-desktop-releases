@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "a3f007194392ff22d089e82c6accf49d9d9a8d41",
-  "highWaterVersion": "1.649.7",
+  "highWaterVersion": "1.649.8",
   "rows": [
     {
       "schemaVersion": 1,
@@ -119321,6 +119321,49 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:a3f007194392ff22d089e82c6accf49d9d9a8d41",
+      "kind": "main",
+      "sequence": 2859,
+      "sourceSha": "a3f007194392ff22d089e82c6accf49d9d9a8d41",
+      "sourcePackageVersion": "1.649.7",
+      "version": "1.649.8",
+      "batch": {
+        "intentIds": [
+          "host-join-small-linux-memory:6b4485a8d104c090a0234a106b7b0eb764f1db9b3bbd5940397bf99295cb9682"
+        ],
+        "notesIntentIds": [
+          "host-join-small-linux-memory:6b4485a8d104c090a0234a106b7b0eb764f1db9b3bbd5940397bf99295cb9682"
+        ],
+        "throughSourceSha": "a3f007194392ff22d089e82c6accf49d9d9a8d41",
+        "previousThroughSourceSha": "3b2ea4afc18d8257be0cf14ad93413fa6327a7e1",
+        "baselineVersion": "1.649.7",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-04T06:32:08.461Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "47281982420",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-05T06:31:59.199Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -236217,7 +236260,8 @@
     "claude-sweep-short-lock-hold:586a8c66dd9bca5203f643d438f0ca106bc8c0cd4bfc94d93bb83801b322c33b",
     "bound-limit-card-host:50f159a1ef419ef989a10f765134ef9b860939c98985ee6ae1caf4b16cdb782d",
     "token-repositories-apps:d04a992f66657899121c9939684a93072d49631d9982ac1883318484ee4b5988",
-    "remove-sse-agent-transport:ee25b9e1caf7f3995a08b8aefd767425208277fa6a9e716db5e22e49dfdfd976"
+    "remove-sse-agent-transport:ee25b9e1caf7f3995a08b8aefd767425208277fa6a9e716db5e22e49dfdfd976",
+    "host-join-small-linux-memory:6b4485a8d104c090a0234a106b7b0eb764f1db9b3bbd5940397bf99295cb9682"
   ],
-  "consumedThroughSha": "3b2ea4afc18d8257be0cf14ad93413fa6327a7e1"
+  "consumedThroughSha": "a3f007194392ff22d089e82c6accf49d9d9a8d41"
 }
