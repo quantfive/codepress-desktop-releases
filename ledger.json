@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "39768a17520be483ce006cf9e2d58d60a8dbfc83",
+  "cursorSha": "e847349435c54fb4205c3b951c7d83f8b0fc9bc4",
   "highWaterVersion": "1.652.6",
   "rows": [
     {
@@ -219305,6 +219305,13 @@
       "sourceSha": "39768a17520be483ce006cf9e2d58d60a8dbfc83",
       "sourcePackageVersion": "1.652.6",
       "intentIds": []
+    },
+    {
+      "sourceSha": "e847349435c54fb4205c3b951c7d83f8b0fc9bc4",
+      "sourcePackageVersion": "1.652.6",
+      "intentIds": [
+        "qos-load-hold-mac:b69e50d772c62202e46c0808ebe931202e713fb86fa7240acc110fdec5ffc1e7"
+      ]
     }
   ],
   "intents": [
@@ -235683,6 +235690,14 @@
       "summary": "Keep the App chat composer visible in narrow and short panes, and show the introductory hint only when the chat is empty and idle.",
       "sourceSha": "4e4eafb5ca6e02cd4a39340a5cf0c8807a78de1f",
       "identity": "keep-app-chat-composer-visible:f6b0fdc0a01a8d2a722c2a46d02ca496bab7f2170eb4019ac14d6d0747d62662"
+    },
+    {
+      "id": "qos-load-hold-mac",
+      "digest": "b69e50d772c62202e46c0808ebe931202e713fb86fa7240acc110fdec5ffc1e7",
+      "type": "patch",
+      "summary": "On a Mac that is overloaded, agent and test work in tabs you are not looking at now runs at background priority until the load eases, so typing and the window stay responsive. The \"Slow agents when the CPU is overloaded or hot\" setting turns this off too.",
+      "sourceSha": "e847349435c54fb4205c3b951c7d83f8b0fc9bc4",
+      "identity": "qos-load-hold-mac:b69e50d772c62202e46c0808ebe931202e713fb86fa7240acc110fdec5ffc1e7"
     }
   ],
   "consumedIntentIds": [
