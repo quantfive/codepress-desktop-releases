@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "88d95a68a40391563155850329c66d0c3c2b2cab",
+  "cursorSha": "a3f007194392ff22d089e82c6accf49d9d9a8d41",
   "highWaterVersion": "1.649.7",
   "rows": [
     {
@@ -217892,6 +217892,13 @@
       "sourceSha": "88d95a68a40391563155850329c66d0c3c2b2cab",
       "sourcePackageVersion": "1.649.7",
       "intentIds": []
+    },
+    {
+      "sourceSha": "a3f007194392ff22d089e82c6accf49d9d9a8d41",
+      "sourcePackageVersion": "1.649.7",
+      "intentIds": [
+        "host-join-small-linux-memory:6b4485a8d104c090a0234a106b7b0eb764f1db9b3bbd5940397bf99295cb9682"
+      ]
     }
   ],
   "intents": [
@@ -234166,6 +234173,14 @@
       "summary": "Cloud chats and the Orchestrator stream in Terminal now always connect over the WebSocket. The SSE transport behind the Lean Runner SSE flag is gone, so a chat that started on SSE reopens over the WebSocket.",
       "sourceSha": "3b2ea4afc18d8257be0cf14ad93413fa6327a7e1",
       "identity": "remove-sse-agent-transport:ee25b9e1caf7f3995a08b8aefd767425208277fa6a9e716db5e22e49dfdfd976"
+    },
+    {
+      "id": "host-join-small-linux-memory",
+      "digest": "6b4485a8d104c090a0234a106b7b0eb764f1db9b3bbd5940397bf99295cb9682",
+      "type": "patch",
+      "summary": "`host join` on a Linux machine with less RAM than two standard slots need (such as 4 vCPUs and 16 GiB) now defaults its memory budget to what the machine holds, so the host passes doctor and becomes ready. It refuses, before enrolling, a machine too small for even 1 GiB per slot, and `host status` and `host doctor` report the default it chose and why.",
+      "sourceSha": "a3f007194392ff22d089e82c6accf49d9d9a8d41",
+      "identity": "host-join-small-linux-memory:6b4485a8d104c090a0234a106b7b0eb764f1db9b3bbd5940397bf99295cb9682"
     }
   ],
   "consumedIntentIds": [
