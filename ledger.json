@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "50fc465cc9783fd89bc33bc79cecdd0a981a2c97",
+  "cursorSha": "51cd258ffb7a8398e11a2b3c573742aeee209b9b",
   "highWaterVersion": "1.653.0",
   "rows": [
     {
@@ -220050,6 +220050,13 @@
       "sourceSha": "50fc465cc9783fd89bc33bc79cecdd0a981a2c97",
       "sourcePackageVersion": "1.653.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "51cd258ffb7a8398e11a2b3c573742aeee209b9b",
+      "sourcePackageVersion": "1.653.0",
+      "intentIds": [
+        "cheaper-holder-inventory:7be2f80362b182992ddd2bbb90fc4464c3c994321e48ca22e2e73203ce062307"
+      ]
     }
   ],
   "intents": [
@@ -236516,6 +236523,14 @@
       "summary": "Typing stays responsive while the Orchestrator feed and Home refresh: their reads now run off the thread that forwards keystrokes, and repository scans run far fewer git commands. Diagnostics now show keystroke-forward latency and name main-thread stalls over 100 ms.",
       "sourceSha": "5404c71ca1aa07a1865533ada72282be34194ff9",
       "identity": "terminal-feed-off-main-thread:66707d36bb745bd02f44019655f4e20fc6411891bb7ddaabc84bb092a47ce169"
+    },
+    {
+      "id": "cheaper-holder-inventory",
+      "digest": "7be2f80362b182992ddd2bbb90fc4464c3c994321e48ca22e2e73203ce062307",
+      "type": "patch",
+      "summary": "Storage cleanup reads which processes use a folder more cheaply. On Linux it walks `/proc` instead of running a machine-wide `lsof`, which took 15–30 seconds of a full core on busy machines. On macOS the `lsof` and `ps` reads run at the lowest priority, and checks that ask while one is running share the next read instead of each starting their own.",
+      "sourceSha": "51cd258ffb7a8398e11a2b3c573742aeee209b9b",
+      "identity": "cheaper-holder-inventory:7be2f80362b182992ddd2bbb90fc4464c3c994321e48ca22e2e73203ce062307"
     }
   ],
   "consumedIntentIds": [
