@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "3d2e6a32a76fd56c683518f4fbf307e57bdcd942",
+  "cursorSha": "599bfcef3be50efff1c726dd2d5cfab4ee58026a",
   "highWaterVersion": "1.652.10",
   "rows": [
     {
@@ -219667,6 +219667,13 @@
       "sourceSha": "3d2e6a32a76fd56c683518f4fbf307e57bdcd942",
       "sourcePackageVersion": "1.652.9",
       "intentIds": []
+    },
+    {
+      "sourceSha": "599bfcef3be50efff1c726dd2d5cfab4ee58026a",
+      "sourcePackageVersion": "1.652.9",
+      "intentIds": [
+        "retire-default-on-terminal-flags:0c1b8d0a04ce5bacad92012e4e041d1b790ec5c5dab93a8d673c82bac47f781a"
+      ]
     }
   ],
   "intents": [
@@ -236101,6 +236108,14 @@
       "summary": "Redraw an automation's flow on the Overview tab as a laid-out graph: triggers fan in, outputs fan out, steps that run in parallel sit side by side in a labelled group, and a narrow pane shows the flow as a vertical list.",
       "sourceSha": "cc8a537ef082f8b3a0163d2696f24757a400660c",
       "identity": "automation-flow-graph:8752e56c4cd6c488b026ed50c5aad94c2a6e50e7616339912f3f020f13e37418"
+    },
+    {
+      "id": "retire-default-on-terminal-flags",
+      "digest": "0c1b8d0a04ce5bacad92012e4e041d1b790ec5c5dab93a8d673c82bac47f781a",
+      "type": "patch",
+      "summary": "Six settings that have been on by default for weeks are now always on: unified credentials (the Settings → Agents switch is gone, and Settings → Computers always lists your trusted computers), renewing a revoked Claude login, a fresh tab host after a macOS logout and login, reopening a landed project for new work, Personal lease pre-rotation, and keeping leased Personal keys across your own sign-in changes. An older settings file that turned one of them off still loads, and the feature runs as on.",
+      "sourceSha": "599bfcef3be50efff1c726dd2d5cfab4ee58026a",
+      "identity": "retire-default-on-terminal-flags:0c1b8d0a04ce5bacad92012e4e041d1b790ec5c5dab93a8d673c82bac47f781a"
     }
   ],
   "consumedIntentIds": [
