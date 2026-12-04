@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "92147f3aee9625794f53417284796803651c591a",
-  "highWaterVersion": "1.652.12",
+  "highWaterVersion": "1.653.0",
   "rows": [
     {
       "schemaVersion": 1,
@@ -120311,6 +120311,51 @@
         "dispatch": null,
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:92147f3aee9625794f53417284796803651c591a",
+      "kind": "main",
+      "sequence": 2877,
+      "sourceSha": "92147f3aee9625794f53417284796803651c591a",
+      "sourcePackageVersion": "1.652.11",
+      "version": "1.653.0",
+      "batch": {
+        "intentIds": [
+          "automations-run-filters:64b0c7bed8a4e90f3cf1d8d52b1a59a8a7e017869758aaf5e776a32bde93e38f",
+          "terminal-feed-off-main-thread:66707d36bb745bd02f44019655f4e20fc6411891bb7ddaabc84bb092a47ce169"
+        ],
+        "notesIntentIds": [
+          "automations-run-filters:64b0c7bed8a4e90f3cf1d8d52b1a59a8a7e017869758aaf5e776a32bde93e38f",
+          "terminal-feed-off-main-thread:66707d36bb745bd02f44019655f4e20fc6411891bb7ddaabc84bb092a47ce169"
+        ],
+        "throughSourceSha": "92147f3aee9625794f53417284796803651c591a",
+        "previousThroughSourceSha": "6d067086e45bec4d2033b91c54bb8970b4b5039d",
+        "baselineVersion": "1.652.12",
+        "type": "minor"
+      },
+      "publicationDate": "2026-12-04T22:46:44.373Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "47440860160",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-05T22:46:35.812Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -238389,7 +238434,9 @@
     "orchestrator-own-folder-design-kit:a94b18f30b3fd146b67146664b756f0df84b52487627a643642f56580c519037",
     "automation-flow-graph:8752e56c4cd6c488b026ed50c5aad94c2a6e50e7616339912f3f020f13e37418",
     "retire-default-on-terminal-flags:0c1b8d0a04ce5bacad92012e4e041d1b790ec5c5dab93a8d673c82bac47f781a",
-    "automation-sidebar-polish:e33ed14de017d028835bc72bbac6e861b6243a4a82ec0c414d64befd428a1d17"
+    "automation-sidebar-polish:e33ed14de017d028835bc72bbac6e861b6243a4a82ec0c414d64befd428a1d17",
+    "automations-run-filters:64b0c7bed8a4e90f3cf1d8d52b1a59a8a7e017869758aaf5e776a32bde93e38f",
+    "terminal-feed-off-main-thread:66707d36bb745bd02f44019655f4e20fc6411891bb7ddaabc84bb092a47ce169"
   ],
-  "consumedThroughSha": "6d067086e45bec4d2033b91c54bb8970b4b5039d"
+  "consumedThroughSha": "92147f3aee9625794f53417284796803651c591a"
 }
