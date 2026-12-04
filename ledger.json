@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "66498a999a08e8e20bd43f19d457e31dc34e3825",
+  "cursorSha": "97bab996dd92083cc37fd2926a549bb8f967963f",
   "highWaterVersion": "1.652.4",
   "rows": [
     {
@@ -219046,6 +219046,18 @@
       "sourceSha": "66498a999a08e8e20bd43f19d457e31dc34e3825",
       "sourcePackageVersion": "1.652.3",
       "intentIds": []
+    },
+    {
+      "sourceSha": "18c3161938ad1f15898df2fca5ae634cd09a9fcc",
+      "sourcePackageVersion": "1.652.3",
+      "intentIds": [
+        "fix-app-chat-image-drop:3eae5cf3f49b9be62d86199c83027be23f3caff96a534529e9adcbc99e5c7e97"
+      ]
+    },
+    {
+      "sourceSha": "97bab996dd92083cc37fd2926a549bb8f967963f",
+      "sourcePackageVersion": "1.652.3",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -235408,6 +235420,14 @@
       "summary": "Two-factor sign-in: when adding your first passkey or an authenticator app needs a recent sign-in, Confirm it's you now offers Sign in again. After you sign in, Settings → Preferences → Account opens and the setup you started picks up where it stopped.",
       "sourceSha": "9d8ab0a4d3b861f3bcde80362de0a03ec77954c9",
       "identity": "two-factor-sign-in-again:5f8320b8ee960f963b87d85763c5e47dabd03da508c9494cdd3f7cf22222b8ad"
+    },
+    {
+      "id": "fix-app-chat-image-drop",
+      "digest": "3eae5cf3f49b9be62d86199c83027be23f3caff96a534529e9adcbc99e5c7e97",
+      "type": "patch",
+      "summary": "Fix image drag-and-drop and attachment upload/delivery in App chat and App project panels.",
+      "sourceSha": "18c3161938ad1f15898df2fca5ae634cd09a9fcc",
+      "identity": "fix-app-chat-image-drop:3eae5cf3f49b9be62d86199c83027be23f3caff96a534529e9adcbc99e5c7e97"
     }
   ],
   "consumedIntentIds": [
