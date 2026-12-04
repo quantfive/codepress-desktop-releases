@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "44e4b5fe0014270c08a5a0f5f387b24e943e7e49",
+  "cursorSha": "3f93681dd7b72d97684c0b053b780108f1ac61c7",
   "highWaterVersion": "1.649.10",
   "rows": [
     {
@@ -218200,6 +218200,13 @@
       "sourceSha": "44e4b5fe0014270c08a5a0f5f387b24e943e7e49",
       "sourcePackageVersion": "1.649.9",
       "intentIds": []
+    },
+    {
+      "sourceSha": "3f93681dd7b72d97684c0b053b780108f1ac61c7",
+      "sourcePackageVersion": "1.649.9",
+      "intentIds": [
+        "capacity-host-resource-admission:070ab622cde3d9d6fbdba0104f30f99d99c43e5664dd2359b25ebf6b30c9c02c"
+      ]
     }
   ],
   "intents": [
@@ -234498,6 +234505,14 @@
       "summary": "Settings → General shows Network access for organizations with trusted networks turned on: admins choose the IP ranges the organization opens from and can require them; members see where it opens from.",
       "sourceSha": "4f608115173aad734bdc351ae3c37c446b43a79d",
       "identity": "org-network-access-settings:9d89a3e2a4c7206967538fbff469192873a5d923d968676788e4d82834ec4082"
+    },
+    {
+      "id": "capacity-host-resource-admission",
+      "digest": "070ab622cde3d9d6fbdba0104f30f99d99c43e5664dd2359b25ebf6b30c9c02c",
+      "type": "minor",
+      "summary": "Linux capacity hosts can join with `codepress host join --slots auto`. The host then admits agents by CPU, memory, disk and pressure instead of a fixed slot count, and shows how many agents it expects to hold before it enrolls.",
+      "sourceSha": "3f93681dd7b72d97684c0b053b780108f1ac61c7",
+      "identity": "capacity-host-resource-admission:070ab622cde3d9d6fbdba0104f30f99d99c43e5664dd2359b25ebf6b30c9c02c"
     }
   ],
   "consumedIntentIds": [
