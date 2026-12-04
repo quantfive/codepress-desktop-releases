@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "122ab9650f6a55fd2f2a21f82a09ee13cfb8226a",
+  "cursorSha": "6f2371169152ee3272265eba98cc42008b6a4795",
   "highWaterVersion": "1.652.1",
   "rows": [
     {
@@ -218816,6 +218816,13 @@
       "sourceSha": "122ab9650f6a55fd2f2a21f82a09ee13cfb8226a",
       "sourcePackageVersion": "1.652.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "6f2371169152ee3272265eba98cc42008b6a4795",
+      "sourcePackageVersion": "1.652.1",
+      "intentIds": [
+        "two-factor-steps-in-row:90348b27583a4b80614e3cf0cec7398bb87c8e91611a60bd71d64871644d993d"
+      ]
     }
   ],
   "intents": [
@@ -235146,6 +235153,14 @@
       "summary": "New passkeys are named for the browser actually used: Chrome, Firefox, Edge and Opera on iPhone and iPad, Brave, Opera and Samsung Internet everywhere, \"iPhone\" or \"iPad\" alone when the browser can't be told apart from Safari, and \"CodePress Terminal on macOS\" or \"on Windows\" for passkeys made through Terminal's own prompt.",
       "sourceSha": "93cc3e887caab21b9808791328c8899cc9418b74",
       "identity": "passkey-names-browser:059fcfeb13232873fb7319ad37176d0d46c68aeb1d72c04a247c0f5805dd9e57"
+    },
+    {
+      "id": "two-factor-steps-in-row",
+      "digest": "90348b27583a4b80614e3cf0cec7398bb87c8e91611a60bd71d64871644d993d",
+      "type": "patch",
+      "summary": "Settings → Account → Two-factor sign-in now opens each setup step, Confirm it's you and any error inside the row whose button started it, scrolled into view, instead of under all three rows.",
+      "sourceSha": "6f2371169152ee3272265eba98cc42008b6a4795",
+      "identity": "two-factor-steps-in-row:90348b27583a4b80614e3cf0cec7398bb87c8e91611a60bd71d64871644d993d"
     }
   ],
   "consumedIntentIds": [
