@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "597cbbcd3018b0da224124e9d42c70bd9762dd69",
+  "cursorSha": "3b2ea4afc18d8257be0cf14ad93413fa6327a7e1",
   "highWaterVersion": "1.649.6",
   "rows": [
     {
@@ -217755,6 +217755,13 @@
       "sourceSha": "597cbbcd3018b0da224124e9d42c70bd9762dd69",
       "sourcePackageVersion": "1.649.6",
       "intentIds": []
+    },
+    {
+      "sourceSha": "3b2ea4afc18d8257be0cf14ad93413fa6327a7e1",
+      "sourcePackageVersion": "1.649.6",
+      "intentIds": [
+        "remove-sse-agent-transport:ee25b9e1caf7f3995a08b8aefd767425208277fa6a9e716db5e22e49dfdfd976"
+      ]
     }
   ],
   "intents": [
@@ -234021,6 +234028,14 @@
       "summary": "Apps: repositories read with members' own GitHub tokens now say so in Add from a repository, Host this repo and Manage hosting. They offer Add your GitHub token, Update your token or Install the GitHub App instead of \"no longer has access\", and they offer production builds only.",
       "sourceSha": "72e0a74042906ee636660064485ff356e53851ac",
       "identity": "token-repositories-apps:d04a992f66657899121c9939684a93072d49631d9982ac1883318484ee4b5988"
+    },
+    {
+      "id": "remove-sse-agent-transport",
+      "digest": "ee25b9e1caf7f3995a08b8aefd767425208277fa6a9e716db5e22e49dfdfd976",
+      "type": "patch",
+      "summary": "Cloud chats and the Orchestrator stream in Terminal now always connect over the WebSocket. The SSE transport behind the Lean Runner SSE flag is gone, so a chat that started on SSE reopens over the WebSocket.",
+      "sourceSha": "3b2ea4afc18d8257be0cf14ad93413fa6327a7e1",
+      "identity": "remove-sse-agent-transport:ee25b9e1caf7f3995a08b8aefd767425208277fa6a9e716db5e22e49dfdfd976"
     }
   ],
   "consumedIntentIds": [
