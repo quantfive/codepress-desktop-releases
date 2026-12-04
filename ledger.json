@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "b801e3637d6ee6cba51fec177813036a6ba99465",
+  "cursorSha": "a48e1957e70d9c1df26568c56ce53ac5749fca8d",
   "highWaterVersion": "1.652.3",
   "rows": [
     {
@@ -218967,6 +218967,13 @@
       "sourceSha": "b801e3637d6ee6cba51fec177813036a6ba99465",
       "sourcePackageVersion": "1.652.2",
       "intentIds": []
+    },
+    {
+      "sourceSha": "a48e1957e70d9c1df26568c56ce53ac5749fca8d",
+      "sourcePackageVersion": "1.652.2",
+      "intentIds": [
+        "rejoined-pool-host-network:904fe2da861f9106e51463594617fe4a977bd0eea26ffe6c752a1fb2f0b3dde4"
+      ]
     }
   ],
   "intents": [
@@ -235313,6 +235320,14 @@
       "summary": "A Linux server that joins a runner pool now brings its host service online on a stock image without the `libatomic1` package: `host join` installs the libraries the CLI's Node ships with (libatomic) next to the service's copy of Node, and `host leave` removes them.",
       "sourceSha": "00797370c327ef20fb02cf83d901b93f6bbc26f1",
       "identity": "linux-host-bundled-libatomic:8725700abd7e33b71b2d454aeba7030799007b35ee9a4c6f0b2e52614d25ce4e"
+    },
+    {
+      "id": "rejoined-pool-host-network",
+      "digest": "904fe2da861f9106e51463594617fe4a977bd0eea26ffe6c752a1fb2f0b3dde4",
+      "type": "patch",
+      "summary": "A Linux pool host that re-joins with its stored join key after being retired now comes back online: its next start moves the guest network to the new host instead of failing with \"Network ownership does not match this host\".",
+      "sourceSha": "a48e1957e70d9c1df26568c56ce53ac5749fca8d",
+      "identity": "rejoined-pool-host-network:904fe2da861f9106e51463594617fe4a977bd0eea26ffe6c752a1fb2f0b3dde4"
     }
   ],
   "consumedIntentIds": [
