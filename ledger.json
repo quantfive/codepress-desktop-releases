@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "078dc033a315dfef550a277edb3ffad046039d3a",
+  "cursorSha": "4f608115173aad734bdc351ae3c37c446b43a79d",
   "highWaterVersion": "1.649.9",
   "rows": [
     {
@@ -218136,6 +218136,18 @@
       "sourceSha": "078dc033a315dfef550a277edb3ffad046039d3a",
       "sourcePackageVersion": "1.649.9",
       "intentIds": []
+    },
+    {
+      "sourceSha": "0f8b7fa9468df4b82d048f8c0da70f36eb46c131",
+      "sourcePackageVersion": "1.649.9",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "4f608115173aad734bdc351ae3c37c446b43a79d",
+      "sourcePackageVersion": "1.649.9",
+      "intentIds": [
+        "org-network-access-settings:9d89a3e2a4c7206967538fbff469192873a5d923d968676788e4d82834ec4082"
+      ]
     }
   ],
   "intents": [
@@ -234426,6 +234438,14 @@
       "summary": "Cloud chat: an answered question card shows the question and what you answered, and a typed reply that becomes the answer stays in the thread.",
       "sourceSha": "106a3463c89532fda2e3c3907c148d8b0f06c071",
       "identity": "question-answer-visible:f15e4232f70d3b84e9b57d54cd11f8d8cb5a8c1f701af0d3911bc75062b3c284"
+    },
+    {
+      "id": "org-network-access-settings",
+      "digest": "9d89a3e2a4c7206967538fbff469192873a5d923d968676788e4d82834ec4082",
+      "type": "patch",
+      "summary": "Settings → General shows Network access for organizations with trusted networks turned on: admins choose the IP ranges the organization opens from and can require them; members see where it opens from.",
+      "sourceSha": "4f608115173aad734bdc351ae3c37c446b43a79d",
+      "identity": "org-network-access-settings:9d89a3e2a4c7206967538fbff469192873a5d923d968676788e4d82834ec4082"
     }
   ],
   "consumedIntentIds": [
