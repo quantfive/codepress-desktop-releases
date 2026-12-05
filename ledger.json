@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "07f7b4bca4948002f2cdb55744eb537d6d3e68bc",
+  "cursorSha": "44115750001ef7ef3bc8424e6181b253f866184d",
   "highWaterVersion": "1.654.3",
   "rows": [
     {
@@ -220865,6 +220865,13 @@
       "sourceSha": "07f7b4bca4948002f2cdb55744eb537d6d3e68bc",
       "sourcePackageVersion": "1.654.2",
       "intentIds": []
+    },
+    {
+      "sourceSha": "44115750001ef7ef3bc8424e6181b253f866184d",
+      "sourcePackageVersion": "1.654.2",
+      "intentIds": [
+        "broker-relaunch-readiness-followup:62022bf5083a2ba102e42b14db65c7bc196492d6bea1f2312f5a83dbbcae7192"
+      ]
     }
   ],
   "intents": [
@@ -237419,6 +237426,14 @@
       "summary": "Allow initiative `parent` metadata and organization reference mentions through the remote-tool bridge without tripping `nested_forwarding_refused`, and advertise `remote_kickoff_parent_v1.bridge_v1` so Auto placement skips older machines cleanly.",
       "sourceSha": "837081c9b8e2e737801d62bc24d1dd5cb974f58d",
       "identity": "fix-nested-forwarding-parent:5986b777c23e271d0431c19989bc4a44100abe6177b9c3fe65d72a424362c0d3"
+    },
+    {
+      "id": "broker-relaunch-readiness-followup",
+      "digest": "62022bf5083a2ba102e42b14db65c7bc196492d6bea1f2312f5a83dbbcae7192",
+      "type": "patch",
+      "summary": "Guard malformed `broker-selected.json` records in `BrokerGenerationManager.spawnTab` so they fall back to a connected broker or report unavailable instead of claiming a broker generation is connecting forever, and soften the connecting-timeout relaunch refusal so it no longer assumes an update is in progress.",
+      "sourceSha": "44115750001ef7ef3bc8424e6181b253f866184d",
+      "identity": "broker-relaunch-readiness-followup:62022bf5083a2ba102e42b14db65c7bc196492d6bea1f2312f5a83dbbcae7192"
     }
   ],
   "consumedIntentIds": [
