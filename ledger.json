@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "1340e3adc5d5dd3bc5b2a68a79074dcfb8c33036",
+  "cursorSha": "0111c688ce11c461e1db3af47517b819297a7d1c",
   "highWaterVersion": "1.655.0",
   "rows": [
     {
@@ -221824,6 +221824,18 @@
       "sourceSha": "1340e3adc5d5dd3bc5b2a68a79074dcfb8c33036",
       "sourcePackageVersion": "1.655.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "1a8e4cc2d89678b00250c1e1b66868b28dd74a23",
+      "sourcePackageVersion": "1.655.0",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "0111c688ce11c461e1db3af47517b819297a7d1c",
+      "sourcePackageVersion": "1.655.0",
+      "intentIds": [
+        "team-mcp-tool-annotations:516607909b03fb93ab76f4528e9c751d7ae070b834f9aa3659c4a769626c7423"
+      ]
     }
   ],
   "intents": [
@@ -238442,6 +238454,14 @@
       "summary": "Linux capacity hosts joined with `host join --slots auto` fit more agents: each session and automation job now reserves a smaller CPU share (700m) instead of its full CPU limit, while a per-guest CPU cap lets each guest burst to 2 cores. Admission uses measured boot time, VM overhead and CPU pressure, the live memory check respects the service's cgroup memory limit, and a host runs at most 4 sessions at once however much room it has. Hosts joined earlier keep their current CPU reservation until they join again; the 4-session cap applies to them too.",
       "sourceSha": "8b5c5d76921d45c627f7294e97ddfda7242bb090",
       "identity": "runner-pool-cpu-share:f72d97852b0f775482d81574fc4ed54733c13c0b174b86d7a9a201e9e9ab200b"
+    },
+    {
+      "id": "team-mcp-tool-annotations",
+      "digest": "516607909b03fb93ab76f4528e9c751d7ae070b834f9aa3659c4a769626c7423",
+      "type": "patch",
+      "summary": "The team integrations MCP that Terminal gives agents (`codepress-team`) now lists its four tools with a title and the standard MCP hints (read-only, destructive, idempotent, open-world), matching the CodePress backend, so agent clients can tell which calls are safe to run without asking.",
+      "sourceSha": "0111c688ce11c461e1db3af47517b819297a7d1c",
+      "identity": "team-mcp-tool-annotations:516607909b03fb93ab76f4528e9c751d7ae070b834f9aa3659c4a769626c7423"
     }
   ],
   "consumedIntentIds": [
