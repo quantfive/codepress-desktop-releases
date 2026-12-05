@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "1b5c0c689468ee12af54ac4c612f7ecedc328fe4",
+  "cursorSha": "3853fc08ca2424efae0c4ef3cf7b737e1fd10781",
   "highWaterVersion": "1.654.7",
   "rows": [
     {
@@ -221278,6 +221278,13 @@
       "intentIds": [
         "live-tool-rows:d9ad24fc4502f55c2eba483e5d152c2ac742167583ff9765aa79dc6a2bb92055"
       ]
+    },
+    {
+      "sourceSha": "3853fc08ca2424efae0c4ef3cf7b737e1fd10781",
+      "sourcePackageVersion": "1.654.6",
+      "intentIds": [
+        "retire-org-flags-batch-b:9a27044a7f2ed7ca9897a03ebf53acdf9b95bd52701fc941b9b61f49a1da17f5"
+      ]
     }
   ],
   "intents": [
@@ -237864,6 +237871,14 @@
       "summary": "While an agent works, its current tool group shows its newest three calls under the summary line, with the running one spinning, and folds back to the summary once the group settles. Calls made in parallel each spin until they finish, the detail text after \"·\" is easier to read, and a sub-agent transcript shows a call's output without a tool icon or a second \"failed\".",
       "sourceSha": "1b5c0c689468ee12af54ac4c612f7ecedc328fe4",
       "identity": "live-tool-rows:d9ad24fc4502f55c2eba483e5d152c2ac742167583ff9765aa79dc6a2bb92055"
+    },
+    {
+      "id": "retire-org-flags-batch-b",
+      "digest": "9a27044a7f2ed7ca9897a03ebf53acdf9b95bd52701fc941b9b61f49a1da17f5",
+      "type": "patch",
+      "summary": "Smart notifications, voice dictation and Talk, Tailscale hostnames, IP allowlists, local Kimi Orchestrators, Team subscription leases and sub-agent management no longer wait on organization feature flags; they are always available.",
+      "sourceSha": "3853fc08ca2424efae0c4ef3cf7b737e1fd10781",
+      "identity": "retire-org-flags-batch-b:9a27044a7f2ed7ca9897a03ebf53acdf9b95bd52701fc941b9b61f49a1da17f5"
     }
   ],
   "consumedIntentIds": [
