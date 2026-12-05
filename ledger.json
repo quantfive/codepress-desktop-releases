@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "7ce564a9f02eb5a8a5373b2450e825813dd14217",
+  "cursorSha": "34ea36db3ae54566309694dd541f411fe9340d71",
   "highWaterVersion": "1.655.3",
   "rows": [
     {
@@ -222077,6 +222077,13 @@
       "sourceSha": "7ce564a9f02eb5a8a5373b2450e825813dd14217",
       "sourcePackageVersion": "1.655.2",
       "intentIds": []
+    },
+    {
+      "sourceSha": "34ea36db3ae54566309694dd541f411fe9340d71",
+      "sourcePackageVersion": "1.655.2",
+      "intentIds": [
+        "gemini-usage-push:104772ad6e29234170403e9ce0867b869f3bfaafbe8d1a19017eb405ab760b14"
+      ]
     }
   ],
   "intents": [
@@ -238719,6 +238726,14 @@
       "summary": "The agents' browser now recovers when a page stops responding. If a navigate, evaluate, snapshot, click, fill, press or screenshot call times out, Terminal checks whether the browser, its cookie store or just that agent's tab stopped answering. It replaces a stuck tab or restarts a browser that stopped answering, then tries the call once more. When it can't fix the problem, the error now says why, for example that Chrome's cookie store is waiting on a locked system keyring, instead of a bare timeout.",
       "sourceSha": "500e9ffa5c481f2bb52ba0267e90c40bc4b3c772",
       "identity": "browser-timeout-recovery:24fd90dcc15c0b8ae7e3cba14fd12a19d82a2466459867ecf80540fc48e729cf"
+    },
+    {
+      "id": "gemini-usage-push",
+      "digest": "104772ad6e29234170403e9ce0867b869f3bfaafbe8d1a19017eb405ab760b14",
+      "type": "patch",
+      "summary": "A Personal or Team Google account you use in Terminal now shows its Gemini usage on the web and the phone (You → Agent accounts → Google). When this machine reads the account's usage, it sends the 5-hour, weekly and shared Claude & GPT readings to CodePress, and reads them again shortly after a Gemini turn ends. Only the percentages, reset times and labels are sent. The reading is for display only, so a full week never changes which account is used.",
+      "sourceSha": "34ea36db3ae54566309694dd541f411fe9340d71",
+      "identity": "gemini-usage-push:104772ad6e29234170403e9ce0867b869f3bfaafbe8d1a19017eb405ab760b14"
     }
   ],
   "consumedIntentIds": [
