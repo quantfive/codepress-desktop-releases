@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "88a18006cc0b1499fb1b0d18b1c14e61ed03f615",
+  "cursorSha": "bdb54f1bc58c52eb316609ec4d083766fabe69d5",
   "highWaterVersion": "1.654.0",
   "rows": [
     {
@@ -220451,6 +220451,13 @@
       "sourceSha": "88a18006cc0b1499fb1b0d18b1c14e61ed03f615",
       "sourcePackageVersion": "1.653.4",
       "intentIds": []
+    },
+    {
+      "sourceSha": "bdb54f1bc58c52eb316609ec4d083766fabe69d5",
+      "sourcePackageVersion": "1.653.4",
+      "intentIds": [
+        "hook-node-survives-upgrades:640ca3128a7080a596cab9f518f047077dcde41ff0479eab58f533b1e676de55"
+      ]
     }
   ],
   "intents": [
@@ -236965,6 +236972,14 @@
       "summary": "An automation run's steps show as a graph and a timeline: parallel branches side by side in a group, a map's items as a group, child automation runs as links, and each step's duration on a time axis. Narrow panes get a vertical list and a compact timeline.",
       "sourceSha": "3e3599c9fe5c7a63fb101488fb5e8716ad495f90",
       "identity": "automation-run-steps-graph:c71467a1650069ed7cd7e95cbfecb465786a798b5ddc98a83b8eaf865980d4fb"
+    },
+    {
+      "id": "hook-node-survives-upgrades",
+      "digest": "640ca3128a7080a596cab9f518f047077dcde41ff0479eab58f533b1e676de55",
+      "type": "patch",
+      "summary": "Agent hooks keep working after Terminal updates. On a CLI install, hook commands now start Terminal's `current` node instead of one release's own node, which the updater later removes. Before any hook is written, Terminal checks that its node exists. Terminal also counts a hook whose node is missing as not installed, and the running Terminal rewrites it within about five minutes, without a restart. An older Terminal no longer replaces a newer Terminal's working hooks.",
+      "sourceSha": "bdb54f1bc58c52eb316609ec4d083766fabe69d5",
+      "identity": "hook-node-survives-upgrades:640ca3128a7080a596cab9f518f047077dcde41ff0479eab58f533b1e676de55"
     }
   ],
   "consumedIntentIds": [
