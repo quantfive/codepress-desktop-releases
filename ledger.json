@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "10632db76db1069292c592f7d190ed6f772fcc3a",
+  "cursorSha": "837081c9b8e2e737801d62bc24d1dd5cb974f58d",
   "highWaterVersion": "1.654.2",
   "rows": [
     {
@@ -220751,6 +220751,13 @@
       "intentIds": [
         "automations-page-cleanup:34fb45d2e3d5efd84da26227a7e680bb8ea600e74b63224ede13b3e63e95f638"
       ]
+    },
+    {
+      "sourceSha": "837081c9b8e2e737801d62bc24d1dd5cb974f58d",
+      "sourcePackageVersion": "1.654.1",
+      "intentIds": [
+        "fix-nested-forwarding-parent:5986b777c23e271d0431c19989bc4a44100abe6177b9c3fe65d72a424362c0d3"
+      ]
     }
   ],
   "intents": [
@@ -237297,6 +237304,14 @@
       "summary": "Automations: run status pills use the theme's status colours, triggers read as \"GitHub · PR opened\" or the schedule in words, an automation's Overview gains a Connections card and its last three runs, the landing lists what needs attention first, and run tables turn into cards wherever their columns stop fitting. A run's steps graph now loads when a run opens, not with the Automations page.",
       "sourceSha": "10632db76db1069292c592f7d190ed6f772fcc3a",
       "identity": "automations-page-cleanup:34fb45d2e3d5efd84da26227a7e680bb8ea600e74b63224ede13b3e63e95f638"
+    },
+    {
+      "id": "fix-nested-forwarding-parent",
+      "digest": "5986b777c23e271d0431c19989bc4a44100abe6177b9c3fe65d72a424362c0d3",
+      "type": "patch",
+      "summary": "Allow initiative `parent` metadata and organization reference mentions through the remote-tool bridge without tripping `nested_forwarding_refused`, and advertise `remote_kickoff_parent_v1.bridge_v1` so Auto placement skips older machines cleanly.",
+      "sourceSha": "837081c9b8e2e737801d62bc24d1dd5cb974f58d",
+      "identity": "fix-nested-forwarding-parent:5986b777c23e271d0431c19989bc4a44100abe6177b9c3fe65d72a424362c0d3"
     }
   ],
   "consumedIntentIds": [
