@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "d65c83c4bd8e0d3d390a3f121c85ee7018cfc0e7",
-  "highWaterVersion": "1.655.1",
+  "highWaterVersion": "1.655.2",
   "rows": [
     {
       "schemaVersion": 1,
@@ -121322,6 +121322,49 @@
           }
         ]
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:d65c83c4bd8e0d3d390a3f121c85ee7018cfc0e7",
+      "kind": "main",
+      "sequence": 2895,
+      "sourceSha": "d65c83c4bd8e0d3d390a3f121c85ee7018cfc0e7",
+      "sourcePackageVersion": "1.655.1",
+      "version": "1.655.2",
+      "batch": {
+        "intentIds": [
+          "linux-chrome-basic-password-store:5d9041bbcbf1e228c0ea9c275853119e39e0196fbd4793b40972d65d211871de"
+        ],
+        "notesIntentIds": [
+          "linux-chrome-basic-password-store:5d9041bbcbf1e228c0ea9c275853119e39e0196fbd4793b40972d65d211871de"
+        ],
+        "throughSourceSha": "d65c83c4bd8e0d3d390a3f121c85ee7018cfc0e7",
+        "previousThroughSourceSha": "0111c688ce11c461e1db3af47517b819297a7d1c",
+        "baselineVersion": "1.655.1",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-05T22:09:17.773Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "47575176383",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-06T22:09:09.201Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -240637,7 +240680,8 @@
     "app-settings-versions-updates:43cc4c8e74071e943b37f9c454a79892dcccb7121c7176cd683c302e35ab200a",
     "join-default-fits-doctor:48a22a1c58b778ae1e9876d05ab3b4e417775be5692750b221bf76eb1401508a",
     "runner-pool-cpu-share:f72d97852b0f775482d81574fc4ed54733c13c0b174b86d7a9a201e9e9ab200b",
-    "team-mcp-tool-annotations:516607909b03fb93ab76f4528e9c751d7ae070b834f9aa3659c4a769626c7423"
+    "team-mcp-tool-annotations:516607909b03fb93ab76f4528e9c751d7ae070b834f9aa3659c4a769626c7423",
+    "linux-chrome-basic-password-store:5d9041bbcbf1e228c0ea9c275853119e39e0196fbd4793b40972d65d211871de"
   ],
-  "consumedThroughSha": "0111c688ce11c461e1db3af47517b819297a7d1c"
+  "consumedThroughSha": "d65c83c4bd8e0d3d390a3f121c85ee7018cfc0e7"
 }
