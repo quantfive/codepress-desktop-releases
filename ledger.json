@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "8a0917c9a3a50e3a7cc9fe8e73af52f4d075bb44",
+  "cursorSha": "e50ad7031f2ed61e368b058f05d53f90fc51b83c",
   "highWaterVersion": "1.654.8",
   "rows": [
     {
@@ -221558,6 +221558,13 @@
       "sourceSha": "8a0917c9a3a50e3a7cc9fe8e73af52f4d075bb44",
       "sourcePackageVersion": "1.654.8",
       "intentIds": []
+    },
+    {
+      "sourceSha": "e50ad7031f2ed61e368b058f05d53f90fc51b83c",
+      "sourcePackageVersion": "1.654.8",
+      "intentIds": [
+        "app-settings-versions-updates:43cc4c8e74071e943b37f9c454a79892dcccb7121c7176cd683c302e35ab200a"
+      ]
     }
   ],
   "intents": [
@@ -238152,6 +238159,14 @@
       "summary": "Smart notifications, voice dictation and Talk, Tailscale hostnames, IP allowlists, local Kimi Orchestrators, Team subscription leases and sub-agent management no longer wait on organization feature flags; they are always available.",
       "sourceSha": "3853fc08ca2424efae0c4ef3cf7b737e1fd10781",
       "identity": "retire-org-flags-batch-b:9a27044a7f2ed7ca9897a03ebf53acdf9b95bd52701fc941b9b61f49a1da17f5"
+    },
+    {
+      "id": "app-settings-versions-updates",
+      "digest": "43cc4c8e74071e943b37f9c454a79892dcccb7121c7176cd683c302e35ab200a",
+      "type": "patch",
+      "summary": "An App's Settings → Versions now lists its offered and required updates and its update history. **Review update** shows what an update or undo changes before anything starts. Required updates show their reason and status with **Contact support** and never **Undo**. Creating a pull request, undoing and merging continue on CodePress in your browser.",
+      "sourceSha": "e50ad7031f2ed61e368b058f05d53f90fc51b83c",
+      "identity": "app-settings-versions-updates:43cc4c8e74071e943b37f9c454a79892dcccb7121c7176cd683c302e35ab200a"
     }
   ],
   "consumedIntentIds": [
