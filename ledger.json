@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "94a386a998c04e2e1555cd84ef92d32617af985d",
-  "highWaterVersion": "1.654.5",
+  "highWaterVersion": "1.654.6",
   "rows": [
     {
       "schemaVersion": 1,
@@ -120932,6 +120932,49 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:94a386a998c04e2e1555cd84ef92d32617af985d",
+      "kind": "main",
+      "sequence": 2888,
+      "sourceSha": "94a386a998c04e2e1555cd84ef92d32617af985d",
+      "sourcePackageVersion": "1.654.5",
+      "version": "1.654.6",
+      "batch": {
+        "intentIds": [
+          "tool-call-rows:78302b6588706a1700cb7899ca3ca1a882cc8dd73de8e4ec6140b863d66f91a3"
+        ],
+        "notesIntentIds": [
+          "tool-call-rows:78302b6588706a1700cb7899ca3ca1a882cc8dd73de8e4ec6140b863d66f91a3"
+        ],
+        "throughSourceSha": "94a386a998c04e2e1555cd84ef92d32617af985d",
+        "previousThroughSourceSha": "d33af86ed59ec1d290c57ab1ee2d0fc55469e8fd",
+        "baselineVersion": "1.654.5",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-05T05:38:45.576Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "47484820950",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-06T05:38:37.591Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -239735,7 +239778,8 @@
     "automations-page-cleanup:34fb45d2e3d5efd84da26227a7e680bb8ea600e74b63224ede13b3e63e95f638",
     "fix-nested-forwarding-parent:5986b777c23e271d0431c19989bc4a44100abe6177b9c3fe65d72a424362c0d3",
     "broker-relaunch-readiness-followup:62022bf5083a2ba102e42b14db65c7bc196492d6bea1f2312f5a83dbbcae7192",
-    "fix-terminal-pr-metadata-storage:82823b7871a11ab266a512eca0c66ce63639d3fc4e92150a7e32e1247e13b1a8"
+    "fix-terminal-pr-metadata-storage:82823b7871a11ab266a512eca0c66ce63639d3fc4e92150a7e32e1247e13b1a8",
+    "tool-call-rows:78302b6588706a1700cb7899ca3ca1a882cc8dd73de8e4ec6140b863d66f91a3"
   ],
-  "consumedThroughSha": "d33af86ed59ec1d290c57ab1ee2d0fc55469e8fd"
+  "consumedThroughSha": "94a386a998c04e2e1555cd84ef92d32617af985d"
 }
