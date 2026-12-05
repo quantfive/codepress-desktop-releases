@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "87c66844589f4beeeba11219c8d87e39270da58a",
+  "cursorSha": "94a386a998c04e2e1555cd84ef92d32617af985d",
   "highWaterVersion": "1.654.5",
   "rows": [
     {
@@ -221077,6 +221077,13 @@
       "sourceSha": "87c66844589f4beeeba11219c8d87e39270da58a",
       "sourcePackageVersion": "1.654.5",
       "intentIds": []
+    },
+    {
+      "sourceSha": "94a386a998c04e2e1555cd84ef92d32617af985d",
+      "sourcePackageVersion": "1.654.5",
+      "intentIds": [
+        "tool-call-rows:78302b6588706a1700cb7899ca3ca1a882cc8dd73de8e4ec6140b863d66f91a3"
+      ]
     }
   ],
   "intents": [
@@ -237647,6 +237654,14 @@
       "summary": "Store Terminal PR origin metadata out-of-band instead of stamping hidden HTML comments into GitHub PR bodies, stop emitting `codepress-pr-source: terminal`, default omitted source markers on agent-owned PRs to `terminal`, strip legacy Terminal metadata comments, and strip `claude.ai` session links from PR bodies.",
       "sourceSha": "d33af86ed59ec1d290c57ab1ee2d0fc55469e8fd",
       "identity": "fix-terminal-pr-metadata-storage:82823b7871a11ab266a512eca0c66ce63639d3fc4e92150a7e32e1247e13b1a8"
+    },
+    {
+      "id": "tool-call-rows",
+      "digest": "78302b6588706a1700cb7899ca3ca1a882cc8dd73de8e4ec6140b863d66f91a3",
+      "type": "patch",
+      "summary": "Tool calls in chats and Orchestrator threads now read as quiet rows: an icon for the kind of call, a verb, and what it worked on in monospace (the file, command, pattern, link, PR or issue). Edits show the lines added and removed, and a call that errored shows ✕ and \"failed\".",
+      "sourceSha": "94a386a998c04e2e1555cd84ef92d32617af985d",
+      "identity": "tool-call-rows:78302b6588706a1700cb7899ca3ca1a882cc8dd73de8e4ec6140b863d66f91a3"
     }
   ],
   "consumedIntentIds": [
