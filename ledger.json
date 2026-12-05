@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "0d0f7284785b2f101b731e4d817d76c5f3041114",
+  "cursorSha": "3e3599c9fe5c7a63fb101488fb5e8716ad495f90",
   "highWaterVersion": "1.653.4",
   "rows": [
     {
@@ -220384,6 +220384,13 @@
       "sourceSha": "0d0f7284785b2f101b731e4d817d76c5f3041114",
       "sourcePackageVersion": "1.653.3",
       "intentIds": []
+    },
+    {
+      "sourceSha": "3e3599c9fe5c7a63fb101488fb5e8716ad495f90",
+      "sourcePackageVersion": "1.653.3",
+      "intentIds": [
+        "automation-run-steps-graph:c71467a1650069ed7cd7e95cbfecb465786a798b5ddc98a83b8eaf865980d4fb"
+      ]
     }
   ],
   "intents": [
@@ -236890,6 +236897,14 @@
       "summary": "An App whose build failed now says \"Build failed\" with the reason on its card and App page, instead of \"Building your app\" forever. The App page adds Retry build, Ask agent to fix (opens the App's chat with the failure) and Build logs.",
       "sourceSha": "3e120bccfbf7b8a3d5fdfe2538051d2cb78d099f",
       "identity": "app-build-failed-card:1097501929c2dd1def9da5d812086e21bdfbfd5e4a7ed21f7e2fa23e642b588f"
+    },
+    {
+      "id": "automation-run-steps-graph",
+      "digest": "c71467a1650069ed7cd7e95cbfecb465786a798b5ddc98a83b8eaf865980d4fb",
+      "type": "minor",
+      "summary": "An automation run's steps show as a graph and a timeline: parallel branches side by side in a group, a map's items as a group, child automation runs as links, and each step's duration on a time axis. Narrow panes get a vertical list and a compact timeline.",
+      "sourceSha": "3e3599c9fe5c7a63fb101488fb5e8716ad495f90",
+      "identity": "automation-run-steps-graph:c71467a1650069ed7cd7e95cbfecb465786a798b5ddc98a83b8eaf865980d4fb"
     }
   ],
   "consumedIntentIds": [
