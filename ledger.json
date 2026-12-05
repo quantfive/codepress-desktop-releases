@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "1be4954980330dccf58bbe6372371969e39943ed",
+  "cursorSha": "1b5c0c689468ee12af54ac4c612f7ecedc328fe4",
   "highWaterVersion": "1.654.6",
   "rows": [
     {
@@ -221224,6 +221224,13 @@
       "sourceSha": "1be4954980330dccf58bbe6372371969e39943ed",
       "sourcePackageVersion": "1.654.6",
       "intentIds": []
+    },
+    {
+      "sourceSha": "1b5c0c689468ee12af54ac4c612f7ecedc328fe4",
+      "sourcePackageVersion": "1.654.6",
+      "intentIds": [
+        "live-tool-rows:d9ad24fc4502f55c2eba483e5d152c2ac742167583ff9765aa79dc6a2bb92055"
+      ]
     }
   ],
   "intents": [
@@ -237802,6 +237809,14 @@
       "summary": "Tool calls in chats and Orchestrator threads now read as quiet rows: an icon for the kind of call, a verb, and what it worked on in monospace (the file, command, pattern, link, PR or issue). Edits show the lines added and removed, and a call that errored shows ✕ and \"failed\".",
       "sourceSha": "94a386a998c04e2e1555cd84ef92d32617af985d",
       "identity": "tool-call-rows:78302b6588706a1700cb7899ca3ca1a882cc8dd73de8e4ec6140b863d66f91a3"
+    },
+    {
+      "id": "live-tool-rows",
+      "digest": "d9ad24fc4502f55c2eba483e5d152c2ac742167583ff9765aa79dc6a2bb92055",
+      "type": "patch",
+      "summary": "While an agent works, its current tool group shows its newest three calls under the summary line, with the running one spinning, and folds back to the summary once the group settles. Calls made in parallel each spin until they finish, the detail text after \"·\" is easier to read, and a sub-agent transcript shows a call's output without a tool icon or a second \"failed\".",
+      "sourceSha": "1b5c0c689468ee12af54ac4c612f7ecedc328fe4",
+      "identity": "live-tool-rows:d9ad24fc4502f55c2eba483e5d152c2ac742167583ff9765aa79dc6a2bb92055"
     }
   ],
   "consumedIntentIds": [
