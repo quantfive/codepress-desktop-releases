@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "c26f910f930ecf39365f4efe6201e787d29611f8",
+  "cursorSha": "15a72b183a0b10620cb2a4489df91a29a9ab342f",
   "highWaterVersion": "1.655.4",
   "rows": [
     {
@@ -222142,6 +222142,13 @@
       "sourceSha": "c26f910f930ecf39365f4efe6201e787d29611f8",
       "sourcePackageVersion": "1.655.2",
       "intentIds": []
+    },
+    {
+      "sourceSha": "15a72b183a0b10620cb2a4489df91a29a9ab342f",
+      "sourcePackageVersion": "1.655.2",
+      "intentIds": [
+        "hold-timers-while-needs-you:c81563c9ac6b3d4c30f7b418876bd7a1c31eb9c9f0a6930fbdba551c4eac57d6"
+      ]
     }
   ],
   "intents": [
@@ -238792,6 +238799,14 @@
       "summary": "A Personal or Team Google account you use in Terminal now shows its Gemini usage on the web and the phone (You → Agent accounts → Google). When this machine reads the account's usage, it sends the 5-hour, weekly and shared Claude & GPT readings to CodePress, and reads them again shortly after a Gemini turn ends. Only the percentages, reset times and labels are sent. The reading is for display only, so a full week never changes which account is used.",
       "sourceSha": "34ea36db3ae54566309694dd541f411fe9340d71",
       "identity": "gemini-usage-push:104772ad6e29234170403e9ce0867b869f3bfaafbe8d1a19017eb405ab760b14"
+    },
+    {
+      "id": "hold-timers-while-needs-you",
+      "digest": "c81563c9ac6b3d4c30f7b418876bd7a1c31eb9c9f0a6930fbdba551c4eac57d6",
+      "type": "patch",
+      "summary": "An Orchestrator that is waiting on you no longer wakes itself on a timer. While a project shows Needs you (a question, a plan to approve, a land to confirm), the project check, the quiet-worker check and the step-overdue check stay quiet instead of spending turns that cannot move anything. Once you answer or dismiss, they resume one window later. Your workers' reports and your own messages still reach the Orchestrator straight away.",
+      "sourceSha": "15a72b183a0b10620cb2a4489df91a29a9ab342f",
+      "identity": "hold-timers-while-needs-you:c81563c9ac6b3d4c30f7b418876bd7a1c31eb9c9f0a6930fbdba551c4eac57d6"
     }
   ],
   "consumedIntentIds": [
