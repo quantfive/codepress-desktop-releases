@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "b89ced606ca9a6391f2cc4386205e69b78a450f7",
+  "cursorSha": "d33af86ed59ec1d290c57ab1ee2d0fc55469e8fd",
   "highWaterVersion": "1.654.4",
   "rows": [
     {
@@ -220965,6 +220965,23 @@
       "sourceSha": "b89ced606ca9a6391f2cc4386205e69b78a450f7",
       "sourcePackageVersion": "1.654.4",
       "intentIds": []
+    },
+    {
+      "sourceSha": "63d9d7fa355f46b195eb3a533974a5ef46971017",
+      "sourcePackageVersion": "1.654.4",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "33debe7c649e8d3051d4ef6dab7a7fc64615d962",
+      "sourcePackageVersion": "1.654.4",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "d33af86ed59ec1d290c57ab1ee2d0fc55469e8fd",
+      "sourcePackageVersion": "1.654.4",
+      "intentIds": [
+        "fix-terminal-pr-metadata-storage:82823b7871a11ab266a512eca0c66ce63639d3fc4e92150a7e32e1247e13b1a8"
+      ]
     }
   ],
   "intents": [
@@ -237527,6 +237544,14 @@
       "summary": "Guard malformed `broker-selected.json` records in `BrokerGenerationManager.spawnTab` so they fall back to a connected broker or report unavailable instead of claiming a broker generation is connecting forever, and soften the connecting-timeout relaunch refusal so it no longer assumes an update is in progress.",
       "sourceSha": "44115750001ef7ef3bc8424e6181b253f866184d",
       "identity": "broker-relaunch-readiness-followup:62022bf5083a2ba102e42b14db65c7bc196492d6bea1f2312f5a83dbbcae7192"
+    },
+    {
+      "id": "fix-terminal-pr-metadata-storage",
+      "digest": "82823b7871a11ab266a512eca0c66ce63639d3fc4e92150a7e32e1247e13b1a8",
+      "type": "patch",
+      "summary": "Store Terminal PR origin metadata out-of-band instead of stamping hidden HTML comments into GitHub PR bodies, stop emitting `codepress-pr-source: terminal`, default omitted source markers on agent-owned PRs to `terminal`, strip legacy Terminal metadata comments, and strip `claude.ai` session links from PR bodies.",
+      "sourceSha": "d33af86ed59ec1d290c57ab1ee2d0fc55469e8fd",
+      "identity": "fix-terminal-pr-metadata-storage:82823b7871a11ab266a512eca0c66ce63639d3fc4e92150a7e32e1247e13b1a8"
     }
   ],
   "consumedIntentIds": [
