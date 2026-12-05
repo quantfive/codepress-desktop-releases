@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "47b348b737620f16852e0dbca94d56067c05800c",
+  "cursorSha": "c0ce3d35692387bfb61269a9bf6ce98de4738884",
   "highWaterVersion": "1.654.9",
   "rows": [
     {
@@ -221670,6 +221670,13 @@
       "sourceSha": "47b348b737620f16852e0dbca94d56067c05800c",
       "sourcePackageVersion": "1.654.9",
       "intentIds": []
+    },
+    {
+      "sourceSha": "c0ce3d35692387bfb61269a9bf6ce98de4738884",
+      "sourcePackageVersion": "1.654.9",
+      "intentIds": [
+        "join-default-fits-doctor:48a22a1c58b778ae1e9876d05ab3b4e417775be5692750b221bf76eb1401508a"
+      ]
     }
   ],
   "intents": [
@@ -238272,6 +238279,14 @@
       "summary": "An App's Settings → Versions now lists its offered and required updates and its update history. **Review update** shows what an update or undo changes before anything starts. Required updates show their reason and status with **Contact support** and never **Undo**. Creating a pull request, undoing and merging continue on CodePress in your browser.",
       "sourceSha": "e50ad7031f2ed61e368b058f05d53f90fc51b83c",
       "identity": "app-settings-versions-updates:43cc4c8e74071e943b37f9c454a79892dcccb7121c7176cd683c302e35ab200a"
+    },
+    {
+      "id": "join-default-fits-doctor",
+      "digest": "48a22a1c58b778ae1e9876d05ab3b4e417775be5692750b221bf76eb1401508a",
+      "type": "patch",
+      "summary": "A stock `host join` on a small Linux machine now sizes its memory budget to fit the available memory doctor checks, so the new host passes `host doctor`.",
+      "sourceSha": "c0ce3d35692387bfb61269a9bf6ce98de4738884",
+      "identity": "join-default-fits-doctor:48a22a1c58b778ae1e9876d05ab3b4e417775be5692750b221bf76eb1401508a"
     }
   ],
   "consumedIntentIds": [
