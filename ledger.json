@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "d0a14410fc7314a7f4020907c8f2f0c78b566cd8",
-  "highWaterVersion": "1.654.1",
+  "highWaterVersion": "1.654.2",
   "rows": [
     {
       "schemaVersion": 1,
@@ -120710,6 +120710,49 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:d0a14410fc7314a7f4020907c8f2f0c78b566cd8",
+      "kind": "main",
+      "sequence": 2884,
+      "sourceSha": "d0a14410fc7314a7f4020907c8f2f0c78b566cd8",
+      "sourcePackageVersion": "1.654.1",
+      "version": "1.654.2",
+      "batch": {
+        "intentIds": [
+          "fix-broker-symlink-recovery:f6b241f37489d3acd54985ccf69ee7afc900edf43e5dc9ed8a10e407bb93c1e0"
+        ],
+        "notesIntentIds": [
+          "fix-broker-symlink-recovery:f6b241f37489d3acd54985ccf69ee7afc900edf43e5dc9ed8a10e407bb93c1e0"
+        ],
+        "throughSourceSha": "d0a14410fc7314a7f4020907c8f2f0c78b566cd8",
+        "previousThroughSourceSha": "b7433cc464e58123ba32b46fd3baa7b871c1fb56",
+        "baselineVersion": "1.654.1",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-05T03:59:07.394Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "47476112582",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-06T03:58:59.073Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -239288,7 +239331,8 @@
     "app-build-failed-card:1097501929c2dd1def9da5d812086e21bdfbfd5e4a7ed21f7e2fa23e642b588f",
     "automation-run-steps-graph:c71467a1650069ed7cd7e95cbfecb465786a798b5ddc98a83b8eaf865980d4fb",
     "hook-node-survives-upgrades:640ca3128a7080a596cab9f518f047077dcde41ff0479eab58f533b1e676de55",
-    "terminal-toolchains-on-first-use:5950cae4e7beafdb311a2e8e44360d9fbeab27bbf263f490eb961d53425fa384"
+    "terminal-toolchains-on-first-use:5950cae4e7beafdb311a2e8e44360d9fbeab27bbf263f490eb961d53425fa384",
+    "fix-broker-symlink-recovery:f6b241f37489d3acd54985ccf69ee7afc900edf43e5dc9ed8a10e407bb93c1e0"
   ],
-  "consumedThroughSha": "b7433cc464e58123ba32b46fd3baa7b871c1fb56"
+  "consumedThroughSha": "d0a14410fc7314a7f4020907c8f2f0c78b566cd8"
 }
