@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "33f5489103a7c92767b2d6ee74204a60daf5666c",
+  "cursorSha": "9964fa5008c6173011855ad7c772f5a53dd24cc3",
   "highWaterVersion": "1.653.2",
   "rows": [
     {
@@ -220220,6 +220220,13 @@
       "sourceSha": "33f5489103a7c92767b2d6ee74204a60daf5666c",
       "sourcePackageVersion": "1.653.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "9964fa5008c6173011855ad7c772f5a53dd24cc3",
+      "sourcePackageVersion": "1.653.1",
+      "intentIds": [
+        "apps-deploy-queued:3ee66651187acfa68f335bae13da437eced149594f987e0ba74f22d84ce8ad43"
+      ]
     }
   ],
   "intents": [
@@ -236710,6 +236717,14 @@
       "summary": "Automations has a Map: switch the page header from Overview to Map to see every automation you can see, the triggers and events that start each one and the automations it calls, coloured by whether it is running or failed. Select one to see what it connects to and open it. In a narrow pane the Map is a list of chains instead.",
       "sourceSha": "7a3a7dd5d500e4738596c7e3c6773ab6e191c0a3",
       "identity": "automations-map-view:5d6b1e10cf24cd5a2c8f63d747a16e23fd4f6e93b0c187d468f91e10f56f81e3"
+    },
+    {
+      "id": "apps-deploy-queued",
+      "digest": "3ee66651187acfa68f335bae13da437eced149594f987e0ba74f22d84ce8ad43",
+      "type": "patch",
+      "summary": "Apps: a Deploy that waits for a free build slot now reads \"Deploy queued\" with why it waits, in the Add-from-repository dialog and the App's hosting panel, and starts by itself instead of failing. A build-limit refusal says when to try again in your local time.",
+      "sourceSha": "9964fa5008c6173011855ad7c772f5a53dd24cc3",
+      "identity": "apps-deploy-queued:3ee66651187acfa68f335bae13da437eced149594f987e0ba74f22d84ce8ad43"
     }
   ],
   "consumedIntentIds": [
