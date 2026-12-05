@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "d97bc485b41c490d3cbb9c1dc8a3a6a0121b2da2",
-  "highWaterVersion": "1.654.7",
+  "highWaterVersion": "1.654.8",
   "rows": [
     {
       "schemaVersion": 1,
@@ -121042,6 +121042,49 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:d97bc485b41c490d3cbb9c1dc8a3a6a0121b2da2",
+      "kind": "main",
+      "sequence": 2890,
+      "sourceSha": "d97bc485b41c490d3cbb9c1dc8a3a6a0121b2da2",
+      "sourcePackageVersion": "1.654.7",
+      "version": "1.654.8",
+      "batch": {
+        "intentIds": [
+          "retire-org-flags-batch-b:9a27044a7f2ed7ca9897a03ebf53acdf9b95bd52701fc941b9b61f49a1da17f5"
+        ],
+        "notesIntentIds": [
+          "retire-org-flags-batch-b:9a27044a7f2ed7ca9897a03ebf53acdf9b95bd52701fc941b9b61f49a1da17f5"
+        ],
+        "throughSourceSha": "d97bc485b41c490d3cbb9c1dc8a3a6a0121b2da2",
+        "previousThroughSourceSha": "1b5c0c689468ee12af54ac4c612f7ecedc328fe4",
+        "baselineVersion": "1.654.7",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-05T07:46:10.752Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "47495646870",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-06T07:46:01.963Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -239992,7 +240035,8 @@
     "broker-relaunch-readiness-followup:62022bf5083a2ba102e42b14db65c7bc196492d6bea1f2312f5a83dbbcae7192",
     "fix-terminal-pr-metadata-storage:82823b7871a11ab266a512eca0c66ce63639d3fc4e92150a7e32e1247e13b1a8",
     "tool-call-rows:78302b6588706a1700cb7899ca3ca1a882cc8dd73de8e4ec6140b863d66f91a3",
-    "live-tool-rows:d9ad24fc4502f55c2eba483e5d152c2ac742167583ff9765aa79dc6a2bb92055"
+    "live-tool-rows:d9ad24fc4502f55c2eba483e5d152c2ac742167583ff9765aa79dc6a2bb92055",
+    "retire-org-flags-batch-b:9a27044a7f2ed7ca9897a03ebf53acdf9b95bd52701fc941b9b61f49a1da17f5"
   ],
-  "consumedThroughSha": "1b5c0c689468ee12af54ac4c612f7ecedc328fe4"
+  "consumedThroughSha": "d97bc485b41c490d3cbb9c1dc8a3a6a0121b2da2"
 }
