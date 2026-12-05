@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "2352f6edd9c8d5372684be1b7e73cb17c13bffd8",
+  "cursorSha": "3e120bccfbf7b8a3d5fdfe2538051d2cb78d099f",
   "highWaterVersion": "1.653.3",
   "rows": [
     {
@@ -220315,6 +220315,18 @@
       "sourceSha": "2352f6edd9c8d5372684be1b7e73cb17c13bffd8",
       "sourcePackageVersion": "1.653.3",
       "intentIds": []
+    },
+    {
+      "sourceSha": "388f7a90090c7113784c5b19f2d54eea14b04dcf",
+      "sourcePackageVersion": "1.653.3",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "3e120bccfbf7b8a3d5fdfe2538051d2cb78d099f",
+      "sourcePackageVersion": "1.653.3",
+      "intentIds": [
+        "app-build-failed-card:1097501929c2dd1def9da5d812086e21bdfbfd5e4a7ed21f7e2fa23e642b588f"
+      ]
     }
   ],
   "intents": [
@@ -236813,6 +236825,14 @@
       "summary": "Apps: a Deploy that waits for a free build slot now reads \"Deploy queued\" with why it waits, in the Add-from-repository dialog and the App's hosting panel, and starts by itself instead of failing. A build-limit refusal says when to try again in your local time.",
       "sourceSha": "9964fa5008c6173011855ad7c772f5a53dd24cc3",
       "identity": "apps-deploy-queued:3ee66651187acfa68f335bae13da437eced149594f987e0ba74f22d84ce8ad43"
+    },
+    {
+      "id": "app-build-failed-card",
+      "digest": "1097501929c2dd1def9da5d812086e21bdfbfd5e4a7ed21f7e2fa23e642b588f",
+      "type": "patch",
+      "summary": "An App whose build failed now says \"Build failed\" with the reason on its card and App page, instead of \"Building your app\" forever. The App page adds Retry build, Ask agent to fix (opens the App's chat with the failure) and Build logs.",
+      "sourceSha": "3e120bccfbf7b8a3d5fdfe2538051d2cb78d099f",
+      "identity": "app-build-failed-card:1097501929c2dd1def9da5d812086e21bdfbfd5e4a7ed21f7e2fa23e642b588f"
     }
   ],
   "consumedIntentIds": [
