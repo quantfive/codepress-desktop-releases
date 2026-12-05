@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "44115750001ef7ef3bc8424e6181b253f866184d",
-  "highWaterVersion": "1.654.3",
+  "highWaterVersion": "1.654.4",
   "rows": [
     {
       "schemaVersion": 1,
@@ -120814,6 +120814,49 @@
         "dispatch": null,
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:44115750001ef7ef3bc8424e6181b253f866184d",
+      "kind": "main",
+      "sequence": 2886,
+      "sourceSha": "44115750001ef7ef3bc8424e6181b253f866184d",
+      "sourcePackageVersion": "1.654.2",
+      "version": "1.654.4",
+      "batch": {
+        "intentIds": [
+          "broker-relaunch-readiness-followup:62022bf5083a2ba102e42b14db65c7bc196492d6bea1f2312f5a83dbbcae7192"
+        ],
+        "notesIntentIds": [
+          "broker-relaunch-readiness-followup:62022bf5083a2ba102e42b14db65c7bc196492d6bea1f2312f5a83dbbcae7192"
+        ],
+        "throughSourceSha": "44115750001ef7ef3bc8424e6181b253f866184d",
+        "previousThroughSourceSha": "119e0c8eaf00f783ab7d4948a762e6bb23626601",
+        "baselineVersion": "1.654.3",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-05T04:46:09.204Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "47480313933",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-06T04:46:00.399Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -239505,7 +239548,8 @@
     "terminal-toolchains-on-first-use:5950cae4e7beafdb311a2e8e44360d9fbeab27bbf263f490eb961d53425fa384",
     "fix-broker-symlink-recovery:f6b241f37489d3acd54985ccf69ee7afc900edf43e5dc9ed8a10e407bb93c1e0",
     "automations-page-cleanup:34fb45d2e3d5efd84da26227a7e680bb8ea600e74b63224ede13b3e63e95f638",
-    "fix-nested-forwarding-parent:5986b777c23e271d0431c19989bc4a44100abe6177b9c3fe65d72a424362c0d3"
+    "fix-nested-forwarding-parent:5986b777c23e271d0431c19989bc4a44100abe6177b9c3fe65d72a424362c0d3",
+    "broker-relaunch-readiness-followup:62022bf5083a2ba102e42b14db65c7bc196492d6bea1f2312f5a83dbbcae7192"
   ],
-  "consumedThroughSha": "119e0c8eaf00f783ab7d4948a762e6bb23626601"
+  "consumedThroughSha": "44115750001ef7ef3bc8424e6181b253f866184d"
 }
