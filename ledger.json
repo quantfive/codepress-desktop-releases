@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "0b6b68bc4117d2e759e7fbc91b53a3d71c147201",
+  "cursorSha": "ba5e7cd3b4c671c8f18264cbfed341fdaa8f7a28",
   "highWaterVersion": "1.655.10",
   "rows": [
     {
@@ -222783,6 +222783,13 @@
       "sourceSha": "0b6b68bc4117d2e759e7fbc91b53a3d71c147201",
       "sourcePackageVersion": "1.655.9",
       "intentIds": []
+    },
+    {
+      "sourceSha": "ba5e7cd3b4c671c8f18264cbfed341fdaa8f7a28",
+      "sourcePackageVersion": "1.655.9",
+      "intentIds": [
+        "cargo-target-pruner-and-sizing:c0f993fb8948114d2f2392ad8d6d78815c545218c717f1fe8570418efcd6fdda"
+      ]
     }
   ],
   "intents": [
@@ -239489,6 +239496,14 @@
       "summary": "Unblock storage cleanup and Settings → Storage → Kept removal from installed `node_modules` Git fixtures and clean copied Git repositories inside finished-project scratch folders (while still saving dirty linked worktrees to `refs/codepress-saved` and keeping dirty or unpushed standalone repositories), and include a `watchman shutdown-server` hint when a `watchman` process holds a kept folder.",
       "sourceSha": "2af93c7f9552197c0bbd7bcd9c92faaf6ac991f0",
       "identity": "storage-janitor-nested-git-watchman-hint:d638e6d66c03326787493712992b9f181421541963e5c8f8384f95e01c3f0ef1"
+    },
+    {
+      "id": "cargo-target-pruner-and-sizing",
+      "digest": "c0f993fb8948114d2f2392ad8d6d78815c545218c717f1fe8570418efcd6fdda",
+      "type": "patch",
+      "summary": "Add a built-in cross-platform stale-artifact pruner for idle shared Cargo target slots on stable Cargo, fix Cargo registry and target-slot byte attribution, use disk-allocated block sizes on POSIX, label multi-slot Cargo caches with their common pool path and slot count, and note in Settings → Storage that sizes are approximate when shared or cloned blocks are present.",
+      "sourceSha": "ba5e7cd3b4c671c8f18264cbfed341fdaa8f7a28",
+      "identity": "cargo-target-pruner-and-sizing:c0f993fb8948114d2f2392ad8d6d78815c545218c717f1fe8570418efcd6fdda"
     }
   ],
   "consumedIntentIds": [
