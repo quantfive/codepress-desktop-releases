@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "043c9c999e009ffa8ddafa6f856f74adeacc4287",
+  "cursorSha": "8731b6bba93b080366a07a8e71ed3277ab9b752f",
   "highWaterVersion": "1.655.5",
   "rows": [
     {
@@ -222258,6 +222258,18 @@
       "sourceSha": "043c9c999e009ffa8ddafa6f856f74adeacc4287",
       "sourcePackageVersion": "1.655.2",
       "intentIds": []
+    },
+    {
+      "sourceSha": "b003c554aa8ba1bc19af8646616c1b08f2de54b0",
+      "sourcePackageVersion": "1.655.5",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "8731b6bba93b080366a07a8e71ed3277ab9b752f",
+      "sourcePackageVersion": "1.655.5",
+      "intentIds": [
+        "orchestrator-wake-any-time:23ddbd1389399073bb1ae17cc259af891ded8a46f627d65fc3ae97dbba1f41fd"
+      ]
     }
   ],
   "intents": [
@@ -238924,6 +238936,14 @@
       "summary": "A Gemini Orchestrator that answers a turn with nothing but Google's quota notice (\"Individual quota reached … Resets in 65h5m36s.\") now stops as a usage limit, with one note naming when the quota resets in your time zone. Worker checks and project checks no longer keep waking it all day while the quota is out; send a message after the reset to continue. When the notice names no reset time, the note says so.",
       "sourceSha": "24dbcca43af1864a6337b7a5e8bb7bb66ffab4f4",
       "identity": "gemini-quota-reply:480963e193c0f2c0c7ac05c7e006a1920652e08e5ec2a647cd3421cae23f8fda"
+    },
+    {
+      "id": "orchestrator-wake-any-time",
+      "digest": "23ddbd1389399073bb1ae17cc259af891ded8a46f627d65fc3ae97dbba1f41fd",
+      "type": "patch",
+      "summary": "An Orchestrator can now schedule a wake for any time ahead, such as a week or a month, instead of at most a day. It no longer has to renew its timer every day. While it waits, its workers' reports, questions, results and failures still wake it, and the person's messages do too. Worker checks and pull-request updates wait for the timer, as before.",
+      "sourceSha": "8731b6bba93b080366a07a8e71ed3277ab9b752f",
+      "identity": "orchestrator-wake-any-time:23ddbd1389399073bb1ae17cc259af891ded8a46f627d65fc3ae97dbba1f41fd"
     }
   ],
   "consumedIntentIds": [
