@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "edbed2d3bfa234feabba38d6c42714e6b6e7865a",
-  "highWaterVersion": "1.656.0",
+  "highWaterVersion": "1.656.1",
   "rows": [
     {
       "schemaVersion": 1,
@@ -122037,6 +122037,49 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:edbed2d3bfa234feabba38d6c42714e6b6e7865a",
+      "kind": "main",
+      "sequence": 2908,
+      "sourceSha": "edbed2d3bfa234feabba38d6c42714e6b6e7865a",
+      "sourcePackageVersion": "1.656.0",
+      "version": "1.656.1",
+      "batch": {
+        "intentIds": [
+          "proposals-tab-after-projects:73901e20df956f0b70703ca6c0fca4657110d5acd2067d23ee7a60740e38c486"
+        ],
+        "notesIntentIds": [
+          "proposals-tab-after-projects:73901e20df956f0b70703ca6c0fca4657110d5acd2067d23ee7a60740e38c486"
+        ],
+        "throughSourceSha": "edbed2d3bfa234feabba38d6c42714e6b6e7865a",
+        "previousThroughSourceSha": "3497e9a9985772d967c023d3a996856b43aad6ae",
+        "baselineVersion": "1.656.0",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-06T18:48:25.425Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "47687429662",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-07T18:48:15.940Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -242121,7 +242164,8 @@
     "cargo-target-pruner-and-sizing:c0f993fb8948114d2f2392ad8d6d78815c545218c717f1fe8570418efcd6fdda",
     "routing-list-newest-read:0b6893c9da322e1b0125e1d227c858f64536516bfb5e55429e80dd8258b926e9",
     "storage-dry-run-budget-and-progress:2e0a39a3cc3d7a0febd5b10eb33de15cb8d0413ff1c6844dfa2fa87dcb233a19",
-    "feed-proposals-tab:dd7a602b6f0166b557bf33665817bacb8d85abeb02cd9195363fc2c59e5d3f5b"
+    "feed-proposals-tab:dd7a602b6f0166b557bf33665817bacb8d85abeb02cd9195363fc2c59e5d3f5b",
+    "proposals-tab-after-projects:73901e20df956f0b70703ca6c0fca4657110d5acd2067d23ee7a60740e38c486"
   ],
-  "consumedThroughSha": "3497e9a9985772d967c023d3a996856b43aad6ae"
+  "consumedThroughSha": "edbed2d3bfa234feabba38d6c42714e6b6e7865a"
 }
