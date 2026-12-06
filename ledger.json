@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "2af93c7f9552197c0bbd7bcd9c92faaf6ac991f0",
-  "highWaterVersion": "1.655.9",
+  "highWaterVersion": "1.655.10",
   "rows": [
     {
       "schemaVersion": 1,
@@ -121757,6 +121757,49 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:2af93c7f9552197c0bbd7bcd9c92faaf6ac991f0",
+      "kind": "main",
+      "sequence": 2903,
+      "sourceSha": "2af93c7f9552197c0bbd7bcd9c92faaf6ac991f0",
+      "sourcePackageVersion": "1.655.9",
+      "version": "1.655.10",
+      "batch": {
+        "intentIds": [
+          "storage-janitor-nested-git-watchman-hint:d638e6d66c03326787493712992b9f181421541963e5c8f8384f95e01c3f0ef1"
+        ],
+        "notesIntentIds": [
+          "storage-janitor-nested-git-watchman-hint:d638e6d66c03326787493712992b9f181421541963e5c8f8384f95e01c3f0ef1"
+        ],
+        "throughSourceSha": "2af93c7f9552197c0bbd7bcd9c92faaf6ac991f0",
+        "previousThroughSourceSha": "7b31c1e93d5a1ef9c37fb4a3566d7e11b0d2a24c",
+        "baselineVersion": "1.655.9",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-06T09:07:24.903Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "47631359933",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-07T09:07:16.082Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -241511,7 +241554,8 @@
     "orchestrator-wake-any-time:23ddbd1389399073bb1ae17cc259af891ded8a46f627d65fc3ae97dbba1f41fd",
     "unpinned-stays-unpinned:98ba541f0b00a05a93d070720ffce6d3d3fb08083acf194f1c9d163b60d2132b",
     "whats-new-each-note-once:34ceb6ea3b64f34117b44d0340a6f63372cd10682c4de7eb99abb94cbeceb4d6",
-    "extract-remote-desktop-package:e465d29cc130cae1f5f0b4a6db7239e3ded9b5af8afece83def607f5195d0d50"
+    "extract-remote-desktop-package:e465d29cc130cae1f5f0b4a6db7239e3ded9b5af8afece83def607f5195d0d50",
+    "storage-janitor-nested-git-watchman-hint:d638e6d66c03326787493712992b9f181421541963e5c8f8384f95e01c3f0ef1"
   ],
-  "consumedThroughSha": "7b31c1e93d5a1ef9c37fb4a3566d7e11b0d2a24c"
+  "consumedThroughSha": "2af93c7f9552197c0bbd7bcd9c92faaf6ac991f0"
 }
