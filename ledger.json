@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "26236961a56b7822a5f8912be95ba5a5865a3dbd",
+  "cursorSha": "24dbcca43af1864a6337b7a5e8bb7bb66ffab4f4",
   "highWaterVersion": "1.655.5",
   "rows": [
     {
@@ -222218,6 +222218,13 @@
       "sourceSha": "26236961a56b7822a5f8912be95ba5a5865a3dbd",
       "sourcePackageVersion": "1.655.2",
       "intentIds": []
+    },
+    {
+      "sourceSha": "24dbcca43af1864a6337b7a5e8bb7bb66ffab4f4",
+      "sourcePackageVersion": "1.655.2",
+      "intentIds": [
+        "gemini-quota-reply:480963e193c0f2c0c7ac05c7e006a1920652e08e5ec2a647cd3421cae23f8fda"
+      ]
     }
   ],
   "intents": [
@@ -238876,6 +238883,14 @@
       "summary": "An Orchestrator that is waiting on you no longer wakes itself on a timer. While a project shows Needs you (a question, a plan to approve, a land to confirm), the project check, the quiet-worker check and the step-overdue check stay quiet instead of spending turns that cannot move anything. Once you answer or dismiss, they resume one window later. Your workers' reports and your own messages still reach the Orchestrator straight away.",
       "sourceSha": "15a72b183a0b10620cb2a4489df91a29a9ab342f",
       "identity": "hold-timers-while-needs-you:c81563c9ac6b3d4c30f7b418876bd7a1c31eb9c9f0a6930fbdba551c4eac57d6"
+    },
+    {
+      "id": "gemini-quota-reply",
+      "digest": "480963e193c0f2c0c7ac05c7e006a1920652e08e5ec2a647cd3421cae23f8fda",
+      "type": "patch",
+      "summary": "A Gemini Orchestrator that answers a turn with nothing but Google's quota notice (\"Individual quota reached … Resets in 65h5m36s.\") now stops as a usage limit, with one note naming when the quota resets in your time zone. Worker checks and project checks no longer keep waking it all day while the quota is out; send a message after the reset to continue. When the notice names no reset time, the note says so.",
+      "sourceSha": "24dbcca43af1864a6337b7a5e8bb7bb66ffab4f4",
+      "identity": "gemini-quota-reply:480963e193c0f2c0c7ac05c7e006a1920652e08e5ec2a647cd3421cae23f8fda"
     }
   ],
   "consumedIntentIds": [
