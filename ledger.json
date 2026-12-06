@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "3497e9a9985772d967c023d3a996856b43aad6ae",
-  "highWaterVersion": "1.655.13",
+  "highWaterVersion": "1.656.0",
   "rows": [
     {
       "schemaVersion": 1,
@@ -121982,6 +121982,49 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:3497e9a9985772d967c023d3a996856b43aad6ae",
+      "kind": "main",
+      "sequence": 2907,
+      "sourceSha": "3497e9a9985772d967c023d3a996856b43aad6ae",
+      "sourcePackageVersion": "1.655.13",
+      "version": "1.656.0",
+      "batch": {
+        "intentIds": [
+          "feed-proposals-tab:dd7a602b6f0166b557bf33665817bacb8d85abeb02cd9195363fc2c59e5d3f5b"
+        ],
+        "notesIntentIds": [
+          "feed-proposals-tab:dd7a602b6f0166b557bf33665817bacb8d85abeb02cd9195363fc2c59e5d3f5b"
+        ],
+        "throughSourceSha": "3497e9a9985772d967c023d3a996856b43aad6ae",
+        "previousThroughSourceSha": "e941989e1f3abc333d136caecfe72b18a5d7875f",
+        "baselineVersion": "1.655.13",
+        "type": "minor"
+      },
+      "publicationDate": "2026-12-06T12:09:09.474Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "47647570033",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-07T12:08:59.952Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -241975,7 +242018,8 @@
     "storage-janitor-nested-git-watchman-hint:d638e6d66c03326787493712992b9f181421541963e5c8f8384f95e01c3f0ef1",
     "cargo-target-pruner-and-sizing:c0f993fb8948114d2f2392ad8d6d78815c545218c717f1fe8570418efcd6fdda",
     "routing-list-newest-read:0b6893c9da322e1b0125e1d227c858f64536516bfb5e55429e80dd8258b926e9",
-    "storage-dry-run-budget-and-progress:2e0a39a3cc3d7a0febd5b10eb33de15cb8d0413ff1c6844dfa2fa87dcb233a19"
+    "storage-dry-run-budget-and-progress:2e0a39a3cc3d7a0febd5b10eb33de15cb8d0413ff1c6844dfa2fa87dcb233a19",
+    "feed-proposals-tab:dd7a602b6f0166b557bf33665817bacb8d85abeb02cd9195363fc2c59e5d3f5b"
   ],
-  "consumedThroughSha": "e941989e1f3abc333d136caecfe72b18a5d7875f"
+  "consumedThroughSha": "3497e9a9985772d967c023d3a996856b43aad6ae"
 }
