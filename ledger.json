@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "9381b500db3aefd7d0c079cb84557d75a5666257",
+  "cursorSha": "3497e9a9985772d967c023d3a996856b43aad6ae",
   "highWaterVersion": "1.655.13",
   "rows": [
     {
@@ -223137,6 +223137,13 @@
       "sourceSha": "9381b500db3aefd7d0c079cb84557d75a5666257",
       "sourcePackageVersion": "1.655.13",
       "intentIds": []
+    },
+    {
+      "sourceSha": "3497e9a9985772d967c023d3a996856b43aad6ae",
+      "sourcePackageVersion": "1.655.13",
+      "intentIds": [
+        "feed-proposals-tab:dd7a602b6f0166b557bf33665817bacb8d85abeb02cd9195363fc2c59e5d3f5b"
+      ]
     }
   ],
   "intents": [
@@ -239867,6 +239874,14 @@
       "summary": "Bound storage janitor dry runs with a configurable time budget (`CODEPRESS_STORAGE_DRY_RUN_BUDGET_MS`, default 45s) returning clean partial results when exceeded, replace POSIX-only `du` folder sizing with a cross-platform bounded-concurrency walker, reuse `UsageMeter` cached sizes during dry runs, and stream MCP `notifications/progress` updates from `run_terminal_storage_janitor` when `_meta.progressToken` is provided.",
       "sourceSha": "c4e10c6d9654053f4e86f316cc6c744d9f6be449",
       "identity": "storage-dry-run-budget-and-progress:2e0a39a3cc3d7a0febd5b10eb33de15cb8d0413ff1c6844dfa2fa87dcb233a19"
+    },
+    {
+      "id": "feed-proposals-tab",
+      "digest": "dd7a602b6f0166b557bf33665817bacb8d85abeb02cd9195363fc2c59e5d3f5b",
+      "type": "minor",
+      "summary": "Agent proposals have their own Proposals tab in the agent feed, right after All, on My feed and Team, whenever you have any. It lists the proposals waiting on you under Needs you, with their count on the tab, and the ones already answered under Answered with who answered them, so an answered proposal is no longer lost. Chats and Projects no longer list proposals, and All still shows the ones waiting on you.",
+      "sourceSha": "3497e9a9985772d967c023d3a996856b43aad6ae",
+      "identity": "feed-proposals-tab:dd7a602b6f0166b557bf33665817bacb8d85abeb02cd9195363fc2c59e5d3f5b"
     }
   ],
   "consumedIntentIds": [
