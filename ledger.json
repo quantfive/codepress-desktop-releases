@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "cbda05768eecc88b4e8ba5af211201b6c05e2d7f",
+  "cursorSha": "c4e10c6d9654053f4e86f316cc6c744d9f6be449",
   "highWaterVersion": "1.655.12",
   "rows": [
     {
@@ -222997,6 +222997,13 @@
       "sourceSha": "cbda05768eecc88b4e8ba5af211201b6c05e2d7f",
       "sourcePackageVersion": "1.655.11",
       "intentIds": []
+    },
+    {
+      "sourceSha": "c4e10c6d9654053f4e86f316cc6c744d9f6be449",
+      "sourcePackageVersion": "1.655.11",
+      "intentIds": [
+        "storage-dry-run-budget-and-progress:2e0a39a3cc3d7a0febd5b10eb33de15cb8d0413ff1c6844dfa2fa87dcb233a19"
+      ]
     }
   ],
   "intents": [
@@ -239719,6 +239726,14 @@
       "summary": "Settings → Computers no longer shows an older list of your computers when an earlier refresh finishes after a newer one, or after you switch workspace.",
       "sourceSha": "2ed20d50b10e41785e027b50ac9f7e19905eb483",
       "identity": "routing-list-newest-read:0b6893c9da322e1b0125e1d227c858f64536516bfb5e55429e80dd8258b926e9"
+    },
+    {
+      "id": "storage-dry-run-budget-and-progress",
+      "digest": "2e0a39a3cc3d7a0febd5b10eb33de15cb8d0413ff1c6844dfa2fa87dcb233a19",
+      "type": "patch",
+      "summary": "Bound storage janitor dry runs with a configurable time budget (`CODEPRESS_STORAGE_DRY_RUN_BUDGET_MS`, default 45s) returning clean partial results when exceeded, replace POSIX-only `du` folder sizing with a cross-platform bounded-concurrency walker, reuse `UsageMeter` cached sizes during dry runs, and stream MCP `notifications/progress` updates from `run_terminal_storage_janitor` when `_meta.progressToken` is provided.",
+      "sourceSha": "c4e10c6d9654053f4e86f316cc6c744d9f6be449",
+      "identity": "storage-dry-run-budget-and-progress:2e0a39a3cc3d7a0febd5b10eb33de15cb8d0413ff1c6844dfa2fa87dcb233a19"
     }
   ],
   "consumedIntentIds": [
