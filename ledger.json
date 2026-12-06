@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "26236961a56b7822a5f8912be95ba5a5865a3dbd",
-  "highWaterVersion": "1.655.4",
+  "highWaterVersion": "1.655.5",
   "rows": [
     {
       "schemaVersion": 1,
@@ -121482,6 +121482,51 @@
         "dispatch": null,
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:26236961a56b7822a5f8912be95ba5a5865a3dbd",
+      "kind": "main",
+      "sequence": 2898,
+      "sourceSha": "26236961a56b7822a5f8912be95ba5a5865a3dbd",
+      "sourcePackageVersion": "1.655.2",
+      "version": "1.655.5",
+      "batch": {
+        "intentIds": [
+          "hold-timers-while-needs-you:c81563c9ac6b3d4c30f7b418876bd7a1c31eb9c9f0a6930fbdba551c4eac57d6"
+        ],
+        "notesIntentIds": [
+          "browser-timeout-recovery:24fd90dcc15c0b8ae7e3cba14fd12a19d82a2466459867ecf80540fc48e729cf",
+          "gemini-usage-push:104772ad6e29234170403e9ce0867b869f3bfaafbe8d1a19017eb405ab760b14",
+          "hold-timers-while-needs-you:c81563c9ac6b3d4c30f7b418876bd7a1c31eb9c9f0a6930fbdba551c4eac57d6"
+        ],
+        "throughSourceSha": "26236961a56b7822a5f8912be95ba5a5865a3dbd",
+        "previousThroughSourceSha": "34ea36db3ae54566309694dd541f411fe9340d71",
+        "baselineVersion": "1.655.4",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-06T00:04:18.048Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "47585660251",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-07T00:04:08.381Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -240910,7 +240955,8 @@
     "team-mcp-tool-annotations:516607909b03fb93ab76f4528e9c751d7ae070b834f9aa3659c4a769626c7423",
     "linux-chrome-basic-password-store:5d9041bbcbf1e228c0ea9c275853119e39e0196fbd4793b40972d65d211871de",
     "browser-timeout-recovery:24fd90dcc15c0b8ae7e3cba14fd12a19d82a2466459867ecf80540fc48e729cf",
-    "gemini-usage-push:104772ad6e29234170403e9ce0867b869f3bfaafbe8d1a19017eb405ab760b14"
+    "gemini-usage-push:104772ad6e29234170403e9ce0867b869f3bfaafbe8d1a19017eb405ab760b14",
+    "hold-timers-while-needs-you:c81563c9ac6b3d4c30f7b418876bd7a1c31eb9c9f0a6930fbdba551c4eac57d6"
   ],
-  "consumedThroughSha": "34ea36db3ae54566309694dd541f411fe9340d71"
+  "consumedThroughSha": "26236961a56b7822a5f8912be95ba5a5865a3dbd"
 }
