@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "9c402afd4bf81f4364fa21601da6310381a0a955",
+  "cursorSha": "a2337fc78ccaffe556b8136d6bc63ddffe4fd8ca",
   "highWaterVersion": "1.656.1",
   "rows": [
     {
@@ -223341,6 +223341,13 @@
       "sourceSha": "9c402afd4bf81f4364fa21601da6310381a0a955",
       "sourcePackageVersion": "1.656.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "a2337fc78ccaffe556b8136d6bc63ddffe4fd8ca",
+      "sourcePackageVersion": "1.656.1",
+      "intentIds": [
+        "kickoff-org-mentions:170c6e616b25f1d956cd95d896261c0dfdb0f28e938877cd4eed2bf1b805e53f"
+      ]
     }
   ],
   "intents": [
@@ -240087,6 +240094,14 @@
       "summary": "The Proposals tab in the agent feed now sits after Projects: All, Chats, Projects, then Proposals, ahead of Initiatives, tag tabs, Automations and Terminal. When the tab is past the edge of a narrow rail, the amber dot on that edge still shows its waiting count, and selecting it scrolls it into view.",
       "sourceSha": "edbed2d3bfa234feabba38d6c42714e6b6e7865a",
       "identity": "proposals-tab-after-projects:73901e20df956f0b70703ca6c0fca4657110d5acd2067d23ee7a60740e38c486"
+    },
+    {
+      "id": "kickoff-org-mentions",
+      "digest": "170c6e616b25f1d956cd95d896261c0dfdb0f28e938877cd4eed2bf1b805e53f",
+      "type": "patch",
+      "summary": "Starting a project on a machine from the web or a phone with an @-mentioned member, App or automation no longer fails. This machine now tells the relay that its owner kickoff, a teammate's kickoff on a shared machine and a kickoff from another machine all take those mentions, and a teammate's project on a shared machine names each one in its first turn the way a local turn does.",
+      "sourceSha": "a2337fc78ccaffe556b8136d6bc63ddffe4fd8ca",
+      "identity": "kickoff-org-mentions:170c6e616b25f1d956cd95d896261c0dfdb0f28e938877cd4eed2bf1b805e53f"
     }
   ],
   "consumedIntentIds": [
