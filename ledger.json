@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "3269370f4aa32312e0f0eba9d4ae17dd133e77f1",
+  "cursorSha": "edbed2d3bfa234feabba38d6c42714e6b6e7865a",
   "highWaterVersion": "1.656.0",
   "rows": [
     {
@@ -223274,6 +223274,13 @@
       "sourceSha": "3269370f4aa32312e0f0eba9d4ae17dd133e77f1",
       "sourcePackageVersion": "1.656.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "edbed2d3bfa234feabba38d6c42714e6b6e7865a",
+      "sourcePackageVersion": "1.656.0",
+      "intentIds": [
+        "proposals-tab-after-projects:73901e20df956f0b70703ca6c0fca4657110d5acd2067d23ee7a60740e38c486"
+      ]
     }
   ],
   "intents": [
@@ -240012,6 +240019,14 @@
       "summary": "Agent proposals have their own Proposals tab in the agent feed, right after All, on My feed and Team, whenever you have any. It lists the proposals waiting on you under Needs you, with their count on the tab, and the ones already answered under Answered with who answered them, so an answered proposal is no longer lost. Chats and Projects no longer list proposals, and All still shows the ones waiting on you.",
       "sourceSha": "3497e9a9985772d967c023d3a996856b43aad6ae",
       "identity": "feed-proposals-tab:dd7a602b6f0166b557bf33665817bacb8d85abeb02cd9195363fc2c59e5d3f5b"
+    },
+    {
+      "id": "proposals-tab-after-projects",
+      "digest": "73901e20df956f0b70703ca6c0fca4657110d5acd2067d23ee7a60740e38c486",
+      "type": "patch",
+      "summary": "The Proposals tab in the agent feed now sits after Projects: All, Chats, Projects, then Proposals, ahead of Initiatives, tag tabs, Automations and Terminal. When the tab is past the edge of a narrow rail, the amber dot on that edge still shows its waiting count, and selecting it scrolls it into view.",
+      "sourceSha": "edbed2d3bfa234feabba38d6c42714e6b6e7865a",
+      "identity": "proposals-tab-after-projects:73901e20df956f0b70703ca6c0fca4657110d5acd2067d23ee7a60740e38c486"
     }
   ],
   "consumedIntentIds": [
