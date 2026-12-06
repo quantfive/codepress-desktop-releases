@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "794bba00edb54b3a45ec7b283099b6d2567637e0",
+  "cursorSha": "bf580446b2127f358f528ce20fe46485d1a0a14c",
   "highWaterVersion": "1.656.2",
   "rows": [
     {
@@ -223400,6 +223400,13 @@
       "sourceSha": "794bba00edb54b3a45ec7b283099b6d2567637e0",
       "sourcePackageVersion": "1.656.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "bf580446b2127f358f528ce20fe46485d1a0a14c",
+      "sourcePackageVersion": "1.656.1",
+      "intentIds": [
+        "remove-cpc1-tab-credential-compat:8a988f3f63ffc2ad96543f7eede371b70374bba6017727bbf8c83303f6e8c067"
+      ]
     }
   ],
   "intents": [
@@ -240154,6 +240161,14 @@
       "summary": "Starting a project on a machine from the web or a phone with an @-mentioned member, App or automation no longer fails. This machine now tells the relay that its owner kickoff, a teammate's kickoff on a shared machine and a kickoff from another machine all take those mentions, and a teammate's project on a shared machine names each one in its first turn the way a local turn does.",
       "sourceSha": "a2337fc78ccaffe556b8136d6bc63ddffe4fd8ca",
       "identity": "kickoff-org-mentions:170c6e616b25f1d956cd95d896261c0dfdb0f28e938877cd4eed2bf1b805e53f"
+    },
+    {
+      "id": "remove-cpc1-tab-credential-compat",
+      "digest": "8a988f3f63ffc2ad96543f7eede371b70374bba6017727bbf8c83303f6e8c067",
+      "type": "patch",
+      "summary": "Remove the temporary compatibility fallback for pre-`cpc2` (`cpc1`) local tab credentials. Long-lived tabs started before Terminal `1.637.2` now receive a `credential_unrecognized` refusal with a local diagnostic log indicating that the tab needs Restart Tab Session. `cpc2` tab credentials, `cpc1.signed-in-agent.*` OAuth access tokens, and `cpc1` credential redaction are unchanged.",
+      "sourceSha": "bf580446b2127f358f528ce20fe46485d1a0a14c",
+      "identity": "remove-cpc1-tab-credential-compat:8a988f3f63ffc2ad96543f7eede371b70374bba6017727bbf8c83303f6e8c067"
     }
   ],
   "consumedIntentIds": [
