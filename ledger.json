@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "d5aba13e0e4220fa296635eb103c4e7c8a54aac0",
+  "cursorSha": "2e77669e7f7bacfa13ad14dbcd49c35c598c7927",
   "highWaterVersion": "1.655.6",
   "rows": [
     {
@@ -222329,6 +222329,13 @@
       "sourceSha": "d5aba13e0e4220fa296635eb103c4e7c8a54aac0",
       "sourcePackageVersion": "1.655.5",
       "intentIds": []
+    },
+    {
+      "sourceSha": "2e77669e7f7bacfa13ad14dbcd49c35c598c7927",
+      "sourcePackageVersion": "1.655.5",
+      "intentIds": [
+        "unpinned-stays-unpinned:98ba541f0b00a05a93d070720ffce6d3d3fb08083acf194f1c9d163b60d2132b"
+      ]
     }
   ],
   "intents": [
@@ -239003,6 +239010,14 @@
       "summary": "An Orchestrator can now schedule a wake for any time ahead, such as a week or a month, instead of at most a day. It no longer has to renew its timer every day. While it waits, its workers' reports, questions, results and failures still wake it, and the person's messages do too. Worker checks and pull-request updates wait for the timer, as before.",
       "sourceSha": "8731b6bba93b080366a07a8e71ed3277ab9b752f",
       "identity": "orchestrator-wake-any-time:23ddbd1389399073bb1ae17cc259af891ded8a46f627d65fc3ae97dbba1f41fd"
+    },
+    {
+      "id": "unpinned-stays-unpinned",
+      "digest": "98ba541f0b00a05a93d070720ffce6d3d3fb08083acf194f1c9d163b60d2132b",
+      "type": "patch",
+      "summary": "A project or chat you unpin from the feed's Pinned section now stays unpinned. Before, a feed read that was already on its way when you unpinned could put the row back in Pinned, and so could a Landed row loaded while it was still pinned. Now only your own pin or unpin, or a read that started after it, decides what's in Pinned. Pins you make on another machine still show up after the next read.",
+      "sourceSha": "2e77669e7f7bacfa13ad14dbcd49c35c598c7927",
+      "identity": "unpinned-stays-unpinned:98ba541f0b00a05a93d070720ffce6d3d3fb08083acf194f1c9d163b60d2132b"
     }
   ],
   "consumedIntentIds": [
