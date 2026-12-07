@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "30c5bade954280e20f37d43bbf5fc279ce639a50",
+  "cursorSha": "f83b7bd3c5fa596c0145bc36082d4825c60538f1",
   "highWaterVersion": "1.657.1",
   "rows": [
     {
@@ -224414,6 +224414,13 @@
       "sourceSha": "30c5bade954280e20f37d43bbf5fc279ce639a50",
       "sourcePackageVersion": "1.656.9",
       "intentIds": []
+    },
+    {
+      "sourceSha": "f83b7bd3c5fa596c0145bc36082d4825c60538f1",
+      "sourcePackageVersion": "1.656.9",
+      "intentIds": [
+        "remove-agent-mcps:9581a96a6e44f1f57ce8ff161cf6242fc61b06943a7399885240b1d820134127"
+      ]
     }
   ],
   "intents": [
@@ -241248,6 +241255,14 @@
       "summary": "The feed now backs off when the cloud is struggling. After a busy answer (503 or another 5xx) or a request that timed out, this machine stops asking the cloud for the feed. It waits at least as long as the server's Retry-After, then for a jittered delay that doubles after each failure. Windows show the last copy meanwhile, and the feed returns to its usual pace after the first successful read.",
       "sourceSha": "849fbe0c75ed6858a15d0865c8a675646ff1e7ca",
       "identity": "feed-backs-off-under-load:07b39ae2f62c9089e67b9c008864db0b6ac8c8e868ad60908fd86a74844424c7"
+    },
+    {
+      "id": "remove-agent-mcps",
+      "digest": "9581a96a6e44f1f57ce8ff161cf6242fc61b06943a7399885240b1d820134127",
+      "type": "minor",
+      "summary": "Remove a signed-out MCP server from your agents on this machine. Each row of the MCP sign-in list and card now has Remove: Orchestrators and workers started afterwards leave that server out, for Claude Code and Codex alike, without changing your Claude Code or Codex setup. Settings → Agent MCPs lists what you removed under \"Removed from agents\", with Restore.",
+      "sourceSha": "f83b7bd3c5fa596c0145bc36082d4825c60538f1",
+      "identity": "remove-agent-mcps:9581a96a6e44f1f57ce8ff161cf6242fc61b06943a7399885240b1d820134127"
     }
   ],
   "consumedIntentIds": [
