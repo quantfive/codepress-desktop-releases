@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "f4d4c9419b85527dac18a29f7c4618b80b975f95",
+  "cursorSha": "a779a00e114eab65d67ec26a2803c19e890b1dbf",
   "highWaterVersion": "1.656.6",
   "rows": [
     {
@@ -223826,6 +223826,13 @@
       "sourceSha": "f4d4c9419b85527dac18a29f7c4618b80b975f95",
       "sourcePackageVersion": "1.656.6",
       "intentIds": []
+    },
+    {
+      "sourceSha": "a779a00e114eab65d67ec26a2803c19e890b1dbf",
+      "sourcePackageVersion": "1.656.6",
+      "intentIds": [
+        "recorder-sees-placeholders-go:1d20959782d60570a77913a20b4b2c968c4c9b35503f241ef7fc9c1a473561e6"
+      ]
     }
   ],
   "intents": [
@@ -240612,6 +240619,14 @@
       "summary": "Desktop's machine menu now says which machines can show their screen: Ready, CodePress closed, or Can't host (Linux). Offline machines fold under \"Offline (n)\" and show when they were last seen.",
       "sourceSha": "3df35a9f5ff878284a106e7050c5caac5517475c",
       "identity": "desktop-machine-states:6f615b911e694d0a488592172342381b1576e66caf62e4c6773ece41500750f8"
+    },
+    {
+      "id": "recorder-sees-placeholders-go",
+      "digest": "1d20959782d60570a77913a20b4b2c968c4c9b35503f241ef7fc9c1a473561e6",
+      "type": "patch",
+      "summary": "The interaction recorder no longer reports the agent rail's loading placeholder as stuck after the rail has loaded: it now reads every change in a render, so a placeholder taken away alongside other changes is seen to go.",
+      "sourceSha": "a779a00e114eab65d67ec26a2803c19e890b1dbf",
+      "identity": "recorder-sees-placeholders-go:1d20959782d60570a77913a20b4b2c968c4c9b35503f241ef7fc9c1a473561e6"
     }
   ],
   "consumedIntentIds": [
