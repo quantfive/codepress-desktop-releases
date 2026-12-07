@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "1eaafb8b255359eb5cc5fa819660f9ae7815ac2d",
+  "cursorSha": "db6a2a71d249eb44b5d70d581675b2463f0b03ed",
   "highWaterVersion": "1.656.3",
   "rows": [
     {
@@ -223555,6 +223555,18 @@
       "sourceSha": "1eaafb8b255359eb5cc5fa819660f9ae7815ac2d",
       "sourcePackageVersion": "1.656.3",
       "intentIds": []
+    },
+    {
+      "sourceSha": "327ec58ac216dee9a71099a389d79d00c7170c48",
+      "sourcePackageVersion": "1.656.3",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "db6a2a71d249eb44b5d70d581675b2463f0b03ed",
+      "sourcePackageVersion": "1.656.3",
+      "intentIds": [
+        "ci-host-test-route:66f763164682a6af5ec23756ce1b520f2afd5d4b904240070de6ace972809ffb"
+      ]
     }
   ],
   "intents": [
@@ -240317,6 +240329,14 @@
       "summary": "Remove the temporary compatibility fallback for pre-`cpc2` (`cpc1`) local tab credentials. Long-lived tabs started before Terminal `1.637.2` now receive a `credential_unrecognized` refusal with a local diagnostic log indicating that the tab needs Restart Tab Session. `cpc2` tab credentials, `cpc1.signed-in-agent.*` OAuth access tokens, and `cpc1` credential redaction are unchanged.",
       "sourceSha": "bf580446b2127f358f528ce20fe46485d1a0a14c",
       "identity": "remove-cpc1-tab-credential-compat:8a988f3f63ffc2ad96543f7eede371b70374bba6017727bbf8c83303f6e8c067"
+    },
+    {
+      "id": "ci-host-test-route",
+      "digest": "66f763164682a6af5ec23756ce1b520f2afd5d4b904240070de6ace972809ffb",
+      "type": "patch",
+      "summary": "On a Linux CI host, with the organization flag `ci_host_tests_on_ci_enabled` on, new Terminal tabs carry `CODEPRESS_TEST_ROUTE=ci` so their agents can leave test suites to CI. Without the flag, or on any other machine, tabs get no route.",
+      "sourceSha": "db6a2a71d249eb44b5d70d581675b2463f0b03ed",
+      "identity": "ci-host-test-route:66f763164682a6af5ec23756ce1b520f2afd5d4b904240070de6ace972809ffb"
     }
   ],
   "consumedIntentIds": [
