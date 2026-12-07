@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "d04b518b025f2a04a1c40386b4e4121b60bc07f9",
+  "cursorSha": "44af3adb552cf111cfd2160eb66a1932931e699e",
   "highWaterVersion": "1.656.7",
   "rows": [
     {
@@ -223913,6 +223913,13 @@
       "sourceSha": "d04b518b025f2a04a1c40386b4e4121b60bc07f9",
       "sourcePackageVersion": "1.656.7",
       "intentIds": []
+    },
+    {
+      "sourceSha": "44af3adb552cf111cfd2160eb66a1932931e699e",
+      "sourcePackageVersion": "1.656.7",
+      "intentIds": [
+        "terminal-owner-record-moved-root:fef091d910c7ec54afa63b3f341cfd24acc0322ce89cbabf4f023f3127badfcc"
+      ]
     }
   ],
   "intents": [
@@ -240707,6 +240714,14 @@
       "summary": "The interaction recorder no longer reports the agent rail's loading placeholder as stuck after the rail has loaded: it now reads every change in a render, so a placeholder taken away alongside other changes is seen to go.",
       "sourceSha": "a779a00e114eab65d67ec26a2803c19e890b1dbf",
       "identity": "recorder-sees-placeholders-go:1d20959782d60570a77913a20b4b2c968c4c9b35503f241ef7fc9c1a473561e6"
+    },
+    {
+      "id": "terminal-owner-record-moved-root",
+      "digest": "fef091d910c7ec54afa63b3f341cfd24acc0322ce89cbabf4f023f3127badfcc",
+      "type": "patch",
+      "summary": "Terminal starts again on Macs whose data folder was moved under `~/.codepress.noindex`. Before, startup could stop with \"owner_binding_changed\" because records written before the move still named the old folder path.",
+      "sourceSha": "44af3adb552cf111cfd2160eb66a1932931e699e",
+      "identity": "terminal-owner-record-moved-root:fef091d910c7ec54afa63b3f341cfd24acc0322ce89cbabf4f023f3127badfcc"
     }
   ],
   "consumedIntentIds": [
