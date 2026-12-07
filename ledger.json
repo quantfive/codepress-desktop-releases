@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "849fbe0c75ed6858a15d0865c8a675646ff1e7ca",
-  "highWaterVersion": "1.657.0",
+  "highWaterVersion": "1.657.1",
   "rows": [
     {
       "schemaVersion": 1,
@@ -122634,6 +122634,51 @@
         "dispatch": null,
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:849fbe0c75ed6858a15d0865c8a675646ff1e7ca",
+      "kind": "main",
+      "sequence": 2919,
+      "sourceSha": "849fbe0c75ed6858a15d0865c8a675646ff1e7ca",
+      "sourcePackageVersion": "1.656.9",
+      "version": "1.657.1",
+      "batch": {
+        "intentIds": [
+          "feed-backs-off-under-load:07b39ae2f62c9089e67b9c008864db0b6ac8c8e868ad60908fd86a74844424c7"
+        ],
+        "notesIntentIds": [
+          "app-theme-under-general:9622b2e92b6899cc858744196b286ea3007cacdca9a74c714f6e12223ae098c7",
+          "parent-orchestrator-pauses-child:d0308f58bb10ca6cfadd1f7e21ba69f7d8c6e5406897c79db04b0db39cc7875b",
+          "feed-backs-off-under-load:07b39ae2f62c9089e67b9c008864db0b6ac8c8e868ad60908fd86a74844424c7"
+        ],
+        "throughSourceSha": "849fbe0c75ed6858a15d0865c8a675646ff1e7ca",
+        "previousThroughSourceSha": "424f7551a4eba2e96e5258baba77056bc6f3efc5",
+        "baselineVersion": "1.657.0",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-07T22:22:16.326Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "47933169007",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-08T22:22:06.075Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -243274,7 +243319,8 @@
     "terminal-owner-record-moved-root:fef091d910c7ec54afa63b3f341cfd24acc0322ce89cbabf4f023f3127badfcc",
     "windows-passkey-phone-option:e06ecca268b63c6b68b938eb1af773d157fe1c8cc07a14ae20aee2b897d077ee",
     "app-theme-under-general:9622b2e92b6899cc858744196b286ea3007cacdca9a74c714f6e12223ae098c7",
-    "parent-orchestrator-pauses-child:d0308f58bb10ca6cfadd1f7e21ba69f7d8c6e5406897c79db04b0db39cc7875b"
+    "parent-orchestrator-pauses-child:d0308f58bb10ca6cfadd1f7e21ba69f7d8c6e5406897c79db04b0db39cc7875b",
+    "feed-backs-off-under-load:07b39ae2f62c9089e67b9c008864db0b6ac8c8e868ad60908fd86a74844424c7"
   ],
-  "consumedThroughSha": "424f7551a4eba2e96e5258baba77056bc6f3efc5"
+  "consumedThroughSha": "849fbe0c75ed6858a15d0865c8a675646ff1e7ca"
 }
