@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "9aad1cb26fa5c5ad17591be65ed0f9426dbe87eb",
+  "cursorSha": "d18755abad2ee3226cd87fee7ab675d375be4744",
   "highWaterVersion": "1.656.9",
   "rows": [
     {
@@ -224066,6 +224066,18 @@
       "sourceSha": "9aad1cb26fa5c5ad17591be65ed0f9426dbe87eb",
       "sourcePackageVersion": "1.656.7",
       "intentIds": []
+    },
+    {
+      "sourceSha": "1b50aea1c78326e4306092a58bd0e9a0a2ca7db3",
+      "sourcePackageVersion": "1.656.7",
+      "intentIds": [
+        "app-theme-under-general:9622b2e92b6899cc858744196b286ea3007cacdca9a74c714f6e12223ae098c7"
+      ]
+    },
+    {
+      "sourceSha": "d18755abad2ee3226cd87fee7ab675d375be4744",
+      "sourcePackageVersion": "1.656.7",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -240876,6 +240888,14 @@
       "summary": "On Windows, **Use a passkey** no longer fails at once with \"Something went wrong\" when the passkey was made on another device: Windows' picker now offers a phone (QR code) or a security key for it. When no passkey can be used on this machine, **Confirm it's you** says so under the button instead of closing quietly.",
       "sourceSha": "7386f0703bc05a82a1e1dcca97f932e0894bcd78",
       "identity": "windows-passkey-phone-option:e06ecca268b63c6b68b938eb1af773d157fe1c8cc07a14ae20aee2b897d077ee"
+    },
+    {
+      "id": "app-theme-under-general",
+      "digest": "9622b2e92b6899cc858744196b286ea3007cacdca9a74c714f6e12223ae098c7",
+      "type": "patch",
+      "summary": "Settings: the app's appearance now lives in Preferences → General. Its Appearance block holds Light, Dark or System and the theme each mode uses, with Import, so the theme picker sits next to the mode instead of far down Preferences → Terminal. Signed out, This computer → General shows the same block.",
+      "sourceSha": "1b50aea1c78326e4306092a58bd0e9a0a2ca7db3",
+      "identity": "app-theme-under-general:9622b2e92b6899cc858744196b286ea3007cacdca9a74c714f6e12223ae098c7"
     }
   ],
   "consumedIntentIds": [
