@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "f468346f6a27e7b38c67d0451bc8a23469c41fe0",
+  "cursorSha": "849fbe0c75ed6858a15d0865c8a675646ff1e7ca",
   "highWaterVersion": "1.657.0",
   "rows": [
     {
@@ -224328,6 +224328,13 @@
       "sourceSha": "f468346f6a27e7b38c67d0451bc8a23469c41fe0",
       "sourcePackageVersion": "1.656.9",
       "intentIds": []
+    },
+    {
+      "sourceSha": "849fbe0c75ed6858a15d0865c8a675646ff1e7ca",
+      "sourcePackageVersion": "1.656.9",
+      "intentIds": [
+        "feed-backs-off-under-load:07b39ae2f62c9089e67b9c008864db0b6ac8c8e868ad60908fd86a74844424c7"
+      ]
     }
   ],
   "intents": [
@@ -241154,6 +241161,14 @@
       "summary": "An Orchestrator can now pause a project it started on this machine, when that project is stuck, looping or off its brief, or when you ask it to. The paused project's thread says which Orchestrator paused it and why, and the parent's thread records the pause. Only you resume it, with **Resume** or by sending it a message. A project you paused yourself stays as it is.",
       "sourceSha": "424f7551a4eba2e96e5258baba77056bc6f3efc5",
       "identity": "parent-orchestrator-pauses-child:d0308f58bb10ca6cfadd1f7e21ba69f7d8c6e5406897c79db04b0db39cc7875b"
+    },
+    {
+      "id": "feed-backs-off-under-load",
+      "digest": "07b39ae2f62c9089e67b9c008864db0b6ac8c8e868ad60908fd86a74844424c7",
+      "type": "patch",
+      "summary": "The feed now backs off when the cloud is struggling. After a busy answer (503 or another 5xx) or a request that timed out, this machine stops asking the cloud for the feed. It waits at least as long as the server's Retry-After, then for a jittered delay that doubles after each failure. Windows show the last copy meanwhile, and the feed returns to its usual pace after the first successful read.",
+      "sourceSha": "849fbe0c75ed6858a15d0865c8a675646ff1e7ca",
+      "identity": "feed-backs-off-under-load:07b39ae2f62c9089e67b9c008864db0b6ac8c8e868ad60908fd86a74844424c7"
     }
   ],
   "consumedIntentIds": [
