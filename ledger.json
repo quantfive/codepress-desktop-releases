@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "d18755abad2ee3226cd87fee7ab675d375be4744",
-  "highWaterVersion": "1.656.9",
+  "highWaterVersion": "1.656.10",
   "rows": [
     {
       "schemaVersion": 1,
@@ -122529,6 +122529,49 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:d18755abad2ee3226cd87fee7ab675d375be4744",
+      "kind": "main",
+      "sequence": 2917,
+      "sourceSha": "d18755abad2ee3226cd87fee7ab675d375be4744",
+      "sourcePackageVersion": "1.656.7",
+      "version": "1.656.10",
+      "batch": {
+        "intentIds": [
+          "app-theme-under-general:9622b2e92b6899cc858744196b286ea3007cacdca9a74c714f6e12223ae098c7"
+        ],
+        "notesIntentIds": [
+          "app-theme-under-general:9622b2e92b6899cc858744196b286ea3007cacdca9a74c714f6e12223ae098c7"
+        ],
+        "throughSourceSha": "d18755abad2ee3226cd87fee7ab675d375be4744",
+        "previousThroughSourceSha": "0776093588f51f72968df932f18d0e919a351800",
+        "baselineVersion": "1.656.9",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-07T18:49:21.081Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "47894612038",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-08T18:49:10.828Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -243007,7 +243050,8 @@
     "desktop-machine-states:6f615b911e694d0a488592172342381b1576e66caf62e4c6773ece41500750f8",
     "recorder-sees-placeholders-go:1d20959782d60570a77913a20b4b2c968c4c9b35503f241ef7fc9c1a473561e6",
     "terminal-owner-record-moved-root:fef091d910c7ec54afa63b3f341cfd24acc0322ce89cbabf4f023f3127badfcc",
-    "windows-passkey-phone-option:e06ecca268b63c6b68b938eb1af773d157fe1c8cc07a14ae20aee2b897d077ee"
+    "windows-passkey-phone-option:e06ecca268b63c6b68b938eb1af773d157fe1c8cc07a14ae20aee2b897d077ee",
+    "app-theme-under-general:9622b2e92b6899cc858744196b286ea3007cacdca9a74c714f6e12223ae098c7"
   ],
-  "consumedThroughSha": "0776093588f51f72968df932f18d0e919a351800"
+  "consumedThroughSha": "d18755abad2ee3226cd87fee7ab675d375be4744"
 }
