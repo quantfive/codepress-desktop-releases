@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "d52fae39c5bc4ebc08c37be7d51efb63d84feb78",
+  "cursorSha": "3df35a9f5ff878284a106e7050c5caac5517475c",
   "highWaterVersion": "1.656.5",
   "rows": [
     {
@@ -223739,6 +223739,13 @@
       "sourceSha": "d52fae39c5bc4ebc08c37be7d51efb63d84feb78",
       "sourcePackageVersion": "1.656.5",
       "intentIds": []
+    },
+    {
+      "sourceSha": "3df35a9f5ff878284a106e7050c5caac5517475c",
+      "sourcePackageVersion": "1.656.5",
+      "intentIds": [
+        "desktop-machine-states:6f615b911e694d0a488592172342381b1576e66caf62e4c6773ece41500750f8"
+      ]
     }
   ],
   "intents": [
@@ -240517,6 +240524,14 @@
       "summary": "Remote Desktop now says \"CodePress is closed on <machine>\" when a machine's background service answers but its app is closed, and offers Open CodePress, which starts the app there and connects once it is ready. The phone app's Desktop tab can now reach your machines: their CodePress no longer refuses the app's own pages.",
       "sourceSha": "a8d14d0d3f7a6bda71e2cf808ecaca8834203fc2",
       "identity": "remote-desktop-codepress-closed:6697ef6e9d758759ffed9e4be6de00cbfa99eaf6aff46f4875c3de80b7014fbe"
+    },
+    {
+      "id": "desktop-machine-states",
+      "digest": "6f615b911e694d0a488592172342381b1576e66caf62e4c6773ece41500750f8",
+      "type": "patch",
+      "summary": "Desktop's machine menu now says which machines can show their screen: Ready, CodePress closed, or Can't host (Linux). Offline machines fold under \"Offline (n)\" and show when they were last seen.",
+      "sourceSha": "3df35a9f5ff878284a106e7050c5caac5517475c",
+      "identity": "desktop-machine-states:6f615b911e694d0a488592172342381b1576e66caf62e4c6773ece41500750f8"
     }
   ],
   "consumedIntentIds": [
