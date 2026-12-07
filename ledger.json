@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "2dbe451ad12d8e969d6c7d29d1340afcefe8155c",
+  "cursorSha": "424f7551a4eba2e96e5258baba77056bc6f3efc5",
   "highWaterVersion": "1.656.10",
   "rows": [
     {
@@ -224148,6 +224148,13 @@
       "sourceSha": "2dbe451ad12d8e969d6c7d29d1340afcefe8155c",
       "sourcePackageVersion": "1.656.9",
       "intentIds": []
+    },
+    {
+      "sourceSha": "424f7551a4eba2e96e5258baba77056bc6f3efc5",
+      "sourcePackageVersion": "1.656.9",
+      "intentIds": [
+        "parent-orchestrator-pauses-child:d0308f58bb10ca6cfadd1f7e21ba69f7d8c6e5406897c79db04b0db39cc7875b"
+      ]
     }
   ],
   "intents": [
@@ -240966,6 +240973,14 @@
       "summary": "Settings: the app's appearance now lives in Preferences → General. Its Appearance block holds Light, Dark or System and the theme each mode uses, with Import, so the theme picker sits next to the mode instead of far down Preferences → Terminal. Signed out, This computer → General shows the same block.",
       "sourceSha": "1b50aea1c78326e4306092a58bd0e9a0a2ca7db3",
       "identity": "app-theme-under-general:9622b2e92b6899cc858744196b286ea3007cacdca9a74c714f6e12223ae098c7"
+    },
+    {
+      "id": "parent-orchestrator-pauses-child",
+      "digest": "d0308f58bb10ca6cfadd1f7e21ba69f7d8c6e5406897c79db04b0db39cc7875b",
+      "type": "minor",
+      "summary": "An Orchestrator can now pause a project it started on this machine, when that project is stuck, looping or off its brief, or when you ask it to. The paused project's thread says which Orchestrator paused it and why, and the parent's thread records the pause. Only you resume it, with **Resume** or by sending it a message. A project you paused yourself stays as it is.",
+      "sourceSha": "424f7551a4eba2e96e5258baba77056bc6f3efc5",
+      "identity": "parent-orchestrator-pauses-child:d0308f58bb10ca6cfadd1f7e21ba69f7d8c6e5406897c79db04b0db39cc7875b"
     }
   ],
   "consumedIntentIds": [
