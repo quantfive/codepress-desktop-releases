@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "d7b51ee4c108a4210b7cf55d19bb6e08484ddafd",
+  "cursorSha": "c533a0b6fd3272acca34721bdf2838396e6e6250",
   "highWaterVersion": "1.660.5",
   "rows": [
     {
@@ -225744,6 +225744,13 @@
       "sourceSha": "d7b51ee4c108a4210b7cf55d19bb6e08484ddafd",
       "sourcePackageVersion": "1.660.5",
       "intentIds": []
+    },
+    {
+      "sourceSha": "c533a0b6fd3272acca34721bdf2838396e6e6250",
+      "sourcePackageVersion": "1.660.5",
+      "intentIds": [
+        "orchestrator-store-salvage:d6679b24df1ca09155270a72def8534336a785bdf337131427002fe0cba8b24a"
+      ]
     }
   ],
   "intents": [
@@ -242698,6 +242705,14 @@
       "summary": "What's new in the update menu reads release notes from a published notes file first, so it no longer shows \"Couldn't load the notes.\" when GitHub's anonymous API limit is reached.",
       "sourceSha": "7f4189fe9bf027cd2b95d30c7573762b7d887227",
       "identity": "whats-new-release-notes-feed:d8cd3d839e35d4f457ccd4089f5e2d6fba3c5b1de9c8da788878e6426a7dc15d"
+    },
+    {
+      "id": "orchestrator-store-salvage",
+      "digest": "d6679b24df1ca09155270a72def8534336a785bdf337131427002fe0cba8b24a",
+      "type": "patch",
+      "summary": "Terminal now repairs a damaged Orchestrator record (`orchestrator.sqlite`) by itself. It copies every row it can still read into a new record and keeps the damaged file beside it as `orchestrator.sqlite.damaged-<time>`. The Orchestrator then works again without a restart. The repair runs after Terminal is up, so startup and updates are not held back. `get_terminal_diagnostics` reports `orchestrator_store.state` as `repaired`, with how many rows each table kept and skipped. When the disk has less free space than the record's size, or the repair fails, Terminal leaves the damaged file untouched and reports why.",
+      "sourceSha": "c533a0b6fd3272acca34721bdf2838396e6e6250",
+      "identity": "orchestrator-store-salvage:d6679b24df1ca09155270a72def8534336a785bdf337131427002fe0cba8b24a"
     }
   ],
   "consumedIntentIds": [
