@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "22f6cab0c1d38e5260566c5e8ba950ee3c3170d0",
+  "cursorSha": "3e96d60416ec486a1ba162fd8960af089340ed43",
   "highWaterVersion": "1.658.1",
   "rows": [
     {
@@ -224595,6 +224595,13 @@
       "sourceSha": "22f6cab0c1d38e5260566c5e8ba950ee3c3170d0",
       "sourcePackageVersion": "1.656.9",
       "intentIds": []
+    },
+    {
+      "sourceSha": "3e96d60416ec486a1ba162fd8960af089340ed43",
+      "sourcePackageVersion": "1.656.9",
+      "intentIds": [
+        "macos-codesign-recovery-survives-killed-teardown:1e097f9dfa7901cab7246986a315f09a80a5382c9a8deae47e55d351e1f2b2a6"
+      ]
     }
   ],
   "intents": [
@@ -241445,6 +241452,14 @@
       "summary": "Terminal's Intel macOS release build no longer stops for good after a build Mac's signing cleanup is cut short. If that cleanup was killed after it removed its ownership marker but before it removed the folder, every later build refused to start with a missing-file error until someone cleared the leftover record by hand. The next build now recognises that empty leftover folder, retires its record and signs normally.",
       "sourceSha": "be938a45a4315dc554a808f8cd97e83eb428f5f6",
       "identity": "macos-signing-recovery-survives-killed-cleanup:ec18463ee0fd7e23ab5f3110fc543144954c0380c5bdddf22656f2640839d3a1"
+    },
+    {
+      "id": "macos-codesign-recovery-survives-killed-teardown",
+      "digest": "1e097f9dfa7901cab7246986a315f09a80a5382c9a8deae47e55d351e1f2b2a6",
+      "type": "patch",
+      "summary": "Terminal's Intel macOS release build no longer stops for good after a build Mac's code-signing helper cleanup is cut short. If that cleanup was killed part way through removing its temporary files, every later build refused to start with a missing-file error until someone cleared the leftover record by hand. The next build now retires the half-removed leftovers, still refuses anything that is not exactly what the build created, and signs normally.",
+      "sourceSha": "3e96d60416ec486a1ba162fd8960af089340ed43",
+      "identity": "macos-codesign-recovery-survives-killed-teardown:1e097f9dfa7901cab7246986a315f09a80a5382c9a8deae47e55d351e1f2b2a6"
     }
   ],
   "consumedIntentIds": [
