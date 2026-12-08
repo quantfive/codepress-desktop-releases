@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "3a6ad445377e97cb591dc1acf249f6b646c2dc50",
+  "cursorSha": "d3869a6486fd04aba351898a084cfd74c4e2d595",
   "highWaterVersion": "1.660.1",
   "rows": [
     {
@@ -225351,6 +225351,13 @@
       "sourceSha": "3a6ad445377e97cb591dc1acf249f6b646c2dc50",
       "sourcePackageVersion": "1.660.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "d3869a6486fd04aba351898a084cfd74c4e2d595",
+      "sourcePackageVersion": "1.660.1",
+      "intentIds": [
+        "copy-large-files:58d1de3fcd8b8a748096f63591af5701041707936c6f05ad04a22c616e8dd650"
+      ]
     }
   ],
   "intents": [
@@ -242273,6 +242280,14 @@
       "summary": "When the Orchestrator asks you for a secret that an automation will use, the secret card can now arrive with the Agent Vault and that automation already chosen. You can still change both before saving. After you save, the Orchestrator is told the automation may use the secret only when CodePress shows the grant; otherwise it hears that the automation was not granted it.",
       "sourceSha": "49e826a3ae5157050d9a64ce00b056769a7a4ccc",
       "identity": "request-secret-automation-hint:971a3ac416dee62e8b7e75c2aaea2dd32afb8136c6b1037351d5484b9f6de3c8"
+    },
+    {
+      "id": "copy-large-files",
+      "digest": "58d1de3fcd8b8a748096f63591af5701041707936c6f05ad04a22c616e8dd650",
+      "type": "patch",
+      "summary": "A synced copy's composer can now send files up to 2 GB to a home that streams them to disk. A home on an older version keeps the 32 MB limit, and a larger file says to update CodePress on that machine.",
+      "sourceSha": "d3869a6486fd04aba351898a084cfd74c4e2d595",
+      "identity": "copy-large-files:58d1de3fcd8b8a748096f63591af5701041707936c6f05ad04a22c616e8dd650"
     }
   ],
   "consumedIntentIds": [
