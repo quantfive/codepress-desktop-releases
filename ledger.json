@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "ace85270baa8539b110e496625c7126192ecab6b",
+  "cursorSha": "941f6b9e30d43e181680cadf4b4227488e908a1a",
   "highWaterVersion": "1.660.11",
   "rows": [
     {
@@ -226366,6 +226366,13 @@
       "sourceSha": "ace85270baa8539b110e496625c7126192ecab6b",
       "sourcePackageVersion": "1.660.11",
       "intentIds": []
+    },
+    {
+      "sourceSha": "941f6b9e30d43e181680cadf4b4227488e908a1a",
+      "sourcePackageVersion": "1.660.11",
+      "intentIds": [
+        "app-chat-open-composer:c620fb9d687405de8bc71f3278b09bcc2e6547f4d7d0c72a640003185c924c09"
+      ]
     }
   ],
   "intents": [
@@ -243368,6 +243375,14 @@
       "summary": "The App Sharing dialog makes an App private in its own space. Choosing Specific people for an org-wide App explains that it moves to its own private space, and its Save button reads Make private. While the move runs, the dialog shows its progress step by step. If the move fails, the dialog shows the reason with Retry. Making a private App org-wide again says that nothing moves. On a short window the title, Close, the make-private note and the buttons stay in view, and the access choices and people scroll as one area with the search box kept at its top. A failed move's whole reason shows.",
       "sourceSha": "3b6e2ef75895300226a8a100c6094a40ae2c660d",
       "identity": "private-app-groups-sharing:c71af537fb19571843a40c0a5229df8e7f1fc7cf7b77d18fb78ff3f0406f599e"
+    },
+    {
+      "id": "app-chat-open-composer",
+      "digest": "c620fb9d687405de8bc71f3278b09bcc2e6547f4d7d0c72a640003185c924c09",
+      "type": "patch",
+      "summary": "App chat: the message box stays open while a reply runs. A message sent during a reply is queued, with Edit and Delete, and a file dropped on the chat attaches. The \"Queued\" line under it now wraps instead of being cut off, and someone reading a chat they don't own sees one sentence in place of the message box.",
+      "sourceSha": "941f6b9e30d43e181680cadf4b4227488e908a1a",
+      "identity": "app-chat-open-composer:c620fb9d687405de8bc71f3278b09bcc2e6547f4d7d0c72a640003185c924c09"
     }
   ],
   "consumedIntentIds": [
