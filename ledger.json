@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "50a7ab158be281e5f9bcf682ca0dae654ae994d1",
+  "cursorSha": "be938a45a4315dc554a808f8cd97e83eb428f5f6",
   "highWaterVersion": "1.658.0",
   "rows": [
     {
@@ -224511,6 +224511,13 @@
       "sourceSha": "50a7ab158be281e5f9bcf682ca0dae654ae994d1",
       "sourcePackageVersion": "1.656.9",
       "intentIds": []
+    },
+    {
+      "sourceSha": "be938a45a4315dc554a808f8cd97e83eb428f5f6",
+      "sourcePackageVersion": "1.656.9",
+      "intentIds": [
+        "macos-signing-recovery-survives-killed-cleanup:ec18463ee0fd7e23ab5f3110fc543144954c0380c5bdddf22656f2640839d3a1"
+      ]
     }
   ],
   "intents": [
@@ -241353,6 +241360,14 @@
       "summary": "Remove a signed-out MCP server from your agents on this machine. Each row of the MCP sign-in list and card now has Remove: Orchestrators and workers started afterwards leave that server out, for Claude Code and Codex alike, without changing your Claude Code or Codex setup. Settings → Agent MCPs lists what you removed under \"Removed from agents\", with Restore.",
       "sourceSha": "f83b7bd3c5fa596c0145bc36082d4825c60538f1",
       "identity": "remove-agent-mcps:9581a96a6e44f1f57ce8ff161cf6242fc61b06943a7399885240b1d820134127"
+    },
+    {
+      "id": "macos-signing-recovery-survives-killed-cleanup",
+      "digest": "ec18463ee0fd7e23ab5f3110fc543144954c0380c5bdddf22656f2640839d3a1",
+      "type": "patch",
+      "summary": "Terminal's Intel macOS release build no longer stops for good after a build Mac's signing cleanup is cut short. If that cleanup was killed after it removed its ownership marker but before it removed the folder, every later build refused to start with a missing-file error until someone cleared the leftover record by hand. The next build now recognises that empty leftover folder, retires its record and signs normally.",
+      "sourceSha": "be938a45a4315dc554a808f8cd97e83eb428f5f6",
+      "identity": "macos-signing-recovery-survives-killed-cleanup:ec18463ee0fd7e23ab5f3110fc543144954c0380c5bdddf22656f2640839d3a1"
     }
   ],
   "consumedIntentIds": [
