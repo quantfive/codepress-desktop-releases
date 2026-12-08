@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "f8a7aedaabf45eb850a15fcb879c7e4156165875",
-  "highWaterVersion": "1.659.2",
+  "highWaterVersion": "1.659.3",
   "rows": [
     {
       "schemaVersion": 1,
@@ -123010,6 +123010,49 @@
         "dispatch": null,
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:f8a7aedaabf45eb850a15fcb879c7e4156165875",
+      "kind": "main",
+      "sequence": 2926,
+      "sourceSha": "f8a7aedaabf45eb850a15fcb879c7e4156165875",
+      "sourcePackageVersion": "1.659.2",
+      "version": "1.659.3",
+      "batch": {
+        "intentIds": [
+          "orchestrator-rule-whole-identity:16e6563fedfd1c47138c1d80bbb2076561bcfa9f44defe61785703a6947dc9c9"
+        ],
+        "notesIntentIds": [
+          "orchestrator-rule-whole-identity:16e6563fedfd1c47138c1d80bbb2076561bcfa9f44defe61785703a6947dc9c9"
+        ],
+        "throughSourceSha": "f8a7aedaabf45eb850a15fcb879c7e4156165875",
+        "previousThroughSourceSha": "8d0a8c12a8cf0212de6902eb2c3e9648936151aa",
+        "baselineVersion": "1.659.2",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-08T03:43:29.473Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "47980942165",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-09T03:43:19.110Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -243953,7 +243996,8 @@
     "remove-agent-mcps-remotely:eff9a715ad5525b870af087f16685c83a96bf178614becdb5e301b9cc4a77fcf",
     "agent-icon-spark-person:f7a3c747fb8c4098c5abb2f1834a01535c2e1f4e0dbefa5b3fba424f5ef5d486",
     "host-approval-machine-sign-in:b44df6c753ee23a994c0616c52f3df46709613f7caebfb3389b0436ed1bb780f",
-    "initiative-check-in-any-time:32c950c36f1107d5964f8cfc4eb6b30859d8af3649447632244c174fb28f3263"
+    "initiative-check-in-any-time:32c950c36f1107d5964f8cfc4eb6b30859d8af3649447632244c174fb28f3263",
+    "orchestrator-rule-whole-identity:16e6563fedfd1c47138c1d80bbb2076561bcfa9f44defe61785703a6947dc9c9"
   ],
-  "consumedThroughSha": "8d0a8c12a8cf0212de6902eb2c3e9648936151aa"
+  "consumedThroughSha": "f8a7aedaabf45eb850a15fcb879c7e4156165875"
 }
