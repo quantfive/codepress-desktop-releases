@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "9cb8c62840dd6f8bdef451200d74c5b67d83e0c1",
+  "cursorSha": "2be7c21c94e934dd51a19324a64ab7960c3a4e67",
   "highWaterVersion": "1.659.3",
   "rows": [
     {
@@ -225045,6 +225045,13 @@
       "sourceSha": "9cb8c62840dd6f8bdef451200d74c5b67d83e0c1",
       "sourcePackageVersion": "1.659.3",
       "intentIds": []
+    },
+    {
+      "sourceSha": "2be7c21c94e934dd51a19324a64ab7960c3a4e67",
+      "sourcePackageVersion": "1.659.3",
+      "intentIds": [
+        "home-streams-relayed-files:7ce25e972e6e1ec76c74d542b438fa88d8030147c1aea1bd72b8f6c67abcb807"
+      ]
     }
   ],
   "intents": [
@@ -241943,6 +241950,14 @@
       "summary": "An Orchestrator whose project spans several repositories no longer stops when one repository's rule names an account reserved for that repository's owner. Its rule is now chosen from all of the project's repositories: when they fall under different rules (or some under none) it starts on the project's own account or the machine default, and the account it gets no longer depends on the order of its work items. Its workers still follow their own repository's rule, and a rule that blocks the provider still refuses it.",
       "sourceSha": "58f7f1dbe8bd4295fa64b01a65607dcea09a789e",
       "identity": "orchestrator-rule-whole-identity:16e6563fedfd1c47138c1d80bbb2076561bcfa9f44defe61785703a6947dc9c9"
+    },
+    {
+      "id": "home-streams-relayed-files",
+      "digest": "7ce25e972e6e1ec76c74d542b438fa88d8030147c1aea1bd72b8f6c67abcb807",
+      "type": "patch",
+      "summary": "A file sent to a project from a synced copy now streams straight to disk on its home machine, instead of being held in memory. It is attached by reference with this machine's own limits: 2 GB per file, 4 GB per message and 10 MB per image. The home also reports that it can take large files.",
+      "sourceSha": "2be7c21c94e934dd51a19324a64ab7960c3a4e67",
+      "identity": "home-streams-relayed-files:7ce25e972e6e1ec76c74d542b438fa88d8030147c1aea1bd72b8f6c67abcb807"
     }
   ],
   "consumedIntentIds": [
