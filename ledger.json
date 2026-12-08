@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "d58ac33cb93fc361031cd90754c4533464634207",
+  "cursorSha": "d3470e4f7433bbeb341ff1d923c453d42d5f66c4",
   "highWaterVersion": "1.660.2",
   "rows": [
     {
@@ -225478,6 +225478,13 @@
       "sourceSha": "d58ac33cb93fc361031cd90754c4533464634207",
       "sourcePackageVersion": "1.660.2",
       "intentIds": []
+    },
+    {
+      "sourceSha": "d3470e4f7433bbeb341ff1d923c453d42d5f66c4",
+      "sourcePackageVersion": "1.660.2",
+      "intentIds": [
+        "proposal-markdown:cf03451dae2c5caf46806a4a12622f87a9662ed4caf6056cff6a2eabcf00affd"
+      ]
     }
   ],
   "intents": [
@@ -242408,6 +242415,14 @@
       "summary": "A synced copy's composer can now send files up to 2 GB to a home that streams them to disk. A home on an older version keeps the 32 MB limit, and a larger file says to update CodePress on that machine.",
       "sourceSha": "d3869a6486fd04aba351898a084cfd74c4e2d595",
       "identity": "copy-large-files:58d1de3fcd8b8a748096f63591af5701041707936c6f05ad04a22c616e8dd650"
+    },
+    {
+      "id": "proposal-markdown",
+      "digest": "cf03451dae2c5caf46806a4a12622f87a9662ed4caf6056cff6a2eabcf00affd",
+      "type": "patch",
+      "summary": "Agent proposals show their text formatted: bold labels, code, bullets and tables render on the proposal card, in Needs you and on the proposal page instead of showing raw `**` and backticks. Wide tables scroll inside their own box.",
+      "sourceSha": "d3470e4f7433bbeb341ff1d923c453d42d5f66c4",
+      "identity": "proposal-markdown:cf03451dae2c5caf46806a4a12622f87a9662ed4caf6056cff6a2eabcf00affd"
     }
   ],
   "consumedIntentIds": [
