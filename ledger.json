@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "3e96d60416ec486a1ba162fd8960af089340ed43",
-  "highWaterVersion": "1.658.1",
+  "highWaterVersion": "1.658.2",
   "rows": [
     {
       "schemaVersion": 1,
@@ -122795,6 +122795,50 @@
         "dispatch": null,
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:3e96d60416ec486a1ba162fd8960af089340ed43",
+      "kind": "main",
+      "sequence": 2922,
+      "sourceSha": "3e96d60416ec486a1ba162fd8960af089340ed43",
+      "sourcePackageVersion": "1.656.9",
+      "version": "1.658.2",
+      "batch": {
+        "intentIds": [
+          "macos-codesign-recovery-survives-killed-teardown:1e097f9dfa7901cab7246986a315f09a80a5382c9a8deae47e55d351e1f2b2a6"
+        ],
+        "notesIntentIds": [
+          "macos-signing-recovery-survives-killed-cleanup:ec18463ee0fd7e23ab5f3110fc543144954c0380c5bdddf22656f2640839d3a1",
+          "macos-codesign-recovery-survives-killed-teardown:1e097f9dfa7901cab7246986a315f09a80a5382c9a8deae47e55d351e1f2b2a6"
+        ],
+        "throughSourceSha": "3e96d60416ec486a1ba162fd8960af089340ed43",
+        "previousThroughSourceSha": "be938a45a4315dc554a808f8cd97e83eb428f5f6",
+        "baselineVersion": "1.658.1",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-08T01:16:46.411Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "47961096318",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-09T01:16:36.385Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -243568,7 +243612,8 @@
     "parent-orchestrator-pauses-child:d0308f58bb10ca6cfadd1f7e21ba69f7d8c6e5406897c79db04b0db39cc7875b",
     "feed-backs-off-under-load:07b39ae2f62c9089e67b9c008864db0b6ac8c8e868ad60908fd86a74844424c7",
     "remove-agent-mcps:9581a96a6e44f1f57ce8ff161cf6242fc61b06943a7399885240b1d820134127",
-    "macos-signing-recovery-survives-killed-cleanup:ec18463ee0fd7e23ab5f3110fc543144954c0380c5bdddf22656f2640839d3a1"
+    "macos-signing-recovery-survives-killed-cleanup:ec18463ee0fd7e23ab5f3110fc543144954c0380c5bdddf22656f2640839d3a1",
+    "macos-codesign-recovery-survives-killed-teardown:1e097f9dfa7901cab7246986a315f09a80a5382c9a8deae47e55d351e1f2b2a6"
   ],
-  "consumedThroughSha": "be938a45a4315dc554a808f8cd97e83eb428f5f6"
+  "consumedThroughSha": "3e96d60416ec486a1ba162fd8960af089340ed43"
 }
