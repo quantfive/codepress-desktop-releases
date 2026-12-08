@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "988900143fc96303b8a38efcc6dd5d5e5398f748",
+  "cursorSha": "15f21ceb2e33e4b6c6ef4c2b92e54c1e876202d7",
   "highWaterVersion": "1.658.2",
   "rows": [
     {
@@ -224673,6 +224673,13 @@
       "sourceSha": "988900143fc96303b8a38efcc6dd5d5e5398f748",
       "sourcePackageVersion": "1.658.2",
       "intentIds": []
+    },
+    {
+      "sourceSha": "15f21ceb2e33e4b6c6ef4c2b92e54c1e876202d7",
+      "sourcePackageVersion": "1.658.2",
+      "intentIds": [
+        "remove-agent-mcps-remotely:eff9a715ad5525b870af087f16685c83a96bf178614becdb5e301b9cc4a77fcf"
+      ]
     }
   ],
   "intents": [
@@ -241531,6 +241538,14 @@
       "summary": "Terminal's Intel macOS release build no longer stops for good after a build Mac's code-signing helper cleanup is cut short. If that cleanup was killed part way through removing its temporary files, every later build refused to start with a missing-file error until someone cleared the leftover record by hand. The next build now retires the half-removed leftovers, still refuses anything that is not exactly what the build created, and signs normally.",
       "sourceSha": "3e96d60416ec486a1ba162fd8960af089340ed43",
       "identity": "macos-codesign-recovery-survives-killed-teardown:1e097f9dfa7901cab7246986a315f09a80a5382c9a8deae47e55d351e1f2b2a6"
+    },
+    {
+      "id": "remove-agent-mcps-remotely",
+      "digest": "eff9a715ad5525b870af087f16685c83a96bf178614becdb5e301b9cc4a77fcf",
+      "type": "minor",
+      "summary": "Remove a signed-out MCP server from another device. On a copy of a project that runs on another machine (Terminal on a second machine, the web app or a phone), each removable row of the MCP sign-in list now has Remove. It asks first, naming that machine, and the machine applies it as its own Remove does. While the machine is offline, Remove is held.",
+      "sourceSha": "15f21ceb2e33e4b6c6ef4c2b92e54c1e876202d7",
+      "identity": "remove-agent-mcps-remotely:eff9a715ad5525b870af087f16685c83a96bf178614becdb5e301b9cc4a77fcf"
     }
   ],
   "consumedIntentIds": [
