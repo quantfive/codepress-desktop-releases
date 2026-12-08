@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "3b6e2ef75895300226a8a100c6094a40ae2c660d",
-  "highWaterVersion": "1.660.10",
+  "highWaterVersion": "1.660.11",
   "rows": [
     {
       "schemaVersion": 1,
@@ -123738,6 +123738,49 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:3b6e2ef75895300226a8a100c6094a40ae2c660d",
+      "kind": "main",
+      "sequence": 2939,
+      "sourceSha": "3b6e2ef75895300226a8a100c6094a40ae2c660d",
+      "sourcePackageVersion": "1.660.10",
+      "version": "1.660.11",
+      "batch": {
+        "intentIds": [
+          "private-app-groups-sharing:c71af537fb19571843a40c0a5229df8e7f1fc7cf7b77d18fb78ff3f0406f599e"
+        ],
+        "notesIntentIds": [
+          "private-app-groups-sharing:c71af537fb19571843a40c0a5229df8e7f1fc7cf7b77d18fb78ff3f0406f599e"
+        ],
+        "throughSourceSha": "3b6e2ef75895300226a8a100c6094a40ae2c660d",
+        "previousThroughSourceSha": "0cfb53add5bd78e016cd102589665e9d4ae092b8",
+        "baselineVersion": "1.660.10",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-08T19:03:48.935Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "48137435939",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-09T19:03:37.323Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -245394,7 +245437,8 @@
     "damaged-store-channel-ready:a0d93002372f6e767cd7be22101a997603eed17605d4df4d77c3e83a09a013b1",
     "orchestrator-slack-send:1cad1e567fca3ff581267fafff7c4d1cc13dc1664102b66d657b3e5c3eefc54c",
     "directory-reviewer-not-staff:eb7174e8be74c50f1620ad91c7325b640ed43f15224a8bee4d99619d62491893",
-    "private-app-publish-deployed-privately:56b6073fe1c4804f0e1caf2b248d52971bc293507626b5f0a1f4c23cd0bab163"
+    "private-app-publish-deployed-privately:56b6073fe1c4804f0e1caf2b248d52971bc293507626b5f0a1f4c23cd0bab163",
+    "private-app-groups-sharing:c71af537fb19571843a40c0a5229df8e7f1fc7cf7b77d18fb78ff3f0406f599e"
   ],
-  "consumedThroughSha": "0cfb53add5bd78e016cd102589665e9d4ae092b8"
+  "consumedThroughSha": "3b6e2ef75895300226a8a100c6094a40ae2c660d"
 }
