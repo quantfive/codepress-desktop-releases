@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "941f6b9e30d43e181680cadf4b4227488e908a1a",
-  "highWaterVersion": "1.660.11",
+  "highWaterVersion": "1.660.12",
   "rows": [
     {
       "schemaVersion": 1,
@@ -123793,6 +123793,49 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:941f6b9e30d43e181680cadf4b4227488e908a1a",
+      "kind": "main",
+      "sequence": 2940,
+      "sourceSha": "941f6b9e30d43e181680cadf4b4227488e908a1a",
+      "sourcePackageVersion": "1.660.11",
+      "version": "1.660.12",
+      "batch": {
+        "intentIds": [
+          "app-chat-open-composer:c620fb9d687405de8bc71f3278b09bcc2e6547f4d7d0c72a640003185c924c09"
+        ],
+        "notesIntentIds": [
+          "app-chat-open-composer:c620fb9d687405de8bc71f3278b09bcc2e6547f4d7d0c72a640003185c924c09"
+        ],
+        "throughSourceSha": "941f6b9e30d43e181680cadf4b4227488e908a1a",
+        "previousThroughSourceSha": "3b6e2ef75895300226a8a100c6094a40ae2c660d",
+        "baselineVersion": "1.660.11",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-08T21:13:31.565Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "48162583043",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-09T21:13:20.284Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -245510,7 +245553,8 @@
     "orchestrator-slack-send:1cad1e567fca3ff581267fafff7c4d1cc13dc1664102b66d657b3e5c3eefc54c",
     "directory-reviewer-not-staff:eb7174e8be74c50f1620ad91c7325b640ed43f15224a8bee4d99619d62491893",
     "private-app-publish-deployed-privately:56b6073fe1c4804f0e1caf2b248d52971bc293507626b5f0a1f4c23cd0bab163",
-    "private-app-groups-sharing:c71af537fb19571843a40c0a5229df8e7f1fc7cf7b77d18fb78ff3f0406f599e"
+    "private-app-groups-sharing:c71af537fb19571843a40c0a5229df8e7f1fc7cf7b77d18fb78ff3f0406f599e",
+    "app-chat-open-composer:c620fb9d687405de8bc71f3278b09bcc2e6547f4d7d0c72a640003185c924c09"
   ],
-  "consumedThroughSha": "3b6e2ef75895300226a8a100c6094a40ae2c660d"
+  "consumedThroughSha": "941f6b9e30d43e181680cadf4b4227488e908a1a"
 }
