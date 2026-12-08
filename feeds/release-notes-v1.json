@@ -1,0 +1,602 @@
+[
+  {
+    "tag_name": "v1.660.5",
+    "prerelease": true,
+    "published_at": "2026-12-08T10:17:43Z",
+    "body": "See the assets to download this desktop release.\n\nWhat's new in the update menu reads release notes from a published notes file first, so it no longer shows \"Couldn't load the notes.\" when GitHub's anonymous API limit is reached.\n\n<!-- terminal-release-run: 48035551715 -->\n<!-- terminal-delivery: {\"key\":\"batch:40021b80b5020019594753a4c8a6919e96445c5b\",\"sourceSha\":\"40021b80b5020019594753a4c8a6919e96445c5b\",\"version\":\"1.660.5\",\"publicationDate\":\"2026-12-08T10:03:18.199Z\",\"releaseId\":\"473538934\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:40021b80b5020019594753a4c8a6919e96445c5b\",\"sourceSha\":\"40021b80b5020019594753a4c8a6919e96445c5b\",\"version\":\"1.660.5\",\"publicationDate\":\"2026-12-08T10:03:18.199Z\",\"releaseId\":\"473538934\",\"releaseCommitSha\":\"4aa9e88de56cfb5b629c65120e8c0b1152dc3b8f\"} -->"
+  },
+  {
+    "tag_name": "v1.660.4",
+    "prerelease": true,
+    "published_at": "2026-12-08T09:51:10Z",
+    "body": "See the assets to download this desktop release.\n\nTerminal now starts when its Orchestrator record (`orchestrator.sqlite`) is damaged. Tabs and sessions restore as usual, updates can finish installing, Orchestrator screens report that the record is damaged, and `get_terminal_diagnostics` shows `orchestrator_store.state`. Before this fix, Terminal exited at startup and stayed on the old version.\n\n<!-- terminal-release-run: 48031006854 -->\n<!-- terminal-delivery: {\"key\":\"batch:f0451950a2bbc0a07f24918dada5bc215e891a32\",\"sourceSha\":\"f0451950a2bbc0a07f24918dada5bc215e891a32\",\"version\":\"1.660.4\",\"publicationDate\":\"2026-12-08T09:36:11.356Z\",\"releaseId\":\"473507074\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:f0451950a2bbc0a07f24918dada5bc215e891a32\",\"sourceSha\":\"f0451950a2bbc0a07f24918dada5bc215e891a32\",\"version\":\"1.660.4\",\"publicationDate\":\"2026-12-08T09:36:11.356Z\",\"releaseId\":\"473507074\",\"releaseCommitSha\":\"9e53e62e50acce24c8ee670f44c38e15ac04a46f\"} -->"
+  },
+  {
+    "tag_name": "v1.660.3",
+    "prerelease": true,
+    "published_at": "2026-12-08T09:29:32Z",
+    "body": "See the assets to download this desktop release.\n\nAgent proposals show their text formatted: bold labels, code, bullets and tables render on the proposal card, in Needs you and on the proposal page instead of showing raw `**` and backticks. Wide tables scroll inside their own box.\n\n<!-- terminal-release-run: 48027351610 -->\n<!-- terminal-delivery: {\"key\":\"batch:d3470e4f7433bbeb341ff1d923c453d42d5f66c4\",\"sourceSha\":\"d3470e4f7433bbeb341ff1d923c453d42d5f66c4\",\"version\":\"1.660.3\",\"publicationDate\":\"2026-12-08T09:15:10.208Z\",\"releaseId\":\"473483579\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:d3470e4f7433bbeb341ff1d923c453d42d5f66c4\",\"sourceSha\":\"d3470e4f7433bbeb341ff1d923c453d42d5f66c4\",\"version\":\"1.660.3\",\"publicationDate\":\"2026-12-08T09:15:10.208Z\",\"releaseId\":\"473483579\",\"releaseCommitSha\":\"77b57b0532e1049f48b2caea0126937ff7223cf8\"} -->"
+  },
+  {
+    "tag_name": "v1.660.2",
+    "prerelease": true,
+    "published_at": "2026-12-08T07:53:07Z",
+    "body": "See the assets to download this desktop release.\n\nA synced copy's composer can now send files up to 2 GB to a home that streams them to disk. A home on an older version keeps the 32 MB limit, and a larger file says to update CodePress on that machine.\n\n<!-- terminal-release-run: 48012127895 -->\n<!-- terminal-delivery: {\"key\":\"batch:dda88a8df08e5ea2b8b4c629c1876b11b5e403b2\",\"sourceSha\":\"dda88a8df08e5ea2b8b4c629c1876b11b5e403b2\",\"version\":\"1.660.2\",\"publicationDate\":\"2026-12-08T07:37:51.657Z\",\"releaseId\":\"473384731\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:dda88a8df08e5ea2b8b4c629c1876b11b5e403b2\",\"sourceSha\":\"dda88a8df08e5ea2b8b4c629c1876b11b5e403b2\",\"version\":\"1.660.2\",\"publicationDate\":\"2026-12-08T07:37:51.657Z\",\"releaseId\":\"473384731\",\"releaseCommitSha\":\"0569bcd92205ec35a0a387fd55e23be4f0c35076\"} -->"
+  },
+  {
+    "tag_name": "v1.660.1",
+    "prerelease": false,
+    "published_at": "2026-12-08T06:41:23Z",
+    "body": "See the assets to download this desktop release.\n\nWhen the Orchestrator asks you for a secret that an automation will use, the secret card can now arrive with the Agent Vault and that automation already chosen. You can still change both before saving. After you save, the Orchestrator is told the automation may use the secret only when CodePress shows the grant; otherwise it hears that the automation was not granted it.\n\n<!-- terminal-release-run: 48002377962 -->\n<!-- terminal-delivery: {\"key\":\"batch:49e826a3ae5157050d9a64ce00b056769a7a4ccc\",\"sourceSha\":\"49e826a3ae5157050d9a64ce00b056769a7a4ccc\",\"version\":\"1.660.1\",\"publicationDate\":\"2026-12-08T06:28:32.492Z\",\"releaseId\":\"473325441\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:49e826a3ae5157050d9a64ce00b056769a7a4ccc\",\"sourceSha\":\"49e826a3ae5157050d9a64ce00b056769a7a4ccc\",\"version\":\"1.660.1\",\"publicationDate\":\"2026-12-08T06:28:32.492Z\",\"releaseId\":\"473325441\",\"releaseCommitSha\":\"cc23418539cdd6231295411312953f8c8bc99c62\"} -->"
+  },
+  {
+    "tag_name": "v1.660.0",
+    "prerelease": false,
+    "published_at": "2026-12-08T06:00:08Z",
+    "body": "See the assets to download this desktop release.\n\nOrchestrator: a parent Orchestrator can now pause a project it started that runs on another of your machines, such as an initiative's project on another machine or a project that moved there. The pause happens on that machine, and the project's thread there names the parent and its reason. If that machine is offline, the parent is told to try again or ask you. If CodePress there is too old, the parent is told it needs an update. The parent's initiative view shows the project as paused, and it still counts toward the initiative's projects at once. Only you resume it.\n\n<!-- terminal-release-run: 47996755873 -->\n<!-- terminal-delivery: {\"key\":\"batch:7c0dd021e143521114e481a1ea2e2cb24aa315d4\",\"sourceSha\":\"7c0dd021e143521114e481a1ea2e2cb24aa315d4\",\"version\":\"1.660.0\",\"publicationDate\":\"2026-12-08T05:46:15.401Z\",\"releaseId\":\"473291499\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:7c0dd021e143521114e481a1ea2e2cb24aa315d4\",\"sourceSha\":\"7c0dd021e143521114e481a1ea2e2cb24aa315d4\",\"version\":\"1.660.0\",\"publicationDate\":\"2026-12-08T05:46:15.401Z\",\"releaseId\":\"473291499\",\"releaseCommitSha\":\"75fdb86e2006fa6037a55c91f10f4b5dfc0cd934\"} -->"
+  },
+  {
+    "tag_name": "v1.659.4",
+    "prerelease": true,
+    "published_at": "2026-12-08T05:37:34Z",
+    "body": "See the assets to download this desktop release.\n\nA file sent to a project from a synced copy now streams straight to disk on its home machine, instead of being held in memory. It is attached by reference with this machine's own limits: 2 GB per file, 4 GB per message and 10 MB per image. The home also reports that it can take large files.\n\n<!-- terminal-release-run: 47993837676 -->\n<!-- terminal-delivery: {\"key\":\"batch:2be7c21c94e934dd51a19324a64ab7960c3a4e67\",\"sourceSha\":\"2be7c21c94e934dd51a19324a64ab7960c3a4e67\",\"version\":\"1.659.4\",\"publicationDate\":\"2026-12-08T05:23:51.409Z\",\"releaseId\":\"473275822\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:2be7c21c94e934dd51a19324a64ab7960c3a4e67\",\"sourceSha\":\"2be7c21c94e934dd51a19324a64ab7960c3a4e67\",\"version\":\"1.659.4\",\"publicationDate\":\"2026-12-08T05:23:51.409Z\",\"releaseId\":\"473275822\",\"releaseCommitSha\":\"1306fc0ffc9ca20fb3c159662e9d8e01c614b062\"} -->"
+  },
+  {
+    "tag_name": "v1.659.3",
+    "prerelease": false,
+    "published_at": "2026-12-08T04:01:36Z",
+    "body": "See the assets to download this desktop release.\n\nAn Orchestrator whose project spans several repositories no longer stops when one repository's rule names an account reserved for that repository's owner. Its rule is now chosen from all of the project's repositories: when they fall under different rules (or some under none) it starts on the project's own account or the machine default, and the account it gets no longer depends on the order of its work items. Its workers still follow their own repository's rule, and a rule that blocks the provider still refuses it.\n\n<!-- terminal-release-run: 47980942165 -->\n<!-- terminal-delivery: {\"key\":\"batch:f8a7aedaabf45eb850a15fcb879c7e4156165875\",\"sourceSha\":\"f8a7aedaabf45eb850a15fcb879c7e4156165875\",\"version\":\"1.659.3\",\"publicationDate\":\"2026-12-08T03:43:29.473Z\",\"releaseId\":\"473208223\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:f8a7aedaabf45eb850a15fcb879c7e4156165875\",\"sourceSha\":\"f8a7aedaabf45eb850a15fcb879c7e4156165875\",\"version\":\"1.659.3\",\"publicationDate\":\"2026-12-08T03:43:29.473Z\",\"releaseId\":\"473208223\",\"releaseCommitSha\":\"1e5a47c1fa90891a37980b4a2131c6cf035f8f4f\"} -->"
+  },
+  {
+    "tag_name": "v1.659.2",
+    "prerelease": true,
+    "published_at": "2026-12-08T03:34:39Z",
+    "body": "See the assets to download this desktop release.\n\nAllowing a secret to go to a host from another device now reaches the Orchestrator when the project's home machine is signed in to CodePress as a machine: the home checks the Allow against the secret's entry in your usable secrets instead of retrying and giving up.\n\nInitiative check-ins can be set to any time: the check-in picker on an initiative's Overview and Setup chips now takes any time of day for the daily, weekday and weekly choices, any day of the week, and any number of weeks from 1 to 1000, saved with one Save button.\n\n<!-- terminal-release-run: 47978078183 -->\n<!-- terminal-delivery: {\"key\":\"batch:8d0a8c12a8cf0212de6902eb2c3e9648936151aa\",\"sourceSha\":\"8d0a8c12a8cf0212de6902eb2c3e9648936151aa\",\"version\":\"1.659.2\",\"publicationDate\":\"2026-12-08T03:23:37.025Z\",\"releaseId\":\"473194724\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:8d0a8c12a8cf0212de6902eb2c3e9648936151aa\",\"sourceSha\":\"8d0a8c12a8cf0212de6902eb2c3e9648936151aa\",\"version\":\"1.659.2\",\"publicationDate\":\"2026-12-08T03:23:37.025Z\",\"releaseId\":\"473194724\",\"releaseCommitSha\":\"018b9ee360872b9512ed50a092f32c1e8d9f0c7e\"} -->"
+  },
+  {
+    "tag_name": "v1.659.1",
+    "prerelease": false,
+    "published_at": "2026-12-08T02:45:11Z",
+    "body": "See the assets to download this desktop release.\n\nAgents have a new icon: a person with a small spark replaces the robot head on agent tool rows in the Orchestrator thread (\"Relaunched\", \"Checked\", \"Messaged\"), the feed's automation avatar, teammate badges, the agents sidebar, settings and agent results in the command palette.\n\n<!-- terminal-release-run: 47971416483 -->\n<!-- terminal-delivery: {\"key\":\"batch:4c81346c3fb6dc2a9f335cd74533e37c461a894e\",\"sourceSha\":\"4c81346c3fb6dc2a9f335cd74533e37c461a894e\",\"version\":\"1.659.1\",\"publicationDate\":\"2026-12-08T02:31:26.766Z\",\"releaseId\":\"473157727\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:4c81346c3fb6dc2a9f335cd74533e37c461a894e\",\"sourceSha\":\"4c81346c3fb6dc2a9f335cd74533e37c461a894e\",\"version\":\"1.659.1\",\"publicationDate\":\"2026-12-08T02:31:26.766Z\",\"releaseId\":\"473157727\",\"releaseCommitSha\":\"2d45e09ef5c7904a1b4372a104d0590159e3da3e\"} -->"
+  },
+  {
+    "tag_name": "v1.659.0",
+    "prerelease": true,
+    "published_at": "2026-12-08T02:21:28Z",
+    "body": "See the assets to download this desktop release.\n\nRemove a signed-out MCP server from another device. On a copy of a project that runs on another machine (Terminal on a second machine, the web app or a phone), each removable row of the MCP sign-in list now has Remove. It asks first, naming that machine, and the machine applies it as its own Remove does. While the machine is offline, Remove is held.\n\n<!-- terminal-release-run: 47968387253 -->\n<!-- terminal-delivery: {\"key\":\"batch:15f21ceb2e33e4b6c6ef4c2b92e54c1e876202d7\",\"sourceSha\":\"15f21ceb2e33e4b6c6ef4c2b92e54c1e876202d7\",\"version\":\"1.659.0\",\"publicationDate\":\"2026-12-08T02:09:24.309Z\",\"releaseId\":\"473142193\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:15f21ceb2e33e4b6c6ef4c2b92e54c1e876202d7\",\"sourceSha\":\"15f21ceb2e33e4b6c6ef4c2b92e54c1e876202d7\",\"version\":\"1.659.0\",\"publicationDate\":\"2026-12-08T02:09:24.309Z\",\"releaseId\":\"473142193\",\"releaseCommitSha\":\"0ed74325209a99f1074a0c0ad1c417f992e8fe1c\"} -->"
+  },
+  {
+    "tag_name": "v1.658.2",
+    "prerelease": false,
+    "published_at": "2026-12-08T01:27:59Z",
+    "body": "See the assets to download this desktop release.\n\nTerminal's Intel macOS release build no longer stops for good after a build Mac's signing cleanup is cut short. If that cleanup was killed after it removed its ownership marker but before it removed the folder, every later build refused to start with a missing-file error until someone cleared the leftover record by hand. The next build now recognises that empty leftover folder, retires its record and signs normally.\n\nTerminal's Intel macOS release build no longer stops for good after a build Mac's code-signing helper cleanup is cut short. If that cleanup was killed part way through removing its temporary files, every later build refused to start with a missing-file error until someone cleared the leftover record by hand. The next build now retires the half-removed leftovers, still refuses anything that is not exactly what the build created, and signs normally.\n\n<!-- terminal-release-run: 47961096318 -->\n<!-- terminal-delivery: {\"key\":\"batch:3e96d60416ec486a1ba162fd8960af089340ed43\",\"sourceSha\":\"3e96d60416ec486a1ba162fd8960af089340ed43\",\"version\":\"1.658.2\",\"publicationDate\":\"2026-12-08T01:16:46.411Z\",\"releaseId\":\"473105911\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:3e96d60416ec486a1ba162fd8960af089340ed43\",\"sourceSha\":\"3e96d60416ec486a1ba162fd8960af089340ed43\",\"version\":\"1.658.2\",\"publicationDate\":\"2026-12-08T01:16:46.411Z\",\"releaseId\":\"473105911\",\"releaseCommitSha\":\"6a91b90c07d36299bad86ce54db67ea867035485\"} -->"
+  },
+  {
+    "tag_name": "v1.658.0",
+    "prerelease": true,
+    "published_at": "2026-12-07T23:32:21Z",
+    "body": "See the assets to download this desktop release.\n\nSettings: the app's appearance now lives in Preferences → General. Its Appearance block holds Light, Dark or System and the theme each mode uses, with Import, so the theme picker sits next to the mode instead of far down Preferences → Terminal. Signed out, This computer → General shows the same block.\n\nAn Orchestrator can now pause a project it started on this machine, when that project is stuck, looping or off its brief, or when you ask it to. The paused project's thread says which Orchestrator paused it and why, and the parent's thread records the pause. Only you resume it, with **Resume** or by sending it a message. A project you paused yourself stays as it is.\n\nThe feed now backs off when the cloud is struggling. After a busy answer (503 or another 5xx) or a request that timed out, this machine stops asking the cloud for the feed. It waits at least as long as the server's Retry-After, then for a jittered delay that doubles after each failure. Windows show the last copy meanwhile, and the feed returns to its usual pace after the first successful read.\n\nRemove a signed-out MCP server from your agents on this machine. Each row of the MCP sign-in list and card now has Remove: Orchestrators and workers started afterwards leave that server out, for Claude Code and Codex alike, without changing your Claude Code or Codex setup. Settings → Agent MCPs lists what you removed under \"Removed from agents\", with Restore.\n\n<!-- terminal-release-run: 47942783461 -->\n<!-- terminal-delivery: {\"key\":\"batch:f83b7bd3c5fa596c0145bc36082d4825c60538f1\",\"sourceSha\":\"f83b7bd3c5fa596c0145bc36082d4825c60538f1\",\"version\":\"1.658.0\",\"publicationDate\":\"2026-12-07T23:17:34.893Z\",\"releaseId\":\"473017695\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:f83b7bd3c5fa596c0145bc36082d4825c60538f1\",\"sourceSha\":\"f83b7bd3c5fa596c0145bc36082d4825c60538f1\",\"version\":\"1.658.0\",\"publicationDate\":\"2026-12-07T23:17:34.893Z\",\"releaseId\":\"473017695\",\"releaseCommitSha\":\"3b646ab807b86c73215346262d38abdb43ba225a\"} -->"
+  },
+  {
+    "tag_name": "v1.656.9",
+    "prerelease": true,
+    "published_at": "2026-12-07T18:41:27Z",
+    "body": "See the assets to download this desktop release.\n\nOn Windows, **Use a passkey** no longer fails at once with \"Something went wrong\" when the passkey was made on another device: Windows' picker now offers a phone (QR code) or a security key for it. When no passkey can be used on this machine, **Confirm it's you** says so under the button instead of closing quietly.\n\n<!-- terminal-release-run: 47890647055 -->\n<!-- terminal-delivery: {\"key\":\"batch:0776093588f51f72968df932f18d0e919a351800\",\"sourceSha\":\"0776093588f51f72968df932f18d0e919a351800\",\"version\":\"1.656.9\",\"publicationDate\":\"2026-12-07T18:27:01.728Z\",\"releaseId\":\"472732762\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:0776093588f51f72968df932f18d0e919a351800\",\"sourceSha\":\"0776093588f51f72968df932f18d0e919a351800\",\"version\":\"1.656.9\",\"publicationDate\":\"2026-12-07T18:27:01.728Z\",\"releaseId\":\"472732762\",\"releaseCommitSha\":\"c210083bf9255c57286b809bac3b48ef281c0809\"} -->"
+  },
+  {
+    "tag_name": "v1.656.8",
+    "prerelease": true,
+    "published_at": "2026-12-07T18:19:04Z",
+    "body": "See the assets to download this desktop release.\n\nTerminal starts again on Macs whose data folder was moved under `~/.codepress.noindex`. Before, startup could stop with \"owner_binding_changed\" because records written before the move still named the old folder path.\n\n<!-- terminal-release-run: 47885463552 -->\n<!-- terminal-delivery: {\"key\":\"batch:44af3adb552cf111cfd2160eb66a1932931e699e\",\"sourceSha\":\"44af3adb552cf111cfd2160eb66a1932931e699e\",\"version\":\"1.656.8\",\"publicationDate\":\"2026-12-07T18:00:59.503Z\",\"releaseId\":\"472702691\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:44af3adb552cf111cfd2160eb66a1932931e699e\",\"sourceSha\":\"44af3adb552cf111cfd2160eb66a1932931e699e\",\"version\":\"1.656.8\",\"publicationDate\":\"2026-12-07T18:00:59.503Z\",\"releaseId\":\"472702691\",\"releaseCommitSha\":\"60459fa60b7d1b697502710fbdf07196b37ed333\"} -->"
+  },
+  {
+    "tag_name": "v1.656.7",
+    "prerelease": false,
+    "published_at": "2026-12-07T16:16:42Z",
+    "body": "See the assets to download this desktop release.\n\nThe interaction recorder no longer reports the agent rail's loading placeholder as stuck after the rail has loaded: it now reads every change in a render, so a placeholder taken away alongside other changes is seen to go.\n\n<!-- terminal-release-run: 47861582471 -->\n<!-- terminal-delivery: {\"key\":\"batch:a779a00e114eab65d67ec26a2803c19e890b1dbf\",\"sourceSha\":\"a779a00e114eab65d67ec26a2803c19e890b1dbf\",\"version\":\"1.656.7\",\"publicationDate\":\"2026-12-07T16:04:16.209Z\",\"releaseId\":\"472556541\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:a779a00e114eab65d67ec26a2803c19e890b1dbf\",\"sourceSha\":\"a779a00e114eab65d67ec26a2803c19e890b1dbf\",\"version\":\"1.656.7\",\"publicationDate\":\"2026-12-07T16:04:16.209Z\",\"releaseId\":\"472556541\",\"releaseCommitSha\":\"9900281047db781464a1ec15d64dce0ff28f0e54\"} -->"
+  },
+  {
+    "tag_name": "v1.656.6",
+    "prerelease": false,
+    "published_at": "2026-12-07T10:06:56Z",
+    "body": "See the assets to download this desktop release.\n\nDesktop's machine menu now says which machines can show their screen: Ready, CodePress closed, or Can't host (Linux). Offline machines fold under \"Offline (n)\" and show when they were last seen.\n\n<!-- terminal-release-run: 47794683375 -->\n<!-- terminal-delivery: {\"key\":\"batch:3df35a9f5ff878284a106e7050c5caac5517475c\",\"sourceSha\":\"3df35a9f5ff878284a106e7050c5caac5517475c\",\"version\":\"1.656.6\",\"publicationDate\":\"2026-12-07T09:54:58.911Z\",\"releaseId\":\"472092112\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:3df35a9f5ff878284a106e7050c5caac5517475c\",\"sourceSha\":\"3df35a9f5ff878284a106e7050c5caac5517475c\",\"version\":\"1.656.6\",\"publicationDate\":\"2026-12-07T09:54:58.911Z\",\"releaseId\":\"472092112\",\"releaseCommitSha\":\"11706ad24c675a6497d84dc922a2059465722ab8\"} -->"
+  },
+  {
+    "tag_name": "v1.656.5",
+    "prerelease": false,
+    "published_at": "2026-12-07T08:51:14Z",
+    "body": "See the assets to download this desktop release.\n\nRemote Desktop now says \"CodePress is closed on <machine>\" when a machine's background service answers but its app is closed, and offers Open CodePress, which starts the app there and connects once it is ready. The phone app's Desktop tab can now reach your machines: their CodePress no longer refuses the app's own pages.\n\n<!-- terminal-release-run: 47782077208 -->\n<!-- terminal-delivery: {\"key\":\"batch:a8d14d0d3f7a6bda71e2cf808ecaca8834203fc2\",\"sourceSha\":\"a8d14d0d3f7a6bda71e2cf808ecaca8834203fc2\",\"version\":\"1.656.5\",\"publicationDate\":\"2026-12-07T08:38:54.788Z\",\"releaseId\":\"472010141\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:a8d14d0d3f7a6bda71e2cf808ecaca8834203fc2\",\"sourceSha\":\"a8d14d0d3f7a6bda71e2cf808ecaca8834203fc2\",\"version\":\"1.656.5\",\"publicationDate\":\"2026-12-07T08:38:54.788Z\",\"releaseId\":\"472010141\",\"releaseCommitSha\":\"d2d513f68417e8e07b22ca12acd2244acd8f0c46\"} -->"
+  },
+  {
+    "tag_name": "v1.656.4",
+    "prerelease": false,
+    "published_at": "2026-12-07T08:05:52Z",
+    "body": "See the assets to download this desktop release.\n\nOn a Linux CI host, with the organization flag `ci_host_tests_on_ci_enabled` on, new Terminal tabs carry `CODEPRESS_TEST_ROUTE=ci` so their agents can leave test suites to CI. Without the flag, or on any other machine, tabs get no route.\n\n<!-- terminal-release-run: 47775564675 -->\n<!-- terminal-delivery: {\"key\":\"batch:db6a2a71d249eb44b5d70d581675b2463f0b03ed\",\"sourceSha\":\"db6a2a71d249eb44b5d70d581675b2463f0b03ed\",\"version\":\"1.656.4\",\"publicationDate\":\"2026-12-07T07:54:32.521Z\",\"releaseId\":\"471966352\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:db6a2a71d249eb44b5d70d581675b2463f0b03ed\",\"sourceSha\":\"db6a2a71d249eb44b5d70d581675b2463f0b03ed\",\"version\":\"1.656.4\",\"publicationDate\":\"2026-12-07T07:54:32.521Z\",\"releaseId\":\"471966352\",\"releaseCommitSha\":\"b6273e35ff45ccc29b3322b3b8494563143cd159\"} -->"
+  },
+  {
+    "tag_name": "v1.656.3",
+    "prerelease": false,
+    "published_at": "2026-12-06T21:15:29Z",
+    "body": "See the assets to download this desktop release.\n\nRemove the temporary compatibility fallback for pre-`cpc2` (`cpc1`) local tab credentials. Long-lived tabs started before Terminal `1.637.2` now receive a `credential_unrecognized` refusal with a local diagnostic log indicating that the tab needs Restart Tab Session. `cpc2` tab credentials, `cpc1.signed-in-agent.*` OAuth access tokens, and `cpc1` credential redaction are unchanged.\n\n<!-- terminal-release-run: 47701296907 -->\n<!-- terminal-delivery: {\"key\":\"batch:4a3ed921a1611a2318255118835922a104287881\",\"sourceSha\":\"4a3ed921a1611a2318255118835922a104287881\",\"version\":\"1.656.3\",\"publicationDate\":\"2026-12-06T21:02:38.589Z\",\"releaseId\":\"471538264\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:4a3ed921a1611a2318255118835922a104287881\",\"sourceSha\":\"4a3ed921a1611a2318255118835922a104287881\",\"version\":\"1.656.3\",\"publicationDate\":\"2026-12-06T21:02:38.589Z\",\"releaseId\":\"471538264\",\"releaseCommitSha\":\"c8fb5cd50a04c6113c79cc835903c2ccd9b393ef\"} -->"
+  },
+  {
+    "tag_name": "v1.656.2",
+    "prerelease": true,
+    "published_at": "2026-12-06T20:53:39Z",
+    "body": "See the assets to download this desktop release.\n\nStarting a project on a machine from the web or a phone with an @-mentioned member, App or automation no longer fails. This machine now tells the relay that its owner kickoff, a teammate's kickoff on a shared machine and a kickoff from another machine all take those mentions, and a teammate's project on a shared machine names each one in its first turn the way a local turn does.\n\n<!-- terminal-release-run: 47699111527 -->\n<!-- terminal-delivery: {\"key\":\"batch:a2337fc78ccaffe556b8136d6bc63ddffe4fd8ca\",\"sourceSha\":\"a2337fc78ccaffe556b8136d6bc63ddffe4fd8ca\",\"version\":\"1.656.2\",\"publicationDate\":\"2026-12-06T20:41:23.459Z\",\"releaseId\":\"471524311\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:a2337fc78ccaffe556b8136d6bc63ddffe4fd8ca\",\"sourceSha\":\"a2337fc78ccaffe556b8136d6bc63ddffe4fd8ca\",\"version\":\"1.656.2\",\"publicationDate\":\"2026-12-06T20:41:23.459Z\",\"releaseId\":\"471524311\",\"releaseCommitSha\":\"f05bbec5ca17ad6e89c752d0a596c4d20de48282\"} -->"
+  },
+  {
+    "tag_name": "v1.656.1",
+    "prerelease": false,
+    "published_at": "2026-12-06T19:00:59Z",
+    "body": "See the assets to download this desktop release.\n\nThe Proposals tab in the agent feed now sits after Projects: All, Chats, Projects, then Proposals, ahead of Initiatives, tag tabs, Automations and Terminal. When the tab is past the edge of a narrow rail, the amber dot on that edge still shows its waiting count, and selecting it scrolls it into view.\n\n<!-- terminal-release-run: 47687429662 -->\n<!-- terminal-delivery: {\"key\":\"batch:edbed2d3bfa234feabba38d6c42714e6b6e7865a\",\"sourceSha\":\"edbed2d3bfa234feabba38d6c42714e6b6e7865a\",\"version\":\"1.656.1\",\"publicationDate\":\"2026-12-06T18:48:25.425Z\",\"releaseId\":\"471447639\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:edbed2d3bfa234feabba38d6c42714e6b6e7865a\",\"sourceSha\":\"edbed2d3bfa234feabba38d6c42714e6b6e7865a\",\"version\":\"1.656.1\",\"publicationDate\":\"2026-12-06T18:48:25.425Z\",\"releaseId\":\"471447639\",\"releaseCommitSha\":\"f9d9680dbfe5575de744ba2943ef94f9145d1ffb\"} -->"
+  },
+  {
+    "tag_name": "v1.656.0",
+    "prerelease": false,
+    "published_at": "2026-12-06T12:23:20Z",
+    "body": "See the assets to download this desktop release.\n\nAgent proposals have their own Proposals tab in the agent feed, right after All, on My feed and Team, whenever you have any. It lists the proposals waiting on you under Needs you, with their count on the tab, and the ones already answered under Answered with who answered them, so an answered proposal is no longer lost. Chats and Projects no longer list proposals, and All still shows the ones waiting on you.\n\n<!-- terminal-release-run: 47647570033 -->\n<!-- terminal-delivery: {\"key\":\"batch:3497e9a9985772d967c023d3a996856b43aad6ae\",\"sourceSha\":\"3497e9a9985772d967c023d3a996856b43aad6ae\",\"version\":\"1.656.0\",\"publicationDate\":\"2026-12-06T12:09:09.474Z\",\"releaseId\":\"471158001\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:3497e9a9985772d967c023d3a996856b43aad6ae\",\"sourceSha\":\"3497e9a9985772d967c023d3a996856b43aad6ae\",\"version\":\"1.656.0\",\"publicationDate\":\"2026-12-06T12:09:09.474Z\",\"releaseId\":\"471158001\",\"releaseCommitSha\":\"0051e2a0e2d4209bcdb72c2ab2ba9046f8a1aff3\"} -->"
+  },
+  {
+    "tag_name": "v1.655.13",
+    "prerelease": true,
+    "published_at": "2026-12-06T10:39:43Z",
+    "body": "See the assets to download this desktop release.\n\nBound storage janitor dry runs with a configurable time budget (`CODEPRESS_STORAGE_DRY_RUN_BUDGET_MS`, default 45s) returning clean partial results when exceeded, replace POSIX-only `du` folder sizing with a cross-platform bounded-concurrency walker, reuse `UsageMeter` cached sizes during dry runs, and stream MCP `notifications/progress` updates from `run_terminal_storage_janitor` when `_meta.progressToken` is provided.\n\n<!-- terminal-release-run: 47638396162 -->\n<!-- terminal-delivery: {\"key\":\"batch:e941989e1f3abc333d136caecfe72b18a5d7875f\",\"sourceSha\":\"e941989e1f3abc333d136caecfe72b18a5d7875f\",\"version\":\"1.655.13\",\"publicationDate\":\"2026-12-06T10:26:25.642Z\",\"releaseId\":\"471091707\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:e941989e1f3abc333d136caecfe72b18a5d7875f\",\"sourceSha\":\"e941989e1f3abc333d136caecfe72b18a5d7875f\",\"version\":\"1.655.13\",\"publicationDate\":\"2026-12-06T10:26:25.642Z\",\"releaseId\":\"471091707\",\"releaseCommitSha\":\"61ab4df57d2a4cc23803077dbf7c20387795871f\"} -->"
+  },
+  {
+    "tag_name": "v1.655.12",
+    "prerelease": true,
+    "published_at": "2026-12-06T10:17:42Z",
+    "body": "See the assets to download this desktop release.\n\nSettings → Computers no longer shows an older list of your computers when an earlier refresh finishes after a newer one, or after you switch workspace.\n\n<!-- terminal-release-run: 47636122361 -->\n<!-- terminal-delivery: {\"key\":\"batch:84d042f83b53aeb21a3a43587c8d344934e74f9c\",\"sourceSha\":\"84d042f83b53aeb21a3a43587c8d344934e74f9c\",\"version\":\"1.655.12\",\"publicationDate\":\"2026-12-06T09:51:12.719Z\",\"releaseId\":\"471077331\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:84d042f83b53aeb21a3a43587c8d344934e74f9c\",\"sourceSha\":\"84d042f83b53aeb21a3a43587c8d344934e74f9c\",\"version\":\"1.655.12\",\"publicationDate\":\"2026-12-06T09:51:12.719Z\",\"releaseId\":\"471077331\",\"releaseCommitSha\":\"20faa7bd3567fafdae7eb5db93ddd8b1f25ffada\"} -->"
+  },
+  {
+    "tag_name": "v1.655.11",
+    "prerelease": true,
+    "published_at": "2026-12-06T09:42:19Z",
+    "body": "See the assets to download this desktop release.\n\nAdd a built-in cross-platform stale-artifact pruner for idle shared Cargo target slots on stable Cargo, fix Cargo registry and target-slot byte attribution, use disk-allocated block sizes on POSIX, label multi-slot Cargo caches with their common pool path and slot count, and note in Settings → Storage that sizes are approximate when shared or cloned blocks are present.\n\n<!-- terminal-release-run: 47633320181 -->\n<!-- terminal-delivery: {\"key\":\"batch:ba5e7cd3b4c671c8f18264cbfed341fdaa8f7a28\",\"sourceSha\":\"ba5e7cd3b4c671c8f18264cbfed341fdaa8f7a28\",\"version\":\"1.655.11\",\"publicationDate\":\"2026-12-06T09:29:25.832Z\",\"releaseId\":\"471057333\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:ba5e7cd3b4c671c8f18264cbfed341fdaa8f7a28\",\"sourceSha\":\"ba5e7cd3b4c671c8f18264cbfed341fdaa8f7a28\",\"version\":\"1.655.11\",\"publicationDate\":\"2026-12-06T09:29:25.832Z\",\"releaseId\":\"471057333\",\"releaseCommitSha\":\"663fe147a2c6888e5fbcf63483daaf4437d2f173\"} -->"
+  },
+  {
+    "tag_name": "v1.655.10",
+    "prerelease": true,
+    "published_at": "2026-12-06T09:20:53Z",
+    "body": "See the assets to download this desktop release.\n\nUnblock storage cleanup and Settings → Storage → Kept removal from installed `node_modules` Git fixtures and clean copied Git repositories inside finished-project scratch folders (while still saving dirty linked worktrees to `refs/codepress-saved` and keeping dirty or unpushed standalone repositories), and include a `watchman shutdown-server` hint when a `watchman` process holds a kept folder.\n\n<!-- terminal-release-run: 47631359933 -->\n<!-- terminal-delivery: {\"key\":\"batch:2af93c7f9552197c0bbd7bcd9c92faaf6ac991f0\",\"sourceSha\":\"2af93c7f9552197c0bbd7bcd9c92faaf6ac991f0\",\"version\":\"1.655.10\",\"publicationDate\":\"2026-12-06T09:07:24.903Z\",\"releaseId\":\"471044139\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:2af93c7f9552197c0bbd7bcd9c92faaf6ac991f0\",\"sourceSha\":\"2af93c7f9552197c0bbd7bcd9c92faaf6ac991f0\",\"version\":\"1.655.10\",\"publicationDate\":\"2026-12-06T09:07:24.903Z\",\"releaseId\":\"471044139\",\"releaseCommitSha\":\"06eb2071d4d3ba4d0d5446cccda6bda2b710bba8\"} -->"
+  },
+  {
+    "tag_name": "v1.655.9",
+    "prerelease": false,
+    "published_at": "2026-12-06T08:51:06Z",
+    "body": "See the assets to download this desktop release.\n\nExtract the Remote Desktop client engine, protocol modules, and viewer into the shared `@codepress/remote-desktop` workspace package and allow dev-mode loopback web origins on `/remote-desktop/ws`.\n\n<!-- terminal-release-run: 47628640258 -->\n<!-- terminal-delivery: {\"key\":\"batch:7b31c1e93d5a1ef9c37fb4a3566d7e11b0d2a24c\",\"sourceSha\":\"7b31c1e93d5a1ef9c37fb4a3566d7e11b0d2a24c\",\"version\":\"1.655.9\",\"publicationDate\":\"2026-12-06T08:35:42.677Z\",\"releaseId\":\"471025656\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:7b31c1e93d5a1ef9c37fb4a3566d7e11b0d2a24c\",\"sourceSha\":\"7b31c1e93d5a1ef9c37fb4a3566d7e11b0d2a24c\",\"version\":\"1.655.9\",\"publicationDate\":\"2026-12-06T08:35:42.677Z\",\"releaseId\":\"471025656\",\"releaseCommitSha\":\"d1586e409d5cb4f3d91ec28f46e3cca0de17d9be\"} -->"
+  },
+  {
+    "tag_name": "v1.655.8",
+    "prerelease": true,
+    "published_at": "2026-12-06T07:26:56Z",
+    "body": "See the assets to download this desktop release.\n\nWhat's new in the update menu now lists each release note once. When several releases between your version and the update repeated the same note, it showed under each of them; now it appears once, under the release that introduced it, and notes your installed version already had are left out.\n\n<!-- terminal-release-run: 47621608207 -->\n<!-- terminal-delivery: {\"key\":\"batch:6cb21c8fcdb820ef032cab18512597c39eef6d39\",\"sourceSha\":\"6cb21c8fcdb820ef032cab18512597c39eef6d39\",\"version\":\"1.655.8\",\"publicationDate\":\"2026-12-06T07:12:04.710Z\",\"releaseId\":\"470980577\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:6cb21c8fcdb820ef032cab18512597c39eef6d39\",\"sourceSha\":\"6cb21c8fcdb820ef032cab18512597c39eef6d39\",\"version\":\"1.655.8\",\"publicationDate\":\"2026-12-06T07:12:04.710Z\",\"releaseId\":\"470980577\",\"releaseCommitSha\":\"7683e8db5afda21d7af6f2157937cbcb56f8b15c\"} -->"
+  },
+  {
+    "tag_name": "v1.655.7",
+    "prerelease": true,
+    "published_at": "2026-12-06T01:09:37Z",
+    "body": "See the assets to download this desktop release.\n\nA Gemini Orchestrator that answers a turn with nothing but Google's quota notice (\"Individual quota reached … Resets in 65h5m36s.\") now stops as a usage limit, with one note naming when the quota resets in your time zone. Worker checks and project checks no longer keep waking it all day while the quota is out; send a message after the reset to continue. When the notice names no reset time, the note says so.\n\nAn Orchestrator can now schedule a wake for any time ahead, such as a week or a month, instead of at most a day. It no longer has to renew its timer every day. While it waits, its workers' reports, questions, results and failures still wake it, and the person's messages do too. Worker checks and pull-request updates wait for the timer, as before.\n\nA project or chat you unpin from the feed's Pinned section now stays unpinned. Before, a feed read that was already on its way when you unpinned could put the row back in Pinned, and so could a Landed row loaded while it was still pinned. Now only your own pin or unpin, or a read that started after it, decides what's in Pinned. Pins you make on another machine still show up after the next read.\n\n<!-- terminal-release-run: 47590258076 -->\n<!-- terminal-delivery: {\"key\":\"batch:2e77669e7f7bacfa13ad14dbcd49c35c598c7927\",\"sourceSha\":\"2e77669e7f7bacfa13ad14dbcd49c35c598c7927\",\"version\":\"1.655.7\",\"publicationDate\":\"2026-12-06T00:55:08.737Z\",\"releaseId\":\"470786378\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:2e77669e7f7bacfa13ad14dbcd49c35c598c7927\",\"sourceSha\":\"2e77669e7f7bacfa13ad14dbcd49c35c598c7927\",\"version\":\"1.655.7\",\"publicationDate\":\"2026-12-06T00:55:08.737Z\",\"releaseId\":\"470786378\",\"releaseCommitSha\":\"15f3bd65ff524192d71e62e22fc10609c0895872\"} -->"
+  },
+  {
+    "tag_name": "v1.655.6",
+    "prerelease": true,
+    "published_at": "2026-12-06T00:43:36Z",
+    "body": "See the assets to download this desktop release.\n\nA Gemini Orchestrator that answers a turn with nothing but Google's quota notice (\"Individual quota reached … Resets in 65h5m36s.\") now stops as a usage limit, with one note naming when the quota resets in your time zone. Worker checks and project checks no longer keep waking it all day while the quota is out; send a message after the reset to continue. When the notice names no reset time, the note says so.\n\nAn Orchestrator can now schedule a wake for any time ahead, such as a week or a month, instead of at most a day. It no longer has to renew its timer every day. While it waits, its workers' reports, questions, results and failures still wake it, and the person's messages do too. Worker checks and pull-request updates wait for the timer, as before.\n\n<!-- terminal-release-run: 47587925279 -->\n<!-- terminal-delivery: {\"key\":\"batch:8731b6bba93b080366a07a8e71ed3277ab9b752f\",\"sourceSha\":\"8731b6bba93b080366a07a8e71ed3277ab9b752f\",\"version\":\"1.655.6\",\"publicationDate\":\"2026-12-06T00:29:26.140Z\",\"releaseId\":\"470772240\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:8731b6bba93b080366a07a8e71ed3277ab9b752f\",\"sourceSha\":\"8731b6bba93b080366a07a8e71ed3277ab9b752f\",\"version\":\"1.655.6\",\"publicationDate\":\"2026-12-06T00:29:26.140Z\",\"releaseId\":\"470772240\",\"releaseCommitSha\":\"18141d58b0f145816f10a085e2cf0bd306760d89\"} -->"
+  },
+  {
+    "tag_name": "v1.655.5",
+    "prerelease": true,
+    "published_at": "2026-12-06T00:19:32Z",
+    "body": "See the assets to download this desktop release.\n\nThe agents' browser now recovers when a page stops responding. If a navigate, evaluate, snapshot, click, fill, press or screenshot call times out, Terminal checks whether the browser, its cookie store or just that agent's tab stopped answering. It replaces a stuck tab or restarts a browser that stopped answering, then tries the call once more. When it can't fix the problem, the error now says why, for example that Chrome's cookie store is waiting on a locked system keyring, instead of a bare timeout.\n\nA Personal or Team Google account you use in Terminal now shows its Gemini usage on the web and the phone (You → Agent accounts → Google). When this machine reads the account's usage, it sends the 5-hour, weekly and shared Claude & GPT readings to CodePress, and reads them again shortly after a Gemini turn ends. Only the percentages, reset times and labels are sent. The reading is for display only, so a full week never changes which account is used.\n\nAn Orchestrator that is waiting on you no longer wakes itself on a timer. While a project shows Needs you (a question, a plan to approve, a land to confirm), the project check, the quiet-worker check and the step-overdue check stay quiet instead of spending turns that cannot move anything. Once you answer or dismiss, they resume one window later. Your workers' reports and your own messages still reach the Orchestrator straight away.\n\n<!-- terminal-release-run: 47585660251 -->\n<!-- terminal-delivery: {\"key\":\"batch:26236961a56b7822a5f8912be95ba5a5865a3dbd\",\"sourceSha\":\"26236961a56b7822a5f8912be95ba5a5865a3dbd\",\"version\":\"1.655.5\",\"publicationDate\":\"2026-12-06T00:04:18.048Z\",\"releaseId\":\"470758245\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:26236961a56b7822a5f8912be95ba5a5865a3dbd\",\"sourceSha\":\"26236961a56b7822a5f8912be95ba5a5865a3dbd\",\"version\":\"1.655.5\",\"publicationDate\":\"2026-12-06T00:04:18.048Z\",\"releaseId\":\"470758245\",\"releaseCommitSha\":\"7fedbee4203e30d511951aff2dcd10bea286e2de\"} -->"
+  },
+  {
+    "tag_name": "v1.655.4",
+    "prerelease": true,
+    "published_at": "2026-12-05T23:52:30Z",
+    "body": "See the assets to download this desktop release.\n\nThe agents' browser now recovers when a page stops responding. If a navigate, evaluate, snapshot, click, fill, press or screenshot call times out, Terminal checks whether the browser, its cookie store or just that agent's tab stopped answering. It replaces a stuck tab or restarts a browser that stopped answering, then tries the call once more. When it can't fix the problem, the error now says why, for example that Chrome's cookie store is waiting on a locked system keyring, instead of a bare timeout.\n\nA Personal or Team Google account you use in Terminal now shows its Gemini usage on the web and the phone (You → Agent accounts → Google). When this machine reads the account's usage, it sends the 5-hour, weekly and shared Claude & GPT readings to CodePress, and reads them again shortly after a Gemini turn ends. Only the percentages, reset times and labels are sent. The reading is for display only, so a full week never changes which account is used.\n\n<!-- terminal-release-run: 47583282385 -->\n<!-- terminal-delivery: {\"key\":\"batch:34ea36db3ae54566309694dd541f411fe9340d71\",\"sourceSha\":\"34ea36db3ae54566309694dd541f411fe9340d71\",\"version\":\"1.655.4\",\"publicationDate\":\"2026-12-05T23:36:36.757Z\",\"releaseId\":\"470743126\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:34ea36db3ae54566309694dd541f411fe9340d71\",\"sourceSha\":\"34ea36db3ae54566309694dd541f411fe9340d71\",\"version\":\"1.655.4\",\"publicationDate\":\"2026-12-05T23:36:36.757Z\",\"releaseId\":\"470743126\",\"releaseCommitSha\":\"22bd2bf2092e627bf4974e9d47427292cdcd54ef\"} -->"
+  },
+  {
+    "tag_name": "v1.655.3",
+    "prerelease": true,
+    "published_at": "2026-12-05T22:52:40Z",
+    "body": "See the assets to download this desktop release.\n\nThe agents' browser now recovers when a page stops responding. If a navigate, evaluate, snapshot, click, fill, press or screenshot call times out, Terminal checks whether the browser, its cookie store or just that agent's tab stopped answering. It replaces a stuck tab or restarts a browser that stopped answering, then tries the call once more. When it can't fix the problem, the error now says why, for example that Chrome's cookie store is waiting on a locked system keyring, instead of a bare timeout.\n\n<!-- terminal-release-run: 47577714030 -->\n<!-- terminal-delivery: {\"key\":\"batch:98301dbbe048b844a7c0461f3d88ddd3e1742ef3\",\"sourceSha\":\"98301dbbe048b844a7c0461f3d88ddd3e1742ef3\",\"version\":\"1.655.3\",\"publicationDate\":\"2026-12-05T22:35:36.114Z\",\"releaseId\":\"470711439\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:98301dbbe048b844a7c0461f3d88ddd3e1742ef3\",\"sourceSha\":\"98301dbbe048b844a7c0461f3d88ddd3e1742ef3\",\"version\":\"1.655.3\",\"publicationDate\":\"2026-12-05T22:35:36.114Z\",\"releaseId\":\"470711439\",\"releaseCommitSha\":\"3b3a3fd3f4faec9b829971a0e69c9bb74397baf9\"} -->"
+  },
+  {
+    "tag_name": "v1.655.2",
+    "prerelease": true,
+    "published_at": "2026-12-05T22:26:28Z",
+    "body": "See the assets to download this desktop release.\n\nOn Linux, the background browser and the sign-in windows no longer hang when the system keyring is locked. Terminal now starts Chrome with its own cookie key instead of asking the keyring, so pages load again. A background browser left running by an older version is replaced the first time it is used. Sites whose cookies were saved with the keyring's key ask you to sign in once more.\n\n<!-- terminal-release-run: 47575176383 -->\n<!-- terminal-delivery: {\"key\":\"batch:d65c83c4bd8e0d3d390a3f121c85ee7018cfc0e7\",\"sourceSha\":\"d65c83c4bd8e0d3d390a3f121c85ee7018cfc0e7\",\"version\":\"1.655.2\",\"publicationDate\":\"2026-12-05T22:09:17.773Z\",\"releaseId\":\"470697078\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:d65c83c4bd8e0d3d390a3f121c85ee7018cfc0e7\",\"sourceSha\":\"d65c83c4bd8e0d3d390a3f121c85ee7018cfc0e7\",\"version\":\"1.655.2\",\"publicationDate\":\"2026-12-05T22:09:17.773Z\",\"releaseId\":\"470697078\",\"releaseCommitSha\":\"b6e70cc0da59e6aa57f26b55086c6d949ff68387\"} -->"
+  },
+  {
+    "tag_name": "v1.655.1",
+    "prerelease": false,
+    "published_at": "2026-12-05T21:10:52Z",
+    "body": "See the assets to download this desktop release.\n\nThe team integrations MCP that Terminal gives agents (`codepress-team`) now lists its four tools with a title and the standard MCP hints (read-only, destructive, idempotent, open-world), matching the CodePress backend, so agent clients can tell which calls are safe to run without asking.\n\n<!-- terminal-release-run: 47568181590 -->\n<!-- terminal-delivery: {\"key\":\"batch:0111c688ce11c461e1db3af47517b819297a7d1c\",\"sourceSha\":\"0111c688ce11c461e1db3af47517b819297a7d1c\",\"version\":\"1.655.1\",\"publicationDate\":\"2026-12-05T20:55:58.656Z\",\"releaseId\":\"470654285\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:0111c688ce11c461e1db3af47517b819297a7d1c\",\"sourceSha\":\"0111c688ce11c461e1db3af47517b819297a7d1c\",\"version\":\"1.655.1\",\"publicationDate\":\"2026-12-05T20:55:58.656Z\",\"releaseId\":\"470654285\",\"releaseCommitSha\":\"8c6583a7f7def2afd50631673905aee727092f07\"} -->"
+  },
+  {
+    "tag_name": "v1.655.0",
+    "prerelease": true,
+    "published_at": "2026-12-05T19:52:38Z",
+    "body": "See the assets to download this desktop release.\n\nLinux capacity hosts joined with `host join --slots auto` fit more agents: each session and automation job now reserves a smaller CPU share (700m) instead of its full CPU limit, while a per-guest CPU cap lets each guest burst to 2 cores. Admission uses measured boot time, VM overhead and CPU pressure, the live memory check respects the service's cgroup memory limit, and a host runs at most 4 sessions at once however much room it has. Hosts joined earlier keep their current CPU reservation until they join again; the 4-session cap applies to them too.\n\n<!-- terminal-release-run: 47560637311 -->\n<!-- terminal-delivery: {\"key\":\"batch:8b5c5d76921d45c627f7294e97ddfda7242bb090\",\"sourceSha\":\"8b5c5d76921d45c627f7294e97ddfda7242bb090\",\"version\":\"1.655.0\",\"publicationDate\":\"2026-12-05T19:37:51.732Z\",\"releaseId\":\"470606815\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:8b5c5d76921d45c627f7294e97ddfda7242bb090\",\"sourceSha\":\"8b5c5d76921d45c627f7294e97ddfda7242bb090\",\"version\":\"1.655.0\",\"publicationDate\":\"2026-12-05T19:37:51.732Z\",\"releaseId\":\"470606815\",\"releaseCommitSha\":\"6d3e056b9baf2f0f9b98859aea6ad06c64a00fab\"} -->"
+  },
+  {
+    "tag_name": "v1.654.10",
+    "prerelease": false,
+    "published_at": "2026-12-05T18:34:11Z",
+    "body": "See the assets to download this desktop release.\n\nA stock `host join` on a small Linux machine now sizes its memory budget to fit the available memory doctor checks, so the new host passes `host doctor`.\n\n<!-- terminal-release-run: 47552978773 -->\n<!-- terminal-delivery: {\"key\":\"batch:c0ce3d35692387bfb61269a9bf6ce98de4738884\",\"sourceSha\":\"c0ce3d35692387bfb61269a9bf6ce98de4738884\",\"version\":\"1.654.10\",\"publicationDate\":\"2026-12-05T18:19:46.019Z\",\"releaseId\":\"470558866\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:c0ce3d35692387bfb61269a9bf6ce98de4738884\",\"sourceSha\":\"c0ce3d35692387bfb61269a9bf6ce98de4738884\",\"version\":\"1.654.10\",\"publicationDate\":\"2026-12-05T18:19:46.019Z\",\"releaseId\":\"470558866\",\"releaseCommitSha\":\"2a21867515d5a3dd02894600ee3c2febb2170398\"} -->"
+  },
+  {
+    "tag_name": "v1.654.9",
+    "prerelease": false,
+    "published_at": "2026-12-05T15:23:25Z",
+    "body": "See the assets to download this desktop release.\n\nAn App's Settings → Versions now lists its offered and required updates and its update history. **Review update** shows what an update or undo changes before anything starts. Required updates show their reason and status with **Contact support** and never **Undo**. Creating a pull request, undoing and merging continue on CodePress in your browser.\n\n<!-- terminal-release-run: 47534300249 -->\n<!-- terminal-delivery: {\"key\":\"batch:e50ad7031f2ed61e368b058f05d53f90fc51b83c\",\"sourceSha\":\"e50ad7031f2ed61e368b058f05d53f90fc51b83c\",\"version\":\"1.654.9\",\"publicationDate\":\"2026-12-05T15:07:40.301Z\",\"releaseId\":\"470418133\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:e50ad7031f2ed61e368b058f05d53f90fc51b83c\",\"sourceSha\":\"e50ad7031f2ed61e368b058f05d53f90fc51b83c\",\"version\":\"1.654.9\",\"publicationDate\":\"2026-12-05T15:07:40.301Z\",\"releaseId\":\"470418133\",\"releaseCommitSha\":\"07962055f332b1347a6ad0333fd30518a11d1c91\"} -->"
+  },
+  {
+    "tag_name": "v1.654.8",
+    "prerelease": false,
+    "published_at": "2026-12-05T08:00:15Z",
+    "body": "See the assets to download this desktop release.\n\nSmart notifications, voice dictation and Talk, Tailscale hostnames, IP allowlists, local Kimi Orchestrators, Team subscription leases and sub-agent management no longer wait on organization feature flags; they are always available.\n\n<!-- terminal-release-run: 47495646870 -->\n<!-- terminal-delivery: {\"key\":\"batch:d97bc485b41c490d3cbb9c1dc8a3a6a0121b2da2\",\"sourceSha\":\"d97bc485b41c490d3cbb9c1dc8a3a6a0121b2da2\",\"version\":\"1.654.8\",\"publicationDate\":\"2026-12-05T07:46:10.752Z\",\"releaseId\":\"470128889\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:d97bc485b41c490d3cbb9c1dc8a3a6a0121b2da2\",\"sourceSha\":\"d97bc485b41c490d3cbb9c1dc8a3a6a0121b2da2\",\"version\":\"1.654.8\",\"publicationDate\":\"2026-12-05T07:46:10.752Z\",\"releaseId\":\"470128889\",\"releaseCommitSha\":\"61bb52eb5e9ea67c203663bd8fb730b46909f3ab\"} -->"
+  },
+  {
+    "tag_name": "v1.654.7",
+    "prerelease": true,
+    "published_at": "2026-12-05T07:37:46Z",
+    "body": "See the assets to download this desktop release.\n\nWhile an agent works, its current tool group shows its newest three calls under the summary line, with the running one spinning, and folds back to the summary once the group settles. Calls made in parallel each spin until they finish, the detail text after \"·\" is easier to read, and a sub-agent transcript shows a call's output without a tool icon or a second \"failed\".\n\n<!-- terminal-release-run: 47493892077 -->\n<!-- terminal-delivery: {\"key\":\"batch:1b5c0c689468ee12af54ac4c612f7ecedc328fe4\",\"sourceSha\":\"1b5c0c689468ee12af54ac4c612f7ecedc328fe4\",\"version\":\"1.654.7\",\"publicationDate\":\"2026-12-05T07:25:14.801Z\",\"releaseId\":\"470117766\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:1b5c0c689468ee12af54ac4c612f7ecedc328fe4\",\"sourceSha\":\"1b5c0c689468ee12af54ac4c612f7ecedc328fe4\",\"version\":\"1.654.7\",\"publicationDate\":\"2026-12-05T07:25:14.801Z\",\"releaseId\":\"470117766\",\"releaseCommitSha\":\"233a66e6f05e92848898c730975f93ff3fb3b5fa\"} -->"
+  },
+  {
+    "tag_name": "v1.654.6",
+    "prerelease": false,
+    "published_at": "2026-12-05T05:51:52Z",
+    "body": "See the assets to download this desktop release.\n\nTool calls in chats and Orchestrator threads now read as quiet rows: an icon for the kind of call, a verb, and what it worked on in monospace (the file, command, pattern, link, PR or issue). Edits show the lines added and removed, and a call that errored shows ✕ and \"failed\".\n\n<!-- terminal-release-run: 47484820950 -->\n<!-- terminal-delivery: {\"key\":\"batch:94a386a998c04e2e1555cd84ef92d32617af985d\",\"sourceSha\":\"94a386a998c04e2e1555cd84ef92d32617af985d\",\"version\":\"1.654.6\",\"publicationDate\":\"2026-12-05T05:38:45.576Z\",\"releaseId\":\"470057949\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:94a386a998c04e2e1555cd84ef92d32617af985d\",\"sourceSha\":\"94a386a998c04e2e1555cd84ef92d32617af985d\",\"version\":\"1.654.6\",\"publicationDate\":\"2026-12-05T05:38:45.576Z\",\"releaseId\":\"470057949\",\"releaseCommitSha\":\"3a37175bd1bc3d7e41786311ee9726030ee26748\"} -->"
+  },
+  {
+    "tag_name": "v1.654.5",
+    "prerelease": true,
+    "published_at": "2026-12-05T05:25:19Z",
+    "body": "See the assets to download this desktop release.\n\nStore Terminal PR origin metadata out-of-band instead of stamping hidden HTML comments into GitHub PR bodies, stop emitting `codepress-pr-source: terminal`, default omitted source markers on agent-owned PRs to `terminal`, strip legacy Terminal metadata comments, and strip `claude.ai` session links from PR bodies.\n\n<!-- terminal-release-run: 47482611104 -->\n<!-- terminal-delivery: {\"key\":\"batch:d33af86ed59ec1d290c57ab1ee2d0fc55469e8fd\",\"sourceSha\":\"d33af86ed59ec1d290c57ab1ee2d0fc55469e8fd\",\"version\":\"1.654.5\",\"publicationDate\":\"2026-12-05T05:13:16.174Z\",\"releaseId\":\"470044599\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:d33af86ed59ec1d290c57ab1ee2d0fc55469e8fd\",\"sourceSha\":\"d33af86ed59ec1d290c57ab1ee2d0fc55469e8fd\",\"version\":\"1.654.5\",\"publicationDate\":\"2026-12-05T05:13:16.174Z\",\"releaseId\":\"470044599\",\"releaseCommitSha\":\"82bf2379ba3bf6306f8c8e22e813f90085c6152d\"} -->"
+  },
+  {
+    "tag_name": "v1.654.4",
+    "prerelease": true,
+    "published_at": "2026-12-05T04:58:22Z",
+    "body": "See the assets to download this desktop release.\n\nGuard malformed `broker-selected.json` records in `BrokerGenerationManager.spawnTab` so they fall back to a connected broker or report unavailable instead of claiming a broker generation is connecting forever, and soften the connecting-timeout relaunch refusal so it no longer assumes an update is in progress.\n\n<!-- terminal-release-run: 47480313933 -->\n<!-- terminal-delivery: {\"key\":\"batch:44115750001ef7ef3bc8424e6181b253f866184d\",\"sourceSha\":\"44115750001ef7ef3bc8424e6181b253f866184d\",\"version\":\"1.654.4\",\"publicationDate\":\"2026-12-05T04:46:09.204Z\",\"releaseId\":\"470029706\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:44115750001ef7ef3bc8424e6181b253f866184d\",\"sourceSha\":\"44115750001ef7ef3bc8424e6181b253f866184d\",\"version\":\"1.654.4\",\"publicationDate\":\"2026-12-05T04:46:09.204Z\",\"releaseId\":\"470029706\",\"releaseCommitSha\":\"ba1b495fb4198a452b4be53a8607aea5d8e84218\"} -->"
+  },
+  {
+    "tag_name": "v1.654.3",
+    "prerelease": true,
+    "published_at": "2026-12-05T04:34:51Z",
+    "body": "See the assets to download this desktop release.\n\nAutomations: run status pills use the theme's status colours, triggers read as \"GitHub · PR opened\" or the schedule in words, an automation's Overview gains a Connections card and its last three runs, the landing lists what needs attention first, and run tables turn into cards wherever their columns stop fitting. A run's steps graph now loads when a run opens, not with the Automations page.\n\nAllow initiative `parent` metadata and organization reference mentions through the remote-tool bridge without tripping `nested_forwarding_refused`, and advertise `remote_kickoff_parent_v1.bridge_v1` so Auto placement skips older machines cleanly.\n\n<!-- terminal-release-run: 47478240936 -->\n<!-- terminal-delivery: {\"key\":\"batch:119e0c8eaf00f783ab7d4948a762e6bb23626601\",\"sourceSha\":\"119e0c8eaf00f783ab7d4948a762e6bb23626601\",\"version\":\"1.654.3\",\"publicationDate\":\"2026-12-05T04:22:29.616Z\",\"releaseId\":\"470017524\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:119e0c8eaf00f783ab7d4948a762e6bb23626601\",\"sourceSha\":\"119e0c8eaf00f783ab7d4948a762e6bb23626601\",\"version\":\"1.654.3\",\"publicationDate\":\"2026-12-05T04:22:29.616Z\",\"releaseId\":\"470017524\",\"releaseCommitSha\":\"fd51d10c8342173c6b6abc6504176dcaefa73d9c\"} -->"
+  },
+  {
+    "tag_name": "v1.654.2",
+    "prerelease": true,
+    "published_at": "2026-12-05T04:11:52Z",
+    "body": "See the assets to download this desktop release.\n\nAllow PTY broker startup and retirement on user-owned symlinked `.codepress.noindex` data roots (with TOCTOU-safe directory descriptor pinning), report dead/missing brokers honestly instead of \"connecting\" forever, and add automatic daemon-to-app broker recovery on macOS and Linux.\n\n<!-- terminal-release-run: 47476112582 -->\n<!-- terminal-delivery: {\"key\":\"batch:d0a14410fc7314a7f4020907c8f2f0c78b566cd8\",\"sourceSha\":\"d0a14410fc7314a7f4020907c8f2f0c78b566cd8\",\"version\":\"1.654.2\",\"publicationDate\":\"2026-12-05T03:59:07.394Z\",\"releaseId\":\"470004484\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:d0a14410fc7314a7f4020907c8f2f0c78b566cd8\",\"sourceSha\":\"d0a14410fc7314a7f4020907c8f2f0c78b566cd8\",\"version\":\"1.654.2\",\"publicationDate\":\"2026-12-05T03:59:07.394Z\",\"releaseId\":\"470004484\",\"releaseCommitSha\":\"fd35b1d8ffbba047832106c8f3e11104b7a14b47\"} -->"
+  },
+  {
+    "tag_name": "v1.654.1",
+    "prerelease": false,
+    "published_at": "2026-12-05T01:47:24Z",
+    "body": "See the assets to download this desktop release.\n\nAgent hooks keep working after Terminal updates. On a CLI install, hook commands now start Terminal's `current` node instead of one release's own node, which the updater later removes. Before any hook is written, Terminal checks that its node exists. Terminal also counts a hook whose node is missing as not installed, and the running Terminal rewrites it within about five minutes, without a restart. An older Terminal no longer replaces a newer Terminal's working hooks.\n\nAgents on this machine no longer hit \"command not found\" for missing toolchains: when Node.js (npm, npx), pnpm, Yarn, Bun, Python (pip), uv, Go or Rust is not installed, Terminal installs the version the repository declares into its own data folder the first time it is used, says so in one line, and reuses it after. Tools you installed yourself always run instead, your own mise setup is left alone, and the `terminal.managedToolchains` setting turns it off for this machine. Cloud chats placed on this machine are told in their first prompt.\n\n<!-- terminal-release-run: 47462313968 -->\n<!-- terminal-delivery: {\"key\":\"batch:b7433cc464e58123ba32b46fd3baa7b871c1fb56\",\"sourceSha\":\"b7433cc464e58123ba32b46fd3baa7b871c1fb56\",\"version\":\"1.654.1\",\"publicationDate\":\"2026-12-05T01:36:13.579Z\",\"releaseId\":\"469925440\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:b7433cc464e58123ba32b46fd3baa7b871c1fb56\",\"sourceSha\":\"b7433cc464e58123ba32b46fd3baa7b871c1fb56\",\"version\":\"1.654.1\",\"publicationDate\":\"2026-12-05T01:36:13.579Z\",\"releaseId\":\"469925440\",\"releaseCommitSha\":\"1edf987081fa6cb7a54f388a9d1ebc8bc9786083\"} -->"
+  },
+  {
+    "tag_name": "v1.654.0",
+    "prerelease": true,
+    "published_at": "2026-12-05T01:29:45Z",
+    "body": "See the assets to download this desktop release.\n\nAn automation run's steps show as a graph and a timeline: parallel branches side by side in a group, a map's items as a group, child automation runs as links, and each step's duration on a time axis. Narrow panes get a vertical list and a compact timeline.\n\n<!-- terminal-release-run: 47460234219 -->\n<!-- terminal-delivery: {\"key\":\"batch:88a18006cc0b1499fb1b0d18b1c14e61ed03f615\",\"sourceSha\":\"88a18006cc0b1499fb1b0d18b1c14e61ed03f615\",\"version\":\"1.654.0\",\"publicationDate\":\"2026-12-05T01:17:10.735Z\",\"releaseId\":\"469914910\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:88a18006cc0b1499fb1b0d18b1c14e61ed03f615\",\"sourceSha\":\"88a18006cc0b1499fb1b0d18b1c14e61ed03f615\",\"version\":\"1.654.0\",\"publicationDate\":\"2026-12-05T01:17:10.735Z\",\"releaseId\":\"469914910\",\"releaseCommitSha\":\"74be1da9bf6224dc9ecab611c83be783fb2e0a6f\"} -->"
+  },
+  {
+    "tag_name": "v1.653.4",
+    "prerelease": true,
+    "published_at": "2026-12-05T01:07:24Z",
+    "body": "See the assets to download this desktop release.\n\nAn App whose build failed now says \"Build failed\" with the reason on its card and App page, instead of \"Building your app\" forever. The App page adds Retry build, Ask agent to fix (opens the App's chat with the failure) and Build logs.\n\n<!-- terminal-release-run: 47457803587 -->\n<!-- terminal-delivery: {\"key\":\"batch:3e120bccfbf7b8a3d5fdfe2538051d2cb78d099f\",\"sourceSha\":\"3e120bccfbf7b8a3d5fdfe2538051d2cb78d099f\",\"version\":\"1.653.4\",\"publicationDate\":\"2026-12-05T00:55:55.605Z\",\"releaseId\":\"469902817\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:3e120bccfbf7b8a3d5fdfe2538051d2cb78d099f\",\"sourceSha\":\"3e120bccfbf7b8a3d5fdfe2538051d2cb78d099f\",\"version\":\"1.653.4\",\"publicationDate\":\"2026-12-05T00:55:55.605Z\",\"releaseId\":\"469902817\",\"releaseCommitSha\":\"3532c3b115d857b4cd9aa55be242d30d01b07380\"} -->"
+  },
+  {
+    "tag_name": "v1.653.3",
+    "prerelease": true,
+    "published_at": "2026-12-05T00:41:44Z",
+    "body": "See the assets to download this desktop release.\n\nApps: a Deploy that waits for a free build slot now reads \"Deploy queued\" with why it waits, in the Add-from-repository dialog and the App's hosting panel, and starts by itself instead of failing. A build-limit refusal says when to try again in your local time.\n\n<!-- terminal-release-run: 47454956982 -->\n<!-- terminal-delivery: {\"key\":\"batch:0adaa30999f3434730b51a807d6a88b0fb23351a\",\"sourceSha\":\"0adaa30999f3434730b51a807d6a88b0fb23351a\",\"version\":\"1.653.3\",\"publicationDate\":\"2026-12-05T00:31:48.783Z\",\"releaseId\":\"469887211\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:0adaa30999f3434730b51a807d6a88b0fb23351a\",\"sourceSha\":\"0adaa30999f3434730b51a807d6a88b0fb23351a\",\"version\":\"1.653.3\",\"publicationDate\":\"2026-12-05T00:31:48.783Z\",\"releaseId\":\"469887211\",\"releaseCommitSha\":\"61ad462b4ea07a3cf66b56532215a4933fbad117\"} -->"
+  },
+  {
+    "tag_name": "v1.653.2",
+    "prerelease": true,
+    "published_at": "2026-12-05T00:26:08Z",
+    "body": "See the assets to download this desktop release.\n\nAutomations has a Map: switch the page header from Overview to Map to see every automation you can see, the triggers and events that start each one and the automations it calls, coloured by whether it is running or failed. Select one to see what it connects to and open it. In a narrow pane the Map is a list of chains instead.\n\n<!-- terminal-release-run: 47452756268 -->\n<!-- terminal-delivery: {\"key\":\"batch:7a3a7dd5d500e4738596c7e3c6773ab6e191c0a3\",\"sourceSha\":\"7a3a7dd5d500e4738596c7e3c6773ab6e191c0a3\",\"version\":\"1.653.2\",\"publicationDate\":\"2026-12-05T00:14:01.907Z\",\"releaseId\":\"469876222\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:7a3a7dd5d500e4738596c7e3c6773ab6e191c0a3\",\"sourceSha\":\"7a3a7dd5d500e4738596c7e3c6773ab6e191c0a3\",\"version\":\"1.653.2\",\"publicationDate\":\"2026-12-05T00:14:01.907Z\",\"releaseId\":\"469876222\",\"releaseCommitSha\":\"2b31ba14753bae5c8e6dabb5b6456e40b1135534\"} -->"
+  },
+  {
+    "tag_name": "v1.653.1",
+    "prerelease": true,
+    "published_at": "2026-12-04T23:57:30Z",
+    "body": "See the assets to download this desktop release.\n\nStorage cleanup reads which processes use a folder more cheaply. On Linux it walks `/proc` instead of running a machine-wide `lsof`, which took 15–30 seconds of a full core on busy machines. On macOS the `lsof` and `ps` reads run at the lowest priority, and checks that ask while one is running share the next read instead of each starting their own.\n\nThese now stay on without reading their retired organization flags: Remote Desktop's workbench, host reachability (stay awake on mains power, power reporting and connection retries), the automation runner pool in Settings, and Orchestrator for Apps.\n\n<!-- terminal-release-run: 47448499939 -->\n<!-- terminal-delivery: {\"key\":\"batch:d3abfdfef25995d6b8bcc923e27207650cf019e7\",\"sourceSha\":\"d3abfdfef25995d6b8bcc923e27207650cf019e7\",\"version\":\"1.653.1\",\"publicationDate\":\"2026-12-04T23:43:42.368Z\",\"releaseId\":\"469847799\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:d3abfdfef25995d6b8bcc923e27207650cf019e7\",\"sourceSha\":\"d3abfdfef25995d6b8bcc923e27207650cf019e7\",\"version\":\"1.653.1\",\"publicationDate\":\"2026-12-04T23:43:42.368Z\",\"releaseId\":\"469847799\",\"releaseCommitSha\":\"3d548f4003d1c2cea0988d4018fa2db419976d7e\"} -->"
+  },
+  {
+    "tag_name": "v1.653.0",
+    "prerelease": false,
+    "published_at": "2026-12-04T23:01:38Z",
+    "body": "See the assets to download this desktop release.\n\nFilter an automation's Run history and All activity by status, trigger, time and search, with removable chips and links that keep the filters.\n\nTyping stays responsive while the Orchestrator feed and Home refresh: their reads now run off the thread that forwards keystrokes, and repository scans run far fewer git commands. Diagnostics now show keystroke-forward latency and name main-thread stalls over 100 ms.\n\n<!-- terminal-release-run: 47440860160 -->\n<!-- terminal-delivery: {\"key\":\"batch:92147f3aee9625794f53417284796803651c591a\",\"sourceSha\":\"92147f3aee9625794f53417284796803651c591a\",\"version\":\"1.653.0\",\"publicationDate\":\"2026-12-04T22:46:44.373Z\",\"releaseId\":\"469807225\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:92147f3aee9625794f53417284796803651c591a\",\"sourceSha\":\"92147f3aee9625794f53417284796803651c591a\",\"version\":\"1.653.0\",\"publicationDate\":\"2026-12-04T22:46:44.373Z\",\"releaseId\":\"469807225\",\"releaseCommitSha\":\"7c03775044f3cd6e42fc52b8db7f175d7795958f\"} -->"
+  },
+  {
+    "tag_name": "v1.652.12",
+    "prerelease": true,
+    "published_at": "2026-12-04T22:39:25Z",
+    "body": "See the assets to download this desktop release.\n\nAutomations list polish: in a narrow feed rail, the first section's title no longer runs under Overview and New, which become icons and wrap under it when needed. A failed run stands taller in the last-five-runs strip, so it reads without color. The Filter and sort menu shows when it scrolls, the owner on a tight running card no longer clips to a single letter, and on a phone a filter chip's remove button takes a 44px touch.\n\n<!-- terminal-release-run: 47437937883 -->\n<!-- terminal-delivery: {\"key\":\"batch:6d067086e45bec4d2033b91c54bb8970b4b5039d\",\"sourceSha\":\"6d067086e45bec4d2033b91c54bb8970b4b5039d\",\"version\":\"1.652.12\",\"publicationDate\":\"2026-12-04T22:26:08.947Z\",\"releaseId\":\"469790058\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:6d067086e45bec4d2033b91c54bb8970b4b5039d\",\"sourceSha\":\"6d067086e45bec4d2033b91c54bb8970b4b5039d\",\"version\":\"1.652.12\",\"publicationDate\":\"2026-12-04T22:26:08.947Z\",\"releaseId\":\"469790058\",\"releaseCommitSha\":\"4f4546bfa32ce1a1af46c39dc07cd77e497c30c0\"} -->"
+  },
+  {
+    "tag_name": "v1.652.11",
+    "prerelease": true,
+    "published_at": "2026-12-04T22:15:51Z",
+    "body": "See the assets to download this desktop release.\n\nSix settings that have been on by default for weeks are now always on: unified credentials (the Settings → Agents switch is gone, and Settings → Computers always lists your trusted computers), renewing a revoked Claude login, a fresh tab host after a macOS logout and login, reopening a landed project for new work, Personal lease pre-rotation, and keeping leased Personal keys across your own sign-in changes. An older settings file that turned one of them off still loads, and the feature runs as on.\n\n<!-- terminal-release-run: 47434132545 -->\n<!-- terminal-delivery: {\"key\":\"batch:427795611090d26e9070065d8b0cd16b0954d1fa\",\"sourceSha\":\"427795611090d26e9070065d8b0cd16b0954d1fa\",\"version\":\"1.652.11\",\"publicationDate\":\"2026-12-04T22:01:43.972Z\",\"releaseId\":\"469770783\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:427795611090d26e9070065d8b0cd16b0954d1fa\",\"sourceSha\":\"427795611090d26e9070065d8b0cd16b0954d1fa\",\"version\":\"1.652.11\",\"publicationDate\":\"2026-12-04T22:01:43.972Z\",\"releaseId\":\"469770783\",\"releaseCommitSha\":\"6465f8e56352af1841c9d9b467cd26064ae152e6\"} -->"
+  },
+  {
+    "tag_name": "v1.652.10",
+    "prerelease": true,
+    "published_at": "2026-12-04T21:53:04Z",
+    "body": "See the assets to download this desktop release.\n\nA landed project whose cleanup is stuck is retried less and less often (10 minutes, then 20, 40 and so on, up to 6 hours) instead of every 10 minutes, and a retry that changed nothing no longer asks the storage cleanup to run again. Clean up on the project still retries it at once.\n\nAn Orchestrator project that starts with no Project folder and no session worktree is now told where it runs, and gets the Design kit (and Apps) section for the repositories it recorded when this machine has a checkout of them.\n\nWhen the project's session worktree checkout is cut off partway on a busy machine, the half-made folder is removed, so the next time the Orchestrator opens it gets its worktree instead of staying in its own folder for good.\n\nRedraw an automation's flow on the Overview tab as a laid-out graph: triggers fan in, outputs fan out, steps that run in parallel sit side by side in a labelled group, and a narrow pane shows the flow as a vertical list.\n\n<!-- terminal-release-run: 47430297881 -->\n<!-- terminal-delivery: {\"key\":\"batch:c1466471d117c743668d4659483ccbcbad694283\",\"sourceSha\":\"c1466471d117c743668d4659483ccbcbad694283\",\"version\":\"1.652.10\",\"publicationDate\":\"2026-12-04T21:38:11.279Z\",\"releaseId\":\"469750774\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:c1466471d117c743668d4659483ccbcbad694283\",\"sourceSha\":\"c1466471d117c743668d4659483ccbcbad694283\",\"version\":\"1.652.10\",\"publicationDate\":\"2026-12-04T21:38:11.279Z\",\"releaseId\":\"469750774\",\"releaseCommitSha\":\"b6e8b651f554e88ce6f3d5eeb4fe4f65078ed82a\"} -->"
+  },
+  {
+    "tag_name": "v1.652.9",
+    "prerelease": true,
+    "published_at": "2026-12-04T21:30:16Z",
+    "body": "See the assets to download this desktop release.\n\nExisting macOS installs now move their data folder under `~/.codepress.noindex` once, when no daemon is using it (at app start or during an update restart), so Spotlight stops indexing it. `~/.codepress-terminal` becomes a link and everything keeps working; if anything is in the way the folder stays as it is.\n\n<!-- terminal-release-run: 47426855843 -->\n<!-- terminal-delivery: {\"key\":\"batch:387eed1827afdd113ba4b800a9fd11fc6c428e4e\",\"sourceSha\":\"387eed1827afdd113ba4b800a9fd11fc6c428e4e\",\"version\":\"1.652.9\",\"publicationDate\":\"2026-12-04T21:16:38.892Z\",\"releaseId\":\"469730948\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:387eed1827afdd113ba4b800a9fd11fc6c428e4e\",\"sourceSha\":\"387eed1827afdd113ba4b800a9fd11fc6c428e4e\",\"version\":\"1.652.9\",\"publicationDate\":\"2026-12-04T21:16:38.892Z\",\"releaseId\":\"469730948\",\"releaseCommitSha\":\"3a2f5ca3e467840477c6fd11ec70f8739995c0e3\"} -->"
+  },
+  {
+    "tag_name": "v1.652.8",
+    "prerelease": true,
+    "published_at": "2026-12-04T21:06:53Z",
+    "body": "See the assets to download this desktop release.\n\nAutomations list: each automation is now a card with a trigger tile tinted by state and a strip of its last five runs, so it no longer looks like a chat row. Active filters show as removable chips under the status chips, with + Filter and an \"N of M\" count, and a new Last run filter (Failed, Succeeded, Never run).\n\nStorage cleanup after several projects land now runs once for all of them instead of once per project, and it only checks which processes are using folders when one of those projects still has a folder left. This stops the background cleanup from repeatedly scanning the whole machine and keeping the CPU busy.\n\n<!-- terminal-release-run: 47422918237 -->\n<!-- terminal-delivery: {\"key\":\"batch:1c4b801757832157db737e2c11997effb11c3552\",\"sourceSha\":\"1c4b801757832157db737e2c11997effb11c3552\",\"version\":\"1.652.8\",\"publicationDate\":\"2026-12-04T20:52:49.514Z\",\"releaseId\":\"469709184\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:1c4b801757832157db737e2c11997effb11c3552\",\"sourceSha\":\"1c4b801757832157db737e2c11997effb11c3552\",\"version\":\"1.652.8\",\"publicationDate\":\"2026-12-04T20:52:49.514Z\",\"releaseId\":\"469709184\",\"releaseCommitSha\":\"e0ca0cb31434628ba2e90acaef5161ed3d82711d\"} -->"
+  },
+  {
+    "tag_name": "v1.652.7",
+    "prerelease": true,
+    "published_at": "2026-12-04T20:43:52Z",
+    "body": "See the assets to download this desktop release.\n\nOn a Mac that is overloaded, agent and test work in tabs you are not looking at now runs at background priority until the load eases, so typing and the window stay responsive. The \"Slow agents when the CPU is overloaded or hot\" setting turns this off too.\n\n<!-- terminal-release-run: 47419124111 -->\n<!-- terminal-delivery: {\"key\":\"batch:e847349435c54fb4205c3b951c7d83f8b0fc9bc4\",\"sourceSha\":\"e847349435c54fb4205c3b951c7d83f8b0fc9bc4\",\"version\":\"1.652.7\",\"publicationDate\":\"2026-12-04T20:30:20.093Z\",\"releaseId\":\"469685961\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:e847349435c54fb4205c3b951c7d83f8b0fc9bc4\",\"sourceSha\":\"e847349435c54fb4205c3b951c7d83f8b0fc9bc4\",\"version\":\"1.652.7\",\"publicationDate\":\"2026-12-04T20:30:20.093Z\",\"releaseId\":\"469685961\",\"releaseCommitSha\":\"94553050a415409b6768a5a91b4a268f50d4ba23\"} -->"
+  },
+  {
+    "tag_name": "v1.652.6",
+    "prerelease": true,
+    "published_at": "2026-12-04T19:51:24Z",
+    "body": "See the assets to download this desktop release.\n\nKeep the App chat composer visible in narrow and short panes, and show the introductory hint only when the chat is empty and idle.\n\n<!-- terminal-release-run: 47409355835 -->\n<!-- terminal-delivery: {\"key\":\"batch:4e4eafb5ca6e02cd4a39340a5cf0c8807a78de1f\",\"sourceSha\":\"4e4eafb5ca6e02cd4a39340a5cf0c8807a78de1f\",\"version\":\"1.652.6\",\"publicationDate\":\"2026-12-04T19:33:08.276Z\",\"releaseId\":\"469628314\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:4e4eafb5ca6e02cd4a39340a5cf0c8807a78de1f\",\"sourceSha\":\"4e4eafb5ca6e02cd4a39340a5cf0c8807a78de1f\",\"version\":\"1.652.6\",\"publicationDate\":\"2026-12-04T19:33:08.276Z\",\"releaseId\":\"469628314\",\"releaseCommitSha\":\"b68363c0db1860dd4cd7b32fbd0680eed373f75d\"} -->"
+  },
+  {
+    "tag_name": "v1.652.5",
+    "prerelease": false,
+    "published_at": "2026-12-04T19:15:13Z",
+    "body": "See the assets to download this desktop release.\n\nTwo-factor sign-in: when adding your first passkey or an authenticator app needs a recent sign-in, Confirm it's you now offers Sign in again. After you sign in, Settings → Preferences → Account opens and the setup you started picks up where it stopped.\n\nFix image drag-and-drop and attachment upload/delivery in App chat and App project panels.\n\n<!-- terminal-release-run: 47403434636 -->\n<!-- terminal-delivery: {\"key\":\"batch:0f25b9b78d9ed1f5a2568ee105ac83053bd9b099\",\"sourceSha\":\"0f25b9b78d9ed1f5a2568ee105ac83053bd9b099\",\"version\":\"1.652.5\",\"publicationDate\":\"2026-12-04T18:59:35.990Z\",\"releaseId\":\"469592853\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:0f25b9b78d9ed1f5a2568ee105ac83053bd9b099\",\"sourceSha\":\"0f25b9b78d9ed1f5a2568ee105ac83053bd9b099\",\"version\":\"1.652.5\",\"publicationDate\":\"2026-12-04T18:59:35.990Z\",\"releaseId\":\"469592853\",\"releaseCommitSha\":\"c9d6a13344bb12b3716b73051ea75acdd56196e9\"} -->"
+  },
+  {
+    "tag_name": "v1.652.4",
+    "prerelease": true,
+    "published_at": "2026-12-04T18:50:17Z",
+    "body": "See the assets to download this desktop release.\n\nA Linux pool host that re-joins with its stored join key after being retired now comes back online: its next start moves the guest network to the new host instead of failing with \"Network ownership does not match this host\".\n\n<!-- terminal-release-run: 47398895862 -->\n<!-- terminal-delivery: {\"key\":\"batch:a48e1957e70d9c1df26568c56ce53ac5749fca8d\",\"sourceSha\":\"a48e1957e70d9c1df26568c56ce53ac5749fca8d\",\"version\":\"1.652.4\",\"publicationDate\":\"2026-12-04T18:33:38.148Z\",\"releaseId\":\"469566775\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:a48e1957e70d9c1df26568c56ce53ac5749fca8d\",\"sourceSha\":\"a48e1957e70d9c1df26568c56ce53ac5749fca8d\",\"version\":\"1.652.4\",\"publicationDate\":\"2026-12-04T18:33:38.148Z\",\"releaseId\":\"469566775\",\"releaseCommitSha\":\"9917a2530619096e8a1ae01ab4ec15891632231f\"} -->"
+  },
+  {
+    "tag_name": "v1.652.3",
+    "prerelease": true,
+    "published_at": "2026-12-04T18:24:44Z",
+    "body": "See the assets to download this desktop release.\n\nA Linux server that joins a runner pool now brings its host service online on a stock image without the `libatomic1` package: `host join` installs the libraries the CLI's Node ships with (libatomic) next to the service's copy of Node, and `host leave` removes them.\n\n<!-- terminal-release-run: 47394574841 -->\n<!-- terminal-delivery: {\"key\":\"batch:00797370c327ef20fb02cf83d901b93f6bbc26f1\",\"sourceSha\":\"00797370c327ef20fb02cf83d901b93f6bbc26f1\",\"version\":\"1.652.3\",\"publicationDate\":\"2026-12-04T18:09:30.798Z\",\"releaseId\":\"469540251\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:00797370c327ef20fb02cf83d901b93f6bbc26f1\",\"sourceSha\":\"00797370c327ef20fb02cf83d901b93f6bbc26f1\",\"version\":\"1.652.3\",\"publicationDate\":\"2026-12-04T18:09:30.798Z\",\"releaseId\":\"469540251\",\"releaseCommitSha\":\"e75442b2c9cf51bb544b6c6bb618cf9907880778\"} -->"
+  },
+  {
+    "tag_name": "v1.652.2",
+    "prerelease": false,
+    "published_at": "2026-12-04T17:43:25Z",
+    "body": "See the assets to download this desktop release.\n\nSettings → Account → Two-factor sign-in now opens each setup step, Confirm it's you and any error inside the row whose button started it, scrolled into view, instead of under all three rows.\n\n<!-- terminal-release-run: 47386695678 -->\n<!-- terminal-delivery: {\"key\":\"batch:6f2371169152ee3272265eba98cc42008b6a4795\",\"sourceSha\":\"6f2371169152ee3272265eba98cc42008b6a4795\",\"version\":\"1.652.2\",\"publicationDate\":\"2026-12-04T17:25:28.031Z\",\"releaseId\":\"469492781\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:6f2371169152ee3272265eba98cc42008b6a4795\",\"sourceSha\":\"6f2371169152ee3272265eba98cc42008b6a4795\",\"version\":\"1.652.2\",\"publicationDate\":\"2026-12-04T17:25:28.031Z\",\"releaseId\":\"469492781\",\"releaseCommitSha\":\"5a2cabbd41e91b86d0fc7eb4d2cec389f3dc9b4a\"} -->"
+  },
+  {
+    "tag_name": "v1.652.1",
+    "prerelease": true,
+    "published_at": "2026-12-04T17:02:44Z",
+    "body": "See the assets to download this desktop release.\n\nNew passkeys are named for the browser actually used: Chrome, Firefox, Edge and Opera on iPhone and iPad, Brave, Opera and Samsung Internet everywhere, \"iPhone\" or \"iPad\" alone when the browser can't be told apart from Safari, and \"CodePress Terminal on macOS\" or \"on Windows\" for passkeys made through Terminal's own prompt.\n\n<!-- terminal-release-run: 47379450033 -->\n<!-- terminal-delivery: {\"key\":\"batch:93cc3e887caab21b9808791328c8899cc9418b74\",\"sourceSha\":\"93cc3e887caab21b9808791328c8899cc9418b74\",\"version\":\"1.652.1\",\"publicationDate\":\"2026-12-04T16:45:50.431Z\",\"releaseId\":\"469446595\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:93cc3e887caab21b9808791328c8899cc9418b74\",\"sourceSha\":\"93cc3e887caab21b9808791328c8899cc9418b74\",\"version\":\"1.652.1\",\"publicationDate\":\"2026-12-04T16:45:50.431Z\",\"releaseId\":\"469446595\",\"releaseCommitSha\":\"c3bfaf3cf4832219716789cd9a2789e33d41375b\"} -->"
+  },
+  {
+    "tag_name": "v1.652.0",
+    "prerelease": false,
+    "published_at": "2026-12-04T13:34:45Z",
+    "body": "See the assets to download this desktop release.\n\nOrganization → Team computers has a new \"Run agents in your cloud\" block at the end of the Runner pool section, for owners and admins of organizations with Self-hosted runners turned on. Connect an AWS account by pasting the Terraform module's connection output. The account's row shows its status and module updates, with Check again and Disconnect. For Google Cloud and any Linux server, create join keys: each key is shown once with its Terraform module or cloud-init file, and you can revoke it later.\n\n<!-- terminal-release-run: 47342331190 -->\n<!-- terminal-delivery: {\"key\":\"batch:2ae1c683a927830a1b92f83385aed9d6602c607e\",\"sourceSha\":\"2ae1c683a927830a1b92f83385aed9d6602c607e\",\"version\":\"1.652.0\",\"publicationDate\":\"2026-12-04T13:18:23.018Z\",\"releaseId\":\"469192310\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:2ae1c683a927830a1b92f83385aed9d6602c607e\",\"sourceSha\":\"2ae1c683a927830a1b92f83385aed9d6602c607e\",\"version\":\"1.652.0\",\"publicationDate\":\"2026-12-04T13:18:23.018Z\",\"releaseId\":\"469192310\",\"releaseCommitSha\":\"004a5af665ea3b636756a6fd0f25f762ba4d8568\"} -->"
+  },
+  {
+    "tag_name": "v1.651.0",
+    "prerelease": true,
+    "published_at": "2026-12-04T12:46:27Z",
+    "body": "See the assets to download this desktop release.\n\nLinux servers can join a runner pool unattended with a pool join key: `codepress-terminal host join` reads the key from `CODEPRESS_HOST_JOIN_KEY` or stdin and uses the backend's pinned runner image, so `--runner-image` is optional. With `--ephemeral`, stopping the host service drains it for up to 10 minutes (`CODEPRESS_HOST_SHUTDOWN_DRAIN_SECONDS`) and then leaves the pool, and a server the pool retired joins again with its stored key when it next starts. `codepress.dev/terminal/host-bootstrap.sh` installs the CLI and joins in one step from cloud-init.\n\n<!-- terminal-release-run: 47334322819 -->\n<!-- terminal-delivery: {\"key\":\"batch:cb0f884543c7f964240b83b153a349ed48f7fa9c\",\"sourceSha\":\"cb0f884543c7f964240b83b153a349ed48f7fa9c\",\"version\":\"1.651.0\",\"publicationDate\":\"2026-12-04T12:27:31.651Z\",\"releaseId\":\"469135315\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:cb0f884543c7f964240b83b153a349ed48f7fa9c\",\"sourceSha\":\"cb0f884543c7f964240b83b153a349ed48f7fa9c\",\"version\":\"1.651.0\",\"publicationDate\":\"2026-12-04T12:27:31.651Z\",\"releaseId\":\"469135315\",\"releaseCommitSha\":\"b46a87e7b05587d689c2a136f04f9437735189cd\"} -->"
+  },
+  {
+    "tag_name": "v1.650.0",
+    "prerelease": false,
+    "published_at": "2026-12-04T08:43:45Z",
+    "body": "See the assets to download this desktop release.\n\nLinux capacity hosts can join with `codepress host join --slots auto`. The host then admits agents by CPU, memory, disk and pressure instead of a fixed slot count, and shows how many agents it expects to hold before it enrolls.\n\n<!-- terminal-release-run: 47298246331 -->\n<!-- terminal-delivery: {\"key\":\"batch:5c40ad7d68e5441463a2d61c3c92e9507598fed7\",\"sourceSha\":\"5c40ad7d68e5441463a2d61c3c92e9507598fed7\",\"version\":\"1.650.0\",\"publicationDate\":\"2026-12-04T08:32:02.436Z\",\"releaseId\":\"468880459\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:5c40ad7d68e5441463a2d61c3c92e9507598fed7\",\"sourceSha\":\"5c40ad7d68e5441463a2d61c3c92e9507598fed7\",\"version\":\"1.650.0\",\"publicationDate\":\"2026-12-04T08:32:02.436Z\",\"releaseId\":\"468880459\",\"releaseCommitSha\":\"dc9d22e771cd3a16aacc7b02e462cc68715bcc4b\"} -->"
+  },
+  {
+    "tag_name": "v1.649.10",
+    "prerelease": true,
+    "published_at": "2026-12-04T08:22:58Z",
+    "body": "See the assets to download this desktop release.\n\nSettings → General shows Network access for organizations with trusted networks turned on: admins choose the IP ranges the organization opens from and can require them; members see where it opens from.\n\n<!-- terminal-release-run: 47295262219 -->\n<!-- terminal-delivery: {\"key\":\"batch:4f608115173aad734bdc351ae3c37c446b43a79d\",\"sourceSha\":\"4f608115173aad734bdc351ae3c37c446b43a79d\",\"version\":\"1.649.10\",\"publicationDate\":\"2026-12-04T08:11:27.155Z\",\"releaseId\":\"468861199\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:4f608115173aad734bdc351ae3c37c446b43a79d\",\"sourceSha\":\"4f608115173aad734bdc351ae3c37c446b43a79d\",\"version\":\"1.649.10\",\"publicationDate\":\"2026-12-04T08:11:27.155Z\",\"releaseId\":\"468861199\",\"releaseCommitSha\":\"2e3aa90cbb9d7f7bf4c8a65c397828c092cccb1e\"} -->"
+  },
+  {
+    "tag_name": "v1.649.9",
+    "prerelease": false,
+    "published_at": "2026-12-04T07:05:45Z",
+    "body": "See the assets to download this desktop release.\n\nCloud chat: an answered question card shows the question and what you answered, and a typed reply that becomes the answer stays in the thread.\n\n<!-- terminal-release-run: 47284376687 -->\n<!-- terminal-delivery: {\"key\":\"batch:106a3463c89532fda2e3c3907c148d8b0f06c071\",\"sourceSha\":\"106a3463c89532fda2e3c3907c148d8b0f06c071\",\"version\":\"1.649.9\",\"publicationDate\":\"2026-12-04T06:51:56.265Z\",\"releaseId\":\"468792559\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:106a3463c89532fda2e3c3907c148d8b0f06c071\",\"sourceSha\":\"106a3463c89532fda2e3c3907c148d8b0f06c071\",\"version\":\"1.649.9\",\"publicationDate\":\"2026-12-04T06:51:56.265Z\",\"releaseId\":\"468792559\",\"releaseCommitSha\":\"8c681fc26362b4227d3924b9fdb0985ca578ec16\"} -->"
+  },
+  {
+    "tag_name": "v1.649.8",
+    "prerelease": true,
+    "published_at": "2026-12-04T06:44:37Z",
+    "body": "See the assets to download this desktop release.\n\n`host join` on a Linux machine with less RAM than two standard slots need (such as 4 vCPUs and 16 GiB) now defaults its memory budget to what the machine holds, so the host passes doctor and becomes ready. It refuses, before enrolling, a machine too small for even 1 GiB per slot, and `host status` and `host doctor` report the default it chose and why.\n\n<!-- terminal-release-run: 47281982420 -->\n<!-- terminal-delivery: {\"key\":\"batch:a3f007194392ff22d089e82c6accf49d9d9a8d41\",\"sourceSha\":\"a3f007194392ff22d089e82c6accf49d9d9a8d41\",\"version\":\"1.649.8\",\"publicationDate\":\"2026-12-04T06:32:08.461Z\",\"releaseId\":\"468777604\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:a3f007194392ff22d089e82c6accf49d9d9a8d41\",\"sourceSha\":\"a3f007194392ff22d089e82c6accf49d9d9a8d41\",\"version\":\"1.649.8\",\"publicationDate\":\"2026-12-04T06:32:08.461Z\",\"releaseId\":\"468777604\",\"releaseCommitSha\":\"d1be0b6126109c5d798044468c7b5fe4931c95fc\"} -->"
+  },
+  {
+    "tag_name": "v1.649.7",
+    "prerelease": false,
+    "published_at": "2026-12-04T04:02:05Z",
+    "body": "See the assets to download this desktop release.\n\nCloud chats and the Orchestrator stream in Terminal now always connect over the WebSocket. The SSE transport behind the Lean Runner SSE flag is gone, so a chat that started on SSE reopens over the WebSocket.\n\n<!-- terminal-release-run: 47262071986 -->\n<!-- terminal-delivery: {\"key\":\"batch:3b2ea4afc18d8257be0cf14ad93413fa6327a7e1\",\"sourceSha\":\"3b2ea4afc18d8257be0cf14ad93413fa6327a7e1\",\"version\":\"1.649.7\",\"publicationDate\":\"2026-12-04T03:50:33.559Z\",\"releaseId\":\"468667231\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:3b2ea4afc18d8257be0cf14ad93413fa6327a7e1\",\"sourceSha\":\"3b2ea4afc18d8257be0cf14ad93413fa6327a7e1\",\"version\":\"1.649.7\",\"publicationDate\":\"2026-12-04T03:50:33.559Z\",\"releaseId\":\"468667231\",\"releaseCommitSha\":\"61b88bcad878b4e1e114691f66abcc619236188d\"} -->"
+  },
+  {
+    "tag_name": "v1.649.6",
+    "prerelease": false,
+    "published_at": "2026-12-04T03:22:13Z",
+    "body": "See the assets to download this desktop release.\n\nApps: repositories read with members' own GitHub tokens now say so in Add from a repository, Host this repo and Manage hosting. They offer Add your GitHub token, Update your token or Install the GitHub App instead of \"no longer has access\", and they offer production builds only.\n\n<!-- terminal-release-run: 47257183898 -->\n<!-- terminal-delivery: {\"key\":\"batch:72e0a74042906ee636660064485ff356e53851ac\",\"sourceSha\":\"72e0a74042906ee636660064485ff356e53851ac\",\"version\":\"1.649.6\",\"publicationDate\":\"2026-12-04T03:11:17.750Z\",\"releaseId\":\"468640540\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:72e0a74042906ee636660064485ff356e53851ac\",\"sourceSha\":\"72e0a74042906ee636660064485ff356e53851ac\",\"version\":\"1.649.6\",\"publicationDate\":\"2026-12-04T03:11:17.750Z\",\"releaseId\":\"468640540\",\"releaseCommitSha\":\"8741d155b4c897b232583fa518f57896caa50217\"} -->"
+  },
+  {
+    "tag_name": "v1.649.5",
+    "prerelease": false,
+    "published_at": "2026-12-03T23:22:43Z",
+    "body": "See the assets to download this desktop release.\n\nAn Orchestrator bound to an account by a repository rule that stops at that account's usage limit now offers Continue on another account on its stop card when it runs in the Orchestrator host, and not only when it runs in a window. Picking an account restarts it on that account until the reset; the rule stays.\n\n<!-- terminal-release-run: 47224473532 -->\n<!-- terminal-delivery: {\"key\":\"batch:c4799efaa830ab37e6e402eea2981539e2f3ef99\",\"sourceSha\":\"c4799efaa830ab37e6e402eea2981539e2f3ef99\",\"version\":\"1.649.5\",\"publicationDate\":\"2026-12-03T23:08:57.819Z\",\"releaseId\":\"468475409\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:c4799efaa830ab37e6e402eea2981539e2f3ef99\",\"sourceSha\":\"c4799efaa830ab37e6e402eea2981539e2f3ef99\",\"version\":\"1.649.5\",\"publicationDate\":\"2026-12-03T23:08:57.819Z\",\"releaseId\":\"468475409\",\"releaseCommitSha\":\"b6bfa3c871ae9620a0d5df8f6f36109b97c4ab65\"} -->"
+  },
+  {
+    "tag_name": "v1.649.4",
+    "prerelease": false,
+    "published_at": "2026-12-03T22:18:40Z",
+    "body": "See the assets to download this desktop release.\n\nLaunching a Claude tab no longer waits behind the background refresh of the active account's login. The refresh used to hold the machine-wide Claude login lock while it waited on Anthropic's token server, so a launch could time out after 35 seconds. The lock is now held only while Terminal reads or writes the login on this machine. A login Claude Code renewed during the refresh is kept instead of being overwritten. A Move to Personal upload that gets no answer now ends after 30 seconds and finishes once CodePress confirms it.\n\n<!-- terminal-release-run: 47213519606 -->\n<!-- terminal-delivery: {\"key\":\"batch:2db61ead32717b7fb1fc7114ba731ac812107c6e\",\"sourceSha\":\"2db61ead32717b7fb1fc7114ba731ac812107c6e\",\"version\":\"1.649.4\",\"publicationDate\":\"2026-12-03T22:05:26.063Z\",\"releaseId\":\"468419124\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:2db61ead32717b7fb1fc7114ba731ac812107c6e\",\"sourceSha\":\"2db61ead32717b7fb1fc7114ba731ac812107c6e\",\"version\":\"1.649.4\",\"publicationDate\":\"2026-12-03T22:05:26.063Z\",\"releaseId\":\"468419124\",\"releaseCommitSha\":\"f4582a16fe584435fe78a910b46c8d1d94ad4763\"} -->"
+  },
+  {
+    "tag_name": "v1.649.3",
+    "prerelease": true,
+    "published_at": "2026-12-03T21:59:43Z",
+    "body": "See the assets to download this desktop release.\n\nCapacity coordination no longer stalls when the oldest waiting job needs more cores than its fair share: it starts as soon as the machine has room for it, a reservation that still cannot start is dropped after 10 minutes so other work runs, and waiting commands now say what they are waiting for.\n\n<!-- terminal-release-run: 47210166262 -->\n<!-- terminal-delivery: {\"key\":\"batch:5c6835a73440af7861efa29f15b3df60ee15287c\",\"sourceSha\":\"5c6835a73440af7861efa29f15b3df60ee15287c\",\"version\":\"1.649.3\",\"publicationDate\":\"2026-12-03T21:46:45.456Z\",\"releaseId\":\"468401596\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:5c6835a73440af7861efa29f15b3df60ee15287c\",\"sourceSha\":\"5c6835a73440af7861efa29f15b3df60ee15287c\",\"version\":\"1.649.3\",\"publicationDate\":\"2026-12-03T21:46:45.456Z\",\"releaseId\":\"468401596\",\"releaseCommitSha\":\"0b6d9893ba8a604a825fef65cec6ddebfe04fb9b\"} -->"
+  },
+  {
+    "tag_name": "v1.649.2",
+    "prerelease": false,
+    "published_at": "2026-12-03T21:07:37Z",
+    "body": "See the assets to download this desktop release.\n\nWhen Claude's credential lock times out, Terminal now logs which process held it, what it was doing and for how long, and warns when a hold runs unusually long. A tab launch refused because the credential was busy now says to try again instead of pointing to Settings.\n\n<!-- terminal-release-run: 47200667782 -->\n<!-- terminal-delivery: {\"key\":\"batch:0e96b0f67c67ff51d238bfd1b30eae1af65904c5\",\"sourceSha\":\"0e96b0f67c67ff51d238bfd1b30eae1af65904c5\",\"version\":\"1.649.2\",\"publicationDate\":\"2026-12-03T20:53:44.622Z\",\"releaseId\":\"468340900\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:0e96b0f67c67ff51d238bfd1b30eae1af65904c5\",\"sourceSha\":\"0e96b0f67c67ff51d238bfd1b30eae1af65904c5\",\"version\":\"1.649.2\",\"publicationDate\":\"2026-12-03T20:53:44.622Z\",\"releaseId\":\"468340900\",\"releaseCommitSha\":\"bc5e37f50cbb3efb9289b35ba9adbfc2e9ca483a\"} -->"
+  },
+  {
+    "tag_name": "v1.649.1",
+    "prerelease": false,
+    "published_at": "2026-12-03T16:45:56Z",
+    "body": "See the assets to download this desktop release.\n\nBump `@muse-code/sdk` to `1.4.25`.\n\n<!-- terminal-release-run: 47150787183 -->\n<!-- terminal-delivery: {\"key\":\"batch:2447386d686ebd8095239e864aee45788c3a6e10\",\"sourceSha\":\"2447386d686ebd8095239e864aee45788c3a6e10\",\"version\":\"1.649.1\",\"publicationDate\":\"2026-12-03T16:28:19.238Z\",\"releaseId\":\"468032021\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:2447386d686ebd8095239e864aee45788c3a6e10\",\"sourceSha\":\"2447386d686ebd8095239e864aee45788c3a6e10\",\"version\":\"1.649.1\",\"publicationDate\":\"2026-12-03T16:28:19.238Z\",\"releaseId\":\"468032021\",\"releaseCommitSha\":\"a26c22f0c108ad8023819d08e900b79ab5344e34\"} -->"
+  },
+  {
+    "tag_name": "v1.649.0",
+    "prerelease": false,
+    "published_at": "2026-12-03T15:30:06Z",
+    "body": "See the assets to download this desktop release.\n\nShow any tag as a tab in the Orchestrator feed: turn on Show as tab in Manage tags and order the tabs there, and your tag tabs sit after Initiatives in the rail's tab row. Selecting one lists every chat, project and initiative carrying that tag, alongside any filter picks, and the choice is remembered on this machine.\n\n<!-- terminal-release-run: 47136785927 -->\n<!-- terminal-delivery: {\"key\":\"batch:4c188d2d029d5ff0b9e67cc5d30f8040b1e8ce3a\",\"sourceSha\":\"4c188d2d029d5ff0b9e67cc5d30f8040b1e8ce3a\",\"version\":\"1.649.0\",\"publicationDate\":\"2026-12-03T15:18:24.595Z\",\"releaseId\":\"467938761\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:4c188d2d029d5ff0b9e67cc5d30f8040b1e8ce3a\",\"sourceSha\":\"4c188d2d029d5ff0b9e67cc5d30f8040b1e8ce3a\",\"version\":\"1.649.0\",\"publicationDate\":\"2026-12-03T15:18:24.595Z\",\"releaseId\":\"467938761\",\"releaseCommitSha\":\"dc9df88446deb3c4e296abf5e3548a16076502cf\"} -->"
+  },
+  {
+    "tag_name": "v1.648.0",
+    "prerelease": false,
+    "published_at": "2026-12-03T11:29:51Z",
+    "body": "See the assets to download this desktop release.\n\nTag your projects and chats in the Orchestrator feed: a Tags item in each row's ⋯ menu finds or creates tags (colour optional), tagged rows show their tags under the title, Manage tags renames, recolours and deletes them, and the filter menu filters the feed by tag.\n\nAdding an App template from the gallery now installs it without an agent. A template with setup questions shows them as a short form in its details (a question that asks for a secret says a secure card asks for it instead), and Add sends the answers. The App opens with an install progress card in place of \"Planning your app\": each step with its status and message, then Open app, or Try again and Fix it in chat when a step fails.\n\nPhone bottom sheets now follow the dark theme in Terminal: their panel, title, handle and close button use the theme's colours rather than fixed white and grey.\n\n<!-- terminal-release-run: 47094592601 -->\n<!-- terminal-delivery: {\"key\":\"batch:910170162dbf5183f6e6a34b9eb01e2b41765a6b\",\"sourceSha\":\"910170162dbf5183f6e6a34b9eb01e2b41765a6b\",\"version\":\"1.648.0\",\"publicationDate\":\"2026-12-03T11:18:48.966Z\",\"releaseId\":\"467638120\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:910170162dbf5183f6e6a34b9eb01e2b41765a6b\",\"sourceSha\":\"910170162dbf5183f6e6a34b9eb01e2b41765a6b\",\"version\":\"1.648.0\",\"publicationDate\":\"2026-12-03T11:18:48.966Z\",\"releaseId\":\"467638120\",\"releaseCommitSha\":\"6ead83e3d1de52715b8cb678d93a36f9643b9d08\"} -->"
+  },
+  {
+    "tag_name": "v1.647.13",
+    "prerelease": true,
+    "published_at": "2026-12-03T11:12:33Z",
+    "body": "See the assets to download this desktop release.\n\nA finished Orchestrator worker's worktree and temp folder are now removed about 15 minutes after its work item settles and its tab closes, while the project is still running, instead of a day later. Uncommitted and untracked files are saved to the worker's `refs/codepress-saved/…` ref first, and the project thread lists each reclaimed folder with that ref. A merged worker's tree kept over leftover files is reclaimed the same way, and the merge cleanup no longer retries it on every pull-request check. Trees with a relaunch pending, an open work item, a tab or a running process are kept. Turn off Reclaim finished worker folders in Settings → Storage to keep them.\n\n<!-- terminal-release-run: 47091265919 -->\n<!-- terminal-delivery: {\"key\":\"batch:533a0345e5ef48d97ef0096f14caed56ac3035f3\",\"sourceSha\":\"533a0345e5ef48d97ef0096f14caed56ac3035f3\",\"version\":\"1.647.13\",\"publicationDate\":\"2026-12-03T10:58:37.869Z\",\"releaseId\":\"467616724\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:533a0345e5ef48d97ef0096f14caed56ac3035f3\",\"sourceSha\":\"533a0345e5ef48d97ef0096f14caed56ac3035f3\",\"version\":\"1.647.13\",\"publicationDate\":\"2026-12-03T10:58:37.869Z\",\"releaseId\":\"467616724\",\"releaseCommitSha\":\"2804dcd707050d197a980db5130ae0bfc8d78374\"} -->"
+  },
+  {
+    "tag_name": "v1.647.12",
+    "prerelease": true,
+    "published_at": "2026-12-03T10:49:46Z",
+    "body": "See the assets to download this desktop release.\n\nRelaunching an Orchestrator worker whose tab was closed after its work item settled now hands it the relaunch brief. The worker resumes its earlier conversation in a new tab and gets the brief as its next message, instead of sitting idle. If the resumed agent does not start, the relaunch says so and nothing is typed into the tab.\n\n<!-- terminal-release-run: 47087449455 -->\n<!-- terminal-delivery: {\"key\":\"batch:8da1ca6001486cd223db848727e24ff93879d660\",\"sourceSha\":\"8da1ca6001486cd223db848727e24ff93879d660\",\"version\":\"1.647.12\",\"publicationDate\":\"2026-12-03T10:35:25.598Z\",\"releaseId\":\"467592957\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:8da1ca6001486cd223db848727e24ff93879d660\",\"sourceSha\":\"8da1ca6001486cd223db848727e24ff93879d660\",\"version\":\"1.647.12\",\"publicationDate\":\"2026-12-03T10:35:25.598Z\",\"releaseId\":\"467592957\",\"releaseCommitSha\":\"05942d7fdd60cec35fbd0c5346fd8a127db8b1cf\"} -->"
+  },
+  {
+    "tag_name": "v1.647.11",
+    "prerelease": true,
+    "published_at": "2026-12-03T10:27:21Z",
+    "body": "See the assets to download this desktop release.\n\nUpdate the Claude Agent SDK to 0.3.335.\n\n<!-- terminal-release-run: 47083838890 -->\n<!-- terminal-delivery: {\"key\":\"batch:9f59ce63291af6a14ec553611a583f5cb4c3c701\",\"sourceSha\":\"9f59ce63291af6a14ec553611a583f5cb4c3c701\",\"version\":\"1.647.11\",\"publicationDate\":\"2026-12-03T10:14:01.125Z\",\"releaseId\":\"467564342\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:9f59ce63291af6a14ec553611a583f5cb4c3c701\",\"sourceSha\":\"9f59ce63291af6a14ec553611a583f5cb4c3c701\",\"version\":\"1.647.11\",\"publicationDate\":\"2026-12-03T10:14:01.125Z\",\"releaseId\":\"467564342\",\"releaseCommitSha\":\"326f596adc894dd4420a0238e085e74fdba251da\"} -->"
+  },
+  {
+    "tag_name": "v1.647.10",
+    "prerelease": false,
+    "published_at": "2026-12-03T09:56:12Z",
+    "body": "See the assets to download this desktop release.\n\nA finished worker's tab now closes once its work item settles even after someone viewed it or typed into it and cleared the line. Terminal replies from a viewing window are no longer counted as typed text, and clearing the prompt line (Ctrl-U) or starting a turn resets the count.\n\n<!-- terminal-release-run: 47078836104 -->\n<!-- terminal-delivery: {\"key\":\"batch:5e35cd286af900eb164134026c52a9310a94e380\",\"sourceSha\":\"5e35cd286af900eb164134026c52a9310a94e380\",\"version\":\"1.647.10\",\"publicationDate\":\"2026-12-03T09:44:05.645Z\",\"releaseId\":\"467531231\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:5e35cd286af900eb164134026c52a9310a94e380\",\"sourceSha\":\"5e35cd286af900eb164134026c52a9310a94e380\",\"version\":\"1.647.10\",\"publicationDate\":\"2026-12-03T09:44:05.645Z\",\"releaseId\":\"467531231\",\"releaseCommitSha\":\"2d673b3b918c10e4ab6a5ab39f7f08bddade4057\"} -->"
+  },
+  {
+    "tag_name": "v1.647.9",
+    "prerelease": true,
+    "published_at": "2026-12-03T09:34:00Z",
+    "body": "See the assets to download this desktop release.\n\nUpdate the bundled Claude Agent SDK to 0.3.334, which includes Claude Code 2.1.334.\n\n<!-- terminal-release-run: 47074700636 -->\n<!-- terminal-delivery: {\"key\":\"batch:8fe75f1122d3f621400f154fa7550ddab1322ba5\",\"sourceSha\":\"8fe75f1122d3f621400f154fa7550ddab1322ba5\",\"version\":\"1.647.9\",\"publicationDate\":\"2026-12-03T09:19:13.715Z\",\"releaseId\":\"467501750\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:8fe75f1122d3f621400f154fa7550ddab1322ba5\",\"sourceSha\":\"8fe75f1122d3f621400f154fa7550ddab1322ba5\",\"version\":\"1.647.9\",\"publicationDate\":\"2026-12-03T09:19:13.715Z\",\"releaseId\":\"467501750\",\"releaseCommitSha\":\"994c93d54b7d7a231dbdd0753f5def970dd84186\"} -->"
+  },
+  {
+    "tag_name": "v1.647.8",
+    "prerelease": false,
+    "published_at": "2026-12-03T08:36:26Z",
+    "body": "See the assets to download this desktop release.\n\nA finished Orchestrator worker's tab now closes while the project is still running. When its work item is done or cancelled with no open pull request and the worker's turn has ended, for Claude and Codex workers alike, Terminal closes its tab and its idle helper tabs within about a minute, keeping the conversation resumable and the worktree in place. This follows Reclaim Idle Agents, which is on by default; turn that off to keep the tabs open until the project lands.\n\n<!-- terminal-release-run: 47066103125 -->\n<!-- terminal-delivery: {\"key\":\"batch:ce4bfacf3901dbf6a8e1aaf8423168ec60e55388\",\"sourceSha\":\"ce4bfacf3901dbf6a8e1aaf8423168ec60e55388\",\"version\":\"1.647.8\",\"publicationDate\":\"2026-12-03T08:24:25.781Z\",\"releaseId\":\"467444155\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:ce4bfacf3901dbf6a8e1aaf8423168ec60e55388\",\"sourceSha\":\"ce4bfacf3901dbf6a8e1aaf8423168ec60e55388\",\"version\":\"1.647.8\",\"publicationDate\":\"2026-12-03T08:24:25.781Z\",\"releaseId\":\"467444155\",\"releaseCommitSha\":\"4ea54bfae0da944951cef6b54c7609624179212c\"} -->"
+  },
+  {
+    "tag_name": "v1.647.7",
+    "prerelease": false,
+    "published_at": "2026-12-03T05:21:25Z",
+    "body": "See the assets to download this desktop release.\n\nThe built-in CI runners page offers owners and admins \"Make it my own\", which moves the organization into its own CI runners App with its job history; members see \"Ask an admin\". Settings has a new CI runners page for reporter tokens, tracked repositories, Slack alerts and image refreshes, and Apps are now told the organization's slug.\n\n<!-- terminal-release-run: 47040046737 -->\n<!-- terminal-delivery: {\"key\":\"batch:629357adb24af33adaea962c0f5046969c273d7d\",\"sourceSha\":\"629357adb24af33adaea962c0f5046969c273d7d\",\"version\":\"1.647.7\",\"publicationDate\":\"2026-12-03T05:06:30.845Z\",\"releaseId\":\"467282540\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:629357adb24af33adaea962c0f5046969c273d7d\",\"sourceSha\":\"629357adb24af33adaea962c0f5046969c273d7d\",\"version\":\"1.647.7\",\"publicationDate\":\"2026-12-03T05:06:30.845Z\",\"releaseId\":\"467282540\",\"releaseCommitSha\":\"9c17e5d9952a32144ae94b9755bebedffc991383\"} -->"
+  },
+  {
+    "tag_name": "v1.647.6",
+    "prerelease": false,
+    "published_at": "2026-12-03T04:26:24Z",
+    "body": "See the assets to download this desktop release.\n\nExpose Terminal's packaged capacity runner to heavy commands in other managed repositories.\n\n<!-- terminal-release-run: 47032877094 -->\n<!-- terminal-delivery: {\"key\":\"batch:e3327139b0bd445a81a116e5048b19589ba1bc56\",\"sourceSha\":\"e3327139b0bd445a81a116e5048b19589ba1bc56\",\"version\":\"1.647.6\",\"publicationDate\":\"2026-12-03T04:08:16.162Z\",\"releaseId\":\"467243611\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:e3327139b0bd445a81a116e5048b19589ba1bc56\",\"sourceSha\":\"e3327139b0bd445a81a116e5048b19589ba1bc56\",\"version\":\"1.647.6\",\"publicationDate\":\"2026-12-03T04:08:16.162Z\",\"releaseId\":\"467243611\",\"releaseCommitSha\":\"65a2fd137525ad63ce6d323e2885d018c642f458\"} -->"
+  },
+  {
+    "tag_name": "v1.647.5",
+    "prerelease": true,
+    "published_at": "2026-12-03T03:59:39Z",
+    "body": "See the assets to download this desktop release.\n\nAgents' background browser now runs as a normal Google Chrome instead of headless Chrome, so sites with bot checks such as Reddit and Upwork load instead of blocking it. Its windows stay minimized and never take focus or appear on your screen. On a Linux machine with no display it runs on a private virtual display, and it falls back to headless when neither works.\n\n<!-- terminal-release-run: 47029472105 -->\n<!-- terminal-delivery: {\"key\":\"batch:c2e3de2c252b4364b99cebcc8c04513df2eccb5f\",\"sourceSha\":\"c2e3de2c252b4364b99cebcc8c04513df2eccb5f\",\"version\":\"1.647.5\",\"publicationDate\":\"2026-12-03T03:41:28.249Z\",\"releaseId\":\"467225407\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:c2e3de2c252b4364b99cebcc8c04513df2eccb5f\",\"sourceSha\":\"c2e3de2c252b4364b99cebcc8c04513df2eccb5f\",\"version\":\"1.647.5\",\"publicationDate\":\"2026-12-03T03:41:28.249Z\",\"releaseId\":\"467225407\",\"releaseCommitSha\":\"39b34c75a5709e367de63be27e0a9a4f89d12c98\"} -->"
+  },
+  {
+    "tag_name": "v1.647.4",
+    "prerelease": true,
+    "published_at": "2026-12-03T03:34:10Z",
+    "body": "See the assets to download this desktop release.\n\nApp pages (CI runners, Q5 Inbox and every other App) now use the CodePress palette in light and dark mode, the same one the Orchestrator thread beside them uses: light hairline borders, white cards and soft ink instead of near-black button outlines, grey cards and pure-black text. Their dialogs and menus match. The rest of Terminal looks the same.\n\nA Send pressed while the kickoff is still reading your saved models now starts the project when the models arrive, even when they switch the Orchestrator to another provider. Before, that press could silently do nothing.\n\n<!-- terminal-release-run: 47025869200 -->\n<!-- terminal-delivery: {\"key\":\"batch:e3ea9cfb1787385938cdd17b91e87adc3e8f362d\",\"sourceSha\":\"e3ea9cfb1787385938cdd17b91e87adc3e8f362d\",\"version\":\"1.647.4\",\"publicationDate\":\"2026-12-03T03:13:27.765Z\",\"releaseId\":\"467205153\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:e3ea9cfb1787385938cdd17b91e87adc3e8f362d\",\"sourceSha\":\"e3ea9cfb1787385938cdd17b91e87adc3e8f362d\",\"version\":\"1.647.4\",\"publicationDate\":\"2026-12-03T03:13:27.765Z\",\"releaseId\":\"467205153\",\"releaseCommitSha\":\"87c0d9ab264809e4e0d25ceee0df501b6ac220c8\"} -->"
+  },
+  {
+    "tag_name": "v1.647.3",
+    "prerelease": false,
+    "published_at": "2026-12-03T02:51:23Z",
+    "body": "See the assets to download this desktop release.\n\nTerminal loads the sections' background warm-up reads once per session, instead of starting a new load each time the shell mounts.\n\n<!-- terminal-release-run: 47021197803 -->\n<!-- terminal-delivery: {\"key\":\"batch:f2698d65187d6a54d3e74830ce29a74d42ba8446\",\"sourceSha\":\"f2698d65187d6a54d3e74830ce29a74d42ba8446\",\"version\":\"1.647.3\",\"publicationDate\":\"2026-12-03T02:38:17.204Z\",\"releaseId\":\"467180575\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:f2698d65187d6a54d3e74830ce29a74d42ba8446\",\"sourceSha\":\"f2698d65187d6a54d3e74830ce29a74d42ba8446\",\"version\":\"1.647.3\",\"publicationDate\":\"2026-12-03T02:38:17.204Z\",\"releaseId\":\"467180575\",\"releaseCommitSha\":\"bb1986abb5281eb47eaffcf7413c1f38c4afd947\"} -->"
+  },
+  {
+    "tag_name": "v1.647.2",
+    "prerelease": true,
+    "published_at": "2026-12-03T02:29:55Z",
+    "body": "See the assets to download this desktop release.\n\nTwo projects can now each have a sign-in window open at the same time. A second project's sign-in opens a new window in the browser that is already open, where before it was refused with \"Browser interaction belongs to another runtime session\". The browser stays open until the last project finishes. Agents then see every sign-in made in it.\n\n<!-- terminal-release-run: 47018349288 -->\n<!-- terminal-delivery: {\"key\":\"batch:578b49d7ae3e19209f87dddc3a524d9d19f45ad6\",\"sourceSha\":\"578b49d7ae3e19209f87dddc3a524d9d19f45ad6\",\"version\":\"1.647.2\",\"publicationDate\":\"2026-12-03T02:17:17.936Z\",\"releaseId\":\"467165001\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:578b49d7ae3e19209f87dddc3a524d9d19f45ad6\",\"sourceSha\":\"578b49d7ae3e19209f87dddc3a524d9d19f45ad6\",\"version\":\"1.647.2\",\"publicationDate\":\"2026-12-03T02:17:17.936Z\",\"releaseId\":\"467165001\",\"releaseCommitSha\":\"b149b226bcf3d5e9dcbe0d44f04e74596d5e0118\"} -->"
+  },
+  {
+    "tag_name": "v1.647.1",
+    "prerelease": true,
+    "published_at": "2026-12-03T02:01:18Z",
+    "body": "See the assets to download this desktop release.\n\nA new chat on an App with no repository (a built-in App such as CI runners, a linked App, or one whose repository can't be found) now starts in Cloud on Auto instead of failing with \"Choose a folder on this computer\". Your machines are shown disabled in Runs on with the reason.\n\n<!-- terminal-release-run: 47014475540 -->\n<!-- terminal-delivery: {\"key\":\"batch:25dbd2752a61d45114b745414f085f99b99960db\",\"sourceSha\":\"25dbd2752a61d45114b745414f085f99b99960db\",\"version\":\"1.647.1\",\"publicationDate\":\"2026-12-03T01:48:20.942Z\",\"releaseId\":\"467142942\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:25dbd2752a61d45114b745414f085f99b99960db\",\"sourceSha\":\"25dbd2752a61d45114b745414f085f99b99960db\",\"version\":\"1.647.1\",\"publicationDate\":\"2026-12-03T01:48:20.942Z\",\"releaseId\":\"467142942\",\"releaseCommitSha\":\"eebee8714e731c5a058ce1999d38d4a15b51e007\"} -->"
+  },
+  {
+    "tag_name": "v1.647.0",
+    "prerelease": true,
+    "published_at": "2026-12-03T01:36:06Z",
+    "body": "See the assets to download this desktop release.\n\nA pinned App opens faster the first time: shortly after Terminal goes idle, it reads each pinned App (up to four) and fetches its build files, without running the App. Opening it then shows its name, toolbar and chat at once, with no loading page.\n\n<!-- terminal-release-run: 47011127937 -->\n<!-- terminal-delivery: {\"key\":\"batch:a1aae68ac0404346a3aecd11875787ae5911d411\",\"sourceSha\":\"a1aae68ac0404346a3aecd11875787ae5911d411\",\"version\":\"1.647.0\",\"publicationDate\":\"2026-12-03T01:24:04.429Z\",\"releaseId\":\"467124818\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:a1aae68ac0404346a3aecd11875787ae5911d411\",\"sourceSha\":\"a1aae68ac0404346a3aecd11875787ae5911d411\",\"version\":\"1.647.0\",\"publicationDate\":\"2026-12-03T01:24:04.429Z\",\"releaseId\":\"467124818\",\"releaseCommitSha\":\"b288ee73cd472fd07aa2accb81b3637c02386689\"} -->"
+  },
+  {
+    "tag_name": "v1.646.7",
+    "prerelease": true,
+    "published_at": "2026-12-03T01:13:12Z",
+    "body": "See the assets to download this desktop release.\n\nAgents and Orchestrators that start while Terminal is updating keep their `codepress-browser` and Terminal tools. Terminal tells an agent to retry instead of asking it to sign in, Claude Code in a tab sends its tab's credential to the browser, and an Orchestrator reconnects a Terminal server that failed when its session started.\n\n<!-- terminal-release-run: 47008026655 -->\n<!-- terminal-delivery: {\"key\":\"batch:8e47abf6925dc35abd87f61aa5e653923d1572f3\",\"sourceSha\":\"8e47abf6925dc35abd87f61aa5e653923d1572f3\",\"version\":\"1.646.7\",\"publicationDate\":\"2026-12-03T01:01:58.834Z\",\"releaseId\":\"467108521\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:8e47abf6925dc35abd87f61aa5e653923d1572f3\",\"sourceSha\":\"8e47abf6925dc35abd87f61aa5e653923d1572f3\",\"version\":\"1.646.7\",\"publicationDate\":\"2026-12-03T01:01:58.834Z\",\"releaseId\":\"467108521\",\"releaseCommitSha\":\"234f8bbc83372786d6b399a3ddb8a442cf38edec\"} -->"
+  },
+  {
+    "tag_name": "v1.646.6",
+    "prerelease": true,
+    "published_at": "2026-12-03T00:53:04Z",
+    "body": "See the assets to download this desktop release.\n\nAgents keep using the shared browser, still signed in, while another project's sign-in window is open, instead of failing until that window closes. Sign-ins made in the window reach every agent once it closes.\n\n<!-- terminal-release-run: 47005049779 -->\n<!-- terminal-delivery: {\"key\":\"batch:d897e225763018724d2cc9e202bbccc9ab981deb\",\"sourceSha\":\"d897e225763018724d2cc9e202bbccc9ab981deb\",\"version\":\"1.646.6\",\"publicationDate\":\"2026-12-03T00:40:05.016Z\",\"releaseId\":\"467092410\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:d897e225763018724d2cc9e202bbccc9ab981deb\",\"sourceSha\":\"d897e225763018724d2cc9e202bbccc9ab981deb\",\"version\":\"1.646.6\",\"publicationDate\":\"2026-12-03T00:40:05.016Z\",\"releaseId\":\"467092410\",\"releaseCommitSha\":\"1c68b1dac7eccee5ee21cc48768966c2d40a3043\"} -->"
+  },
+  {
+    "tag_name": "v1.646.5",
+    "prerelease": false,
+    "published_at": "2026-12-03T00:03:16Z",
+    "body": "See the assets to download this desktop release.\n\nInitiatives can land: Land initiative… in an initiative card's ⋯ menu opens a dialog that lists its running projects as keeping running. Landing retires the initiative (no more check-ins or new projects) in the same step, and its projects keep running and stay linked. The Orchestrator may land an initiative when the person asks; it is no longer refused.\n\n<!-- terminal-release-run: 46997785809 -->\n<!-- terminal-delivery: {\"key\":\"batch:71ce5715f640b4f4fd9f4fd065cb9ddab99196f4\",\"sourceSha\":\"71ce5715f640b4f4fd9f4fd065cb9ddab99196f4\",\"version\":\"1.646.5\",\"publicationDate\":\"2026-12-02T23:48:24.333Z\",\"releaseId\":\"467053784\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:71ce5715f640b4f4fd9f4fd065cb9ddab99196f4\",\"sourceSha\":\"71ce5715f640b4f4fd9f4fd065cb9ddab99196f4\",\"version\":\"1.646.5\",\"publicationDate\":\"2026-12-02T23:48:24.333Z\",\"releaseId\":\"467053784\",\"releaseCommitSha\":\"25ba6726ee35cd07e781d367d79397648a26803e\"} -->"
+  },
+  {
+    "tag_name": "v1.646.4",
+    "prerelease": false,
+    "published_at": "2026-12-02T22:56:27Z",
+    "body": "See the assets to download this desktop release.\n\nUpdate the bundled Codex SDK and CLI to 0.173.0.\n\nKeep the PTY cleanup grace anchored to when cleanup sends TERM, even if the request spent time waiting in the queue.\n\n<!-- terminal-release-run: 46987043832 -->\n<!-- terminal-delivery: {\"key\":\"batch:fd6c8c6402f7f7e6232a36c41b47290c04c99843\",\"sourceSha\":\"fd6c8c6402f7f7e6232a36c41b47290c04c99843\",\"version\":\"1.646.4\",\"publicationDate\":\"2026-12-02T22:39:40.115Z\",\"releaseId\":\"466995045\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:fd6c8c6402f7f7e6232a36c41b47290c04c99843\",\"sourceSha\":\"fd6c8c6402f7f7e6232a36c41b47290c04c99843\",\"version\":\"1.646.4\",\"publicationDate\":\"2026-12-02T22:39:40.115Z\",\"releaseId\":\"466995045\",\"releaseCommitSha\":\"8c8bab096eeeea88a321fdf47cc322d8386be09e\"} -->"
+  },
+  {
+    "tag_name": "v1.646.3",
+    "prerelease": true,
+    "published_at": "2026-12-02T22:33:43Z",
+    "body": "See the assets to download this desktop release.\n\nOrchestrator projects are stored and saved to disk exactly as before. This release only adds options that Terminal's own tests use to open their throwaway project databases faster.\n\nAn Orchestrator a repository rule pins to an account now shows Continue on another account when it stops at that account's limit, including when Terminal refused the request because Allow extra usage is off. Its stop card names the account and when it resets, and no longer recommends starting it again on the same account.\n\n<!-- terminal-release-run: 46983404943 -->\n<!-- terminal-delivery: {\"key\":\"batch:9f6859804fa95da5c70e5f65887f04a11d4b0037\",\"sourceSha\":\"9f6859804fa95da5c70e5f65887f04a11d4b0037\",\"version\":\"1.646.3\",\"publicationDate\":\"2026-12-02T22:18:07.131Z\",\"releaseId\":\"466974774\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:9f6859804fa95da5c70e5f65887f04a11d4b0037\",\"sourceSha\":\"9f6859804fa95da5c70e5f65887f04a11d4b0037\",\"version\":\"1.646.3\",\"publicationDate\":\"2026-12-02T22:18:07.131Z\",\"releaseId\":\"466974774\",\"releaseCommitSha\":\"e1d3c59e8f0c2f4eda733d8ace7150fafc9bcebf\"} -->"
+  },
+  {
+    "tag_name": "v1.646.2",
+    "prerelease": true,
+    "published_at": "2026-12-02T22:05:44Z",
+    "body": "See the assets to download this desktop release.\n\nInitiative cards in the Orchestrator feed now have the same ⋯ menu as projects: Share…, Copy link, Pin, Rename, Hand off…, Pause…/Resume, Archive and Delete, also on right-click and by long press on a phone. Hand off… shows Cloud as unavailable for an initiative, with the reason.\n\n<!-- terminal-release-run: 46978487712 -->\n<!-- terminal-delivery: {\"key\":\"batch:d89671b00913fd83c411d9b84871e83cad2d85db\",\"sourceSha\":\"d89671b00913fd83c411d9b84871e83cad2d85db\",\"version\":\"1.646.2\",\"publicationDate\":\"2026-12-02T21:50:17.636Z\",\"releaseId\":\"466947090\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:d89671b00913fd83c411d9b84871e83cad2d85db\",\"sourceSha\":\"d89671b00913fd83c411d9b84871e83cad2d85db\",\"version\":\"1.646.2\",\"publicationDate\":\"2026-12-02T21:50:17.636Z\",\"releaseId\":\"466947090\",\"releaseCommitSha\":\"1be45fcf9d360a0cc7c60b6da9d1beb632cd4262\"} -->"
+  }
+]
