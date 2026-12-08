@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "5ab2c539a4f699010dc7e8f557cbe55c2c2400c1",
+  "cursorSha": "a3dc35d75c52eedd1b1c8aeffec5cb400e6a64ed",
   "highWaterVersion": "1.660.9",
   "rows": [
     {
@@ -226139,6 +226139,13 @@
       "sourceSha": "5ab2c539a4f699010dc7e8f557cbe55c2c2400c1",
       "sourcePackageVersion": "1.660.8",
       "intentIds": []
+    },
+    {
+      "sourceSha": "a3dc35d75c52eedd1b1c8aeffec5cb400e6a64ed",
+      "sourcePackageVersion": "1.660.8",
+      "intentIds": [
+        "private-app-publish-deployed-privately:56b6073fe1c4804f0e1caf2b248d52971bc293507626b5f0a1f4c23cd0bab163"
+      ]
     }
   ],
   "intents": [
@@ -243125,6 +243132,14 @@
       "summary": "The named directory-reviewer account no longer sees staff-only settings in Terminal; every other team account keeps them.",
       "sourceSha": "0a220657242c67ea36df94c1ee28a2c3525a9a5e",
       "identity": "directory-reviewer-not-staff:eb7174e8be74c50f1620ad91c7325b640ed43f15224a8bee4d99619d62491893"
+    },
+    {
+      "id": "private-app-publish-deployed-privately",
+      "digest": "56b6073fe1c4804f0e1caf2b248d52971bc293507626b5f0a1f4c23cd0bab163",
+      "type": "patch",
+      "summary": "An App shared with specific people can now be published from its Publish menu. Publishing deploys it privately, with no public website. Once it has deployed, the menu says \"Deployed privately\" instead of \"Not published\", and it no longer offers a public address or Who can visit for it.",
+      "sourceSha": "a3dc35d75c52eedd1b1c8aeffec5cb400e6a64ed",
+      "identity": "private-app-publish-deployed-privately:56b6073fe1c4804f0e1caf2b248d52971bc293507626b5f0a1f4c23cd0bab163"
     }
   ],
   "consumedIntentIds": [
