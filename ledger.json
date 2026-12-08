@@ -123647,7 +123647,7 @@
       "publicationDate": "2026-12-08T17:33:59.758Z",
       "releaseId": null,
       "mac": {
-        "status": "claimed",
+        "status": "dispatching",
         "generation": 2,
         "owner": {
           "ownerId": "terminal-macos-delivery",
@@ -123655,7 +123655,11 @@
           "attempt": 1
         },
         "leaseUntil": "2026-12-09T17:35:38.112Z",
-        "dispatch": null,
+        "dispatch": {
+          "intentId": "same-run:dce1a71e6eb10251aea9b779916ed01d12ff9cf28a0c1ed330cca4c655a0dbed",
+          "runId": null,
+          "terminal": false
+        },
         "failures": [
           {
             "code": "dispatch_failed",
