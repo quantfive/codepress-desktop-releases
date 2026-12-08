@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.660.7",
+    "prerelease": true,
+    "published_at": "2026-12-08T14:12:21Z",
+    "body": "See the assets to download this desktop release.\n\nAn update now finishes on a machine whose Orchestrator store is damaged: the new background service connects to CodePress and accepts remote control without the Orchestrator, then picks the Orchestrator back up once the store is repaired.\n\n<!-- terminal-release-run: 48075670749 -->\n<!-- terminal-delivery: {\"key\":\"batch:607100ffa9fe9c8533e2166760c54231e1ea1768\",\"sourceSha\":\"607100ffa9fe9c8533e2166760c54231e1ea1768\",\"version\":\"1.660.7\",\"publicationDate\":\"2026-12-08T13:57:21.759Z\",\"releaseId\":\"473819958\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:607100ffa9fe9c8533e2166760c54231e1ea1768\",\"sourceSha\":\"607100ffa9fe9c8533e2166760c54231e1ea1768\",\"version\":\"1.660.7\",\"publicationDate\":\"2026-12-08T13:57:21.759Z\",\"releaseId\":\"473819958\",\"releaseCommitSha\":\"fab2d4e7751a01cd0ce3aaad52ac3850437748b7\"} -->"
+  },
+  {
     "tag_name": "v1.660.6",
     "prerelease": false,
     "published_at": "2026-12-08T13:27:44Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-02T22:56:27Z",
     "body": "See the assets to download this desktop release.\n\nUpdate the bundled Codex SDK and CLI to 0.173.0.\n\nKeep the PTY cleanup grace anchored to when cleanup sends TERM, even if the request spent time waiting in the queue.\n\n<!-- terminal-release-run: 46987043832 -->\n<!-- terminal-delivery: {\"key\":\"batch:fd6c8c6402f7f7e6232a36c41b47290c04c99843\",\"sourceSha\":\"fd6c8c6402f7f7e6232a36c41b47290c04c99843\",\"version\":\"1.646.4\",\"publicationDate\":\"2026-12-02T22:39:40.115Z\",\"releaseId\":\"466995045\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:fd6c8c6402f7f7e6232a36c41b47290c04c99843\",\"sourceSha\":\"fd6c8c6402f7f7e6232a36c41b47290c04c99843\",\"version\":\"1.646.4\",\"publicationDate\":\"2026-12-02T22:39:40.115Z\",\"releaseId\":\"466995045\",\"releaseCommitSha\":\"8c8bab096eeeea88a321fdf47cc322d8386be09e\"} -->"
-  },
-  {
-    "tag_name": "v1.646.3",
-    "prerelease": true,
-    "published_at": "2026-12-02T22:33:43Z",
-    "body": "See the assets to download this desktop release.\n\nOrchestrator projects are stored and saved to disk exactly as before. This release only adds options that Terminal's own tests use to open their throwaway project databases faster.\n\nAn Orchestrator a repository rule pins to an account now shows Continue on another account when it stops at that account's limit, including when Terminal refused the request because Allow extra usage is off. Its stop card names the account and when it resets, and no longer recommends starting it again on the same account.\n\n<!-- terminal-release-run: 46983404943 -->\n<!-- terminal-delivery: {\"key\":\"batch:9f6859804fa95da5c70e5f65887f04a11d4b0037\",\"sourceSha\":\"9f6859804fa95da5c70e5f65887f04a11d4b0037\",\"version\":\"1.646.3\",\"publicationDate\":\"2026-12-02T22:18:07.131Z\",\"releaseId\":\"466974774\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:9f6859804fa95da5c70e5f65887f04a11d4b0037\",\"sourceSha\":\"9f6859804fa95da5c70e5f65887f04a11d4b0037\",\"version\":\"1.646.3\",\"publicationDate\":\"2026-12-02T22:18:07.131Z\",\"releaseId\":\"466974774\",\"releaseCommitSha\":\"e1d3c59e8f0c2f4eda733d8ace7150fafc9bcebf\"} -->"
   }
 ]
