@@ -1,7 +1,7 @@
 [
   {
     "tag_name": "v1.660.6",
-    "prerelease": true,
+    "prerelease": false,
     "published_at": "2026-12-08T13:27:44Z",
     "body": "See the assets to download this desktop release.\n\nTerminal now repairs a damaged Orchestrator record (`orchestrator.sqlite`) by itself. It copies every row it can still read into a new record and keeps the damaged file beside it as `orchestrator.sqlite.damaged-<time>`. The Orchestrator then works again without a restart. The repair runs after Terminal is up, so startup and updates are not held back. `get_terminal_diagnostics` reports `orchestrator_store.state` as `repaired`, with how many rows each table kept and skipped. When the disk has less free space than the record's size, or the repair fails, Terminal leaves the damaged file untouched and reports why.\n\n<!-- terminal-release-run: 48067534740 -->\n<!-- terminal-delivery: {\"key\":\"batch:c533a0b6fd3272acca34721bdf2838396e6e6250\",\"sourceSha\":\"c533a0b6fd3272acca34721bdf2838396e6e6250\",\"version\":\"1.660.6\",\"publicationDate\":\"2026-12-08T13:12:37.872Z\",\"releaseId\":\"473763092\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:c533a0b6fd3272acca34721bdf2838396e6e6250\",\"sourceSha\":\"c533a0b6fd3272acca34721bdf2838396e6e6250\",\"version\":\"1.660.6\",\"publicationDate\":\"2026-12-08T13:12:37.872Z\",\"releaseId\":\"473763092\",\"releaseCommitSha\":\"e63e6f1f31200381917fbabdd812cb4d0fcac6ec\"} -->"
   },
