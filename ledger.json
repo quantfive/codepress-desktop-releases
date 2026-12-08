@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "3e3657910d54a76ef0d365414066a08ad33150b0",
+  "cursorSha": "3b6e2ef75895300226a8a100c6094a40ae2c660d",
   "highWaterVersion": "1.660.10",
   "rows": [
     {
@@ -226259,6 +226259,13 @@
       "sourceSha": "3e3657910d54a76ef0d365414066a08ad33150b0",
       "sourcePackageVersion": "1.660.10",
       "intentIds": []
+    },
+    {
+      "sourceSha": "3b6e2ef75895300226a8a100c6094a40ae2c660d",
+      "sourcePackageVersion": "1.660.10",
+      "intentIds": [
+        "private-app-groups-sharing:c71af537fb19571843a40c0a5229df8e7f1fc7cf7b77d18fb78ff3f0406f599e"
+      ]
     }
   ],
   "intents": [
@@ -243253,6 +243260,14 @@
       "summary": "An App shared with specific people can now be published from its Publish menu. Publishing deploys it privately, with no public website. Once it has deployed, the menu says \"Deployed privately\" instead of \"Not published\", and it no longer offers a public address or Who can visit for it.",
       "sourceSha": "a3dc35d75c52eedd1b1c8aeffec5cb400e6a64ed",
       "identity": "private-app-publish-deployed-privately:56b6073fe1c4804f0e1caf2b248d52971bc293507626b5f0a1f4c23cd0bab163"
+    },
+    {
+      "id": "private-app-groups-sharing",
+      "digest": "c71af537fb19571843a40c0a5229df8e7f1fc7cf7b77d18fb78ff3f0406f599e",
+      "type": "patch",
+      "summary": "The App Sharing dialog makes an App private in its own space. Choosing Specific people for an org-wide App explains that it moves to its own private space, and its Save button reads Make private. While the move runs, the dialog shows its progress step by step. If the move fails, the dialog shows the reason with Retry. Making a private App org-wide again says that nothing moves. On a short window the title, Close, the make-private note and the buttons stay in view, and the access choices and people scroll as one area with the search box kept at its top. A failed move's whole reason shows.",
+      "sourceSha": "3b6e2ef75895300226a8a100c6094a40ae2c660d",
+      "identity": "private-app-groups-sharing:c71af537fb19571843a40c0a5229df8e7f1fc7cf7b77d18fb78ff3f0406f599e"
     }
   ],
   "consumedIntentIds": [
