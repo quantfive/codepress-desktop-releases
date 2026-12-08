@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "358fc4bf6e4d40b4657b6694d082fdb8c5c91d70",
+  "cursorSha": "49e826a3ae5157050d9a64ce00b056769a7a4ccc",
   "highWaterVersion": "1.660.0",
   "rows": [
     {
@@ -225239,6 +225239,13 @@
       "sourceSha": "358fc4bf6e4d40b4657b6694d082fdb8c5c91d70",
       "sourcePackageVersion": "1.660.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "49e826a3ae5157050d9a64ce00b056769a7a4ccc",
+      "sourcePackageVersion": "1.660.0",
+      "intentIds": [
+        "request-secret-automation-hint:971a3ac416dee62e8b7e75c2aaea2dd32afb8136c6b1037351d5484b9f6de3c8"
+      ]
     }
   ],
   "intents": [
@@ -242153,6 +242160,14 @@
       "summary": "Orchestrator: a parent Orchestrator can now pause a project it started that runs on another of your machines, such as an initiative's project on another machine or a project that moved there. The pause happens on that machine, and the project's thread there names the parent and its reason. If that machine is offline, the parent is told to try again or ask you. If CodePress there is too old, the parent is told it needs an update. The parent's initiative view shows the project as paused, and it still counts toward the initiative's projects at once. Only you resume it.",
       "sourceSha": "cfd57fe863c936664f983d771be84324d0ece1dc",
       "identity": "parent-orchestrator-pauses-remote-child:cfdcda8d666b4550812798cac8ab0d031b073e21d4f6880c9d314d3e5d1eff19"
+    },
+    {
+      "id": "request-secret-automation-hint",
+      "digest": "971a3ac416dee62e8b7e75c2aaea2dd32afb8136c6b1037351d5484b9f6de3c8",
+      "type": "patch",
+      "summary": "When the Orchestrator asks you for a secret that an automation will use, the secret card can now arrive with the Agent Vault and that automation already chosen. You can still change both before saving. After you save, the Orchestrator is told the automation may use the secret only when CodePress shows the grant; otherwise it hears that the automation was not granted it.",
+      "sourceSha": "49e826a3ae5157050d9a64ce00b056769a7a4ccc",
+      "identity": "request-secret-automation-hint:971a3ac416dee62e8b7e75c2aaea2dd32afb8136c6b1037351d5484b9f6de3c8"
     }
   ],
   "consumedIntentIds": [
