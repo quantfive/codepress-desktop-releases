@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "40021b80b5020019594753a4c8a6919e96445c5b",
-  "highWaterVersion": "1.660.4",
+  "highWaterVersion": "1.660.5",
   "rows": [
     {
       "schemaVersion": 1,
@@ -123395,6 +123395,49 @@
         "dispatch": null,
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:40021b80b5020019594753a4c8a6919e96445c5b",
+      "kind": "main",
+      "sequence": 2933,
+      "sourceSha": "40021b80b5020019594753a4c8a6919e96445c5b",
+      "sourcePackageVersion": "1.660.4",
+      "version": "1.660.5",
+      "batch": {
+        "intentIds": [
+          "whats-new-release-notes-feed:d8cd3d839e35d4f457ccd4089f5e2d6fba3c5b1de9c8da788878e6426a7dc15d"
+        ],
+        "notesIntentIds": [
+          "whats-new-release-notes-feed:d8cd3d839e35d4f457ccd4089f5e2d6fba3c5b1de9c8da788878e6426a7dc15d"
+        ],
+        "throughSourceSha": "40021b80b5020019594753a4c8a6919e96445c5b",
+        "previousThroughSourceSha": "f0451950a2bbc0a07f24918dada5bc215e891a32",
+        "baselineVersion": "1.660.4",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-08T10:03:18.199Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "48035551715",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-09T10:03:06.679Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -244725,7 +244768,8 @@
     "request-secret-automation-hint:971a3ac416dee62e8b7e75c2aaea2dd32afb8136c6b1037351d5484b9f6de3c8",
     "copy-large-files:58d1de3fcd8b8a748096f63591af5701041707936c6f05ad04a22c616e8dd650",
     "proposal-markdown:cf03451dae2c5caf46806a4a12622f87a9662ed4caf6056cff6a2eabcf00affd",
-    "orchestrator-store-damaged-start:abdde8d60100d75e2fa7916c34d0c5341b3710d4ec9277f8ea4016278bcf8c5f"
+    "orchestrator-store-damaged-start:abdde8d60100d75e2fa7916c34d0c5341b3710d4ec9277f8ea4016278bcf8c5f",
+    "whats-new-release-notes-feed:d8cd3d839e35d4f457ccd4089f5e2d6fba3c5b1de9c8da788878e6426a7dc15d"
   ],
-  "consumedThroughSha": "f0451950a2bbc0a07f24918dada5bc215e891a32"
+  "consumedThroughSha": "40021b80b5020019594753a4c8a6919e96445c5b"
 }
