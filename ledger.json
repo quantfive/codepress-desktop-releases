@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "d6458e1cf82903c2825f76d5e4dd4d68d5e13faf",
+  "cursorSha": "e96a532a4066f4ee13ffabf2e3de3d55801626c5",
   "highWaterVersion": "1.660.3",
   "rows": [
     {
@@ -225567,6 +225567,13 @@
       "sourceSha": "d6458e1cf82903c2825f76d5e4dd4d68d5e13faf",
       "sourcePackageVersion": "1.660.2",
       "intentIds": []
+    },
+    {
+      "sourceSha": "e96a532a4066f4ee13ffabf2e3de3d55801626c5",
+      "sourcePackageVersion": "1.660.2",
+      "intentIds": [
+        "orchestrator-store-damaged-start:abdde8d60100d75e2fa7916c34d0c5341b3710d4ec9277f8ea4016278bcf8c5f"
+      ]
     }
   ],
   "intents": [
@@ -242505,6 +242512,14 @@
       "summary": "Agent proposals show their text formatted: bold labels, code, bullets and tables render on the proposal card, in Needs you and on the proposal page instead of showing raw `**` and backticks. Wide tables scroll inside their own box.",
       "sourceSha": "d3470e4f7433bbeb341ff1d923c453d42d5f66c4",
       "identity": "proposal-markdown:cf03451dae2c5caf46806a4a12622f87a9662ed4caf6056cff6a2eabcf00affd"
+    },
+    {
+      "id": "orchestrator-store-damaged-start",
+      "digest": "abdde8d60100d75e2fa7916c34d0c5341b3710d4ec9277f8ea4016278bcf8c5f",
+      "type": "patch",
+      "summary": "Terminal now starts when its Orchestrator record (`orchestrator.sqlite`) is damaged. Tabs and sessions restore as usual, updates can finish installing, Orchestrator screens report that the record is damaged, and `get_terminal_diagnostics` shows `orchestrator_store.state`. Before this fix, Terminal exited at startup and stayed on the old version.",
+      "sourceSha": "e96a532a4066f4ee13ffabf2e3de3d55801626c5",
+      "identity": "orchestrator-store-damaged-start:abdde8d60100d75e2fa7916c34d0c5341b3710d4ec9277f8ea4016278bcf8c5f"
     }
   ],
   "consumedIntentIds": [
