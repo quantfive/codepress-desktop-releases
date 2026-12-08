@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "08e25a1186b8402f81c3a9d57e5893ef713143c7",
+  "cursorSha": "cfd57fe863c936664f983d771be84324d0ece1dc",
   "highWaterVersion": "1.659.4",
   "rows": [
     {
@@ -225104,6 +225104,13 @@
       "sourceSha": "08e25a1186b8402f81c3a9d57e5893ef713143c7",
       "sourcePackageVersion": "1.659.3",
       "intentIds": []
+    },
+    {
+      "sourceSha": "cfd57fe863c936664f983d771be84324d0ece1dc",
+      "sourcePackageVersion": "1.659.3",
+      "intentIds": [
+        "parent-orchestrator-pauses-remote-child:cfdcda8d666b4550812798cac8ab0d031b073e21d4f6880c9d314d3e5d1eff19"
+      ]
     }
   ],
   "intents": [
@@ -242010,6 +242017,14 @@
       "summary": "A file sent to a project from a synced copy now streams straight to disk on its home machine, instead of being held in memory. It is attached by reference with this machine's own limits: 2 GB per file, 4 GB per message and 10 MB per image. The home also reports that it can take large files.",
       "sourceSha": "2be7c21c94e934dd51a19324a64ab7960c3a4e67",
       "identity": "home-streams-relayed-files:7ce25e972e6e1ec76c74d542b438fa88d8030147c1aea1bd72b8f6c67abcb807"
+    },
+    {
+      "id": "parent-orchestrator-pauses-remote-child",
+      "digest": "cfdcda8d666b4550812798cac8ab0d031b073e21d4f6880c9d314d3e5d1eff19",
+      "type": "minor",
+      "summary": "Orchestrator: a parent Orchestrator can now pause a project it started that runs on another of your machines, such as an initiative's project on another machine or a project that moved there. The pause happens on that machine, and the project's thread there names the parent and its reason. If that machine is offline, the parent is told to try again or ask you. If CodePress there is too old, the parent is told it needs an update. The parent's initiative view shows the project as paused, and it still counts toward the initiative's projects at once. Only you resume it.",
+      "sourceSha": "cfd57fe863c936664f983d771be84324d0ece1dc",
+      "identity": "parent-orchestrator-pauses-remote-child:cfdcda8d666b4550812798cac8ab0d031b073e21d4f6880c9d314d3e5d1eff19"
     }
   ],
   "consumedIntentIds": [
