@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "be938a45a4315dc554a808f8cd97e83eb428f5f6",
-  "highWaterVersion": "1.658.0",
+  "highWaterVersion": "1.658.1",
   "rows": [
     {
       "schemaVersion": 1,
@@ -122743,6 +122743,49 @@
         "dispatch": null,
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:be938a45a4315dc554a808f8cd97e83eb428f5f6",
+      "kind": "main",
+      "sequence": 2921,
+      "sourceSha": "be938a45a4315dc554a808f8cd97e83eb428f5f6",
+      "sourcePackageVersion": "1.656.9",
+      "version": "1.658.1",
+      "batch": {
+        "intentIds": [
+          "macos-signing-recovery-survives-killed-cleanup:ec18463ee0fd7e23ab5f3110fc543144954c0380c5bdddf22656f2640839d3a1"
+        ],
+        "notesIntentIds": [
+          "macos-signing-recovery-survives-killed-cleanup:ec18463ee0fd7e23ab5f3110fc543144954c0380c5bdddf22656f2640839d3a1"
+        ],
+        "throughSourceSha": "be938a45a4315dc554a808f8cd97e83eb428f5f6",
+        "previousThroughSourceSha": "f83b7bd3c5fa596c0145bc36082d4825c60538f1",
+        "baselineVersion": "1.658.0",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-08T00:24:49.642Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "47953386337",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-09T00:24:39.684Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -243475,7 +243518,8 @@
     "app-theme-under-general:9622b2e92b6899cc858744196b286ea3007cacdca9a74c714f6e12223ae098c7",
     "parent-orchestrator-pauses-child:d0308f58bb10ca6cfadd1f7e21ba69f7d8c6e5406897c79db04b0db39cc7875b",
     "feed-backs-off-under-load:07b39ae2f62c9089e67b9c008864db0b6ac8c8e868ad60908fd86a74844424c7",
-    "remove-agent-mcps:9581a96a6e44f1f57ce8ff161cf6242fc61b06943a7399885240b1d820134127"
+    "remove-agent-mcps:9581a96a6e44f1f57ce8ff161cf6242fc61b06943a7399885240b1d820134127",
+    "macos-signing-recovery-survives-killed-cleanup:ec18463ee0fd7e23ab5f3110fc543144954c0380c5bdddf22656f2640839d3a1"
   ],
-  "consumedThroughSha": "f83b7bd3c5fa596c0145bc36082d4825c60538f1"
+  "consumedThroughSha": "be938a45a4315dc554a808f8cd97e83eb428f5f6"
 }
