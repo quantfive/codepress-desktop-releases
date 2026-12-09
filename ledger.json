@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "db1698615038bbd75891074a4987eca7054cdcc7",
+  "cursorSha": "bbec3a75903873a811f3ec9944e73f34f61015c7",
   "highWaterVersion": "1.665.0",
   "rows": [
     {
@@ -228953,6 +228953,13 @@
       "sourceSha": "db1698615038bbd75891074a4987eca7054cdcc7",
       "sourcePackageVersion": "1.664.9",
       "intentIds": []
+    },
+    {
+      "sourceSha": "bbec3a75903873a811f3ec9944e73f34f61015c7",
+      "sourcePackageVersion": "1.664.9",
+      "intentIds": [
+        "pnpm-store-budget-idle-worktrees:6ad7ea02b03000abbbe28c96eea9303c2421001c835a686caf4cf9c79a872a8d"
+      ]
     }
   ],
   "intents": [
@@ -246139,6 +246146,14 @@
       "summary": "Runs on → Auto now stays on the machine it picked while that machine can take the work and is under your busy limit, instead of switching between similar machines as their load moves.",
       "sourceSha": "653e758e31f5f278ed9292ecef1bc349175643e7",
       "identity": "auto-stays-on-its-machine:9ae9f11787609dc6e97fbe2f9c729056ea9051990cad31aa6fc2a8fe8918aecc"
+    },
+    {
+      "id": "pnpm-store-budget-idle-worktrees",
+      "digest": "6ad7ea02b03000abbbe28c96eea9303c2421001c835a686caf4cf9c79a872a8d",
+      "type": "patch",
+      "summary": "Storage cleanup now holds the shared pnpm store to its budget: when `pnpm store prune` alone leaves it over, it frees node_modules and .turbo in idle CodePress worktrees, least recently used first, and prunes again until the store fits. Your own checkouts are never touched; the ones that still link the store are listed in Settings → Storage → Kept with the space they link.",
+      "sourceSha": "bbec3a75903873a811f3ec9944e73f34f61015c7",
+      "identity": "pnpm-store-budget-idle-worktrees:6ad7ea02b03000abbbe28c96eea9303c2421001c835a686caf4cf9c79a872a8d"
     }
   ],
   "consumedIntentIds": [
