@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.666.1",
+    "prerelease": true,
+    "published_at": "2026-12-09T22:43:46Z",
+    "body": "See the assets to download this desktop release.\n\nSpeed up Terminal desktop startup by resolving window identity and saved mode synchronously on first paint, parallelizing startup IPCs, memoizing root contexts, sharing boot organization and settings reads, and deferring daemon CLI probes until after the first window sync.\n\n<!-- terminal-release-run: 48420435585 -->\n<!-- terminal-delivery: {\"key\":\"batch:3ad1fb7b6b9b045db8dbb18dba10785e278e94be\",\"sourceSha\":\"3ad1fb7b6b9b045db8dbb18dba10785e278e94be\",\"version\":\"1.666.1\",\"publicationDate\":\"2026-12-09T22:28:16.710Z\",\"releaseId\":\"475912333\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:3ad1fb7b6b9b045db8dbb18dba10785e278e94be\",\"sourceSha\":\"3ad1fb7b6b9b045db8dbb18dba10785e278e94be\",\"version\":\"1.666.1\",\"publicationDate\":\"2026-12-09T22:28:16.710Z\",\"releaseId\":\"475912333\",\"releaseCommitSha\":\"6f5348af9acbddb17bfd57b828cde6baa8bb8821\"} -->"
+  },
+  {
     "tag_name": "v1.666.0",
     "prerelease": true,
     "published_at": "2026-12-09T22:20:10Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-03T22:18:40Z",
     "body": "See the assets to download this desktop release.\n\nLaunching a Claude tab no longer waits behind the background refresh of the active account's login. The refresh used to hold the machine-wide Claude login lock while it waited on Anthropic's token server, so a launch could time out after 35 seconds. The lock is now held only while Terminal reads or writes the login on this machine. A login Claude Code renewed during the refresh is kept instead of being overwritten. A Move to Personal upload that gets no answer now ends after 30 seconds and finishes once CodePress confirms it.\n\n<!-- terminal-release-run: 47213519606 -->\n<!-- terminal-delivery: {\"key\":\"batch:2db61ead32717b7fb1fc7114ba731ac812107c6e\",\"sourceSha\":\"2db61ead32717b7fb1fc7114ba731ac812107c6e\",\"version\":\"1.649.4\",\"publicationDate\":\"2026-12-03T22:05:26.063Z\",\"releaseId\":\"468419124\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:2db61ead32717b7fb1fc7114ba731ac812107c6e\",\"sourceSha\":\"2db61ead32717b7fb1fc7114ba731ac812107c6e\",\"version\":\"1.649.4\",\"publicationDate\":\"2026-12-03T22:05:26.063Z\",\"releaseId\":\"468419124\",\"releaseCommitSha\":\"f4582a16fe584435fe78a910b46c8d1d94ad4763\"} -->"
-  },
-  {
-    "tag_name": "v1.649.3",
-    "prerelease": true,
-    "published_at": "2026-12-03T21:59:43Z",
-    "body": "See the assets to download this desktop release.\n\nCapacity coordination no longer stalls when the oldest waiting job needs more cores than its fair share: it starts as soon as the machine has room for it, a reservation that still cannot start is dropped after 10 minutes so other work runs, and waiting commands now say what they are waiting for.\n\n<!-- terminal-release-run: 47210166262 -->\n<!-- terminal-delivery: {\"key\":\"batch:5c6835a73440af7861efa29f15b3df60ee15287c\",\"sourceSha\":\"5c6835a73440af7861efa29f15b3df60ee15287c\",\"version\":\"1.649.3\",\"publicationDate\":\"2026-12-03T21:46:45.456Z\",\"releaseId\":\"468401596\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:5c6835a73440af7861efa29f15b3df60ee15287c\",\"sourceSha\":\"5c6835a73440af7861efa29f15b3df60ee15287c\",\"version\":\"1.649.3\",\"publicationDate\":\"2026-12-03T21:46:45.456Z\",\"releaseId\":\"468401596\",\"releaseCommitSha\":\"0b6d9893ba8a604a825fef65cec6ddebfe04fb9b\"} -->"
   }
 ]
