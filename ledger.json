@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "3a1f50458f6c89c79ba808e931ee1bb6213215e6",
+  "cursorSha": "f2791e401241b8363e0ae0058cae677fdd375a1c",
   "highWaterVersion": "1.666.1",
   "rows": [
     {
@@ -229551,6 +229551,13 @@
       "sourceSha": "3a1f50458f6c89c79ba808e931ee1bb6213215e6",
       "sourcePackageVersion": "1.666.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "f2791e401241b8363e0ae0058cae677fdd375a1c",
+      "sourcePackageVersion": "1.666.0",
+      "intentIds": [
+        "codex-mcp-leak-stop:78fcf6cdb17d615c584a75ae604f964f2f05739833627d9aa684c092ae5a38cf"
+      ]
     }
   ],
   "intents": [
@@ -246785,6 +246792,14 @@
       "summary": "Speed up Terminal desktop startup by resolving window identity and saved mode synchronously on first paint, parallelizing startup IPCs, memoizing root contexts, sharing boot organization and settings reads, and deferring daemon CLI probes until after the first window sync.",
       "sourceSha": "063f712d354b35ed26e1ce9d2e7bd6f496c900e0",
       "identity": "collapse-terminal-startup-waterfall:d9360a2a3b67228fd40ac6801a113e976244ec60b2e6b577e29b7292bc085730"
+    },
+    {
+      "id": "codex-mcp-leak-stop",
+      "digest": "78fcf6cdb17d615c584a75ae604f964f2f05739833627d9aa684c092ae5a38cf",
+      "type": "patch",
+      "summary": "Codex conversations whose tab, worker or project has ended no longer keep their MCP servers running on the shared Codex daemon. Terminal records which conversations each Codex tab holds, asks the daemon to let go of those whose tab is gone (also right after a restart), and, if one stays loaded with no live owner, stops only that conversation's MCP servers, so landing and finished-worker cleanup can remove the worktree and the uv cache is no longer locked. Not available on Windows, where Terminal does not use the shared Codex daemon.",
+      "sourceSha": "f2791e401241b8363e0ae0058cae677fdd375a1c",
+      "identity": "codex-mcp-leak-stop:78fcf6cdb17d615c584a75ae604f964f2f05739833627d9aa684c092ae5a38cf"
     }
   ],
   "consumedIntentIds": [
