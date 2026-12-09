@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "582feaffd45c4227ca3c1a963b989d343c37b14c",
+  "cursorSha": "4635fe5d86d621446c2b2131e330480c71959d58",
   "highWaterVersion": "1.663.1",
   "rows": [
     {
@@ -227186,6 +227186,13 @@
       "sourceSha": "582feaffd45c4227ca3c1a963b989d343c37b14c",
       "sourcePackageVersion": "1.663.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "4635fe5d86d621446c2b2131e330480c71959d58",
+      "sourcePackageVersion": "1.663.1",
+      "intentIds": [
+        "chat-start-joins-running-clone:804d9f7c305f6ee9f8e2d44e1a23cfe81eee1d1526a5aa9be136b92b24abe594"
+      ]
     }
   ],
   "intents": [
@@ -244228,6 +244235,14 @@
       "summary": "The Orchestrator's standing instructions now state merge approval, the person's own settings and the rule that a worker's claim needs evidence once each, with the reason, instead of three or four times.",
       "sourceSha": "a969bc8112d9277d3f948003cfe91e7e6a85db71",
       "identity": "orchestrator-prompt-rules-once:cb738cc24bbe64cc0eae4c3349ee6639dc68c283440e7fffb1576c93b830b95b"
+    },
+    {
+      "id": "chat-start-joins-running-clone",
+      "digest": "804d9f7c305f6ee9f8e2d44e1a23cfe81eee1d1526a5aa9be136b92b24abe594",
+      "type": "patch",
+      "summary": "A chat started while this machine is already cloning the same repository now waits for that clone instead of failing with \"repository clone failed\", and says the checkout is still in progress while it runs. Clones of large repositories now get up to 30 minutes.",
+      "sourceSha": "4635fe5d86d621446c2b2131e330480c71959d58",
+      "identity": "chat-start-joins-running-clone:804d9f7c305f6ee9f8e2d44e1a23cfe81eee1d1526a5aa9be136b92b24abe594"
     }
   ],
   "consumedIntentIds": [
