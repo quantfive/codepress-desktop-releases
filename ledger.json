@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "bbec3a75903873a811f3ec9944e73f34f61015c7",
+  "cursorSha": "c616804abdaf07d695ed1f542d28c135977b37fe",
   "highWaterVersion": "1.665.1",
   "rows": [
     {
@@ -229011,6 +229011,18 @@
       "intentIds": [
         "pnpm-store-budget-idle-worktrees:6ad7ea02b03000abbbe28c96eea9303c2421001c835a686caf4cf9c79a872a8d"
       ]
+    },
+    {
+      "sourceSha": "a5d8a1023ae2d270be21d63a777a9ab87dc4460e",
+      "sourcePackageVersion": "1.664.9",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "c616804abdaf07d695ed1f542d28c135977b37fe",
+      "sourcePackageVersion": "1.664.9",
+      "intentIds": [
+        "auto-pending-chip-shimmer:6bb3c0fe12b258ceab958918c043545a0a71df21b0f9b35b2a598a95a2db9c8b"
+      ]
     }
   ],
   "intents": [
@@ -246205,6 +246217,14 @@
       "summary": "Storage cleanup now holds the shared pnpm store to its budget: when `pnpm store prune` alone leaves it over, it frees node_modules and .turbo in idle CodePress worktrees, least recently used first, and prunes again until the store fits. Your own checkouts are never touched; the ones that still link the store are listed in Settings → Storage → Kept with the space they link.",
       "sourceSha": "bbec3a75903873a811f3ec9944e73f34f61015c7",
       "identity": "pnpm-store-budget-idle-worktrees:6ad7ea02b03000abbbe28c96eea9303c2421001c835a686caf4cf9c79a872a8d"
+    },
+    {
+      "id": "auto-pending-chip-shimmer",
+      "digest": "6bb3c0fe12b258ceab958918c043545a0a71df21b0f9b35b2a598a95a2db9c8b",
+      "type": "patch",
+      "summary": "While Runs on → Auto is still choosing where a kickoff runs, the chip's own Auto label shimmers instead of an amber \"Auto is choosing where to run\" line under it. Send stays live: a press waits on Send's spinner and starts once, on the machine Auto picks; changing the words takes the press back.",
+      "sourceSha": "c616804abdaf07d695ed1f542d28c135977b37fe",
+      "identity": "auto-pending-chip-shimmer:6bb3c0fe12b258ceab958918c043545a0a71df21b0f9b35b2a598a95a2db9c8b"
     }
   ],
   "consumedIntentIds": [
