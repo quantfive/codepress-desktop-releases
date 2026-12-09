@@ -1,7 +1,7 @@
 [
   {
     "tag_name": "v1.664.7",
-    "prerelease": true,
+    "prerelease": false,
     "published_at": "2026-12-09T17:51:56Z",
     "body": "See the assets to download this desktop release.\n\nA new App chat whose machine has to clone the repository first now says \"Cloning <repository> on <machine>…\" with the elapsed time and Cancel, keeps waiting while the clone runs, and starts the chat when it is ready. A failed clone says why in plain words, and the message goes back to the composer.\n\nA chat start that this machine answers \"still cloning\" no longer builds a chat worktree for that start. The clone keeps going and the retry still uses it. On a large repository, the start after the clone finishes no longer waits behind those extra worktree builds, and the machine is not left with a full worktree for every start that had to wait.\n\n<!-- terminal-release-run: 48363660951 -->\n<!-- terminal-delivery: {\"key\":\"batch:74bea6437e4f742215125214f729b0dd405cf1f7\",\"sourceSha\":\"74bea6437e4f742215125214f729b0dd405cf1f7\",\"version\":\"1.664.7\",\"publicationDate\":\"2026-12-09T17:36:55.896Z\",\"releaseId\":\"475585646\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:74bea6437e4f742215125214f729b0dd405cf1f7\",\"sourceSha\":\"74bea6437e4f742215125214f729b0dd405cf1f7\",\"version\":\"1.664.7\",\"publicationDate\":\"2026-12-09T17:36:55.896Z\",\"releaseId\":\"475585646\",\"releaseCommitSha\":\"4b446f4adbbfdf26acad474c5581156b089e095c\"} -->"
   },
