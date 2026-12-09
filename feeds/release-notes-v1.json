@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.664.7",
+    "prerelease": true,
+    "published_at": "2026-12-09T17:51:56Z",
+    "body": "See the assets to download this desktop release.\n\nA new App chat whose machine has to clone the repository first now says \"Cloning <repository> on <machine>…\" with the elapsed time and Cancel, keeps waiting while the clone runs, and starts the chat when it is ready. A failed clone says why in plain words, and the message goes back to the composer.\n\nA chat start that this machine answers \"still cloning\" no longer builds a chat worktree for that start. The clone keeps going and the retry still uses it. On a large repository, the start after the clone finishes no longer waits behind those extra worktree builds, and the machine is not left with a full worktree for every start that had to wait.\n\n<!-- terminal-release-run: 48363660951 -->\n<!-- terminal-delivery: {\"key\":\"batch:74bea6437e4f742215125214f729b0dd405cf1f7\",\"sourceSha\":\"74bea6437e4f742215125214f729b0dd405cf1f7\",\"version\":\"1.664.7\",\"publicationDate\":\"2026-12-09T17:36:55.896Z\",\"releaseId\":\"475585646\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:74bea6437e4f742215125214f729b0dd405cf1f7\",\"sourceSha\":\"74bea6437e4f742215125214f729b0dd405cf1f7\",\"version\":\"1.664.7\",\"publicationDate\":\"2026-12-09T17:36:55.896Z\",\"releaseId\":\"475585646\",\"releaseCommitSha\":\"4b446f4adbbfdf26acad474c5581156b089e095c\"} -->"
+  },
+  {
     "tag_name": "v1.664.5",
     "prerelease": true,
     "published_at": "2026-12-09T12:48:14Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-03T11:12:33Z",
     "body": "See the assets to download this desktop release.\n\nA finished Orchestrator worker's worktree and temp folder are now removed about 15 minutes after its work item settles and its tab closes, while the project is still running, instead of a day later. Uncommitted and untracked files are saved to the worker's `refs/codepress-saved/…` ref first, and the project thread lists each reclaimed folder with that ref. A merged worker's tree kept over leftover files is reclaimed the same way, and the merge cleanup no longer retries it on every pull-request check. Trees with a relaunch pending, an open work item, a tab or a running process are kept. Turn off Reclaim finished worker folders in Settings → Storage to keep them.\n\n<!-- terminal-release-run: 47091265919 -->\n<!-- terminal-delivery: {\"key\":\"batch:533a0345e5ef48d97ef0096f14caed56ac3035f3\",\"sourceSha\":\"533a0345e5ef48d97ef0096f14caed56ac3035f3\",\"version\":\"1.647.13\",\"publicationDate\":\"2026-12-03T10:58:37.869Z\",\"releaseId\":\"467616724\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:533a0345e5ef48d97ef0096f14caed56ac3035f3\",\"sourceSha\":\"533a0345e5ef48d97ef0096f14caed56ac3035f3\",\"version\":\"1.647.13\",\"publicationDate\":\"2026-12-03T10:58:37.869Z\",\"releaseId\":\"467616724\",\"releaseCommitSha\":\"2804dcd707050d197a980db5130ae0bfc8d78374\"} -->"
-  },
-  {
-    "tag_name": "v1.647.12",
-    "prerelease": true,
-    "published_at": "2026-12-03T10:49:46Z",
-    "body": "See the assets to download this desktop release.\n\nRelaunching an Orchestrator worker whose tab was closed after its work item settled now hands it the relaunch brief. The worker resumes its earlier conversation in a new tab and gets the brief as its next message, instead of sitting idle. If the resumed agent does not start, the relaunch says so and nothing is typed into the tab.\n\n<!-- terminal-release-run: 47087449455 -->\n<!-- terminal-delivery: {\"key\":\"batch:8da1ca6001486cd223db848727e24ff93879d660\",\"sourceSha\":\"8da1ca6001486cd223db848727e24ff93879d660\",\"version\":\"1.647.12\",\"publicationDate\":\"2026-12-03T10:35:25.598Z\",\"releaseId\":\"467592957\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:8da1ca6001486cd223db848727e24ff93879d660\",\"sourceSha\":\"8da1ca6001486cd223db848727e24ff93879d660\",\"version\":\"1.647.12\",\"publicationDate\":\"2026-12-03T10:35:25.598Z\",\"releaseId\":\"467592957\",\"releaseCommitSha\":\"05942d7fdd60cec35fbd0c5346fd8a127db8b1cf\"} -->"
   }
 ]
