@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "94174a59e26e98a8dae25e83d6d802e615bd20b4",
-  "highWaterVersion": "1.664.9",
+  "highWaterVersion": "1.665.0",
   "rows": [
     {
       "schemaVersion": 1,
@@ -124665,6 +124665,53 @@
         "dispatch": null,
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:94174a59e26e98a8dae25e83d6d802e615bd20b4",
+      "kind": "main",
+      "sequence": 2956,
+      "sourceSha": "94174a59e26e98a8dae25e83d6d802e615bd20b4",
+      "sourcePackageVersion": "1.664.7",
+      "version": "1.665.0",
+      "batch": {
+        "intentIds": [
+          "trim-terminal-boot-bundle:c41c9cc62f72c380e362e491d407408bf772d035bab3b7ee3c32c49328bae178",
+          "quiet-remote-send:5cdcb85541762095e2968a8ae587893c8f660765f8eb3405b0da6777ad784d96",
+          "storage-janitor-docker-staging-images:7659ac88eb416769f070069ee705db333128b6947b2a9b7887112b8870fe7509"
+        ],
+        "notesIntentIds": [
+          "trim-terminal-boot-bundle:c41c9cc62f72c380e362e491d407408bf772d035bab3b7ee3c32c49328bae178",
+          "quiet-remote-send:5cdcb85541762095e2968a8ae587893c8f660765f8eb3405b0da6777ad784d96",
+          "storage-janitor-docker-staging-images:7659ac88eb416769f070069ee705db333128b6947b2a9b7887112b8870fe7509"
+        ],
+        "throughSourceSha": "94174a59e26e98a8dae25e83d6d802e615bd20b4",
+        "previousThroughSourceSha": "2bd9aa7bd2694b4b257844fd769acd0b02cd40b2",
+        "baselineVersion": "1.664.9",
+        "type": "minor"
+      },
+      "publicationDate": "2026-12-09T20:01:57.731Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "48392722650",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-10T20:01:47.477Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -248135,7 +248182,10 @@
     "terminal-local-runner-fast-spawn:a439ffb72ac04103372e81ba110ccc66cd6e5dae6984c9927dfe502b78134276",
     "fast-local-snapshot-reads:b207e2a9598c31a6b38d31ae53f445e97ca56fad14fdb59a9c0278b3db1d9270",
     "starting-names-no-machine:27e478798921f95dc0e07e7631fa78fb39a09b7ac734c6977755e2f6b2d5992f",
-    "terminal-fast-chat-worktree-prep:625a0c0b3578a0338abc720e9a5667bef8599cfc354f9d6622b880b6c772039b"
+    "terminal-fast-chat-worktree-prep:625a0c0b3578a0338abc720e9a5667bef8599cfc354f9d6622b880b6c772039b",
+    "trim-terminal-boot-bundle:c41c9cc62f72c380e362e491d407408bf772d035bab3b7ee3c32c49328bae178",
+    "quiet-remote-send:5cdcb85541762095e2968a8ae587893c8f660765f8eb3405b0da6777ad784d96",
+    "storage-janitor-docker-staging-images:7659ac88eb416769f070069ee705db333128b6947b2a9b7887112b8870fe7509"
   ],
-  "consumedThroughSha": "2bd9aa7bd2694b4b257844fd769acd0b02cd40b2"
+  "consumedThroughSha": "94174a59e26e98a8dae25e83d6d802e615bd20b4"
 }
