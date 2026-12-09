@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "e5ad80956aa989e7fb40f307aea37fda5179f970",
+  "cursorSha": "41b20cb4e9174bed546b044baf001a94bc078c43",
   "highWaterVersion": "1.664.8",
   "rows": [
     {
@@ -228688,6 +228688,13 @@
       "sourceSha": "e5ad80956aa989e7fb40f307aea37fda5179f970",
       "sourcePackageVersion": "1.664.7",
       "intentIds": []
+    },
+    {
+      "sourceSha": "41b20cb4e9174bed546b044baf001a94bc078c43",
+      "sourcePackageVersion": "1.664.7",
+      "intentIds": [
+        "starting-names-no-machine:27e478798921f95dc0e07e7631fa78fb39a09b7ac734c6977755e2f6b2d5992f"
+      ]
     }
   ],
   "intents": [
@@ -245818,6 +245825,14 @@
       "summary": "Speed up local Orchestrator project opens by caching project skill scans with a short TTL, prioritizing interactive snapshot reads ahead of background feed/home polls in the snapshot worker, and inlining PM runtime status in the local snapshot response.",
       "sourceSha": "3f250c94e2d9295e3d0426d1f11ed60bab66ec37",
       "identity": "fast-local-snapshot-reads:b207e2a9598c31a6b38d31ae53f445e97ca56fad14fdb59a9c0278b3db1d9270"
+    },
+    {
+      "id": "starting-names-no-machine",
+      "digest": "27e478798921f95dc0e07e7631fa78fb39a09b7ac734c6977755e2f6b2d5992f",
+      "type": "patch",
+      "summary": "A new chat or Orchestrator project now reads \"Starting…\" while it starts, with the working shimmer and a timer, wherever it runs. The thread, its list row and its header no longer name the machine during the start. A start that failed, or one another machine started that never synced here, still names the machine to check.",
+      "sourceSha": "41b20cb4e9174bed546b044baf001a94bc078c43",
+      "identity": "starting-names-no-machine:27e478798921f95dc0e07e7631fa78fb39a09b7ac734c6977755e2f6b2d5992f"
     }
   ],
   "consumedIntentIds": [
