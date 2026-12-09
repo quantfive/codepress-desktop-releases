@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "3b2d23a9e52360863d839832ba9002911c18960f",
+  "cursorSha": "e66d630e6f59acf1fe91c372cdd3ab489d428ead",
   "highWaterVersion": "1.665.3",
   "rows": [
     {
@@ -229276,6 +229276,13 @@
       "sourceSha": "3b2d23a9e52360863d839832ba9002911c18960f",
       "sourcePackageVersion": "1.665.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "e66d630e6f59acf1fe91c372cdd3ab489d428ead",
+      "sourcePackageVersion": "1.665.1",
+      "intentIds": [
+        "instant-chat-switching:4de61b91584174d92d0af80ee13221552c2243e34d7f3a35bac028fbdd88004f"
+      ]
     }
   ],
   "intents": [
@@ -246486,6 +246493,14 @@
       "summary": "Chats free their repository folder after six idle hours. With Reclaim idle project folders on, a chat started on a repository releases its checkout after six hours without a turn; unsaved work is saved first. The folder is recreated from the latest default branch when you send the next message, and the repository's skills stay in the `/` menu while it is released.",
       "sourceSha": "100f8189a42a13740e5bcad6c66bf53cb0a38cdb",
       "identity": "chat-worktrees-on-demand:0f2605650faa74bea5ad068df8e1241170f9d35279867c4ee326e22a4d4dc7a1"
+    },
+    {
+      "id": "instant-chat-switching",
+      "digest": "4de61b91584174d92d0af80ee13221552c2243e34d7f3a35bac028fbdd88004f",
+      "type": "patch",
+      "summary": "Make switching between Cloud chats, Team replicas, synced copies, and local Orchestrator projects paint immediately from persistent account-fenced caches with idle top-5 warming, pointerdown/hover prefetching with in-flight read joining, and RowParking virtualization parity for Cloud and Team threads.",
+      "sourceSha": "e66d630e6f59acf1fe91c372cdd3ab489d428ead",
+      "identity": "instant-chat-switching:4de61b91584174d92d0af80ee13221552c2243e34d7f3a35bac028fbdd88004f"
     }
   ],
   "consumedIntentIds": [
