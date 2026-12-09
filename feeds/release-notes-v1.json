@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.665.0",
+    "prerelease": true,
+    "published_at": "2026-12-09T20:22:57Z",
+    "body": "See the assets to download this desktop release.\n\nTrim Terminal's initial boot bundle by severing the CodeMirror instructions barrel leak, lazy-loading the Ghostty WASM runtime and view class on demand, and code-splitting two-factor overlays and cold dialogs with a delayed loading shell and sign-in modal preloading.\n\nA message to a project whose agent runs on another of your machines no longer shows \"Sending to <machine>…\" or \"Delivered to <machine> · applying…\" under the bubble while that machine is up: the pending bubble alone says it is on its way, as a send on this machine does. \"Queued for <machine> · delivered when it wakes\" still shows while the machine is asleep or away, and \"<machine> hasn't picked this up yet (n min). Send again\" still shows when delivery stalls.\n\nStorage cleanup's Docker build cache setting now also prunes old cache in docker-container buildx builders, removes CodePress staging images older than 6 hours that no container uses, and on Colima returns freed disk space to the machine. Each step reports what it reclaimed or why it was skipped.\n\n<!-- terminal-release-run: 48392722650 -->\n<!-- terminal-delivery: {\"key\":\"batch:94174a59e26e98a8dae25e83d6d802e615bd20b4\",\"sourceSha\":\"94174a59e26e98a8dae25e83d6d802e615bd20b4\",\"version\":\"1.665.0\",\"publicationDate\":\"2026-12-09T20:01:57.731Z\",\"releaseId\":\"475754443\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:94174a59e26e98a8dae25e83d6d802e615bd20b4\",\"sourceSha\":\"94174a59e26e98a8dae25e83d6d802e615bd20b4\",\"version\":\"1.665.0\",\"publicationDate\":\"2026-12-09T20:01:57.731Z\",\"releaseId\":\"475754443\",\"releaseCommitSha\":\"bd5a7f1b891c6b71410e95c0683bd8edbdaeac08\"} -->"
+  },
+  {
     "tag_name": "v1.664.9",
     "prerelease": true,
     "published_at": "2026-12-09T19:53:23Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-03T15:30:06Z",
     "body": "See the assets to download this desktop release.\n\nShow any tag as a tab in the Orchestrator feed: turn on Show as tab in Manage tags and order the tabs there, and your tag tabs sit after Initiatives in the rail's tab row. Selecting one lists every chat, project and initiative carrying that tag, alongside any filter picks, and the choice is remembered on this machine.\n\n<!-- terminal-release-run: 47136785927 -->\n<!-- terminal-delivery: {\"key\":\"batch:4c188d2d029d5ff0b9e67cc5d30f8040b1e8ce3a\",\"sourceSha\":\"4c188d2d029d5ff0b9e67cc5d30f8040b1e8ce3a\",\"version\":\"1.649.0\",\"publicationDate\":\"2026-12-03T15:18:24.595Z\",\"releaseId\":\"467938761\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:4c188d2d029d5ff0b9e67cc5d30f8040b1e8ce3a\",\"sourceSha\":\"4c188d2d029d5ff0b9e67cc5d30f8040b1e8ce3a\",\"version\":\"1.649.0\",\"publicationDate\":\"2026-12-03T15:18:24.595Z\",\"releaseId\":\"467938761\",\"releaseCommitSha\":\"dc9df88446deb3c4e296abf5e3548a16076502cf\"} -->"
-  },
-  {
-    "tag_name": "v1.648.0",
-    "prerelease": false,
-    "published_at": "2026-12-03T11:29:51Z",
-    "body": "See the assets to download this desktop release.\n\nTag your projects and chats in the Orchestrator feed: a Tags item in each row's ⋯ menu finds or creates tags (colour optional), tagged rows show their tags under the title, Manage tags renames, recolours and deletes them, and the filter menu filters the feed by tag.\n\nAdding an App template from the gallery now installs it without an agent. A template with setup questions shows them as a short form in its details (a question that asks for a secret says a secure card asks for it instead), and Add sends the answers. The App opens with an install progress card in place of \"Planning your app\": each step with its status and message, then Open app, or Try again and Fix it in chat when a step fails.\n\nPhone bottom sheets now follow the dark theme in Terminal: their panel, title, handle and close button use the theme's colours rather than fixed white and grey.\n\n<!-- terminal-release-run: 47094592601 -->\n<!-- terminal-delivery: {\"key\":\"batch:910170162dbf5183f6e6a34b9eb01e2b41765a6b\",\"sourceSha\":\"910170162dbf5183f6e6a34b9eb01e2b41765a6b\",\"version\":\"1.648.0\",\"publicationDate\":\"2026-12-03T11:18:48.966Z\",\"releaseId\":\"467638120\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:910170162dbf5183f6e6a34b9eb01e2b41765a6b\",\"sourceSha\":\"910170162dbf5183f6e6a34b9eb01e2b41765a6b\",\"version\":\"1.648.0\",\"publicationDate\":\"2026-12-03T11:18:48.966Z\",\"releaseId\":\"467638120\",\"releaseCommitSha\":\"6ead83e3d1de52715b8cb678d93a36f9643b9d08\"} -->"
   }
 ]
