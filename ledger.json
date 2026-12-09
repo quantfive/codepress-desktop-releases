@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "5e3b353902ef64218e0e373bf10882b6047530dd",
+  "cursorSha": "40576f95d5824ca94612aaf39e329ad94f0b508b",
   "highWaterVersion": "1.663.2",
   "rows": [
     {
@@ -227348,6 +227348,13 @@
       "sourceSha": "5e3b353902ef64218e0e373bf10882b6047530dd",
       "sourcePackageVersion": "1.663.2",
       "intentIds": []
+    },
+    {
+      "sourceSha": "40576f95d5824ca94612aaf39e329ad94f0b508b",
+      "sourcePackageVersion": "1.663.2",
+      "intentIds": [
+        "invited-site-viewers-list:36cb2a7cb1c8beb4bb17d741e1056df45c58b5c97fc8484d5335a267eccf6207"
+      ]
     }
   ],
   "intents": [
@@ -244398,6 +244405,14 @@
       "summary": "A chat started while this machine is already cloning the same repository now waits for that clone instead of failing with \"repository clone failed\", and says the checkout is still in progress while it runs. Clones of large repositories now get up to 30 minutes.",
       "sourceSha": "4635fe5d86d621446c2b2131e330480c71959d58",
       "identity": "chat-start-joins-running-clone:804d9f7c305f6ee9f8e2d44e1a23cfe81eee1d1526a5aa9be136b92b24abe594"
+    },
+    {
+      "id": "invited-site-viewers-list",
+      "digest": "36cb2a7cb1c8beb4bb17d741e1056df45c58b5c97fc8484d5335a267eccf6207",
+      "type": "minor",
+      "summary": "An App's Settings → Who can visit, in Invited mode, now lists Viewers: who opened the site, who signed in but never got there, who never signed in, and who signed in before view tracking started. Open a viewer to see their sign-ins and the pages they read.",
+      "sourceSha": "40576f95d5824ca94612aaf39e329ad94f0b508b",
+      "identity": "invited-site-viewers-list:36cb2a7cb1c8beb4bb17d741e1056df45c58b5c97fc8484d5335a267eccf6207"
     }
   ],
   "consumedIntentIds": [
