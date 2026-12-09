@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "2bd9aa7bd2694b4b257844fd769acd0b02cd40b2",
-  "highWaterVersion": "1.664.8",
+  "highWaterVersion": "1.664.9",
   "rows": [
     {
       "schemaVersion": 1,
@@ -124613,6 +124613,54 @@
         "dispatch": null,
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:2bd9aa7bd2694b4b257844fd769acd0b02cd40b2",
+      "kind": "main",
+      "sequence": 2955,
+      "sourceSha": "2bd9aa7bd2694b4b257844fd769acd0b02cd40b2",
+      "sourcePackageVersion": "1.664.7",
+      "version": "1.664.9",
+      "batch": {
+        "intentIds": [
+          "fast-local-snapshot-reads:b207e2a9598c31a6b38d31ae53f445e97ca56fad14fdb59a9c0278b3db1d9270",
+          "starting-names-no-machine:27e478798921f95dc0e07e7631fa78fb39a09b7ac734c6977755e2f6b2d5992f",
+          "terminal-fast-chat-worktree-prep:625a0c0b3578a0338abc720e9a5667bef8599cfc354f9d6622b880b6c772039b"
+        ],
+        "notesIntentIds": [
+          "terminal-local-runner-fast-spawn:a439ffb72ac04103372e81ba110ccc66cd6e5dae6984c9927dfe502b78134276",
+          "fast-local-snapshot-reads:b207e2a9598c31a6b38d31ae53f445e97ca56fad14fdb59a9c0278b3db1d9270",
+          "starting-names-no-machine:27e478798921f95dc0e07e7631fa78fb39a09b7ac734c6977755e2f6b2d5992f",
+          "terminal-fast-chat-worktree-prep:625a0c0b3578a0338abc720e9a5667bef8599cfc354f9d6622b880b6c772039b"
+        ],
+        "throughSourceSha": "2bd9aa7bd2694b4b257844fd769acd0b02cd40b2",
+        "previousThroughSourceSha": "cd244edb566a189f6303ef5d4c3c5bb90b423460",
+        "baselineVersion": "1.664.8",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-09T19:35:11.993Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "48387353991",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-10T19:34:59.445Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -248010,7 +248058,10 @@
     "automation-workflow-card:1aed6c5f0df99f3bc0d48eca01bd095baf06a3cb9c06a89623a7533939e85bb0",
     "chat-clone-wait-progress:536578ebbb41aae7979af25c85963857fcf56784817be77e40fe775bcce326e8",
     "refused-start-worktree:ee6ea36d02b658ea914d90f08ef6dde8af6ef447fab7771c99577da5e51e78c6",
-    "terminal-local-runner-fast-spawn:a439ffb72ac04103372e81ba110ccc66cd6e5dae6984c9927dfe502b78134276"
+    "terminal-local-runner-fast-spawn:a439ffb72ac04103372e81ba110ccc66cd6e5dae6984c9927dfe502b78134276",
+    "fast-local-snapshot-reads:b207e2a9598c31a6b38d31ae53f445e97ca56fad14fdb59a9c0278b3db1d9270",
+    "starting-names-no-machine:27e478798921f95dc0e07e7631fa78fb39a09b7ac734c6977755e2f6b2d5992f",
+    "terminal-fast-chat-worktree-prep:625a0c0b3578a0338abc720e9a5667bef8599cfc354f9d6622b880b6c772039b"
   ],
-  "consumedThroughSha": "cd244edb566a189f6303ef5d4c3c5bb90b423460"
+  "consumedThroughSha": "2bd9aa7bd2694b4b257844fd769acd0b02cd40b2"
 }
