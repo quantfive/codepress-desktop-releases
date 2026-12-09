@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "aa8161007731f304a40eaf2dca3e99fe32b82ead",
-  "highWaterVersion": "1.664.3",
+  "highWaterVersion": "1.664.4",
   "rows": [
     {
       "schemaVersion": 1,
@@ -124335,6 +124335,49 @@
         "dispatch": null,
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:aa8161007731f304a40eaf2dca3e99fe32b82ead",
+      "kind": "main",
+      "sequence": 2950,
+      "sourceSha": "aa8161007731f304a40eaf2dca3e99fe32b82ead",
+      "sourcePackageVersion": "1.664.2",
+      "version": "1.664.4",
+      "batch": {
+        "intentIds": [
+          "automation-detail-loads-less:acc1c9387f98f29ec16a991259b1d88703ac21811f93ead1e4156b57d1d20e62"
+        ],
+        "notesIntentIds": [
+          "automation-detail-loads-less:acc1c9387f98f29ec16a991259b1d88703ac21811f93ead1e4156b57d1d20e62"
+        ],
+        "throughSourceSha": "aa8161007731f304a40eaf2dca3e99fe32b82ead",
+        "previousThroughSourceSha": "164e1ce21f94b7da794e46452ce23b0556387c4b",
+        "baselineVersion": "1.664.3",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-09T11:04:14.242Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "48287467020",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-10T11:04:02.970Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -247257,7 +247300,8 @@
     "invited-site-viewers-list:36cb2a7cb1c8beb4bb17d741e1056df45c58b5c97fc8484d5335a267eccf6207",
     "fullscreen-table-solid-background:8bb148fdf7a7837ca88919fbed492fbd37e864620e0ac62c58a96d279a8dd809",
     "landed-follow-up-project:6e22733e983ab6cf66705d61a8563a2c641945d53586c6e04f4bdabeb6364b12",
-    "browser-tab-behind-app-page:2a3e2fda53477f3dd4fb3c07bc836b57c7dba89751bf052b53fed5da59b4e1a7"
+    "browser-tab-behind-app-page:2a3e2fda53477f3dd4fb3c07bc836b57c7dba89751bf052b53fed5da59b4e1a7",
+    "automation-detail-loads-less:acc1c9387f98f29ec16a991259b1d88703ac21811f93ead1e4156b57d1d20e62"
   ],
-  "consumedThroughSha": "164e1ce21f94b7da794e46452ce23b0556387c4b"
+  "consumedThroughSha": "aa8161007731f304a40eaf2dca3e99fe32b82ead"
 }
