@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "1093291882aa24a181f87400b93e54d368fc8e75",
-  "highWaterVersion": "1.662.0",
+  "highWaterVersion": "1.663.0",
   "rows": [
     {
       "schemaVersion": 1,
@@ -123958,6 +123958,49 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:1093291882aa24a181f87400b93e54d368fc8e75",
+      "kind": "main",
+      "sequence": 2943,
+      "sourceSha": "1093291882aa24a181f87400b93e54d368fc8e75",
+      "sourcePackageVersion": "1.662.0",
+      "version": "1.663.0",
+      "batch": {
+        "intentIds": [
+          "customize-home-sections:fd001ff8757ad251c791dbcbd5419eec84f6c0441f1f6ab10cbee420115d2e23"
+        ],
+        "notesIntentIds": [
+          "customize-home-sections:fd001ff8757ad251c791dbcbd5419eec84f6c0441f1f6ab10cbee420115d2e23"
+        ],
+        "throughSourceSha": "1093291882aa24a181f87400b93e54d368fc8e75",
+        "previousThroughSourceSha": "992935780d1c675aeed61cdb38f5599734236ad3",
+        "baselineVersion": "1.662.0",
+        "type": "minor"
+      },
+      "publicationDate": "2026-12-09T01:34:04.929Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "48205810961",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-10T01:33:54.152Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -246058,7 +246101,8 @@
     "private-app-groups-sharing:c71af537fb19571843a40c0a5229df8e7f1fc7cf7b77d18fb78ff3f0406f599e",
     "app-chat-open-composer:c620fb9d687405de8bc71f3278b09bcc2e6547f4d7d0c72a640003185c924c09",
     "home-landed-today:d5b54dce4ab83efd9e74dcd67a075010ae5827628b07a2c8ee5767c1f90ad612",
-    "terminal-send-to-fix-feed-targets:b21a58a5137d83862d1f94d39b2c43e40b3ee60165493967d58c08c4353b9491"
+    "terminal-send-to-fix-feed-targets:b21a58a5137d83862d1f94d39b2c43e40b3ee60165493967d58c08c4353b9491",
+    "customize-home-sections:fd001ff8757ad251c791dbcbd5419eec84f6c0441f1f6ab10cbee420115d2e23"
   ],
-  "consumedThroughSha": "992935780d1c675aeed61cdb38f5599734236ad3"
+  "consumedThroughSha": "1093291882aa24a181f87400b93e54d368fc8e75"
 }
