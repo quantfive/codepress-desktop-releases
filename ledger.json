@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "256a1489f9f5919f0213e5a9565b19222107c68a",
+  "cursorSha": "14223904738d7388eff0b506bcfaa94c4a16c675",
   "highWaterVersion": "1.664.5",
   "rows": [
     {
@@ -228385,6 +228385,13 @@
       "sourceSha": "256a1489f9f5919f0213e5a9565b19222107c68a",
       "sourcePackageVersion": "1.664.5",
       "intentIds": []
+    },
+    {
+      "sourceSha": "14223904738d7388eff0b506bcfaa94c4a16c675",
+      "sourcePackageVersion": "1.664.5",
+      "intentIds": [
+        "chat-clone-wait-progress:536578ebbb41aae7979af25c85963857fcf56784817be77e40fe775bcce326e8"
+      ]
     }
   ],
   "intents": [
@@ -245483,6 +245490,14 @@
       "summary": "An automation's Dashboard tab now shows its workflow: the steps in the order the live handler runs them, parallel branches drawn together, and a panel with what the selected step does and its code. Click a step, or press Enter on it, to see it; the step stays selected after a reload. The embedded App is gone from the Dashboard, and \"Open linked app\" in the Workflow card opens it when the automation has one. The Overview tab no longer repeats the flow.",
       "sourceSha": "2b670ded966251abf77067eb16bc1c7c29954d19",
       "identity": "automation-workflow-card:1aed6c5f0df99f3bc0d48eca01bd095baf06a3cb9c06a89623a7533939e85bb0"
+    },
+    {
+      "id": "chat-clone-wait-progress",
+      "digest": "536578ebbb41aae7979af25c85963857fcf56784817be77e40fe775bcce326e8",
+      "type": "patch",
+      "summary": "A new App chat whose machine has to clone the repository first now says \"Cloning <repository> on <machine>…\" with the elapsed time and Cancel, keeps waiting while the clone runs, and starts the chat when it is ready. A failed clone says why in plain words, and the message goes back to the composer.",
+      "sourceSha": "14223904738d7388eff0b506bcfaa94c4a16c675",
+      "identity": "chat-clone-wait-progress:536578ebbb41aae7979af25c85963857fcf56784817be77e40fe775bcce326e8"
     }
   ],
   "consumedIntentIds": [
