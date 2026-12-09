@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "4c72c2520744639479becbc27a387d4e67d104a1",
+  "cursorSha": "164e1ce21f94b7da794e46452ce23b0556387c4b",
   "highWaterVersion": "1.664.2",
   "rows": [
     {
@@ -227934,6 +227934,13 @@
       "sourceSha": "4c72c2520744639479becbc27a387d4e67d104a1",
       "sourcePackageVersion": "1.664.2",
       "intentIds": []
+    },
+    {
+      "sourceSha": "164e1ce21f94b7da794e46452ce23b0556387c4b",
+      "sourcePackageVersion": "1.664.2",
+      "intentIds": [
+        "browser-tab-behind-app-page:2a3e2fda53477f3dd4fb3c07bc836b57c7dba89751bf052b53fed5da59b4e1a7"
+      ]
     }
   ],
   "intents": [
@@ -245008,6 +245015,14 @@
       "summary": "Asking for more work in a landed project's chat now starts a follow-up project instead of reopening the landed one. The landed project keeps its plan, work items and landing summary as they shipped, and its chat links to the new project.",
       "sourceSha": "81ba2780ed2550ae09f1874b92450d971983f344",
       "identity": "landed-follow-up-project:6e22733e983ab6cf66705d61a8563a2c641945d53586c6e04f4bdabeb6364b12"
+    },
+    {
+      "id": "browser-tab-behind-app-page",
+      "digest": "2a3e2fda53477f3dd4fb3c07bc836b57c7dba89751bf052b53fed5da59b4e1a7",
+      "type": "patch",
+      "summary": "Hosted App links no longer go dead because of a Browser tab kept open behind the App page. On macOS and Linux the window's web engine allows only 100 address changes per 10 seconds across all its pages, and a site in the Browser tab could use them all up. Now the Browser tab is closed while an App or artifact page is shown and reopens at its address when you go back to it. Its address and sign-ins are kept. Its scroll position, unsaved form input, playing media, a dev server's hot-reload state and its back/forward list are not. Agent, Settings and the other screens keep the Browser tab open as before.",
+      "sourceSha": "164e1ce21f94b7da794e46452ce23b0556387c4b",
+      "identity": "browser-tab-behind-app-page:2a3e2fda53477f3dd4fb3c07bc836b57c7dba89751bf052b53fed5da59b4e1a7"
     }
   ],
   "consumedIntentIds": [
