@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "164e1ce21f94b7da794e46452ce23b0556387c4b",
-  "highWaterVersion": "1.664.2",
+  "highWaterVersion": "1.664.3",
   "rows": [
     {
       "schemaVersion": 1,
@@ -124288,6 +124288,49 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:164e1ce21f94b7da794e46452ce23b0556387c4b",
+      "kind": "main",
+      "sequence": 2949,
+      "sourceSha": "164e1ce21f94b7da794e46452ce23b0556387c4b",
+      "sourcePackageVersion": "1.664.2",
+      "version": "1.664.3",
+      "batch": {
+        "intentIds": [
+          "browser-tab-behind-app-page:2a3e2fda53477f3dd4fb3c07bc836b57c7dba89751bf052b53fed5da59b4e1a7"
+        ],
+        "notesIntentIds": [
+          "browser-tab-behind-app-page:2a3e2fda53477f3dd4fb3c07bc836b57c7dba89751bf052b53fed5da59b4e1a7"
+        ],
+        "throughSourceSha": "164e1ce21f94b7da794e46452ce23b0556387c4b",
+        "previousThroughSourceSha": "05560239d47c212311b2aa0a46d8100dcb9fadef",
+        "baselineVersion": "1.664.2",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-09T10:39:16.234Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "48283225363",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-10T10:39:05.109Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -247159,7 +247202,8 @@
     "chat-start-joins-running-clone:804d9f7c305f6ee9f8e2d44e1a23cfe81eee1d1526a5aa9be136b92b24abe594",
     "invited-site-viewers-list:36cb2a7cb1c8beb4bb17d741e1056df45c58b5c97fc8484d5335a267eccf6207",
     "fullscreen-table-solid-background:8bb148fdf7a7837ca88919fbed492fbd37e864620e0ac62c58a96d279a8dd809",
-    "landed-follow-up-project:6e22733e983ab6cf66705d61a8563a2c641945d53586c6e04f4bdabeb6364b12"
+    "landed-follow-up-project:6e22733e983ab6cf66705d61a8563a2c641945d53586c6e04f4bdabeb6364b12",
+    "browser-tab-behind-app-page:2a3e2fda53477f3dd4fb3c07bc836b57c7dba89751bf052b53fed5da59b4e1a7"
   ],
-  "consumedThroughSha": "05560239d47c212311b2aa0a46d8100dcb9fadef"
+  "consumedThroughSha": "164e1ce21f94b7da794e46452ce23b0556387c4b"
 }
