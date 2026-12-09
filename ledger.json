@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "41f9a483ef89e1961a52510c8e580098de516e04",
+  "cursorSha": "23a7b84aa304c6800ef1aa32edc7aa69742cf671",
   "highWaterVersion": "1.665.4",
   "rows": [
     {
@@ -229337,6 +229337,13 @@
       "sourceSha": "41f9a483ef89e1961a52510c8e580098de516e04",
       "sourcePackageVersion": "1.665.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "23a7b84aa304c6800ef1aa32edc7aa69742cf671",
+      "sourcePackageVersion": "1.665.1",
+      "intentIds": [
+        "teammate-plan-approval:c3ca650e54e0a55ad5227d1b304b87756a7b98c454e786c4332b3a101bc9a14c"
+      ]
     }
   ],
   "intents": [
@@ -246555,6 +246562,14 @@
       "summary": "Make switching between Cloud chats, Team replicas, synced copies, and local Orchestrator projects paint immediately from persistent account-fenced caches with idle top-5 warming, pointerdown/hover prefetching with in-flight read joining, and RowParking virtualization parity for Cloud and Team threads.",
       "sourceSha": "e66d630e6f59acf1fe91c372cdd3ab489d428ead",
       "identity": "instant-chat-switching:4de61b91584174d92d0af80ee13221552c2243e34d7f3a35bac028fbdd88004f"
+    },
+    {
+      "id": "teammate-plan-approval",
+      "digest": "c3ca650e54e0a55ad5227d1b304b87756a7b98c454e786c4332b3a101bc9a14c",
+      "type": "minor",
+      "summary": "On a Team project that runs on your machine, a teammate's message now revises the plan, and a teammate's approving reply starts the build. The thread names the teammate who approved it. A teammate's agent still approves nothing. Your settings, merges, landing, secrets, sign-ins and every other ask stay yours.",
+      "sourceSha": "23a7b84aa304c6800ef1aa32edc7aa69742cf671",
+      "identity": "teammate-plan-approval:c3ca650e54e0a55ad5227d1b304b87756a7b98c454e786c4332b3a101bc9a14c"
     }
   ],
   "consumedIntentIds": [
