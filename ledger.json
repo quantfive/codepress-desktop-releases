@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "46341420cb97ed9e440e02df25a92cdd766086a9",
+  "cursorSha": "0c79df6129a7de4f1d0f3771a2db3d6a0fe0d4b8",
   "highWaterVersion": "1.664.9",
   "rows": [
     {
@@ -228779,6 +228779,13 @@
       "sourceSha": "46341420cb97ed9e440e02df25a92cdd766086a9",
       "sourcePackageVersion": "1.664.7",
       "intentIds": []
+    },
+    {
+      "sourceSha": "0c79df6129a7de4f1d0f3771a2db3d6a0fe0d4b8",
+      "sourcePackageVersion": "1.664.7",
+      "intentIds": [
+        "trim-terminal-boot-bundle:c41c9cc62f72c380e362e491d407408bf772d035bab3b7ee3c32c49328bae178"
+      ]
     }
   ],
   "intents": [
@@ -245925,6 +245932,14 @@
       "summary": "Speed up local chat worktree preparation by skipping redundant `git remote set-head` and fresh default-branch fetches, fetching only the default branch when stale, and logging per-step preparation timings.",
       "sourceSha": "2bd9aa7bd2694b4b257844fd769acd0b02cd40b2",
       "identity": "terminal-fast-chat-worktree-prep:625a0c0b3578a0338abc720e9a5667bef8599cfc354f9d6622b880b6c772039b"
+    },
+    {
+      "id": "trim-terminal-boot-bundle",
+      "digest": "c41c9cc62f72c380e362e491d407408bf772d035bab3b7ee3c32c49328bae178",
+      "type": "patch",
+      "summary": "Trim Terminal's initial boot bundle by severing the CodeMirror instructions barrel leak, lazy-loading the Ghostty WASM runtime and view class on demand, and code-splitting two-factor overlays and cold dialogs with a delayed loading shell and sign-in modal preloading.",
+      "sourceSha": "0c79df6129a7de4f1d0f3771a2db3d6a0fe0d4b8",
+      "identity": "trim-terminal-boot-bundle:c41c9cc62f72c380e362e491d407408bf772d035bab3b7ee3c32c49328bae178"
     }
   ],
   "consumedIntentIds": [
