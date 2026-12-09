@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "c32075aa6c8320a83880070d2921c2fa2337014c",
+  "cursorSha": "2bd9aa7bd2694b4b257844fd769acd0b02cd40b2",
   "highWaterVersion": "1.664.8",
   "rows": [
     {
@@ -228710,6 +228710,18 @@
       "sourceSha": "c32075aa6c8320a83880070d2921c2fa2337014c",
       "sourcePackageVersion": "1.664.7",
       "intentIds": []
+    },
+    {
+      "sourceSha": "d2b55bac3ff3292b75e29adcfd48d08cc3f69029",
+      "sourcePackageVersion": "1.664.7",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "2bd9aa7bd2694b4b257844fd769acd0b02cd40b2",
+      "sourcePackageVersion": "1.664.7",
+      "intentIds": [
+        "terminal-fast-chat-worktree-prep:625a0c0b3578a0338abc720e9a5667bef8599cfc354f9d6622b880b6c772039b"
+      ]
     }
   ],
   "intents": [
@@ -245848,6 +245860,14 @@
       "summary": "A new chat or Orchestrator project now reads \"Starting…\" while it starts, with the working shimmer and a timer, wherever it runs. The thread, its list row and its header no longer name the machine during the start. A start that failed, or one another machine started that never synced here, still names the machine to check.",
       "sourceSha": "41b20cb4e9174bed546b044baf001a94bc078c43",
       "identity": "starting-names-no-machine:27e478798921f95dc0e07e7631fa78fb39a09b7ac734c6977755e2f6b2d5992f"
+    },
+    {
+      "id": "terminal-fast-chat-worktree-prep",
+      "digest": "625a0c0b3578a0338abc720e9a5667bef8599cfc354f9d6622b880b6c772039b",
+      "type": "patch",
+      "summary": "Speed up local chat worktree preparation by skipping redundant `git remote set-head` and fresh default-branch fetches, fetching only the default branch when stale, and logging per-step preparation timings.",
+      "sourceSha": "2bd9aa7bd2694b4b257844fd769acd0b02cd40b2",
+      "identity": "terminal-fast-chat-worktree-prep:625a0c0b3578a0338abc720e9a5667bef8599cfc354f9d6622b880b6c772039b"
     }
   ],
   "consumedIntentIds": [
