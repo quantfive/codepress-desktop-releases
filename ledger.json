@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "3af86b64a019876621e0642678dc8588473a21b4",
+  "cursorSha": "eb8dfdee5a43823b9d16bc546953458d846b850a",
   "highWaterVersion": "1.660.12",
   "rows": [
     {
@@ -226608,6 +226608,13 @@
       "sourceSha": "3af86b64a019876621e0642678dc8588473a21b4",
       "sourcePackageVersion": "1.660.12",
       "intentIds": []
+    },
+    {
+      "sourceSha": "eb8dfdee5a43823b9d16bc546953458d846b850a",
+      "sourcePackageVersion": "1.660.12",
+      "intentIds": [
+        "home-landed-today:d5b54dce4ab83efd9e74dcd67a075010ae5827628b07a2c8ee5767c1f90ad612"
+      ]
     }
   ],
   "intents": [
@@ -243618,6 +243625,14 @@
       "summary": "App chat: the message box stays open while a reply runs. A message sent during a reply is queued, with Edit and Delete, and a file dropped on the chat attaches. The \"Queued\" line under it now wraps instead of being cut off, and someone reading a chat they don't own sees one sentence in place of the message box.",
       "sourceSha": "941f6b9e30d43e181680cadf4b4227488e908a1a",
       "identity": "app-chat-open-composer:c620fb9d687405de8bc71f3278b09bcc2e6547f4d7d0c72a640003185c924c09"
+    },
+    {
+      "id": "home-landed-today",
+      "digest": "d5b54dce4ab83efd9e74dcd67a075010ae5827628b07a2c8ee5767c1f90ad612",
+      "type": "minor",
+      "summary": "Home shows a Landed today section between Waiting on you and All projects: every project that landed since midnight, newest first, with its landing time and how many of its work items merged. Each row opens its project, and a long day shows five with \"Show all\".",
+      "sourceSha": "eb8dfdee5a43823b9d16bc546953458d846b850a",
+      "identity": "home-landed-today:d5b54dce4ab83efd9e74dcd67a075010ae5827628b07a2c8ee5767c1f90ad612"
     }
   ],
   "consumedIntentIds": [
