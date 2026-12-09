@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "68fd92270ffc64e35519a320ec9523c47b94707c",
+  "cursorSha": "1093291882aa24a181f87400b93e54d368fc8e75",
   "highWaterVersion": "1.662.0",
   "rows": [
     {
@@ -226882,6 +226882,18 @@
       "sourceSha": "68fd92270ffc64e35519a320ec9523c47b94707c",
       "sourcePackageVersion": "1.662.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "7679a6fa55b38d2c0a0d9dc68909e89cb91c377f",
+      "sourcePackageVersion": "1.662.0",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "1093291882aa24a181f87400b93e54d368fc8e75",
+      "sourcePackageVersion": "1.662.0",
+      "intentIds": [
+        "customize-home-sections:fd001ff8757ad251c791dbcbd5419eec84f6c0441f1f6ab10cbee420115d2e23"
+      ]
     }
   ],
   "intents": [
@@ -243908,6 +243920,14 @@
       "summary": "Staff Send to Fix can now send your annotations straight to a chat or project from your feed. The ▾ beside Send to Fix lists New Orchestrator first, then the chats and projects in My feed: no Terminal tabs, workers, Team rows, or anything archived or landed. Type in its filter to find an older chat by its title or by words from its messages. Picking a chat or project sends the marks there at once, as if you had typed them, with the snapshots attached, and Terminal shows that conversation. If that conversation already has an unsent message of yours, nothing is sent and your marks stay. The main Send to Fix button still opens a prefilled new Orchestrator. The popped-out toolbar has the same menu and grows to fit it while it is open.",
       "sourceSha": "992935780d1c675aeed61cdb38f5599734236ad3",
       "identity": "terminal-send-to-fix-feed-targets:b21a58a5137d83862d1f94d39b2c43e40b3ee60165493967d58c08c4353b9491"
+    },
+    {
+      "id": "customize-home-sections",
+      "digest": "fd001ff8757ad251c791dbcbd5419eec84f6c0441f1f6ab10cbee420115d2e23",
+      "type": "minor",
+      "summary": "Home has a Customize button: choose which sections it shows (Summary counters, Waiting on you, Landed today, All projects) and in what order. The choice is saved to your account, so every machine and the web show the same Home, and agents can read and change it with the Terminal agent settings tools.",
+      "sourceSha": "1093291882aa24a181f87400b93e54d368fc8e75",
+      "identity": "customize-home-sections:fd001ff8757ad251c791dbcbd5419eec84f6c0441f1f6ab10cbee420115d2e23"
     }
   ],
   "consumedIntentIds": [
