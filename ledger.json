@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "d1935fbfe5d58c1112c8f373a02062110a151cb5",
-  "highWaterVersion": "1.666.1",
+  "highWaterVersion": "1.666.2",
   "rows": [
     {
       "schemaVersion": 1,
@@ -125055,6 +125055,51 @@
         "dispatch": null,
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:d1935fbfe5d58c1112c8f373a02062110a151cb5",
+      "kind": "main",
+      "sequence": 2963,
+      "sourceSha": "d1935fbfe5d58c1112c8f373a02062110a151cb5",
+      "sourcePackageVersion": "1.666.0",
+      "version": "1.666.2",
+      "batch": {
+        "intentIds": [
+          "codex-mcp-leak-stop:78fcf6cdb17d615c584a75ae604f964f2f05739833627d9aa684c092ae5a38cf",
+          "teammate-build-receiver:e17b12fbad60c8508e516f3dfb2312eaeaba33bd45672e2e1e1d6f7317a0f760"
+        ],
+        "notesIntentIds": [
+          "codex-mcp-leak-stop:78fcf6cdb17d615c584a75ae604f964f2f05739833627d9aa684c092ae5a38cf",
+          "teammate-build-receiver:e17b12fbad60c8508e516f3dfb2312eaeaba33bd45672e2e1e1d6f7317a0f760"
+        ],
+        "throughSourceSha": "d1935fbfe5d58c1112c8f373a02062110a151cb5",
+        "previousThroughSourceSha": "3ad1fb7b6b9b045db8dbb18dba10785e278e94be",
+        "baselineVersion": "1.666.1",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-09T22:52:37.735Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "48424655723",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-10T22:52:27.312Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -248991,7 +249036,9 @@
     "chat-worktrees-on-demand:0f2605650faa74bea5ad068df8e1241170f9d35279867c4ee326e22a4d4dc7a1",
     "instant-chat-switching:4de61b91584174d92d0af80ee13221552c2243e34d7f3a35bac028fbdd88004f",
     "teammate-plan-approval:c3ca650e54e0a55ad5227d1b304b87756a7b98c454e786c4332b3a101bc9a14c",
-    "collapse-terminal-startup-waterfall:d9360a2a3b67228fd40ac6801a113e976244ec60b2e6b577e29b7292bc085730"
+    "collapse-terminal-startup-waterfall:d9360a2a3b67228fd40ac6801a113e976244ec60b2e6b577e29b7292bc085730",
+    "codex-mcp-leak-stop:78fcf6cdb17d615c584a75ae604f964f2f05739833627d9aa684c092ae5a38cf",
+    "teammate-build-receiver:e17b12fbad60c8508e516f3dfb2312eaeaba33bd45672e2e1e1d6f7317a0f760"
   ],
-  "consumedThroughSha": "3ad1fb7b6b9b045db8dbb18dba10785e278e94be"
+  "consumedThroughSha": "d1935fbfe5d58c1112c8f373a02062110a151cb5"
 }
