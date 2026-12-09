@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "169ef6165ad0e9fe9153e2dcf0f5fcf74a0684b1",
+  "cursorSha": "19cf355a6be134cf119003511fb8073f4136fd39",
   "highWaterVersion": "1.664.9",
   "rows": [
     {
@@ -228801,6 +228801,13 @@
       "sourceSha": "169ef6165ad0e9fe9153e2dcf0f5fcf74a0684b1",
       "sourcePackageVersion": "1.664.7",
       "intentIds": []
+    },
+    {
+      "sourceSha": "19cf355a6be134cf119003511fb8073f4136fd39",
+      "sourcePackageVersion": "1.664.7",
+      "intentIds": [
+        "quiet-remote-send:5cdcb85541762095e2968a8ae587893c8f660765f8eb3405b0da6777ad784d96"
+      ]
     }
   ],
   "intents": [
@@ -245955,6 +245962,14 @@
       "summary": "Trim Terminal's initial boot bundle by severing the CodeMirror instructions barrel leak, lazy-loading the Ghostty WASM runtime and view class on demand, and code-splitting two-factor overlays and cold dialogs with a delayed loading shell and sign-in modal preloading.",
       "sourceSha": "0c79df6129a7de4f1d0f3771a2db3d6a0fe0d4b8",
       "identity": "trim-terminal-boot-bundle:c41c9cc62f72c380e362e491d407408bf772d035bab3b7ee3c32c49328bae178"
+    },
+    {
+      "id": "quiet-remote-send",
+      "digest": "5cdcb85541762095e2968a8ae587893c8f660765f8eb3405b0da6777ad784d96",
+      "type": "patch",
+      "summary": "A message to a project whose agent runs on another of your machines no longer shows \"Sending to <machine>…\" or \"Delivered to <machine> · applying…\" under the bubble while that machine is up: the pending bubble alone says it is on its way, as a send on this machine does. \"Queued for <machine> · delivered when it wakes\" still shows while the machine is asleep or away, and \"<machine> hasn't picked this up yet (n min). Send again\" still shows when delivery stalls.",
+      "sourceSha": "19cf355a6be134cf119003511fb8073f4136fd39",
+      "identity": "quiet-remote-send:5cdcb85541762095e2968a8ae587893c8f660765f8eb3405b0da6777ad784d96"
     }
   ],
   "consumedIntentIds": [
