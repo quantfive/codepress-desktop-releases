@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.664.3",
+    "prerelease": true,
+    "published_at": "2026-12-09T10:55:16Z",
+    "body": "See the assets to download this desktop release.\n\nHosted App links no longer go dead because of a Browser tab kept open behind the App page. On macOS and Linux the window's web engine allows only 100 address changes per 10 seconds across all its pages, and a site in the Browser tab could use them all up. Now the Browser tab is closed while an App or artifact page is shown and reopens at its address when you go back to it. Its address and sign-ins are kept. Its scroll position, unsaved form input, playing media, a dev server's hot-reload state and its back/forward list are not. Agent, Settings and the other screens keep the Browser tab open as before.\n\n<!-- terminal-release-run: 48283225363 -->\n<!-- terminal-delivery: {\"key\":\"batch:164e1ce21f94b7da794e46452ce23b0556387c4b\",\"sourceSha\":\"164e1ce21f94b7da794e46452ce23b0556387c4b\",\"version\":\"1.664.3\",\"publicationDate\":\"2026-12-09T10:39:16.234Z\",\"releaseId\":\"475029921\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:164e1ce21f94b7da794e46452ce23b0556387c4b\",\"sourceSha\":\"164e1ce21f94b7da794e46452ce23b0556387c4b\",\"version\":\"1.664.3\",\"publicationDate\":\"2026-12-09T10:39:16.234Z\",\"releaseId\":\"475029921\",\"releaseCommitSha\":\"2e28af83da7abe876e047198d1c767f579d100d4\"} -->"
+  },
+  {
     "tag_name": "v1.664.2",
     "prerelease": true,
     "published_at": "2026-12-09T08:41:50Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-03T09:56:12Z",
     "body": "See the assets to download this desktop release.\n\nA finished worker's tab now closes once its work item settles even after someone viewed it or typed into it and cleared the line. Terminal replies from a viewing window are no longer counted as typed text, and clearing the prompt line (Ctrl-U) or starting a turn resets the count.\n\n<!-- terminal-release-run: 47078836104 -->\n<!-- terminal-delivery: {\"key\":\"batch:5e35cd286af900eb164134026c52a9310a94e380\",\"sourceSha\":\"5e35cd286af900eb164134026c52a9310a94e380\",\"version\":\"1.647.10\",\"publicationDate\":\"2026-12-03T09:44:05.645Z\",\"releaseId\":\"467531231\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:5e35cd286af900eb164134026c52a9310a94e380\",\"sourceSha\":\"5e35cd286af900eb164134026c52a9310a94e380\",\"version\":\"1.647.10\",\"publicationDate\":\"2026-12-03T09:44:05.645Z\",\"releaseId\":\"467531231\",\"releaseCommitSha\":\"2d673b3b918c10e4ab6a5ab39f7f08bddade4057\"} -->"
-  },
-  {
-    "tag_name": "v1.647.9",
-    "prerelease": true,
-    "published_at": "2026-12-03T09:34:00Z",
-    "body": "See the assets to download this desktop release.\n\nUpdate the bundled Claude Agent SDK to 0.3.334, which includes Claude Code 2.1.334.\n\n<!-- terminal-release-run: 47074700636 -->\n<!-- terminal-delivery: {\"key\":\"batch:8fe75f1122d3f621400f154fa7550ddab1322ba5\",\"sourceSha\":\"8fe75f1122d3f621400f154fa7550ddab1322ba5\",\"version\":\"1.647.9\",\"publicationDate\":\"2026-12-03T09:19:13.715Z\",\"releaseId\":\"467501750\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:8fe75f1122d3f621400f154fa7550ddab1322ba5\",\"sourceSha\":\"8fe75f1122d3f621400f154fa7550ddab1322ba5\",\"version\":\"1.647.9\",\"publicationDate\":\"2026-12-03T09:19:13.715Z\",\"releaseId\":\"467501750\",\"releaseCommitSha\":\"994c93d54b7d7a231dbdd0753f5def970dd84186\"} -->"
   }
 ]
