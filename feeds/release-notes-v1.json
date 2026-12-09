@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.666.2",
+    "prerelease": true,
+    "published_at": "2026-12-09T23:07:25Z",
+    "body": "See the assets to download this desktop release.\n\nCodex conversations whose tab, worker or project has ended no longer keep their MCP servers running on the shared Codex daemon. Terminal records which conversations each Codex tab holds, asks the daemon to let go of those whose tab is gone (also right after a restart), and, if one stays loaded with no live owner, stops only that conversation's MCP servers, so landing and finished-worker cleanup can remove the worktree and the uv cache is no longer locked. Not available on Windows, where Terminal does not use the shared Codex daemon.\n\nThe owner's Terminal can take a teammate's Start the build on a Team project. When the plan approval the teammate saw is still the open one, the build starts as the owner's own press would, and the thread line names the teammate. Nothing sends it yet.\n\n<!-- terminal-release-run: 48424655723 -->\n<!-- terminal-delivery: {\"key\":\"batch:d1935fbfe5d58c1112c8f373a02062110a151cb5\",\"sourceSha\":\"d1935fbfe5d58c1112c8f373a02062110a151cb5\",\"version\":\"1.666.2\",\"publicationDate\":\"2026-12-09T22:52:37.735Z\",\"releaseId\":\"475934077\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:d1935fbfe5d58c1112c8f373a02062110a151cb5\",\"sourceSha\":\"d1935fbfe5d58c1112c8f373a02062110a151cb5\",\"version\":\"1.666.2\",\"publicationDate\":\"2026-12-09T22:52:37.735Z\",\"releaseId\":\"475934077\",\"releaseCommitSha\":\"8af98f803c073bcf803eeb1a9f08b5646f30f4ba\"} -->"
+  },
+  {
     "tag_name": "v1.666.1",
     "prerelease": true,
     "published_at": "2026-12-09T22:43:46Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-03T23:22:43Z",
     "body": "See the assets to download this desktop release.\n\nAn Orchestrator bound to an account by a repository rule that stops at that account's usage limit now offers Continue on another account on its stop card when it runs in the Orchestrator host, and not only when it runs in a window. Picking an account restarts it on that account until the reset; the rule stays.\n\n<!-- terminal-release-run: 47224473532 -->\n<!-- terminal-delivery: {\"key\":\"batch:c4799efaa830ab37e6e402eea2981539e2f3ef99\",\"sourceSha\":\"c4799efaa830ab37e6e402eea2981539e2f3ef99\",\"version\":\"1.649.5\",\"publicationDate\":\"2026-12-03T23:08:57.819Z\",\"releaseId\":\"468475409\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:c4799efaa830ab37e6e402eea2981539e2f3ef99\",\"sourceSha\":\"c4799efaa830ab37e6e402eea2981539e2f3ef99\",\"version\":\"1.649.5\",\"publicationDate\":\"2026-12-03T23:08:57.819Z\",\"releaseId\":\"468475409\",\"releaseCommitSha\":\"b6bfa3c871ae9620a0d5df8f6f36109b97c4ab65\"} -->"
-  },
-  {
-    "tag_name": "v1.649.4",
-    "prerelease": false,
-    "published_at": "2026-12-03T22:18:40Z",
-    "body": "See the assets to download this desktop release.\n\nLaunching a Claude tab no longer waits behind the background refresh of the active account's login. The refresh used to hold the machine-wide Claude login lock while it waited on Anthropic's token server, so a launch could time out after 35 seconds. The lock is now held only while Terminal reads or writes the login on this machine. A login Claude Code renewed during the refresh is kept instead of being overwritten. A Move to Personal upload that gets no answer now ends after 30 seconds and finishes once CodePress confirms it.\n\n<!-- terminal-release-run: 47213519606 -->\n<!-- terminal-delivery: {\"key\":\"batch:2db61ead32717b7fb1fc7114ba731ac812107c6e\",\"sourceSha\":\"2db61ead32717b7fb1fc7114ba731ac812107c6e\",\"version\":\"1.649.4\",\"publicationDate\":\"2026-12-03T22:05:26.063Z\",\"releaseId\":\"468419124\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:2db61ead32717b7fb1fc7114ba731ac812107c6e\",\"sourceSha\":\"2db61ead32717b7fb1fc7114ba731ac812107c6e\",\"version\":\"1.649.4\",\"publicationDate\":\"2026-12-03T22:05:26.063Z\",\"releaseId\":\"468419124\",\"releaseCommitSha\":\"f4582a16fe584435fe78a910b46c8d1d94ad4763\"} -->"
   }
 ]
