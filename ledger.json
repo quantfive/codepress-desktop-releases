@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "7c9403610d4592107c8b5aa46a502e073ec74904",
+  "cursorSha": "466409e168edd96d6c921d346445974ac3f7be6c",
   "highWaterVersion": "1.664.3",
   "rows": [
     {
@@ -228008,6 +228008,13 @@
       "sourceSha": "7c9403610d4592107c8b5aa46a502e073ec74904",
       "sourcePackageVersion": "1.664.2",
       "intentIds": []
+    },
+    {
+      "sourceSha": "466409e168edd96d6c921d346445974ac3f7be6c",
+      "sourcePackageVersion": "1.664.2",
+      "intentIds": [
+        "automation-detail-loads-less:acc1c9387f98f29ec16a991259b1d88703ac21811f93ead1e4156b57d1d20e62"
+      ]
     }
   ],
   "intents": [
@@ -245090,6 +245097,14 @@
       "summary": "Hosted App links no longer go dead because of a Browser tab kept open behind the App page. On macOS and Linux the window's web engine allows only 100 address changes per 10 seconds across all its pages, and a site in the Browser tab could use them all up. Now the Browser tab is closed while an App or artifact page is shown and reopens at its address when you go back to it. Its address and sign-ins are kept. Its scroll position, unsaved form input, playing media, a dev server's hot-reload state and its back/forward list are not. Agent, Settings and the other screens keep the Browser tab open as before.",
       "sourceSha": "164e1ce21f94b7da794e46452ce23b0556387c4b",
       "identity": "browser-tab-behind-app-page:2a3e2fda53477f3dd4fb3c07bc836b57c7dba89751bf052b53fed5da59b4e1a7"
+    },
+    {
+      "id": "automation-detail-loads-less",
+      "digest": "acc1c9387f98f29ec16a991259b1d88703ac21811f93ead1e4156b57d1d20e62",
+      "type": "patch",
+      "summary": "Opening an automation no longer downloads its full run list or its handler source: the header and stat cards draw from what the Automations list already has, and Run History reads its runs when you open that tab. Past 1,000 runs Run History reads \"1,000+ runs\" and Next keeps going, and it shows no count until its first read lands. A linked App that cannot be found is asked once instead of every 5 seconds, and the automations rail no longer redraws every row on each refresh.",
+      "sourceSha": "466409e168edd96d6c921d346445974ac3f7be6c",
+      "identity": "automation-detail-loads-less:acc1c9387f98f29ec16a991259b1d88703ac21811f93ead1e4156b57d1d20e62"
     }
   ],
   "consumedIntentIds": [
