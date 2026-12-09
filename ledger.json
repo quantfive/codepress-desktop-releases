@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "944d9f8f2e8f516c1051355d7186b1b1a17c9da1",
+  "cursorSha": "25f564ca146f27e2d4c7b59c1b03964f2b8d9258",
   "highWaterVersion": "1.664.1",
   "rows": [
     {
@@ -227694,6 +227694,23 @@
       "intentIds": [
         "fullscreen-table-solid-background:8bb148fdf7a7837ca88919fbed492fbd37e864620e0ac62c58a96d279a8dd809"
       ]
+    },
+    {
+      "sourceSha": "9ac9ae2b0fc8764a445c96650b41b77fe5106b75",
+      "sourcePackageVersion": "1.664.0",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "81ba2780ed2550ae09f1874b92450d971983f344",
+      "sourcePackageVersion": "1.664.0",
+      "intentIds": [
+        "landed-follow-up-project:6e22733e983ab6cf66705d61a8563a2c641945d53586c6e04f4bdabeb6364b12"
+      ]
+    },
+    {
+      "sourceSha": "25f564ca146f27e2d4c7b59c1b03964f2b8d9258",
+      "sourcePackageVersion": "1.664.0",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -244760,6 +244777,14 @@
       "summary": "A markdown table's full-screen view now has a solid, themed background in light and dark themes, so the thread behind it no longer shows through. Copy and Download work inside the view, Escape closes it, and its close button stays clear of the window buttons.",
       "sourceSha": "944d9f8f2e8f516c1051355d7186b1b1a17c9da1",
       "identity": "fullscreen-table-solid-background:8bb148fdf7a7837ca88919fbed492fbd37e864620e0ac62c58a96d279a8dd809"
+    },
+    {
+      "id": "landed-follow-up-project",
+      "digest": "6e22733e983ab6cf66705d61a8563a2c641945d53586c6e04f4bdabeb6364b12",
+      "type": "patch",
+      "summary": "Asking for more work in a landed project's chat now starts a follow-up project instead of reopening the landed one. The landed project keeps its plan, work items and landing summary as they shipped, and its chat links to the new project.",
+      "sourceSha": "81ba2780ed2550ae09f1874b92450d971983f344",
+      "identity": "landed-follow-up-project:6e22733e983ab6cf66705d61a8563a2c641945d53586c6e04f4bdabeb6364b12"
     }
   ],
   "consumedIntentIds": [
