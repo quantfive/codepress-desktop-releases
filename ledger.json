@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "3ac2314b4ebb2719e2280a2ba2ebb2fa4850e3f5",
+  "cursorSha": "322ef90dad591cd3e4a414e106685f72943c300b",
   "highWaterVersion": "1.666.2",
   "rows": [
     {
@@ -229657,6 +229657,13 @@
       "sourceSha": "3ac2314b4ebb2719e2280a2ba2ebb2fa4850e3f5",
       "sourcePackageVersion": "1.666.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "322ef90dad591cd3e4a414e106685f72943c300b",
+      "sourcePackageVersion": "1.666.1",
+      "intentIds": [
+        "teammate-build-plan-issue:1c1b0591fef178a7bc6604c19029bd25f1b678052b83ff6c2dcddf956087eaf2"
+      ]
     }
   ],
   "intents": [
@@ -246907,6 +246914,14 @@
       "summary": "The owner's Terminal can take a teammate's Start the build on a Team project. When the plan approval the teammate saw is still the open one, the build starts as the owner's own press would, and the thread line names the teammate. Nothing sends it yet.",
       "sourceSha": "e874386d697e6de3dd1341e4d4eb5790ef35db54",
       "identity": "teammate-build-receiver:e17b12fbad60c8508e516f3dfb2312eaeaba33bd45672e2e1e1d6f7317a0f760"
+    },
+    {
+      "id": "teammate-build-plan-issue",
+      "digest": "1c1b0591fef178a7bc6604c19029bd25f1b678052b83ff6c2dcddf956087eaf2",
+      "type": "patch",
+      "summary": "A project's synced plan approval now carries its plan issue, so teammates reading the project in CodePress see which issue they can start the build on.",
+      "sourceSha": "322ef90dad591cd3e4a414e106685f72943c300b",
+      "identity": "teammate-build-plan-issue:1c1b0591fef178a7bc6604c19029bd25f1b678052b83ff6c2dcddf956087eaf2"
     }
   ],
   "consumedIntentIds": [
