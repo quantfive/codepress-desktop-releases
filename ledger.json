@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "6b10e020da3c3052c6796be178d557de9a842e04",
+  "cursorSha": "a969bc8112d9277d3f948003cfe91e7e6a85db71",
   "highWaterVersion": "1.663.0",
   "rows": [
     {
@@ -227014,6 +227014,13 @@
       "sourceSha": "6b10e020da3c3052c6796be178d557de9a842e04",
       "sourcePackageVersion": "1.663.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "a969bc8112d9277d3f948003cfe91e7e6a85db71",
+      "sourcePackageVersion": "1.663.0",
+      "intentIds": [
+        "orchestrator-prompt-rules-once:cb738cc24bbe64cc0eae4c3349ee6639dc68c283440e7fffb1576c93b830b95b"
+      ]
     }
   ],
   "intents": [
@@ -244048,6 +244055,14 @@
       "summary": "Home has a Customize button: choose which sections it shows (Summary counters, Waiting on you, Landed today, All projects) and in what order. The choice is saved to your account, so every machine and the web show the same Home, and agents can read and change it with the Terminal agent settings tools.",
       "sourceSha": "1093291882aa24a181f87400b93e54d368fc8e75",
       "identity": "customize-home-sections:fd001ff8757ad251c791dbcbd5419eec84f6c0441f1f6ab10cbee420115d2e23"
+    },
+    {
+      "id": "orchestrator-prompt-rules-once",
+      "digest": "cb738cc24bbe64cc0eae4c3349ee6639dc68c283440e7fffb1576c93b830b95b",
+      "type": "patch",
+      "summary": "The Orchestrator's standing instructions now state merge approval, the person's own settings and the rule that a worker's claim needs evidence once each, with the reason, instead of three or four times.",
+      "sourceSha": "a969bc8112d9277d3f948003cfe91e7e6a85db71",
+      "identity": "orchestrator-prompt-rules-once:cb738cc24bbe64cc0eae4c3349ee6639dc68c283440e7fffb1576c93b830b95b"
     }
   ],
   "consumedIntentIds": [
