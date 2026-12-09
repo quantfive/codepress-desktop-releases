@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "f2791e401241b8363e0ae0058cae677fdd375a1c",
+  "cursorSha": "e874386d697e6de3dd1341e4d4eb5790ef35db54",
   "highWaterVersion": "1.666.1",
   "rows": [
     {
@@ -229558,6 +229558,13 @@
       "intentIds": [
         "codex-mcp-leak-stop:78fcf6cdb17d615c584a75ae604f964f2f05739833627d9aa684c092ae5a38cf"
       ]
+    },
+    {
+      "sourceSha": "e874386d697e6de3dd1341e4d4eb5790ef35db54",
+      "sourcePackageVersion": "1.666.0",
+      "intentIds": [
+        "teammate-build-receiver:e17b12fbad60c8508e516f3dfb2312eaeaba33bd45672e2e1e1d6f7317a0f760"
+      ]
     }
   ],
   "intents": [
@@ -246800,6 +246807,14 @@
       "summary": "Codex conversations whose tab, worker or project has ended no longer keep their MCP servers running on the shared Codex daemon. Terminal records which conversations each Codex tab holds, asks the daemon to let go of those whose tab is gone (also right after a restart), and, if one stays loaded with no live owner, stops only that conversation's MCP servers, so landing and finished-worker cleanup can remove the worktree and the uv cache is no longer locked. Not available on Windows, where Terminal does not use the shared Codex daemon.",
       "sourceSha": "f2791e401241b8363e0ae0058cae677fdd375a1c",
       "identity": "codex-mcp-leak-stop:78fcf6cdb17d615c584a75ae604f964f2f05739833627d9aa684c092ae5a38cf"
+    },
+    {
+      "id": "teammate-build-receiver",
+      "digest": "e17b12fbad60c8508e516f3dfb2312eaeaba33bd45672e2e1e1d6f7317a0f760",
+      "type": "patch",
+      "summary": "The owner's Terminal can take a teammate's Start the build on a Team project. When the plan approval the teammate saw is still the open one, the build starts as the owner's own press would, and the thread line names the teammate. Nothing sends it yet.",
+      "sourceSha": "e874386d697e6de3dd1341e4d4eb5790ef35db54",
+      "identity": "teammate-build-receiver:e17b12fbad60c8508e516f3dfb2312eaeaba33bd45672e2e1e1d6f7317a0f760"
     }
   ],
   "consumedIntentIds": [
