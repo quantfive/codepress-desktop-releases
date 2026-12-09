@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "e00f0ec60c52cf6a9855f7216ce77985c8055f2d",
+  "cursorSha": "2b670ded966251abf77067eb16bc1c7c29954d19",
   "highWaterVersion": "1.664.4",
   "rows": [
     {
@@ -228168,6 +228168,13 @@
       "sourceSha": "e00f0ec60c52cf6a9855f7216ce77985c8055f2d",
       "sourcePackageVersion": "1.664.4",
       "intentIds": []
+    },
+    {
+      "sourceSha": "2b670ded966251abf77067eb16bc1c7c29954d19",
+      "sourcePackageVersion": "1.664.4",
+      "intentIds": [
+        "automation-workflow-card:1aed6c5f0df99f3bc0d48eca01bd095baf06a3cb9c06a89623a7533939e85bb0"
+      ]
     }
   ],
   "intents": [
@@ -245258,6 +245265,14 @@
       "summary": "Opening an automation no longer downloads its full run list or its handler source: the header and stat cards draw from what the Automations list already has, and Run History reads its runs when you open that tab. Past 1,000 runs Run History reads \"1,000+ runs\" and Next keeps going, and it shows no count until its first read lands. A linked App that cannot be found is asked once instead of every 5 seconds, and the automations rail no longer redraws every row on each refresh.",
       "sourceSha": "466409e168edd96d6c921d346445974ac3f7be6c",
       "identity": "automation-detail-loads-less:acc1c9387f98f29ec16a991259b1d88703ac21811f93ead1e4156b57d1d20e62"
+    },
+    {
+      "id": "automation-workflow-card",
+      "digest": "1aed6c5f0df99f3bc0d48eca01bd095baf06a3cb9c06a89623a7533939e85bb0",
+      "type": "patch",
+      "summary": "An automation's Dashboard tab now shows its workflow: the steps in the order the live handler runs them, parallel branches drawn together, and a panel with what the selected step does and its code. Click a step, or press Enter on it, to see it; the step stays selected after a reload. The embedded App is gone from the Dashboard, and \"Open linked app\" in the Workflow card opens it when the automation has one. The Overview tab no longer repeats the flow.",
+      "sourceSha": "2b670ded966251abf77067eb16bc1c7c29954d19",
+      "identity": "automation-workflow-card:1aed6c5f0df99f3bc0d48eca01bd095baf06a3cb9c06a89623a7533939e85bb0"
     }
   ],
   "consumedIntentIds": [
