@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "cf7e4e123ed2d25f80528888181efa6f42ed4951",
+  "cursorSha": "cd244edb566a189f6303ef5d4c3c5bb90b423460",
   "highWaterVersion": "1.664.7",
   "rows": [
     {
@@ -228612,6 +228612,13 @@
       "sourceSha": "cf7e4e123ed2d25f80528888181efa6f42ed4951",
       "sourcePackageVersion": "1.664.7",
       "intentIds": []
+    },
+    {
+      "sourceSha": "cd244edb566a189f6303ef5d4c3c5bb90b423460",
+      "sourcePackageVersion": "1.664.7",
+      "intentIds": [
+        "terminal-local-runner-fast-spawn:a439ffb72ac04103372e81ba110ccc66cd6e5dae6984c9927dfe502b78134276"
+      ]
     }
   ],
   "intents": [
@@ -245726,6 +245733,14 @@
       "summary": "A chat start that this machine answers \"still cloning\" no longer builds a chat worktree for that start. The clone keeps going and the retry still uses it. On a large repository, the start after the clone finishes no longer waits behind those extra worktree builds, and the machine is not left with a full worktree for every start that had to wait.",
       "sourceSha": "f7969e75e29ddfb558adbdf6a31766037e50d3f2",
       "identity": "refused-start-worktree:ee6ea36d02b658ea914d90f08ef6dde8af6ef447fab7771c99577da5e51e78c6"
+    },
+    {
+      "id": "terminal-local-runner-fast-spawn",
+      "digest": "a439ffb72ac04103372e81ba110ccc66cd6e5dae6984c9927dfe502b78134276",
+      "type": "patch",
+      "summary": "Speed up local agent-runner startup with metadata-only checkout identity verification, a version-scoped V8 compile-cache preload for owner spawns, and a bounded pre-dialed WebSocket pool in the loopback Redis shim.",
+      "sourceSha": "cd244edb566a189f6303ef5d4c3c5bb90b423460",
+      "identity": "terminal-local-runner-fast-spawn:a439ffb72ac04103372e81ba110ccc66cd6e5dae6984c9927dfe502b78134276"
     }
   ],
   "consumedIntentIds": [
