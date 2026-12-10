@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "85cb2b44d854edbdaf005681ba9041dbcc57c4d5",
+  "cursorSha": "f784e9f5281951a300d3302d77b5e5f5a71390fc",
   "highWaterVersion": "1.670.0",
   "rows": [
     {
@@ -230428,6 +230428,18 @@
       "sourceSha": "85cb2b44d854edbdaf005681ba9041dbcc57c4d5",
       "sourcePackageVersion": "1.670.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "7740081e460a746ce9d8c6cce70ddb20802d1ece",
+      "sourcePackageVersion": "1.670.0",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "f784e9f5281951a300d3302d77b5e5f5a71390fc",
+      "sourcePackageVersion": "1.670.0",
+      "intentIds": [
+        "apps-icon-layout-grid:70f43f547032577a82facbd31e39c513afc955e0f43f71c3ead73ce44cd76432"
+      ]
     }
   ],
   "intents": [
@@ -247742,6 +247754,14 @@
       "summary": "Settings → Storage now shows managed repository clones and Terminal's own data (SQLite databases, runtime generations, sync and handoff folders) in the usage bar and a new card, measures busy projects first, and lets you switch Managed repository clones cleanup and its minimum age. Terminal's large SQLite databases now switch to incremental vacuum up to 4 GiB when the disk has room, and usage events older than 90 days that the cloud already holds are pruned.",
       "sourceSha": "63114e7ae6f5faead42dc8af8505fe0d6b49311e",
       "identity": "terminal-storage-full-coverage:af20b671c467d75e82950cfd1c012f597d3a7e976be087fc0d50fd2f5cad7048"
+    },
+    {
+      "id": "apps-icon-layout-grid",
+      "digest": "70f43f547032577a82facbd31e39c513afc955e0f43f71c3ead73ce44cd76432",
+      "type": "patch",
+      "summary": "The Apps tab now shows a four-tile grid icon instead of a code file, in the sidebar and on the title bar's Apps button. A sidebar folder with no icon of its own now shows a folder.",
+      "sourceSha": "f784e9f5281951a300d3302d77b5e5f5a71390fc",
+      "identity": "apps-icon-layout-grid:70f43f547032577a82facbd31e39c513afc955e0f43f71c3ead73ce44cd76432"
     }
   ],
   "consumedIntentIds": [
