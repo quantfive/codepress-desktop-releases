@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "ac2675314206858faa96e7a631aa804af77827f5",
+  "cursorSha": "107d0320a5ff247e6a1ce494e886e3eb9f54a1fd",
   "highWaterVersion": "1.671.8",
   "rows": [
     {
@@ -231809,6 +231809,20 @@
       "sourceSha": "ac2675314206858faa96e7a631aa804af77827f5",
       "sourcePackageVersion": "1.671.8",
       "intentIds": []
+    },
+    {
+      "sourceSha": "a4066b4a903596962a5286d7f06040eba6619f3e",
+      "sourcePackageVersion": "1.671.8",
+      "intentIds": [
+        "terminal-agent-mcps-database-label:1211e4b541dc21c3ad4d4f7244e4831f3220142b901c725b845dc221bd24c659"
+      ]
+    },
+    {
+      "sourceSha": "107d0320a5ff247e6a1ce494e886e3eb9f54a1fd",
+      "sourcePackageVersion": "1.671.8",
+      "intentIds": [
+        "check-page-headless:0a257612808b601514ab8509475c10c07a341b04366f1912f479378bcabc9d4b"
+      ]
     }
   ],
   "intents": [
@@ -249259,6 +249273,22 @@
       "summary": "The team integrations relay now describes builtin PostgreSQL and MySQL database connectors as callable by local agents, matching what the backend gateway serves.",
       "sourceSha": "1fbbce4d8bb4a8124a2697e6139243bceb46310e",
       "identity": "gateway-database-connectors-relay-copy:c6386f3e5beddc01086913032dd4c1ee9f34fe7725103173641812a9ba4a1fb3"
+    },
+    {
+      "id": "terminal-agent-mcps-database-label",
+      "digest": "1211e4b541dc21c3ad4d4f7244e4831f3220142b901c725b845dc221bd24c659",
+      "type": "patch",
+      "summary": "Settings → Agent MCPs now shows a builtin database connector as \"Usable by local agents\" or \"Needs your connection\" instead of \"Cloud only\", because the integration gateway serves it to local agents.",
+      "sourceSha": "a4066b4a903596962a5286d7f06040eba6619f3e",
+      "identity": "terminal-agent-mcps-database-label:1211e4b541dc21c3ad4d4f7244e4831f3220142b901c725b845dc221bd24c659"
+    },
+    {
+      "id": "check-page-headless",
+      "digest": "0a257612808b601514ab8509475c10c07a341b04366f1912f479378bcabc9d4b",
+      "type": "minor",
+      "summary": "Agents check local mockups, plan pages and localhost pages with the new `check_page` browser tool, which renders them in a windowless Chrome at a chosen width and height and reports what overflows. Orchestrators no longer open Chrome windows or a Chrome Dock icon to check their designs.",
+      "sourceSha": "107d0320a5ff247e6a1ce494e886e3eb9f54a1fd",
+      "identity": "check-page-headless:0a257612808b601514ab8509475c10c07a341b04366f1912f479378bcabc9d4b"
     }
   ],
   "consumedIntentIds": [
