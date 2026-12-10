@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "1aff049797738956a90153584499d64a8c0fa667",
+  "cursorSha": "7252f4f40d7c355bfa7bdce68dc75fee5aa315f4",
   "highWaterVersion": "1.671.2",
   "rows": [
     {
@@ -230995,6 +230995,18 @@
       "sourceSha": "1aff049797738956a90153584499d64a8c0fa667",
       "sourcePackageVersion": "1.671.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "8478334eb4d6b617cdab3f3beec6455077e663ba",
+      "sourcePackageVersion": "1.671.0",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "7252f4f40d7c355bfa7bdce68dc75fee5aa315f4",
+      "sourcePackageVersion": "1.671.0",
+      "intentIds": [
+        "window-no-per-org-reads:0c07ea8cb8dbdd9d5ae6272a9becafc6a0679452cd889c063fd9fad78cd4c259"
+      ]
     }
   ],
   "intents": [
@@ -248389,6 +248401,14 @@
       "summary": "Keep the Terminal server responsive on machines with hundreds of Synced projects: project sync's reconcile pass and health check now read cards a slice at a time and let other work run between slices, instead of holding the main thread for a second or more. A new index on the Orchestrator store cuts a large project's thread read from several seconds to well under one.",
       "sourceSha": "85f701e5a7cbe25fd3b7609a7ed167291923c05c",
       "identity": "sync-card-reads-yield:3380732eb83abb01adc5d085f9b14240b629a7db05f4c19cb01d35e16d2faa26"
+    },
+    {
+      "id": "window-no-per-org-reads",
+      "digest": "0c07ea8cb8dbdd9d5ae6272a9becafc6a0679452cd889c063fd9fad78cd4c259",
+      "type": "patch",
+      "summary": "The Terminal window no longer reads every organization at launch or when it regains focus. The organization picker uses your organization list, the Share… menu asks once which organization this machine is shared in, and Settings → Computers reads every organization's Team computers setting in one request, so a person in hundreds of organizations sends the same few requests as a person in one.",
+      "sourceSha": "7252f4f40d7c355bfa7bdce68dc75fee5aa315f4",
+      "identity": "window-no-per-org-reads:0c07ea8cb8dbdd9d5ae6272a9becafc6a0679452cd889c063fd9fad78cd4c259"
     }
   ],
   "consumedIntentIds": [
