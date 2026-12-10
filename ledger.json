@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "c594ccfd61c2fe45f364b80b57268352fa6b775d",
+  "cursorSha": "6113b06647ec028f9a0d55b408cfeefac0b7db0d",
   "highWaterVersion": "1.670.1",
   "rows": [
     {
@@ -230492,6 +230492,13 @@
       "sourceSha": "c594ccfd61c2fe45f364b80b57268352fa6b775d",
       "sourcePackageVersion": "1.670.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "6113b06647ec028f9a0d55b408cfeefac0b7db0d",
+      "sourcePackageVersion": "1.670.0",
+      "intentIds": [
+        "accept-gemini-compaction-windows:c002ea25952ded68c41d005339768cae8f854d6efdbb6d0246074090e45836dc"
+      ]
     }
   ],
   "intents": [
@@ -247814,6 +247821,14 @@
       "summary": "The Apps tab now shows a four-tile grid icon instead of a code file, in the sidebar and on the title bar's Apps button. A sidebar folder with no icon of its own now shows a folder.",
       "sourceSha": "f784e9f5281951a300d3302d77b5e5f5a71390fc",
       "identity": "apps-icon-layout-grid:70f43f547032577a82facbd31e39c513afc955e0f43f71c3ead73ce44cd76432"
+    },
+    {
+      "id": "accept-gemini-compaction-windows",
+      "digest": "c002ea25952ded68c41d005339768cae8f854d6efdbb6d0246074090e45836dc",
+      "type": "patch",
+      "summary": "The compaction setting now accepts a Gemini / Antigravity model exception (100,000–1,000,000 tokens), and Terminal keeps your compaction setting when one model exception is unusable, ignoring only that exception instead of falling back to the default for every agent.",
+      "sourceSha": "6113b06647ec028f9a0d55b408cfeefac0b7db0d",
+      "identity": "accept-gemini-compaction-windows:c002ea25952ded68c41d005339768cae8f854d6efdbb6d0246074090e45836dc"
     }
   ],
   "consumedIntentIds": [
