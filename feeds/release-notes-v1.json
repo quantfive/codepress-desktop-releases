@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.670.1",
+    "prerelease": true,
+    "published_at": "2026-12-10T05:47:29Z",
+    "body": "See the assets to download this desktop release.\n\nThe Apps tab now shows a four-tile grid icon instead of a code file, in the sidebar and on the title bar's Apps button. A sidebar folder with no icon of its own now shows a folder.\n\n<!-- terminal-release-run: 48480612409 -->\n<!-- terminal-delivery: {\"key\":\"batch:c594ccfd61c2fe45f364b80b57268352fa6b775d\",\"sourceSha\":\"c594ccfd61c2fe45f364b80b57268352fa6b775d\",\"version\":\"1.670.1\",\"publicationDate\":\"2026-12-10T05:36:04.026Z\",\"releaseId\":\"476222316\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:c594ccfd61c2fe45f364b80b57268352fa6b775d\",\"sourceSha\":\"c594ccfd61c2fe45f364b80b57268352fa6b775d\",\"version\":\"1.670.1\",\"publicationDate\":\"2026-12-10T05:36:04.026Z\",\"releaseId\":\"476222316\",\"releaseCommitSha\":\"575d272506c79d8f68d39ec20a7e8a881bfbb1ec\"} -->"
+  },
+  {
     "tag_name": "v1.670.0",
     "prerelease": false,
     "published_at": "2026-12-10T05:01:17Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-04T13:34:45Z",
     "body": "See the assets to download this desktop release.\n\nOrganization → Team computers has a new \"Run agents in your cloud\" block at the end of the Runner pool section, for owners and admins of organizations with Self-hosted runners turned on. Connect an AWS account by pasting the Terraform module's connection output. The account's row shows its status and module updates, with Check again and Disconnect. For Google Cloud and any Linux server, create join keys: each key is shown once with its Terraform module or cloud-init file, and you can revoke it later.\n\n<!-- terminal-release-run: 47342331190 -->\n<!-- terminal-delivery: {\"key\":\"batch:2ae1c683a927830a1b92f83385aed9d6602c607e\",\"sourceSha\":\"2ae1c683a927830a1b92f83385aed9d6602c607e\",\"version\":\"1.652.0\",\"publicationDate\":\"2026-12-04T13:18:23.018Z\",\"releaseId\":\"469192310\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:2ae1c683a927830a1b92f83385aed9d6602c607e\",\"sourceSha\":\"2ae1c683a927830a1b92f83385aed9d6602c607e\",\"version\":\"1.652.0\",\"publicationDate\":\"2026-12-04T13:18:23.018Z\",\"releaseId\":\"469192310\",\"releaseCommitSha\":\"004a5af665ea3b636756a6fd0f25f762ba4d8568\"} -->"
-  },
-  {
-    "tag_name": "v1.651.0",
-    "prerelease": true,
-    "published_at": "2026-12-04T12:46:27Z",
-    "body": "See the assets to download this desktop release.\n\nLinux servers can join a runner pool unattended with a pool join key: `codepress-terminal host join` reads the key from `CODEPRESS_HOST_JOIN_KEY` or stdin and uses the backend's pinned runner image, so `--runner-image` is optional. With `--ephemeral`, stopping the host service drains it for up to 10 minutes (`CODEPRESS_HOST_SHUTDOWN_DRAIN_SECONDS`) and then leaves the pool, and a server the pool retired joins again with its stored key when it next starts. `codepress.dev/terminal/host-bootstrap.sh` installs the CLI and joins in one step from cloud-init.\n\n<!-- terminal-release-run: 47334322819 -->\n<!-- terminal-delivery: {\"key\":\"batch:cb0f884543c7f964240b83b153a349ed48f7fa9c\",\"sourceSha\":\"cb0f884543c7f964240b83b153a349ed48f7fa9c\",\"version\":\"1.651.0\",\"publicationDate\":\"2026-12-04T12:27:31.651Z\",\"releaseId\":\"469135315\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:cb0f884543c7f964240b83b153a349ed48f7fa9c\",\"sourceSha\":\"cb0f884543c7f964240b83b153a349ed48f7fa9c\",\"version\":\"1.651.0\",\"publicationDate\":\"2026-12-04T12:27:31.651Z\",\"releaseId\":\"469135315\",\"releaseCommitSha\":\"b46a87e7b05587d689c2a136f04f9437735189cd\"} -->"
   }
 ]
