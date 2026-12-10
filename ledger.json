@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "1fbbce4d8bb4a8124a2697e6139243bceb46310e",
-  "highWaterVersion": "1.671.7",
+  "highWaterVersion": "1.671.8",
   "rows": [
     {
       "schemaVersion": 1,
@@ -126124,6 +126124,49 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:1fbbce4d8bb4a8124a2697e6139243bceb46310e",
+      "kind": "main",
+      "sequence": 2982,
+      "sourceSha": "1fbbce4d8bb4a8124a2697e6139243bceb46310e",
+      "sourcePackageVersion": "1.671.7",
+      "version": "1.671.8",
+      "batch": {
+        "intentIds": [
+          "gateway-database-connectors-relay-copy:c6386f3e5beddc01086913032dd4c1ee9f34fe7725103173641812a9ba4a1fb3"
+        ],
+        "notesIntentIds": [
+          "gateway-database-connectors-relay-copy:c6386f3e5beddc01086913032dd4c1ee9f34fe7725103173641812a9ba4a1fb3"
+        ],
+        "throughSourceSha": "1fbbce4d8bb4a8124a2697e6139243bceb46310e",
+        "previousThroughSourceSha": "2e6d1dbd5a7292c722952bf3ae76b86483724399",
+        "baselineVersion": "1.671.7",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-10T21:57:27.885Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "48656983085",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-11T21:57:15.674Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -251366,7 +251409,8 @@
     "terminal-account-scoped-reads:c188841cc8fa538fb9c1ba6328cc12dc328c65878d94977e81e0713fc27c2466",
     "terminal-sweep-abandoned-host-launches:fd65f501dc2c5fab67d1b205a1187718aaaf2f163f05d21f499f9aaec96b107c",
     "terminal-windowless-design-renders:1be610c89c41e407684102ed2c573c881e74be09f8cb38e6a9b84fefa0ab5247",
-    "github-step-link-existing-install:1be410bb1cb4a862ece53c997cfb27afef1d05629a0b10f518dafc93a4108dd4"
+    "github-step-link-existing-install:1be410bb1cb4a862ece53c997cfb27afef1d05629a0b10f518dafc93a4108dd4",
+    "gateway-database-connectors-relay-copy:c6386f3e5beddc01086913032dd4c1ee9f34fe7725103173641812a9ba4a1fb3"
   ],
-  "consumedThroughSha": "2e6d1dbd5a7292c722952bf3ae76b86483724399"
+  "consumedThroughSha": "1fbbce4d8bb4a8124a2697e6139243bceb46310e"
 }
