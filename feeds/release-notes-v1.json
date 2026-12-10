@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.668.0",
+    "prerelease": true,
+    "published_at": "2026-12-10T01:59:52Z",
+    "body": "See the assets to download this desktop release.\n\nTerminal now frees disk space it used to keep forever once work is finished: cloud-copy snapshots the cloud refused for good, handoff repository clones nothing uses any more, agent runner runtimes a newer runtime replaced, scratch files and clones the Orchestrator only inspected with its own tools in a landed project's folder, and old step dumps and logs in Terminal's private agy homes. Conversations, transcripts, uploads, plan pages and every file the thread links to are kept.\n\nNew worktrees on macOS (APFS) and on Linux filesystems that support reflinks now share disk blocks with a clean per-repository copy instead of writing every tracked file again, so each extra worktree takes almost no new disk space and is created several times faster. Other filesystems and Windows keep the plain Git checkout, and `CODEPRESS_WORKTREE_COW=0` turns the feature off.\n\n<!-- terminal-release-run: 48451370219 -->\n<!-- terminal-delivery: {\"key\":\"batch:194355d47fb42719145a0001f0e3ce6f79bd0716\",\"sourceSha\":\"194355d47fb42719145a0001f0e3ce6f79bd0716\",\"version\":\"1.668.0\",\"publicationDate\":\"2026-12-10T01:49:24.064Z\",\"releaseId\":\"476063316\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:194355d47fb42719145a0001f0e3ce6f79bd0716\",\"sourceSha\":\"194355d47fb42719145a0001f0e3ce6f79bd0716\",\"version\":\"1.668.0\",\"publicationDate\":\"2026-12-10T01:49:24.064Z\",\"releaseId\":\"476063316\",\"releaseCommitSha\":\"6c5e9d746843a1a5a54f4030386d2c86c729758a\"} -->"
+  },
+  {
     "tag_name": "v1.667.2",
     "prerelease": true,
     "published_at": "2026-12-10T01:41:51Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-04T08:22:58Z",
     "body": "See the assets to download this desktop release.\n\nSettings → General shows Network access for organizations with trusted networks turned on: admins choose the IP ranges the organization opens from and can require them; members see where it opens from.\n\n<!-- terminal-release-run: 47295262219 -->\n<!-- terminal-delivery: {\"key\":\"batch:4f608115173aad734bdc351ae3c37c446b43a79d\",\"sourceSha\":\"4f608115173aad734bdc351ae3c37c446b43a79d\",\"version\":\"1.649.10\",\"publicationDate\":\"2026-12-04T08:11:27.155Z\",\"releaseId\":\"468861199\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:4f608115173aad734bdc351ae3c37c446b43a79d\",\"sourceSha\":\"4f608115173aad734bdc351ae3c37c446b43a79d\",\"version\":\"1.649.10\",\"publicationDate\":\"2026-12-04T08:11:27.155Z\",\"releaseId\":\"468861199\",\"releaseCommitSha\":\"2e3aa90cbb9d7f7bf4c8a65c397828c092cccb1e\"} -->"
-  },
-  {
-    "tag_name": "v1.649.9",
-    "prerelease": false,
-    "published_at": "2026-12-04T07:05:45Z",
-    "body": "See the assets to download this desktop release.\n\nCloud chat: an answered question card shows the question and what you answered, and a typed reply that becomes the answer stays in the thread.\n\n<!-- terminal-release-run: 47284376687 -->\n<!-- terminal-delivery: {\"key\":\"batch:106a3463c89532fda2e3c3907c148d8b0f06c071\",\"sourceSha\":\"106a3463c89532fda2e3c3907c148d8b0f06c071\",\"version\":\"1.649.9\",\"publicationDate\":\"2026-12-04T06:51:56.265Z\",\"releaseId\":\"468792559\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:106a3463c89532fda2e3c3907c148d8b0f06c071\",\"sourceSha\":\"106a3463c89532fda2e3c3907c148d8b0f06c071\",\"version\":\"1.649.9\",\"publicationDate\":\"2026-12-04T06:51:56.265Z\",\"releaseId\":\"468792559\",\"releaseCommitSha\":\"8c681fc26362b4227d3924b9fdb0985ca578ec16\"} -->"
   }
 ]
