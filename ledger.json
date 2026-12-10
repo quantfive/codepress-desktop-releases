@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "c8e74f6b215353520ef5540c93e3b9bac81ed6d7",
+  "cursorSha": "e4b10e743e5a44e5131bcdffc7b1da885079a52e",
   "highWaterVersion": "1.670.1",
   "rows": [
     {
@@ -230514,6 +230514,13 @@
       "sourceSha": "c8e74f6b215353520ef5540c93e3b9bac81ed6d7",
       "sourcePackageVersion": "1.670.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "e4b10e743e5a44e5131bcdffc7b1da885079a52e",
+      "sourcePackageVersion": "1.670.0",
+      "intentIds": [
+        "runner-ws-hub-cutover:5bcbd1759180bc5bbf6652548df77d9a2e64cb4b246ddd699ff171fef831a4e5"
+      ]
     }
   ],
   "intents": [
@@ -247844,6 +247851,14 @@
       "summary": "The compaction setting now accepts a Gemini / Antigravity model exception (100,000–1,000,000 tokens), and Terminal keeps your compaction setting when one model exception is unusable, ignoring only that exception instead of falling back to the default for every agent.",
       "sourceSha": "6113b06647ec028f9a0d55b408cfeefac0b7db0d",
       "identity": "accept-gemini-compaction-windows:c002ea25952ded68c41d005339768cae8f854d6efdbb6d0246074090e45836dc"
+    },
+    {
+      "id": "runner-ws-hub-cutover",
+      "digest": "5bcbd1759180bc5bbf6652548df77d9a2e64cb4b246ddd699ff171fef831a4e5",
+      "type": "patch",
+      "summary": "Support Direct Session WebSocket Hub transport for local-device agent sessions and make-before-break dual-WebSocket handoff in chat viewers so live sessions stream across hub deploys without showing a reconnect prompt.",
+      "sourceSha": "e4b10e743e5a44e5131bcdffc7b1da885079a52e",
+      "identity": "runner-ws-hub-cutover:5bcbd1759180bc5bbf6652548df77d9a2e64cb4b246ddd699ff171fef831a4e5"
     }
   ],
   "consumedIntentIds": [
