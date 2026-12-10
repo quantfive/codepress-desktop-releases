@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "891228a4cc14810a94a0dda5d6003e45cbda4ded",
+  "cursorSha": "0766bae6ca6cbf10c6c151198cae76c344a5d298",
   "highWaterVersion": "1.671.0",
   "rows": [
     {
@@ -230842,6 +230842,13 @@
       "sourceSha": "891228a4cc14810a94a0dda5d6003e45cbda4ded",
       "sourcePackageVersion": "1.670.3",
       "intentIds": []
+    },
+    {
+      "sourceSha": "0766bae6ca6cbf10c6c151198cae76c344a5d298",
+      "sourcePackageVersion": "1.670.3",
+      "intentIds": [
+        "remote-start-refusal-wording:2ec35f43693950f10f377d9d6480bc231730ad6af84b177798431afcadaa8015"
+      ]
     }
   ],
   "intents": [
@@ -248220,6 +248227,14 @@
       "summary": "A busy machine's Terminal server no longer freezes for seconds while fleet workers' turns end: a burst of agent hook events now checks every fleet worker once, against one shared view of the machine's agents, instead of rebuilding that view for each worker. A slow check is named `fleet:worker-lifecycle-fanout` in the event-loop long-task log.",
       "sourceSha": "d16bb86189409e0c2fbc778215ced70e8ea5cad8",
       "identity": "lifecycle-fanout-shared-projection:256f5585faa22c6e5effb6464aecee3ca0943857eee38fb449a5672cdc03ec51"
+    },
+    {
+      "id": "remote-start-refusal-wording",
+      "digest": "2ec35f43693950f10f377d9d6480bc231730ad6af84b177798431afcadaa8015",
+      "type": "patch",
+      "summary": "When another of your machines refuses to start an Orchestrator project, the kickoff composer now says why in plain words, whether anything started there, and what to do next (sign in again, try again in a moment, update CodePress there, or pick another machine under Runs on). A refusal with no sentence of its own shows its reason code. Each failed remote start writes one `[remote-kickoff]` line to the log. Under Runs on, Auto now says a machine \"didn't answer in time\" when it did not answer the check for its copy of the repository, instead of saying the repository is not checked out there.",
+      "sourceSha": "0766bae6ca6cbf10c6c151198cae76c344a5d298",
+      "identity": "remote-start-refusal-wording:2ec35f43693950f10f377d9d6480bc231730ad6af84b177798431afcadaa8015"
     }
   ],
   "consumedIntentIds": [
