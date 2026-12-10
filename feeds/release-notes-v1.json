@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.667.2",
+    "prerelease": true,
+    "published_at": "2026-12-10T01:41:51Z",
+    "body": "See the assets to download this desktop release.\n\nAn Orchestrator project's session worktree, which its PM only reads, no longer starts a dependency install when it is created, and is released after 12 idle hours instead of 7 days (an archived project's once its grace period ends). The project's next PM turn recreates it from the default branch. Worktrees of a project's other repositories are released and recreated with it.\n\n<!-- terminal-release-run: 48448866218 -->\n<!-- terminal-delivery: {\"key\":\"batch:1becaed572311b2161d732175597402c379ea1ce\",\"sourceSha\":\"1becaed572311b2161d732175597402c379ea1ce\",\"version\":\"1.667.2\",\"publicationDate\":\"2026-12-10T01:30:43.894Z\",\"releaseId\":\"476050680\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:1becaed572311b2161d732175597402c379ea1ce\",\"sourceSha\":\"1becaed572311b2161d732175597402c379ea1ce\",\"version\":\"1.667.2\",\"publicationDate\":\"2026-12-10T01:30:43.894Z\",\"releaseId\":\"476050680\",\"releaseCommitSha\":\"cbafc9a3df2ffcb879d4a3437430c4c86ba6f584\"} -->"
+  },
+  {
     "tag_name": "v1.667.1",
     "prerelease": true,
     "published_at": "2026-12-10T01:21:06Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-04T07:05:45Z",
     "body": "See the assets to download this desktop release.\n\nCloud chat: an answered question card shows the question and what you answered, and a typed reply that becomes the answer stays in the thread.\n\n<!-- terminal-release-run: 47284376687 -->\n<!-- terminal-delivery: {\"key\":\"batch:106a3463c89532fda2e3c3907c148d8b0f06c071\",\"sourceSha\":\"106a3463c89532fda2e3c3907c148d8b0f06c071\",\"version\":\"1.649.9\",\"publicationDate\":\"2026-12-04T06:51:56.265Z\",\"releaseId\":\"468792559\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:106a3463c89532fda2e3c3907c148d8b0f06c071\",\"sourceSha\":\"106a3463c89532fda2e3c3907c148d8b0f06c071\",\"version\":\"1.649.9\",\"publicationDate\":\"2026-12-04T06:51:56.265Z\",\"releaseId\":\"468792559\",\"releaseCommitSha\":\"8c681fc26362b4227d3924b9fdb0985ca578ec16\"} -->"
-  },
-  {
-    "tag_name": "v1.649.8",
-    "prerelease": true,
-    "published_at": "2026-12-04T06:44:37Z",
-    "body": "See the assets to download this desktop release.\n\n`host join` on a Linux machine with less RAM than two standard slots need (such as 4 vCPUs and 16 GiB) now defaults its memory budget to what the machine holds, so the host passes doctor and becomes ready. It refuses, before enrolling, a machine too small for even 1 GiB per slot, and `host status` and `host doctor` report the default it chose and why.\n\n<!-- terminal-release-run: 47281982420 -->\n<!-- terminal-delivery: {\"key\":\"batch:a3f007194392ff22d089e82c6accf49d9d9a8d41\",\"sourceSha\":\"a3f007194392ff22d089e82c6accf49d9d9a8d41\",\"version\":\"1.649.8\",\"publicationDate\":\"2026-12-04T06:32:08.461Z\",\"releaseId\":\"468777604\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:a3f007194392ff22d089e82c6accf49d9d9a8d41\",\"sourceSha\":\"a3f007194392ff22d089e82c6accf49d9d9a8d41\",\"version\":\"1.649.8\",\"publicationDate\":\"2026-12-04T06:32:08.461Z\",\"releaseId\":\"468777604\",\"releaseCommitSha\":\"d1be0b6126109c5d798044468c7b5fe4931c95fc\"} -->"
   }
 ]
