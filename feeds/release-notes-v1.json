@@ -1,7 +1,13 @@
 [
   {
-    "tag_name": "v1.671.5",
+    "tag_name": "v1.671.6",
     "prerelease": true,
+    "published_at": "2026-12-10T20:10:24Z",
+    "body": "See the assets to download this desktop release.\n\nPublishing a plan page or handing designs to a worker no longer shows a second Google Chrome icon in the Dock. Design renders now run in their own headless Chrome on a separate, disposable profile, which closes after the last render. Agent browsing still uses the normal headed Chrome.\n\n<!-- terminal-release-run: 48634089893 -->\n<!-- terminal-delivery: {\"key\":\"batch:861b9e0b464b63c3be700356d8c3d3323783b0a0\",\"sourceSha\":\"861b9e0b464b63c3be700356d8c3d3323783b0a0\",\"version\":\"1.671.6\",\"publicationDate\":\"2026-12-10T19:57:24.128Z\",\"releaseId\":\"477249621\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:861b9e0b464b63c3be700356d8c3d3323783b0a0\",\"sourceSha\":\"861b9e0b464b63c3be700356d8c3d3323783b0a0\",\"version\":\"1.671.6\",\"publicationDate\":\"2026-12-10T19:57:24.128Z\",\"releaseId\":\"477249621\",\"releaseCommitSha\":\"ea69b2e56ce2780384fc711b3a394333ae08f2b5\"} -->"
+  },
+  {
+    "tag_name": "v1.671.5",
+    "prerelease": false,
     "published_at": "2026-12-10T09:51:08Z",
     "body": "See the assets to download this desktop release.\n\nTerminal now cleans up the files left behind when a background orchestrator launch is interrupted, which could use tens of GB of disk.\n\n<!-- terminal-release-run: 48516621483 -->\n<!-- terminal-delivery: {\"key\":\"batch:91c6c729120d1dc1d62cde6c76b2b43b110ba167\",\"sourceSha\":\"91c6c729120d1dc1d62cde6c76b2b43b110ba167\",\"version\":\"1.671.5\",\"publicationDate\":\"2026-12-10T09:39:19.622Z\",\"releaseId\":\"476446904\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:91c6c729120d1dc1d62cde6c76b2b43b110ba167\",\"sourceSha\":\"91c6c729120d1dc1d62cde6c76b2b43b110ba167\",\"version\":\"1.671.5\",\"publicationDate\":\"2026-12-10T09:39:19.622Z\",\"releaseId\":\"476446904\",\"releaseCommitSha\":\"db4d44b7e014331a7de5a1348ff8a96591b9648f\"} -->"
   },
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-04T21:30:16Z",
     "body": "See the assets to download this desktop release.\n\nExisting macOS installs now move their data folder under `~/.codepress.noindex` once, when no daemon is using it (at app start or during an update restart), so Spotlight stops indexing it. `~/.codepress-terminal` becomes a link and everything keeps working; if anything is in the way the folder stays as it is.\n\n<!-- terminal-release-run: 47426855843 -->\n<!-- terminal-delivery: {\"key\":\"batch:387eed1827afdd113ba4b800a9fd11fc6c428e4e\",\"sourceSha\":\"387eed1827afdd113ba4b800a9fd11fc6c428e4e\",\"version\":\"1.652.9\",\"publicationDate\":\"2026-12-04T21:16:38.892Z\",\"releaseId\":\"469730948\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:387eed1827afdd113ba4b800a9fd11fc6c428e4e\",\"sourceSha\":\"387eed1827afdd113ba4b800a9fd11fc6c428e4e\",\"version\":\"1.652.9\",\"publicationDate\":\"2026-12-04T21:16:38.892Z\",\"releaseId\":\"469730948\",\"releaseCommitSha\":\"3a2f5ca3e467840477c6fd11ec70f8739995c0e3\"} -->"
-  },
-  {
-    "tag_name": "v1.652.8",
-    "prerelease": true,
-    "published_at": "2026-12-04T21:06:53Z",
-    "body": "See the assets to download this desktop release.\n\nAutomations list: each automation is now a card with a trigger tile tinted by state and a strip of its last five runs, so it no longer looks like a chat row. Active filters show as removable chips under the status chips, with + Filter and an \"N of M\" count, and a new Last run filter (Failed, Succeeded, Never run).\n\nStorage cleanup after several projects land now runs once for all of them instead of once per project, and it only checks which processes are using folders when one of those projects still has a folder left. This stops the background cleanup from repeatedly scanning the whole machine and keeping the CPU busy.\n\n<!-- terminal-release-run: 47422918237 -->\n<!-- terminal-delivery: {\"key\":\"batch:1c4b801757832157db737e2c11997effb11c3552\",\"sourceSha\":\"1c4b801757832157db737e2c11997effb11c3552\",\"version\":\"1.652.8\",\"publicationDate\":\"2026-12-04T20:52:49.514Z\",\"releaseId\":\"469709184\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:1c4b801757832157db737e2c11997effb11c3552\",\"sourceSha\":\"1c4b801757832157db737e2c11997effb11c3552\",\"version\":\"1.652.8\",\"publicationDate\":\"2026-12-04T20:52:49.514Z\",\"releaseId\":\"469709184\",\"releaseCommitSha\":\"e0ca0cb31434628ba2e90acaef5161ed3d82711d\"} -->"
   }
 ]
