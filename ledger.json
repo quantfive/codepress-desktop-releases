@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "f95e0f9a167133a4f80735ff5957f9511184bf97",
+  "cursorSha": "1fbbce4d8bb4a8124a2697e6139243bceb46310e",
   "highWaterVersion": "1.671.7",
   "rows": [
     {
@@ -231727,6 +231727,13 @@
       "sourceSha": "f95e0f9a167133a4f80735ff5957f9511184bf97",
       "sourcePackageVersion": "1.671.7",
       "intentIds": []
+    },
+    {
+      "sourceSha": "1fbbce4d8bb4a8124a2697e6139243bceb46310e",
+      "sourcePackageVersion": "1.671.7",
+      "intentIds": [
+        "gateway-database-connectors-relay-copy:c6386f3e5beddc01086913032dd4c1ee9f34fe7725103173641812a9ba4a1fb3"
+      ]
     }
   ],
   "intents": [
@@ -249169,6 +249176,14 @@
       "summary": "The first-run GitHub step now finds a CodePress GitHub App that is already installed on one of your GitHub accounts but not linked to the workspace, and offers Link instead of an Install that could never finish. It checks again when you come back from GitHub, explains when the account is linked to another workspace, and offers Sign in with GitHub when CodePress can't look.",
       "sourceSha": "2e6d1dbd5a7292c722952bf3ae76b86483724399",
       "identity": "github-step-link-existing-install:1be410bb1cb4a862ece53c997cfb27afef1d05629a0b10f518dafc93a4108dd4"
+    },
+    {
+      "id": "gateway-database-connectors-relay-copy",
+      "digest": "c6386f3e5beddc01086913032dd4c1ee9f34fe7725103173641812a9ba4a1fb3",
+      "type": "patch",
+      "summary": "The team integrations relay now describes builtin PostgreSQL and MySQL database connectors as callable by local agents, matching what the backend gateway serves.",
+      "sourceSha": "1fbbce4d8bb4a8124a2697e6139243bceb46310e",
+      "identity": "gateway-database-connectors-relay-copy:c6386f3e5beddc01086913032dd4c1ee9f34fe7725103173641812a9ba4a1fb3"
     }
   ],
   "consumedIntentIds": [
