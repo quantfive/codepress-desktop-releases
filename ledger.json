@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "33de98a56fc3ae69bc1b45186fc4981ad31ed5cd",
+  "cursorSha": "85f701e5a7cbe25fd3b7609a7ed167291923c05c",
   "highWaterVersion": "1.671.1",
   "rows": [
     {
@@ -230916,6 +230916,13 @@
       "sourceSha": "33de98a56fc3ae69bc1b45186fc4981ad31ed5cd",
       "sourcePackageVersion": "1.671.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "85f701e5a7cbe25fd3b7609a7ed167291923c05c",
+      "sourcePackageVersion": "1.671.0",
+      "intentIds": [
+        "sync-card-reads-yield:3380732eb83abb01adc5d085f9b14240b629a7db05f4c19cb01d35e16d2faa26"
+      ]
     }
   ],
   "intents": [
@@ -248302,6 +248309,14 @@
       "summary": "When another of your machines refuses to start an Orchestrator project, the kickoff composer now says why in plain words, whether anything started there, and what to do next (sign in again, try again in a moment, update CodePress there, or pick another machine under Runs on). A refusal with no sentence of its own shows its reason code. Each failed remote start writes one `[remote-kickoff]` line to the log. Under Runs on, Auto now says a machine \"didn't answer in time\" when it did not answer the check for its copy of the repository, instead of saying the repository is not checked out there.",
       "sourceSha": "0766bae6ca6cbf10c6c151198cae76c344a5d298",
       "identity": "remote-start-refusal-wording:2ec35f43693950f10f377d9d6480bc231730ad6af84b177798431afcadaa8015"
+    },
+    {
+      "id": "sync-card-reads-yield",
+      "digest": "3380732eb83abb01adc5d085f9b14240b629a7db05f4c19cb01d35e16d2faa26",
+      "type": "patch",
+      "summary": "Keep the Terminal server responsive on machines with hundreds of Synced projects: project sync's reconcile pass and health check now read cards a slice at a time and let other work run between slices, instead of holding the main thread for a second or more. A new index on the Orchestrator store cuts a large project's thread read from several seconds to well under one.",
+      "sourceSha": "85f701e5a7cbe25fd3b7609a7ed167291923c05c",
+      "identity": "sync-card-reads-yield:3380732eb83abb01adc5d085f9b14240b629a7db05f4c19cb01d35e16d2faa26"
     }
   ],
   "consumedIntentIds": [
