@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "4e60ef991648919f24db65831cf6b09d4616b4ea",
-  "highWaterVersion": "1.671.3",
+  "highWaterVersion": "1.671.4",
   "rows": [
     {
       "schemaVersion": 1,
@@ -125904,6 +125904,49 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:4e60ef991648919f24db65831cf6b09d4616b4ea",
+      "kind": "main",
+      "sequence": 2978,
+      "sourceSha": "4e60ef991648919f24db65831cf6b09d4616b4ea",
+      "sourcePackageVersion": "1.671.3",
+      "version": "1.671.4",
+      "batch": {
+        "intentIds": [
+          "terminal-account-scoped-reads:c188841cc8fa538fb9c1ba6328cc12dc328c65878d94977e81e0713fc27c2466"
+        ],
+        "notesIntentIds": [
+          "terminal-account-scoped-reads:c188841cc8fa538fb9c1ba6328cc12dc328c65878d94977e81e0713fc27c2466"
+        ],
+        "throughSourceSha": "4e60ef991648919f24db65831cf6b09d4616b4ea",
+        "previousThroughSourceSha": "332dfa2beabf3eccedbdc78e365086c215beb065",
+        "baselineVersion": "1.671.3",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-10T08:55:56.123Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "48509220645",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-11T08:55:45.312Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -250732,7 +250775,8 @@
     "remote-start-refusal-wording:2ec35f43693950f10f377d9d6480bc231730ad6af84b177798431afcadaa8015",
     "sync-card-reads-yield:3380732eb83abb01adc5d085f9b14240b629a7db05f4c19cb01d35e16d2faa26",
     "window-no-per-org-reads:0c07ea8cb8dbdd9d5ae6272a9becafc6a0679452cd889c063fd9fad78cd4c259",
-    "handoff-cache-parity:287b4f1e5c45632a49e1eac19dda15f6c8457f39d6ca5002fad204f9ee7cc6eb"
+    "handoff-cache-parity:287b4f1e5c45632a49e1eac19dda15f6c8457f39d6ca5002fad204f9ee7cc6eb",
+    "terminal-account-scoped-reads:c188841cc8fa538fb9c1ba6328cc12dc328c65878d94977e81e0713fc27c2466"
   ],
-  "consumedThroughSha": "332dfa2beabf3eccedbdc78e365086c215beb065"
+  "consumedThroughSha": "4e60ef991648919f24db65831cf6b09d4616b4ea"
 }
