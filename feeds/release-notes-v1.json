@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.671.8",
+    "prerelease": true,
+    "published_at": "2026-12-10T22:10:34Z",
+    "body": "See the assets to download this desktop release.\n\nThe team integrations relay now describes builtin PostgreSQL and MySQL database connectors as callable by local agents, matching what the backend gateway serves.\n\n<!-- terminal-release-run: 48656983085 -->\n<!-- terminal-delivery: {\"key\":\"batch:1fbbce4d8bb4a8124a2697e6139243bceb46310e\",\"sourceSha\":\"1fbbce4d8bb4a8124a2697e6139243bceb46310e\",\"version\":\"1.671.8\",\"publicationDate\":\"2026-12-10T21:57:27.885Z\",\"releaseId\":\"477384272\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:1fbbce4d8bb4a8124a2697e6139243bceb46310e\",\"sourceSha\":\"1fbbce4d8bb4a8124a2697e6139243bceb46310e\",\"version\":\"1.671.8\",\"publicationDate\":\"2026-12-10T21:57:27.885Z\",\"releaseId\":\"477384272\",\"releaseCommitSha\":\"46513c9f005859b1e3b5596ac76bfde01ac4ec99\"} -->"
+  },
+  {
     "tag_name": "v1.671.7",
     "prerelease": false,
     "published_at": "2026-12-10T20:40:42Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-04T22:15:51Z",
     "body": "See the assets to download this desktop release.\n\nSix settings that have been on by default for weeks are now always on: unified credentials (the Settings → Agents switch is gone, and Settings → Computers always lists your trusted computers), renewing a revoked Claude login, a fresh tab host after a macOS logout and login, reopening a landed project for new work, Personal lease pre-rotation, and keeping leased Personal keys across your own sign-in changes. An older settings file that turned one of them off still loads, and the feature runs as on.\n\n<!-- terminal-release-run: 47434132545 -->\n<!-- terminal-delivery: {\"key\":\"batch:427795611090d26e9070065d8b0cd16b0954d1fa\",\"sourceSha\":\"427795611090d26e9070065d8b0cd16b0954d1fa\",\"version\":\"1.652.11\",\"publicationDate\":\"2026-12-04T22:01:43.972Z\",\"releaseId\":\"469770783\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:427795611090d26e9070065d8b0cd16b0954d1fa\",\"sourceSha\":\"427795611090d26e9070065d8b0cd16b0954d1fa\",\"version\":\"1.652.11\",\"publicationDate\":\"2026-12-04T22:01:43.972Z\",\"releaseId\":\"469770783\",\"releaseCommitSha\":\"6465f8e56352af1841c9d9b467cd26064ae152e6\"} -->"
-  },
-  {
-    "tag_name": "v1.652.10",
-    "prerelease": true,
-    "published_at": "2026-12-04T21:53:04Z",
-    "body": "See the assets to download this desktop release.\n\nA landed project whose cleanup is stuck is retried less and less often (10 minutes, then 20, 40 and so on, up to 6 hours) instead of every 10 minutes, and a retry that changed nothing no longer asks the storage cleanup to run again. Clean up on the project still retries it at once.\n\nAn Orchestrator project that starts with no Project folder and no session worktree is now told where it runs, and gets the Design kit (and Apps) section for the repositories it recorded when this machine has a checkout of them.\n\nWhen the project's session worktree checkout is cut off partway on a busy machine, the half-made folder is removed, so the next time the Orchestrator opens it gets its worktree instead of staying in its own folder for good.\n\nRedraw an automation's flow on the Overview tab as a laid-out graph: triggers fan in, outputs fan out, steps that run in parallel sit side by side in a labelled group, and a narrow pane shows the flow as a vertical list.\n\n<!-- terminal-release-run: 47430297881 -->\n<!-- terminal-delivery: {\"key\":\"batch:c1466471d117c743668d4659483ccbcbad694283\",\"sourceSha\":\"c1466471d117c743668d4659483ccbcbad694283\",\"version\":\"1.652.10\",\"publicationDate\":\"2026-12-04T21:38:11.279Z\",\"releaseId\":\"469750774\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:c1466471d117c743668d4659483ccbcbad694283\",\"sourceSha\":\"c1466471d117c743668d4659483ccbcbad694283\",\"version\":\"1.652.10\",\"publicationDate\":\"2026-12-04T21:38:11.279Z\",\"releaseId\":\"469750774\",\"releaseCommitSha\":\"b6e8b651f554e88ce6f3d5eeb4fe4f65078ed82a\"} -->"
   }
 ]
