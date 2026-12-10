@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "25ea38c6659a19b20bfd866a061496b14dbc2c8c",
+  "cursorSha": "12bd4974cbdfd339eeb6e8d56df7c4c0638811f8",
   "highWaterVersion": "1.670.2",
   "rows": [
     {
@@ -230655,6 +230655,13 @@
       "sourceSha": "25ea38c6659a19b20bfd866a061496b14dbc2c8c",
       "sourcePackageVersion": "1.670.2",
       "intentIds": []
+    },
+    {
+      "sourceSha": "12bd4974cbdfd339eeb6e8d56df7c4c0638811f8",
+      "sourcePackageVersion": "1.670.2",
+      "intentIds": [
+        "checkout-inspect-burst:d8a12b87dfe5b435a3e690dfed80f216c444a4d5b7ff796a79a4438173c34128"
+      ]
     }
   ],
   "intents": [
@@ -248001,6 +248008,14 @@
       "summary": "Handing off a session or moving an Orchestrator project no longer fails because the repository's commit hook rejects work in progress, Git has no name or email set, or `pnpm` is missing from your shell. Uncommitted work is now saved on the side without touching your checkout's staged files, HEAD or branch, and it arrives on the other machine as the same uncommitted changes, with no extra commit in the history. Another agent working in the same folder no longer blocks a handoff, and a project move stops the project's own helper or QA tabs in a worker's folder for you instead of refusing.",
       "sourceSha": "325dd208476a2256274a0c8290d76b3397e3ab4d",
       "identity": "handoff-temp-index-checkpoints:507ec6cceba3123e6b10ff9025ff32011b0ef394a5fe8fd8ced8339a501af332"
+    },
+    {
+      "id": "checkout-inspect-burst",
+      "digest": "d8a12b87dfe5b435a3e690dfed80f216c444a4d5b7ff796a79a4438173c34128",
+      "type": "patch",
+      "summary": "Finding a repository's checkouts on a busy machine no longer freezes Terminal for seconds: recent Project folders are inspected a few at a time, a folder outside any git checkout costs no git process, and an unchanged checkout read again moments later is answered from memory.",
+      "sourceSha": "12bd4974cbdfd339eeb6e8d56df7c4c0638811f8",
+      "identity": "checkout-inspect-burst:d8a12b87dfe5b435a3e690dfed80f216c444a4d5b7ff796a79a4438173c34128"
     }
   ],
   "consumedIntentIds": [
