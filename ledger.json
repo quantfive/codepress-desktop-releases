@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "cd760375b210f115ed7e94ba773000177a5d7486",
+  "cursorSha": "daac02d0c68c9684604f4b4e1b7c85f9e50c0016",
   "highWaterVersion": "1.672.0",
   "rows": [
     {
@@ -231892,6 +231892,13 @@
       "sourceSha": "cd760375b210f115ed7e94ba773000177a5d7486",
       "sourcePackageVersion": "1.672.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "daac02d0c68c9684604f4b4e1b7c85f9e50c0016",
+      "sourcePackageVersion": "1.672.0",
+      "intentIds": [
+        "remove-redundant-status-text:75a8bae2adb5ec609358937faea7af41e585d4bfd42e0254566411753b020b62"
+      ]
     }
   ],
   "intents": [
@@ -249358,6 +249365,14 @@
       "summary": "Agents check local mockups, plan pages and localhost pages with the new `check_page` browser tool, which renders them in a windowless Chrome at a chosen width and height and reports what overflows. Orchestrators no longer open Chrome windows or a Chrome Dock icon to check their designs.",
       "sourceSha": "107d0320a5ff247e6a1ce494e886e3eb9f54a1fd",
       "identity": "check-page-headless:0a257612808b601514ab8509475c10c07a341b04366f1912f479378bcabc9d4b"
+    },
+    {
+      "id": "remove-redundant-status-text",
+      "digest": "75a8bae2adb5ec609358937faea7af41e585d4bfd42e0254566411753b020b62",
+      "type": "patch",
+      "summary": "Screen sharing, Quick Open and the update menu drop status lines that repeated a spinner or heading already on screen. Screen readers still hear \"Loading windows...\" and \"Loading release notes\".",
+      "sourceSha": "daac02d0c68c9684604f4b4e1b7c85f9e50c0016",
+      "identity": "remove-redundant-status-text:75a8bae2adb5ec609358937faea7af41e585d4bfd42e0254566411753b020b62"
     }
   ],
   "consumedIntentIds": [
