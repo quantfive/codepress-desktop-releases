@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "f1d98be2c5366e091d04ebaa35e573a0c75a402e",
+  "cursorSha": "2e6d1dbd5a7292c722952bf3ae76b86483724399",
   "highWaterVersion": "1.671.6",
   "rows": [
     {
@@ -231610,6 +231610,13 @@
       "sourceSha": "f1d98be2c5366e091d04ebaa35e573a0c75a402e",
       "sourcePackageVersion": "1.671.6",
       "intentIds": []
+    },
+    {
+      "sourceSha": "2e6d1dbd5a7292c722952bf3ae76b86483724399",
+      "sourcePackageVersion": "1.671.6",
+      "intentIds": [
+        "github-step-link-existing-install:1be410bb1cb4a862ece53c997cfb27afef1d05629a0b10f518dafc93a4108dd4"
+      ]
     }
   ],
   "intents": [
@@ -249044,6 +249051,14 @@
       "summary": "Publishing a plan page or handing designs to a worker no longer shows a second Google Chrome icon in the Dock. Design renders now run in their own headless Chrome on a separate, disposable profile, which closes after the last render. Agent browsing still uses the normal headed Chrome.",
       "sourceSha": "861b9e0b464b63c3be700356d8c3d3323783b0a0",
       "identity": "terminal-windowless-design-renders:1be610c89c41e407684102ed2c573c881e74be09f8cb38e6a9b84fefa0ab5247"
+    },
+    {
+      "id": "github-step-link-existing-install",
+      "digest": "1be410bb1cb4a862ece53c997cfb27afef1d05629a0b10f518dafc93a4108dd4",
+      "type": "patch",
+      "summary": "The first-run GitHub step now finds a CodePress GitHub App that is already installed on one of your GitHub accounts but not linked to the workspace, and offers Link instead of an Install that could never finish. It checks again when you come back from GitHub, explains when the account is linked to another workspace, and offers Sign in with GitHub when CodePress can't look.",
+      "sourceSha": "2e6d1dbd5a7292c722952bf3ae76b86483724399",
+      "identity": "github-step-link-existing-install:1be410bb1cb4a862ece53c997cfb27afef1d05629a0b10f518dafc93a4108dd4"
     }
   ],
   "consumedIntentIds": [
