@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "c594ccfd61c2fe45f364b80b57268352fa6b775d",
-  "highWaterVersion": "1.670.0",
+  "highWaterVersion": "1.670.1",
   "rows": [
     {
       "schemaVersion": 1,
@@ -125512,6 +125512,49 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:c594ccfd61c2fe45f364b80b57268352fa6b775d",
+      "kind": "main",
+      "sequence": 2971,
+      "sourceSha": "c594ccfd61c2fe45f364b80b57268352fa6b775d",
+      "sourcePackageVersion": "1.670.0",
+      "version": "1.670.1",
+      "batch": {
+        "intentIds": [
+          "apps-icon-layout-grid:70f43f547032577a82facbd31e39c513afc955e0f43f71c3ead73ce44cd76432"
+        ],
+        "notesIntentIds": [
+          "apps-icon-layout-grid:70f43f547032577a82facbd31e39c513afc955e0f43f71c3ead73ce44cd76432"
+        ],
+        "throughSourceSha": "c594ccfd61c2fe45f364b80b57268352fa6b775d",
+        "previousThroughSourceSha": "e254a9319c360cc0b85655d1e894f7a4a83f249d",
+        "baselineVersion": "1.670.0",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-10T05:36:04.026Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "48480612409",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-11T05:35:54.046Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -249933,7 +249976,8 @@
     "reclaim-sync-handoff-pm-agy-leftovers:452a0dde8633dc03aad74393daf9053353d007a05a3a7c9185bf48a36af6eaff",
     "cow-worktree-checkouts:400e1ae5821fa80f1328a1ffcd2fbb3f0c30fc5e7134727a0e85aaca9bc9d3ed",
     "managed-clones-blobless-cleanup:1f0901cfdb06f1b191c6a96b45ffe2de70d375f435cce35a0cd2ffe1cec7f210",
-    "terminal-storage-full-coverage:af20b671c467d75e82950cfd1c012f597d3a7e976be087fc0d50fd2f5cad7048"
+    "terminal-storage-full-coverage:af20b671c467d75e82950cfd1c012f597d3a7e976be087fc0d50fd2f5cad7048",
+    "apps-icon-layout-grid:70f43f547032577a82facbd31e39c513afc955e0f43f71c3ead73ce44cd76432"
   ],
-  "consumedThroughSha": "e254a9319c360cc0b85655d1e894f7a4a83f249d"
+  "consumedThroughSha": "c594ccfd61c2fe45f364b80b57268352fa6b775d"
 }
