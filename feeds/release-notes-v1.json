@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.670.2",
+    "prerelease": true,
+    "published_at": "2026-12-10T06:07:34Z",
+    "body": "See the assets to download this desktop release.\n\nThe compaction setting now accepts a Gemini / Antigravity model exception (100,000–1,000,000 tokens), and Terminal keeps your compaction setting when one model exception is unusable, ignoring only that exception instead of falling back to the default for every agent.\n\nSupport Direct Session WebSocket Hub transport for local-device agent sessions and make-before-break dual-WebSocket handoff in chat viewers so live sessions stream across hub deploys without showing a reconnect prompt.\n\nHanding off a session or moving an Orchestrator project no longer fails because the repository's commit hook rejects work in progress, Git has no name or email set, or `pnpm` is missing from your shell. Uncommitted work is now saved on the side without touching your checkout's staged files, HEAD or branch, and it arrives on the other machine as the same uncommitted changes, with no extra commit in the history. Another agent working in the same folder no longer blocks a handoff, and a project move stops the project's own helper or QA tabs in a worker's folder for you instead of refusing.\n\n<!-- terminal-release-run: 48483131965 -->\n<!-- terminal-delivery: {\"key\":\"batch:7f4d24866b2da7e55c0022dbca5368f6540c0f66\",\"sourceSha\":\"7f4d24866b2da7e55c0022dbca5368f6540c0f66\",\"version\":\"1.670.2\",\"publicationDate\":\"2026-12-10T05:55:48.384Z\",\"releaseId\":\"476236451\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:7f4d24866b2da7e55c0022dbca5368f6540c0f66\",\"sourceSha\":\"7f4d24866b2da7e55c0022dbca5368f6540c0f66\",\"version\":\"1.670.2\",\"publicationDate\":\"2026-12-10T05:55:48.384Z\",\"releaseId\":\"476236451\",\"releaseCommitSha\":\"b485379f78dec613d3f522502d31bae09cf3fb84\"} -->"
+  },
+  {
     "tag_name": "v1.670.1",
     "prerelease": true,
     "published_at": "2026-12-10T05:47:29Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-04T17:02:44Z",
     "body": "See the assets to download this desktop release.\n\nNew passkeys are named for the browser actually used: Chrome, Firefox, Edge and Opera on iPhone and iPad, Brave, Opera and Samsung Internet everywhere, \"iPhone\" or \"iPad\" alone when the browser can't be told apart from Safari, and \"CodePress Terminal on macOS\" or \"on Windows\" for passkeys made through Terminal's own prompt.\n\n<!-- terminal-release-run: 47379450033 -->\n<!-- terminal-delivery: {\"key\":\"batch:93cc3e887caab21b9808791328c8899cc9418b74\",\"sourceSha\":\"93cc3e887caab21b9808791328c8899cc9418b74\",\"version\":\"1.652.1\",\"publicationDate\":\"2026-12-04T16:45:50.431Z\",\"releaseId\":\"469446595\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:93cc3e887caab21b9808791328c8899cc9418b74\",\"sourceSha\":\"93cc3e887caab21b9808791328c8899cc9418b74\",\"version\":\"1.652.1\",\"publicationDate\":\"2026-12-04T16:45:50.431Z\",\"releaseId\":\"469446595\",\"releaseCommitSha\":\"c3bfaf3cf4832219716789cd9a2789e33d41375b\"} -->"
-  },
-  {
-    "tag_name": "v1.652.0",
-    "prerelease": false,
-    "published_at": "2026-12-04T13:34:45Z",
-    "body": "See the assets to download this desktop release.\n\nOrganization → Team computers has a new \"Run agents in your cloud\" block at the end of the Runner pool section, for owners and admins of organizations with Self-hosted runners turned on. Connect an AWS account by pasting the Terraform module's connection output. The account's row shows its status and module updates, with Check again and Disconnect. For Google Cloud and any Linux server, create join keys: each key is shown once with its Terraform module or cloud-init file, and you can revoke it later.\n\n<!-- terminal-release-run: 47342331190 -->\n<!-- terminal-delivery: {\"key\":\"batch:2ae1c683a927830a1b92f83385aed9d6602c607e\",\"sourceSha\":\"2ae1c683a927830a1b92f83385aed9d6602c607e\",\"version\":\"1.652.0\",\"publicationDate\":\"2026-12-04T13:18:23.018Z\",\"releaseId\":\"469192310\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:2ae1c683a927830a1b92f83385aed9d6602c607e\",\"sourceSha\":\"2ae1c683a927830a1b92f83385aed9d6602c607e\",\"version\":\"1.652.0\",\"publicationDate\":\"2026-12-04T13:18:23.018Z\",\"releaseId\":\"469192310\",\"releaseCommitSha\":\"004a5af665ea3b636756a6fd0f25f762ba4d8568\"} -->"
   }
 ]
