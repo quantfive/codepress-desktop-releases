@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "2e6d1dbd5a7292c722952bf3ae76b86483724399",
-  "highWaterVersion": "1.671.6",
+  "highWaterVersion": "1.671.7",
   "rows": [
     {
       "schemaVersion": 1,
@@ -126069,6 +126069,49 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:2e6d1dbd5a7292c722952bf3ae76b86483724399",
+      "kind": "main",
+      "sequence": 2981,
+      "sourceSha": "2e6d1dbd5a7292c722952bf3ae76b86483724399",
+      "sourcePackageVersion": "1.671.6",
+      "version": "1.671.7",
+      "batch": {
+        "intentIds": [
+          "github-step-link-existing-install:1be410bb1cb4a862ece53c997cfb27afef1d05629a0b10f518dafc93a4108dd4"
+        ],
+        "notesIntentIds": [
+          "github-step-link-existing-install:1be410bb1cb4a862ece53c997cfb27afef1d05629a0b10f518dafc93a4108dd4"
+        ],
+        "throughSourceSha": "2e6d1dbd5a7292c722952bf3ae76b86483724399",
+        "previousThroughSourceSha": "861b9e0b464b63c3be700356d8c3d3323783b0a0",
+        "baselineVersion": "1.671.6",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-10T20:28:34.186Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "48640213893",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-11T20:28:22.797Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -251240,7 +251283,8 @@
     "handoff-cache-parity:287b4f1e5c45632a49e1eac19dda15f6c8457f39d6ca5002fad204f9ee7cc6eb",
     "terminal-account-scoped-reads:c188841cc8fa538fb9c1ba6328cc12dc328c65878d94977e81e0713fc27c2466",
     "terminal-sweep-abandoned-host-launches:fd65f501dc2c5fab67d1b205a1187718aaaf2f163f05d21f499f9aaec96b107c",
-    "terminal-windowless-design-renders:1be610c89c41e407684102ed2c573c881e74be09f8cb38e6a9b84fefa0ab5247"
+    "terminal-windowless-design-renders:1be610c89c41e407684102ed2c573c881e74be09f8cb38e6a9b84fefa0ab5247",
+    "github-step-link-existing-install:1be410bb1cb4a862ece53c997cfb27afef1d05629a0b10f518dafc93a4108dd4"
   ],
-  "consumedThroughSha": "861b9e0b464b63c3be700356d8c3d3323783b0a0"
+  "consumedThroughSha": "2e6d1dbd5a7292c722952bf3ae76b86483724399"
 }
