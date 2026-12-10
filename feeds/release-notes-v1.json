@@ -1,7 +1,7 @@
 [
   {
     "tag_name": "v1.668.0",
-    "prerelease": true,
+    "prerelease": false,
     "published_at": "2026-12-10T01:59:52Z",
     "body": "See the assets to download this desktop release.\n\nTerminal now frees disk space it used to keep forever once work is finished: cloud-copy snapshots the cloud refused for good, handoff repository clones nothing uses any more, agent runner runtimes a newer runtime replaced, scratch files and clones the Orchestrator only inspected with its own tools in a landed project's folder, and old step dumps and logs in Terminal's private agy homes. Conversations, transcripts, uploads, plan pages and every file the thread links to are kept.\n\nNew worktrees on macOS (APFS) and on Linux filesystems that support reflinks now share disk blocks with a clean per-repository copy instead of writing every tracked file again, so each extra worktree takes almost no new disk space and is created several times faster. Other filesystems and Windows keep the plain Git checkout, and `CODEPRESS_WORKTREE_COW=0` turns the feature off.\n\n<!-- terminal-release-run: 48451370219 -->\n<!-- terminal-delivery: {\"key\":\"batch:194355d47fb42719145a0001f0e3ce6f79bd0716\",\"sourceSha\":\"194355d47fb42719145a0001f0e3ce6f79bd0716\",\"version\":\"1.668.0\",\"publicationDate\":\"2026-12-10T01:49:24.064Z\",\"releaseId\":\"476063316\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:194355d47fb42719145a0001f0e3ce6f79bd0716\",\"sourceSha\":\"194355d47fb42719145a0001f0e3ce6f79bd0716\",\"version\":\"1.668.0\",\"publicationDate\":\"2026-12-10T01:49:24.064Z\",\"releaseId\":\"476063316\",\"releaseCommitSha\":\"6c5e9d746843a1a5a54f4030386d2c86c729758a\"} -->"
   },
