@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.673.0",
+    "prerelease": true,
+    "published_at": "2026-12-10T23:58:49Z",
+    "body": "See the assets to download this desktop release.\n\nChat, Orchestrator and shell panels drop lines that repeated what the screen already shows, such as \"No unsaved edits\" beside a disabled Save and the \"chose Previous\" chip under its own heading.\n\nAn Orchestrator can now see what another Orchestrator tried to do: `read_orchestrator_chat` takes `detail: \"inputs\"` or `\"full\"` to show each reply's tool calls with their redacted inputs, errors and results. It also reads projects in any organization you belong to (`organization`), here or on your other machines, and accepts a codepress.dev dashboard link or replica id. When a read fails it now says why: `not_found` (with the organizations searched), `not_a_member`, `personal`, `machine_offline`, `account_sign_in_needed` or `needs_update`.\n\n<!-- terminal-release-run: 48675384631 -->\n<!-- terminal-delivery: {\"key\":\"batch:d974301ecdc4aa47b422fe412273d1a6177d74eb\",\"sourceSha\":\"d974301ecdc4aa47b422fe412273d1a6177d74eb\",\"version\":\"1.673.0\",\"publicationDate\":\"2026-12-10T23:45:59.849Z\",\"releaseId\":\"477476029\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:d974301ecdc4aa47b422fe412273d1a6177d74eb\",\"sourceSha\":\"d974301ecdc4aa47b422fe412273d1a6177d74eb\",\"version\":\"1.673.0\",\"publicationDate\":\"2026-12-10T23:45:59.849Z\",\"releaseId\":\"477476029\",\"releaseCommitSha\":\"d5f75a70d48c1e8a38011fa9f9c4c5af95ae483c\"} -->"
+  },
+  {
     "tag_name": "v1.672.1",
     "prerelease": true,
     "published_at": "2026-12-10T23:40:19Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-04T23:57:30Z",
     "body": "See the assets to download this desktop release.\n\nStorage cleanup reads which processes use a folder more cheaply. On Linux it walks `/proc` instead of running a machine-wide `lsof`, which took 15–30 seconds of a full core on busy machines. On macOS the `lsof` and `ps` reads run at the lowest priority, and checks that ask while one is running share the next read instead of each starting their own.\n\nThese now stay on without reading their retired organization flags: Remote Desktop's workbench, host reachability (stay awake on mains power, power reporting and connection retries), the automation runner pool in Settings, and Orchestrator for Apps.\n\n<!-- terminal-release-run: 47448499939 -->\n<!-- terminal-delivery: {\"key\":\"batch:d3abfdfef25995d6b8bcc923e27207650cf019e7\",\"sourceSha\":\"d3abfdfef25995d6b8bcc923e27207650cf019e7\",\"version\":\"1.653.1\",\"publicationDate\":\"2026-12-04T23:43:42.368Z\",\"releaseId\":\"469847799\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:d3abfdfef25995d6b8bcc923e27207650cf019e7\",\"sourceSha\":\"d3abfdfef25995d6b8bcc923e27207650cf019e7\",\"version\":\"1.653.1\",\"publicationDate\":\"2026-12-04T23:43:42.368Z\",\"releaseId\":\"469847799\",\"releaseCommitSha\":\"3d548f4003d1c2cea0988d4018fa2db419976d7e\"} -->"
-  },
-  {
-    "tag_name": "v1.653.0",
-    "prerelease": false,
-    "published_at": "2026-12-04T23:01:38Z",
-    "body": "See the assets to download this desktop release.\n\nFilter an automation's Run history and All activity by status, trigger, time and search, with removable chips and links that keep the filters.\n\nTyping stays responsive while the Orchestrator feed and Home refresh: their reads now run off the thread that forwards keystrokes, and repository scans run far fewer git commands. Diagnostics now show keystroke-forward latency and name main-thread stalls over 100 ms.\n\n<!-- terminal-release-run: 47440860160 -->\n<!-- terminal-delivery: {\"key\":\"batch:92147f3aee9625794f53417284796803651c591a\",\"sourceSha\":\"92147f3aee9625794f53417284796803651c591a\",\"version\":\"1.653.0\",\"publicationDate\":\"2026-12-04T22:46:44.373Z\",\"releaseId\":\"469807225\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:92147f3aee9625794f53417284796803651c591a\",\"sourceSha\":\"92147f3aee9625794f53417284796803651c591a\",\"version\":\"1.653.0\",\"publicationDate\":\"2026-12-04T22:46:44.373Z\",\"releaseId\":\"469807225\",\"releaseCommitSha\":\"7c03775044f3cd6e42fc52b8db7f175d7795958f\"} -->"
   }
 ]
