@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.671.7",
+    "prerelease": true,
+    "published_at": "2026-12-10T20:40:42Z",
+    "body": "See the assets to download this desktop release.\n\nThe first-run GitHub step now finds a CodePress GitHub App that is already installed on one of your GitHub accounts but not linked to the workspace, and offers Link instead of an Install that could never finish. It checks again when you come back from GitHub, explains when the account is linked to another workspace, and offers Sign in with GitHub when CodePress can't look.\n\n<!-- terminal-release-run: 48640213893 -->\n<!-- terminal-delivery: {\"key\":\"batch:2e6d1dbd5a7292c722952bf3ae76b86483724399\",\"sourceSha\":\"2e6d1dbd5a7292c722952bf3ae76b86483724399\",\"version\":\"1.671.7\",\"publicationDate\":\"2026-12-10T20:28:34.186Z\",\"releaseId\":\"477285493\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:2e6d1dbd5a7292c722952bf3ae76b86483724399\",\"sourceSha\":\"2e6d1dbd5a7292c722952bf3ae76b86483724399\",\"version\":\"1.671.7\",\"publicationDate\":\"2026-12-10T20:28:34.186Z\",\"releaseId\":\"477285493\",\"releaseCommitSha\":\"26065f5fa244ee4ea1477ad78beb414d4d60d677\"} -->"
+  },
+  {
     "tag_name": "v1.671.6",
     "prerelease": false,
     "published_at": "2026-12-10T20:10:24Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-04T21:53:04Z",
     "body": "See the assets to download this desktop release.\n\nA landed project whose cleanup is stuck is retried less and less often (10 minutes, then 20, 40 and so on, up to 6 hours) instead of every 10 minutes, and a retry that changed nothing no longer asks the storage cleanup to run again. Clean up on the project still retries it at once.\n\nAn Orchestrator project that starts with no Project folder and no session worktree is now told where it runs, and gets the Design kit (and Apps) section for the repositories it recorded when this machine has a checkout of them.\n\nWhen the project's session worktree checkout is cut off partway on a busy machine, the half-made folder is removed, so the next time the Orchestrator opens it gets its worktree instead of staying in its own folder for good.\n\nRedraw an automation's flow on the Overview tab as a laid-out graph: triggers fan in, outputs fan out, steps that run in parallel sit side by side in a labelled group, and a narrow pane shows the flow as a vertical list.\n\n<!-- terminal-release-run: 47430297881 -->\n<!-- terminal-delivery: {\"key\":\"batch:c1466471d117c743668d4659483ccbcbad694283\",\"sourceSha\":\"c1466471d117c743668d4659483ccbcbad694283\",\"version\":\"1.652.10\",\"publicationDate\":\"2026-12-04T21:38:11.279Z\",\"releaseId\":\"469750774\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:c1466471d117c743668d4659483ccbcbad694283\",\"sourceSha\":\"c1466471d117c743668d4659483ccbcbad694283\",\"version\":\"1.652.10\",\"publicationDate\":\"2026-12-04T21:38:11.279Z\",\"releaseId\":\"469750774\",\"releaseCommitSha\":\"b6e8b651f554e88ce6f3d5eeb4fe4f65078ed82a\"} -->"
-  },
-  {
-    "tag_name": "v1.652.9",
-    "prerelease": true,
-    "published_at": "2026-12-04T21:30:16Z",
-    "body": "See the assets to download this desktop release.\n\nExisting macOS installs now move their data folder under `~/.codepress.noindex` once, when no daemon is using it (at app start or during an update restart), so Spotlight stops indexing it. `~/.codepress-terminal` becomes a link and everything keeps working; if anything is in the way the folder stays as it is.\n\n<!-- terminal-release-run: 47426855843 -->\n<!-- terminal-delivery: {\"key\":\"batch:387eed1827afdd113ba4b800a9fd11fc6c428e4e\",\"sourceSha\":\"387eed1827afdd113ba4b800a9fd11fc6c428e4e\",\"version\":\"1.652.9\",\"publicationDate\":\"2026-12-04T21:16:38.892Z\",\"releaseId\":\"469730948\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:387eed1827afdd113ba4b800a9fd11fc6c428e4e\",\"sourceSha\":\"387eed1827afdd113ba4b800a9fd11fc6c428e4e\",\"version\":\"1.652.9\",\"publicationDate\":\"2026-12-04T21:16:38.892Z\",\"releaseId\":\"469730948\",\"releaseCommitSha\":\"3a2f5ca3e467840477c6fd11ec70f8739995c0e3\"} -->"
   }
 ]
