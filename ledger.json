@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "b4440558221af3052d04df9fdde89f7271499fb3",
-  "highWaterVersion": "1.671.1",
+  "highWaterVersion": "1.671.2",
   "rows": [
     {
       "schemaVersion": 1,
@@ -125792,6 +125792,49 @@
         "dispatch": null,
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:b4440558221af3052d04df9fdde89f7271499fb3",
+      "kind": "main",
+      "sequence": 2976,
+      "sourceSha": "b4440558221af3052d04df9fdde89f7271499fb3",
+      "sourcePackageVersion": "1.671.0",
+      "version": "1.671.2",
+      "batch": {
+        "intentIds": [
+          "sync-card-reads-yield:3380732eb83abb01adc5d085f9b14240b629a7db05f4c19cb01d35e16d2faa26"
+        ],
+        "notesIntentIds": [
+          "sync-card-reads-yield:3380732eb83abb01adc5d085f9b14240b629a7db05f4c19cb01d35e16d2faa26"
+        ],
+        "throughSourceSha": "b4440558221af3052d04df9fdde89f7271499fb3",
+        "previousThroughSourceSha": "33de98a56fc3ae69bc1b45186fc4981ad31ed5cd",
+        "baselineVersion": "1.671.1",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-10T07:46:37.207Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "48498414949",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-11T07:46:26.964Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -250507,7 +250550,8 @@
     "apply-gemini-compaction-windows:f2f7724a3c20b8cf6866b31524901d07d031d92097b5389a2013332a2a851d93",
     "handoff-source-blockers-auto-heals:a9ec2db2a26cfa3952486ccf57b6984e1d9c32a3c374d0a60e7f284ad32bb2a6",
     "lifecycle-fanout-shared-projection:256f5585faa22c6e5effb6464aecee3ca0943857eee38fb449a5672cdc03ec51",
-    "remote-start-refusal-wording:2ec35f43693950f10f377d9d6480bc231730ad6af84b177798431afcadaa8015"
+    "remote-start-refusal-wording:2ec35f43693950f10f377d9d6480bc231730ad6af84b177798431afcadaa8015",
+    "sync-card-reads-yield:3380732eb83abb01adc5d085f9b14240b629a7db05f4c19cb01d35e16d2faa26"
   ],
-  "consumedThroughSha": "33de98a56fc3ae69bc1b45186fc4981ad31ed5cd"
+  "consumedThroughSha": "b4440558221af3052d04df9fdde89f7271499fb3"
 }
