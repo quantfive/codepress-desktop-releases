@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "194355d47fb42719145a0001f0e3ce6f79bd0716",
-  "highWaterVersion": "1.667.2",
+  "highWaterVersion": "1.668.0",
   "rows": [
     {
       "schemaVersion": 1,
@@ -125340,6 +125340,51 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:194355d47fb42719145a0001f0e3ce6f79bd0716",
+      "kind": "main",
+      "sequence": 2968,
+      "sourceSha": "194355d47fb42719145a0001f0e3ce6f79bd0716",
+      "sourcePackageVersion": "1.667.1",
+      "version": "1.668.0",
+      "batch": {
+        "intentIds": [
+          "reclaim-sync-handoff-pm-agy-leftovers:452a0dde8633dc03aad74393daf9053353d007a05a3a7c9185bf48a36af6eaff",
+          "cow-worktree-checkouts:400e1ae5821fa80f1328a1ffcd2fbb3f0c30fc5e7134727a0e85aaca9bc9d3ed"
+        ],
+        "notesIntentIds": [
+          "reclaim-sync-handoff-pm-agy-leftovers:452a0dde8633dc03aad74393daf9053353d007a05a3a7c9185bf48a36af6eaff",
+          "cow-worktree-checkouts:400e1ae5821fa80f1328a1ffcd2fbb3f0c30fc5e7134727a0e85aaca9bc9d3ed"
+        ],
+        "throughSourceSha": "194355d47fb42719145a0001f0e3ce6f79bd0716",
+        "previousThroughSourceSha": "1becaed572311b2161d732175597402c379ea1ce",
+        "baselineVersion": "1.667.2",
+        "type": "minor"
+      },
+      "publicationDate": "2026-12-10T01:49:24.064Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "48451370219",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-11T01:49:14.402Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -249527,7 +249572,9 @@
     "teammate-build-plan-issue:1c1b0591fef178a7bc6604c19029bd25f1b678052b83ff6c2dcddf956087eaf2",
     "teammate-start-build-card:93286139779ab4dfa422eac24c6dc755a377f4caf7fa1f8fcbef4947f5243090",
     "ptmp-logs-hook-hygiene:838d34398b01f4d1ebc85853762040ea0605dc3c7ae12c88995693b17da86621",
-    "lean-pm-session-worktrees:1d815e0aca768e2f206ddb45e243f85a04c3c3855f9a944ddfe7a0ca988e4962"
+    "lean-pm-session-worktrees:1d815e0aca768e2f206ddb45e243f85a04c3c3855f9a944ddfe7a0ca988e4962",
+    "reclaim-sync-handoff-pm-agy-leftovers:452a0dde8633dc03aad74393daf9053353d007a05a3a7c9185bf48a36af6eaff",
+    "cow-worktree-checkouts:400e1ae5821fa80f1328a1ffcd2fbb3f0c30fc5e7134727a0e85aaca9bc9d3ed"
   ],
-  "consumedThroughSha": "1becaed572311b2161d732175597402c379ea1ce"
+  "consumedThroughSha": "194355d47fb42719145a0001f0e3ce6f79bd0716"
 }
