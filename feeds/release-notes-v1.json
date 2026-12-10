@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.667.1",
+    "prerelease": true,
+    "published_at": "2026-12-10T01:21:06Z",
+    "body": "See the assets to download this desktop release.\n\nLow disk now frees settled workers' temp folders and worktrees at once instead of after 15 minutes, and cleanup removes temp folders that hold read-only test files. Finished projects' temp folders are no longer crowded out by thousands of tiny unknown folders. `terminal-worktree.log` and `sync-agent-session.log` are capped at 10 MB, and expired hook and gate state files older than 7 days are deleted.\n\n<!-- terminal-release-run: 48444395202 -->\n<!-- terminal-delivery: {\"key\":\"batch:6de5bd81d2df43d0caf729ed1116e75de22728ec\",\"sourceSha\":\"6de5bd81d2df43d0caf729ed1116e75de22728ec\",\"version\":\"1.667.1\",\"publicationDate\":\"2026-12-10T01:07:10.884Z\",\"releaseId\":\"476033958\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:6de5bd81d2df43d0caf729ed1116e75de22728ec\",\"sourceSha\":\"6de5bd81d2df43d0caf729ed1116e75de22728ec\",\"version\":\"1.667.1\",\"publicationDate\":\"2026-12-10T01:07:10.884Z\",\"releaseId\":\"476033958\",\"releaseCommitSha\":\"8cd780d10d67bdf26b411dae51a3857e904b81b4\"} -->"
+  },
+  {
     "tag_name": "v1.667.0",
     "prerelease": true,
     "published_at": "2026-12-10T00:34:14Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-04T06:44:37Z",
     "body": "See the assets to download this desktop release.\n\n`host join` on a Linux machine with less RAM than two standard slots need (such as 4 vCPUs and 16 GiB) now defaults its memory budget to what the machine holds, so the host passes doctor and becomes ready. It refuses, before enrolling, a machine too small for even 1 GiB per slot, and `host status` and `host doctor` report the default it chose and why.\n\n<!-- terminal-release-run: 47281982420 -->\n<!-- terminal-delivery: {\"key\":\"batch:a3f007194392ff22d089e82c6accf49d9d9a8d41\",\"sourceSha\":\"a3f007194392ff22d089e82c6accf49d9d9a8d41\",\"version\":\"1.649.8\",\"publicationDate\":\"2026-12-04T06:32:08.461Z\",\"releaseId\":\"468777604\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:a3f007194392ff22d089e82c6accf49d9d9a8d41\",\"sourceSha\":\"a3f007194392ff22d089e82c6accf49d9d9a8d41\",\"version\":\"1.649.8\",\"publicationDate\":\"2026-12-04T06:32:08.461Z\",\"releaseId\":\"468777604\",\"releaseCommitSha\":\"d1be0b6126109c5d798044468c7b5fe4931c95fc\"} -->"
-  },
-  {
-    "tag_name": "v1.649.7",
-    "prerelease": false,
-    "published_at": "2026-12-04T04:02:05Z",
-    "body": "See the assets to download this desktop release.\n\nCloud chats and the Orchestrator stream in Terminal now always connect over the WebSocket. The SSE transport behind the Lean Runner SSE flag is gone, so a chat that started on SSE reopens over the WebSocket.\n\n<!-- terminal-release-run: 47262071986 -->\n<!-- terminal-delivery: {\"key\":\"batch:3b2ea4afc18d8257be0cf14ad93413fa6327a7e1\",\"sourceSha\":\"3b2ea4afc18d8257be0cf14ad93413fa6327a7e1\",\"version\":\"1.649.7\",\"publicationDate\":\"2026-12-04T03:50:33.559Z\",\"releaseId\":\"468667231\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:3b2ea4afc18d8257be0cf14ad93413fa6327a7e1\",\"sourceSha\":\"3b2ea4afc18d8257be0cf14ad93413fa6327a7e1\",\"version\":\"1.649.7\",\"publicationDate\":\"2026-12-04T03:50:33.559Z\",\"releaseId\":\"468667231\",\"releaseCommitSha\":\"61b88bcad878b4e1e114691f66abcc619236188d\"} -->"
   }
 ]
