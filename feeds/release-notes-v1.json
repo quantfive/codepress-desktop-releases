@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.670.0",
+    "prerelease": true,
+    "published_at": "2026-12-10T05:01:17Z",
+    "body": "See the assets to download this desktop release.\n\nSettings → Storage now shows managed repository clones and Terminal's own data (SQLite databases, runtime generations, sync and handoff folders) in the usage bar and a new card, measures busy projects first, and lets you switch Managed repository clones cleanup and its minimum age. Terminal's large SQLite databases now switch to incremental vacuum up to 4 GiB when the disk has room, and usage events older than 90 days that the cloud already holds are pruned.\n\n<!-- terminal-release-run: 48474498798 -->\n<!-- terminal-delivery: {\"key\":\"batch:e254a9319c360cc0b85655d1e894f7a4a83f249d\",\"sourceSha\":\"e254a9319c360cc0b85655d1e894f7a4a83f249d\",\"version\":\"1.670.0\",\"publicationDate\":\"2026-12-10T04:49:24.232Z\",\"releaseId\":\"476189852\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:e254a9319c360cc0b85655d1e894f7a4a83f249d\",\"sourceSha\":\"e254a9319c360cc0b85655d1e894f7a4a83f249d\",\"version\":\"1.670.0\",\"publicationDate\":\"2026-12-10T04:49:24.232Z\",\"releaseId\":\"476189852\",\"releaseCommitSha\":\"d80770c275328cddd012058b6cb31f9f96b407b6\"} -->"
+  },
+  {
     "tag_name": "v1.669.0",
     "prerelease": false,
     "published_at": "2026-12-10T03:49:10Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-04T12:46:27Z",
     "body": "See the assets to download this desktop release.\n\nLinux servers can join a runner pool unattended with a pool join key: `codepress-terminal host join` reads the key from `CODEPRESS_HOST_JOIN_KEY` or stdin and uses the backend's pinned runner image, so `--runner-image` is optional. With `--ephemeral`, stopping the host service drains it for up to 10 minutes (`CODEPRESS_HOST_SHUTDOWN_DRAIN_SECONDS`) and then leaves the pool, and a server the pool retired joins again with its stored key when it next starts. `codepress.dev/terminal/host-bootstrap.sh` installs the CLI and joins in one step from cloud-init.\n\n<!-- terminal-release-run: 47334322819 -->\n<!-- terminal-delivery: {\"key\":\"batch:cb0f884543c7f964240b83b153a349ed48f7fa9c\",\"sourceSha\":\"cb0f884543c7f964240b83b153a349ed48f7fa9c\",\"version\":\"1.651.0\",\"publicationDate\":\"2026-12-04T12:27:31.651Z\",\"releaseId\":\"469135315\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:cb0f884543c7f964240b83b153a349ed48f7fa9c\",\"sourceSha\":\"cb0f884543c7f964240b83b153a349ed48f7fa9c\",\"version\":\"1.651.0\",\"publicationDate\":\"2026-12-04T12:27:31.651Z\",\"releaseId\":\"469135315\",\"releaseCommitSha\":\"b46a87e7b05587d689c2a136f04f9437735189cd\"} -->"
-  },
-  {
-    "tag_name": "v1.650.0",
-    "prerelease": false,
-    "published_at": "2026-12-04T08:43:45Z",
-    "body": "See the assets to download this desktop release.\n\nLinux capacity hosts can join with `codepress host join --slots auto`. The host then admits agents by CPU, memory, disk and pressure instead of a fixed slot count, and shows how many agents it expects to hold before it enrolls.\n\n<!-- terminal-release-run: 47298246331 -->\n<!-- terminal-delivery: {\"key\":\"batch:5c40ad7d68e5441463a2d61c3c92e9507598fed7\",\"sourceSha\":\"5c40ad7d68e5441463a2d61c3c92e9507598fed7\",\"version\":\"1.650.0\",\"publicationDate\":\"2026-12-04T08:32:02.436Z\",\"releaseId\":\"468880459\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:5c40ad7d68e5441463a2d61c3c92e9507598fed7\",\"sourceSha\":\"5c40ad7d68e5441463a2d61c3c92e9507598fed7\",\"version\":\"1.650.0\",\"publicationDate\":\"2026-12-04T08:32:02.436Z\",\"releaseId\":\"468880459\",\"releaseCommitSha\":\"dc9d22e771cd3a16aacc7b02e462cc68715bcc4b\"} -->"
   }
 ]
