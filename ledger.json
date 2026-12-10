@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "6de5bd81d2df43d0caf729ed1116e75de22728ec",
-  "highWaterVersion": "1.667.0",
+  "highWaterVersion": "1.667.1",
   "rows": [
     {
       "schemaVersion": 1,
@@ -125230,6 +125230,49 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:6de5bd81d2df43d0caf729ed1116e75de22728ec",
+      "kind": "main",
+      "sequence": 2966,
+      "sourceSha": "6de5bd81d2df43d0caf729ed1116e75de22728ec",
+      "sourcePackageVersion": "1.667.0",
+      "version": "1.667.1",
+      "batch": {
+        "intentIds": [
+          "ptmp-logs-hook-hygiene:838d34398b01f4d1ebc85853762040ea0605dc3c7ae12c88995693b17da86621"
+        ],
+        "notesIntentIds": [
+          "ptmp-logs-hook-hygiene:838d34398b01f4d1ebc85853762040ea0605dc3c7ae12c88995693b17da86621"
+        ],
+        "throughSourceSha": "6de5bd81d2df43d0caf729ed1116e75de22728ec",
+        "previousThroughSourceSha": "8040d47b881fca304e444f30875e418c7c78ebe7",
+        "baselineVersion": "1.667.0",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-10T01:07:10.884Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "48444395202",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-11T01:06:56.792Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -249335,7 +249378,8 @@
     "codex-mcp-leak-stop:78fcf6cdb17d615c584a75ae604f964f2f05739833627d9aa684c092ae5a38cf",
     "teammate-build-receiver:e17b12fbad60c8508e516f3dfb2312eaeaba33bd45672e2e1e1d6f7317a0f760",
     "teammate-build-plan-issue:1c1b0591fef178a7bc6604c19029bd25f1b678052b83ff6c2dcddf956087eaf2",
-    "teammate-start-build-card:93286139779ab4dfa422eac24c6dc755a377f4caf7fa1f8fcbef4947f5243090"
+    "teammate-start-build-card:93286139779ab4dfa422eac24c6dc755a377f4caf7fa1f8fcbef4947f5243090",
+    "ptmp-logs-hook-hygiene:838d34398b01f4d1ebc85853762040ea0605dc3c7ae12c88995693b17da86621"
   ],
-  "consumedThroughSha": "8040d47b881fca304e444f30875e418c7c78ebe7"
+  "consumedThroughSha": "6de5bd81d2df43d0caf729ed1116e75de22728ec"
 }
