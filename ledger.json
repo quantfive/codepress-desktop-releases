@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "8fefe756998c8d74a828ae36fdb2a70291a1e693",
+  "cursorSha": "e254a9319c360cc0b85655d1e894f7a4a83f249d",
   "highWaterVersion": "1.669.0",
   "rows": [
     {
@@ -230326,6 +230326,18 @@
       "sourceSha": "8fefe756998c8d74a828ae36fdb2a70291a1e693",
       "sourcePackageVersion": "1.669.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "63114e7ae6f5faead42dc8af8505fe0d6b49311e",
+      "sourcePackageVersion": "1.669.0",
+      "intentIds": [
+        "terminal-storage-full-coverage:af20b671c467d75e82950cfd1c012f597d3a7e976be087fc0d50fd2f5cad7048"
+      ]
+    },
+    {
+      "sourceSha": "e254a9319c360cc0b85655d1e894f7a4a83f249d",
+      "sourcePackageVersion": "1.669.0",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -247632,6 +247644,14 @@
       "summary": "Terminal's own repository clones now use much less disk. New clones made with gh skip historical file contents and fetch them on demand (falling back to a full clone when the server refuses; `CODEPRESS_MANAGED_CLONE_FILTER=none` turns this off). Storage cleanup gains a managed clones target, on by default: a clone no open project or chat uses, with no attached worktree, nothing running in it and no use for 14 days (1–365, configurable) is removed and cloned again when next needed. A clone holding uncommitted or unpushed work is listed under Kept instead, removable with Remove, and a kept clone's own `.turbo` and `node_modules` folders are freed while nothing uses them.",
       "sourceSha": "232f1457b5b31023a09ec56831095084cfd295a5",
       "identity": "managed-clones-blobless-cleanup:1f0901cfdb06f1b191c6a96b45ffe2de70d375f435cce35a0cd2ffe1cec7f210"
+    },
+    {
+      "id": "terminal-storage-full-coverage",
+      "digest": "af20b671c467d75e82950cfd1c012f597d3a7e976be087fc0d50fd2f5cad7048",
+      "type": "minor",
+      "summary": "Settings → Storage now shows managed repository clones and Terminal's own data (SQLite databases, runtime generations, sync and handoff folders) in the usage bar and a new card, measures busy projects first, and lets you switch Managed repository clones cleanup and its minimum age. Terminal's large SQLite databases now switch to incremental vacuum up to 4 GiB when the disk has room, and usage events older than 90 days that the cloud already holds are pruned.",
+      "sourceSha": "63114e7ae6f5faead42dc8af8505fe0d6b49311e",
+      "identity": "terminal-storage-full-coverage:af20b671c467d75e82950cfd1c012f597d3a7e976be087fc0d50fd2f5cad7048"
     }
   ],
   "consumedIntentIds": [
