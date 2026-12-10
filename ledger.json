@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "1fa008a501090abadb36f572765d8a62404c5e9c",
+  "cursorSha": "6a1c69b7630e21267e4d1ac6c16f6eba837a305f",
   "highWaterVersion": "1.667.2",
   "rows": [
     {
@@ -230047,6 +230047,13 @@
       "sourceSha": "1fa008a501090abadb36f572765d8a62404c5e9c",
       "sourcePackageVersion": "1.667.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "6a1c69b7630e21267e4d1ac6c16f6eba837a305f",
+      "sourcePackageVersion": "1.667.1",
+      "intentIds": [
+        "cow-worktree-checkouts:400e1ae5821fa80f1328a1ffcd2fbb3f0c30fc5e7134727a0e85aaca9bc9d3ed"
+      ]
     }
   ],
   "intents": [
@@ -247337,6 +247344,14 @@
       "summary": "Terminal now frees disk space it used to keep forever once work is finished: cloud-copy snapshots the cloud refused for good, handoff repository clones nothing uses any more, agent runner runtimes a newer runtime replaced, scratch files and clones the Orchestrator only inspected with its own tools in a landed project's folder, and old step dumps and logs in Terminal's private agy homes. Conversations, transcripts, uploads, plan pages and every file the thread links to are kept.",
       "sourceSha": "7e7d01b1c82a5e169dd25572c84b35c0b92d665c",
       "identity": "reclaim-sync-handoff-pm-agy-leftovers:452a0dde8633dc03aad74393daf9053353d007a05a3a7c9185bf48a36af6eaff"
+    },
+    {
+      "id": "cow-worktree-checkouts",
+      "digest": "400e1ae5821fa80f1328a1ffcd2fbb3f0c30fc5e7134727a0e85aaca9bc9d3ed",
+      "type": "minor",
+      "summary": "New worktrees on macOS (APFS) and on Linux filesystems that support reflinks now share disk blocks with a clean per-repository copy instead of writing every tracked file again, so each extra worktree takes almost no new disk space and is created several times faster. Other filesystems and Windows keep the plain Git checkout, and `CODEPRESS_WORKTREE_COW=0` turns the feature off.",
+      "sourceSha": "6a1c69b7630e21267e4d1ac6c16f6eba837a305f",
+      "identity": "cow-worktree-checkouts:400e1ae5821fa80f1328a1ffcd2fbb3f0c30fc5e7134727a0e85aaca9bc9d3ed"
     }
   ],
   "consumedIntentIds": [
