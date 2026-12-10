@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.671.0",
+    "prerelease": true,
+    "published_at": "2026-12-10T07:11:15Z",
+    "body": "See the assets to download this desktop release.\n\nGemini workers and the Gemini Orchestrator now compact at your saved window (or the 400,000 default) on Antigravity CLI 1.5.15 and later. Settings shows the window that applies and the agy version it was verified on.\n\nHand off no longer marks a healthy machine \"Can't take it\" when the project or chat itself can't move (a transfer already running, a worker that can't be carried, a chat whose conversation can't travel): it says why once, above the machines, with Check again, and the button reads \"This project can't hand off right now.\" When a machine really can't take it, Auto now skips it and picks the next machine that can, then Cloud, and Hand off for a Local Chat offers Auto too.\n\n<!-- terminal-release-run: 48491721779 -->\n<!-- terminal-delivery: {\"key\":\"batch:65ce4bd49dcc71e6b8585fcfe4c3fb84490ae7b7\",\"sourceSha\":\"65ce4bd49dcc71e6b8585fcfe4c3fb84490ae7b7\",\"version\":\"1.671.0\",\"publicationDate\":\"2026-12-10T06:59:25.485Z\",\"releaseId\":\"476286049\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:65ce4bd49dcc71e6b8585fcfe4c3fb84490ae7b7\",\"sourceSha\":\"65ce4bd49dcc71e6b8585fcfe4c3fb84490ae7b7\",\"version\":\"1.671.0\",\"publicationDate\":\"2026-12-10T06:59:25.485Z\",\"releaseId\":\"476286049\",\"releaseCommitSha\":\"f8e8a577026c92f43ac840d1ee49f2527e274398\"} -->"
+  },
+  {
     "tag_name": "v1.670.3",
     "prerelease": true,
     "published_at": "2026-12-10T06:51:49Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-04T18:24:44Z",
     "body": "See the assets to download this desktop release.\n\nA Linux server that joins a runner pool now brings its host service online on a stock image without the `libatomic1` package: `host join` installs the libraries the CLI's Node ships with (libatomic) next to the service's copy of Node, and `host leave` removes them.\n\n<!-- terminal-release-run: 47394574841 -->\n<!-- terminal-delivery: {\"key\":\"batch:00797370c327ef20fb02cf83d901b93f6bbc26f1\",\"sourceSha\":\"00797370c327ef20fb02cf83d901b93f6bbc26f1\",\"version\":\"1.652.3\",\"publicationDate\":\"2026-12-04T18:09:30.798Z\",\"releaseId\":\"469540251\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:00797370c327ef20fb02cf83d901b93f6bbc26f1\",\"sourceSha\":\"00797370c327ef20fb02cf83d901b93f6bbc26f1\",\"version\":\"1.652.3\",\"publicationDate\":\"2026-12-04T18:09:30.798Z\",\"releaseId\":\"469540251\",\"releaseCommitSha\":\"e75442b2c9cf51bb544b6c6bb618cf9907880778\"} -->"
-  },
-  {
-    "tag_name": "v1.652.2",
-    "prerelease": false,
-    "published_at": "2026-12-04T17:43:25Z",
-    "body": "See the assets to download this desktop release.\n\nSettings → Account → Two-factor sign-in now opens each setup step, Confirm it's you and any error inside the row whose button started it, scrolled into view, instead of under all three rows.\n\n<!-- terminal-release-run: 47386695678 -->\n<!-- terminal-delivery: {\"key\":\"batch:6f2371169152ee3272265eba98cc42008b6a4795\",\"sourceSha\":\"6f2371169152ee3272265eba98cc42008b6a4795\",\"version\":\"1.652.2\",\"publicationDate\":\"2026-12-04T17:25:28.031Z\",\"releaseId\":\"469492781\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:6f2371169152ee3272265eba98cc42008b6a4795\",\"sourceSha\":\"6f2371169152ee3272265eba98cc42008b6a4795\",\"version\":\"1.652.2\",\"publicationDate\":\"2026-12-04T17:25:28.031Z\",\"releaseId\":\"469492781\",\"releaseCommitSha\":\"5a2cabbd41e91b86d0fc7eb4d2cec389f3dc9b4a\"} -->"
   }
 ]
