@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.671.5",
+    "prerelease": true,
+    "published_at": "2026-12-10T09:51:08Z",
+    "body": "See the assets to download this desktop release.\n\nTerminal now cleans up the files left behind when a background orchestrator launch is interrupted, which could use tens of GB of disk.\n\n<!-- terminal-release-run: 48516621483 -->\n<!-- terminal-delivery: {\"key\":\"batch:91c6c729120d1dc1d62cde6c76b2b43b110ba167\",\"sourceSha\":\"91c6c729120d1dc1d62cde6c76b2b43b110ba167\",\"version\":\"1.671.5\",\"publicationDate\":\"2026-12-10T09:39:19.622Z\",\"releaseId\":\"476446904\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:91c6c729120d1dc1d62cde6c76b2b43b110ba167\",\"sourceSha\":\"91c6c729120d1dc1d62cde6c76b2b43b110ba167\",\"version\":\"1.671.5\",\"publicationDate\":\"2026-12-10T09:39:19.622Z\",\"releaseId\":\"476446904\",\"releaseCommitSha\":\"db4d44b7e014331a7de5a1348ff8a96591b9648f\"} -->"
+  },
+  {
     "tag_name": "v1.671.4",
     "prerelease": false,
     "published_at": "2026-12-10T09:09:09Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-04T21:06:53Z",
     "body": "See the assets to download this desktop release.\n\nAutomations list: each automation is now a card with a trigger tile tinted by state and a strip of its last five runs, so it no longer looks like a chat row. Active filters show as removable chips under the status chips, with + Filter and an \"N of M\" count, and a new Last run filter (Failed, Succeeded, Never run).\n\nStorage cleanup after several projects land now runs once for all of them instead of once per project, and it only checks which processes are using folders when one of those projects still has a folder left. This stops the background cleanup from repeatedly scanning the whole machine and keeping the CPU busy.\n\n<!-- terminal-release-run: 47422918237 -->\n<!-- terminal-delivery: {\"key\":\"batch:1c4b801757832157db737e2c11997effb11c3552\",\"sourceSha\":\"1c4b801757832157db737e2c11997effb11c3552\",\"version\":\"1.652.8\",\"publicationDate\":\"2026-12-04T20:52:49.514Z\",\"releaseId\":\"469709184\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:1c4b801757832157db737e2c11997effb11c3552\",\"sourceSha\":\"1c4b801757832157db737e2c11997effb11c3552\",\"version\":\"1.652.8\",\"publicationDate\":\"2026-12-04T20:52:49.514Z\",\"releaseId\":\"469709184\",\"releaseCommitSha\":\"e0ca0cb31434628ba2e90acaef5161ed3d82711d\"} -->"
-  },
-  {
-    "tag_name": "v1.652.7",
-    "prerelease": true,
-    "published_at": "2026-12-04T20:43:52Z",
-    "body": "See the assets to download this desktop release.\n\nOn a Mac that is overloaded, agent and test work in tabs you are not looking at now runs at background priority until the load eases, so typing and the window stay responsive. The \"Slow agents when the CPU is overloaded or hot\" setting turns this off too.\n\n<!-- terminal-release-run: 47419124111 -->\n<!-- terminal-delivery: {\"key\":\"batch:e847349435c54fb4205c3b951c7d83f8b0fc9bc4\",\"sourceSha\":\"e847349435c54fb4205c3b951c7d83f8b0fc9bc4\",\"version\":\"1.652.7\",\"publicationDate\":\"2026-12-04T20:30:20.093Z\",\"releaseId\":\"469685961\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:e847349435c54fb4205c3b951c7d83f8b0fc9bc4\",\"sourceSha\":\"e847349435c54fb4205c3b951c7d83f8b0fc9bc4\",\"version\":\"1.652.7\",\"publicationDate\":\"2026-12-04T20:30:20.093Z\",\"releaseId\":\"469685961\",\"releaseCommitSha\":\"94553050a415409b6768a5a91b4a268f50d4ba23\"} -->"
   }
 ]
