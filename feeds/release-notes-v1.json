@@ -1,7 +1,7 @@
 [
   {
     "tag_name": "v1.669.0",
-    "prerelease": true,
+    "prerelease": false,
     "published_at": "2026-12-10T03:49:10Z",
     "body": "See the assets to download this desktop release.\n\nTerminal's own repository clones now use much less disk. New clones made with gh skip historical file contents and fetch them on demand (falling back to a full clone when the server refuses; `CODEPRESS_MANAGED_CLONE_FILTER=none` turns this off). Storage cleanup gains a managed clones target, on by default: a clone no open project or chat uses, with no attached worktree, nothing running in it and no use for 14 days (1–365, configurable) is removed and cloned again when next needed. A clone holding uncommitted or unpushed work is listed under Kept instead, removable with Remove, and a kept clone's own `.turbo` and `node_modules` folders are freed while nothing uses them.\n\n<!-- terminal-release-run: 48465767654 -->\n<!-- terminal-delivery: {\"key\":\"batch:232f1457b5b31023a09ec56831095084cfd295a5\",\"sourceSha\":\"232f1457b5b31023a09ec56831095084cfd295a5\",\"version\":\"1.669.0\",\"publicationDate\":\"2026-12-10T03:27:43.837Z\",\"releaseId\":\"476139945\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:232f1457b5b31023a09ec56831095084cfd295a5\",\"sourceSha\":\"232f1457b5b31023a09ec56831095084cfd295a5\",\"version\":\"1.669.0\",\"publicationDate\":\"2026-12-10T03:27:43.837Z\",\"releaseId\":\"476139945\",\"releaseCommitSha\":\"1363ada260395ac35bed6ca796bfa4e03669182a\"} -->"
   },
