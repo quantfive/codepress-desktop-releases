@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.671.1",
+    "prerelease": true,
+    "published_at": "2026-12-10T07:37:46Z",
+    "body": "See the assets to download this desktop release.\n\nA busy machine's Terminal server no longer freezes for seconds while fleet workers' turns end: a burst of agent hook events now checks every fleet worker once, against one shared view of the machine's agents, instead of rebuilding that view for each worker. A slow check is named `fleet:worker-lifecycle-fanout` in the event-loop long-task log.\n\nWhen another of your machines refuses to start an Orchestrator project, the kickoff composer now says why in plain words, whether anything started there, and what to do next (sign in again, try again in a moment, update CodePress there, or pick another machine under Runs on). A refusal with no sentence of its own shows its reason code. Each failed remote start writes one `[remote-kickoff]` line to the log. Under Runs on, Auto now says a machine \"didn't answer in time\" when it did not answer the check for its copy of the repository, instead of saying the repository is not checked out there.\n\n<!-- terminal-release-run: 48495375243 -->\n<!-- terminal-delivery: {\"key\":\"batch:33de98a56fc3ae69bc1b45186fc4981ad31ed5cd\",\"sourceSha\":\"33de98a56fc3ae69bc1b45186fc4981ad31ed5cd\",\"version\":\"1.671.1\",\"publicationDate\":\"2026-12-10T07:25:16.304Z\",\"releaseId\":\"476308363\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:33de98a56fc3ae69bc1b45186fc4981ad31ed5cd\",\"sourceSha\":\"33de98a56fc3ae69bc1b45186fc4981ad31ed5cd\",\"version\":\"1.671.1\",\"publicationDate\":\"2026-12-10T07:25:16.304Z\",\"releaseId\":\"476308363\",\"releaseCommitSha\":\"2fd7a1e8f2d17cd2011de395192618eb3e24e05c\"} -->"
+  },
+  {
     "tag_name": "v1.671.0",
     "prerelease": true,
     "published_at": "2026-12-10T07:11:15Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-04T18:50:17Z",
     "body": "See the assets to download this desktop release.\n\nA Linux pool host that re-joins with its stored join key after being retired now comes back online: its next start moves the guest network to the new host instead of failing with \"Network ownership does not match this host\".\n\n<!-- terminal-release-run: 47398895862 -->\n<!-- terminal-delivery: {\"key\":\"batch:a48e1957e70d9c1df26568c56ce53ac5749fca8d\",\"sourceSha\":\"a48e1957e70d9c1df26568c56ce53ac5749fca8d\",\"version\":\"1.652.4\",\"publicationDate\":\"2026-12-04T18:33:38.148Z\",\"releaseId\":\"469566775\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:a48e1957e70d9c1df26568c56ce53ac5749fca8d\",\"sourceSha\":\"a48e1957e70d9c1df26568c56ce53ac5749fca8d\",\"version\":\"1.652.4\",\"publicationDate\":\"2026-12-04T18:33:38.148Z\",\"releaseId\":\"469566775\",\"releaseCommitSha\":\"9917a2530619096e8a1ae01ab4ec15891632231f\"} -->"
-  },
-  {
-    "tag_name": "v1.652.3",
-    "prerelease": true,
-    "published_at": "2026-12-04T18:24:44Z",
-    "body": "See the assets to download this desktop release.\n\nA Linux server that joins a runner pool now brings its host service online on a stock image without the `libatomic1` package: `host join` installs the libraries the CLI's Node ships with (libatomic) next to the service's copy of Node, and `host leave` removes them.\n\n<!-- terminal-release-run: 47394574841 -->\n<!-- terminal-delivery: {\"key\":\"batch:00797370c327ef20fb02cf83d901b93f6bbc26f1\",\"sourceSha\":\"00797370c327ef20fb02cf83d901b93f6bbc26f1\",\"version\":\"1.652.3\",\"publicationDate\":\"2026-12-04T18:09:30.798Z\",\"releaseId\":\"469540251\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:00797370c327ef20fb02cf83d901b93f6bbc26f1\",\"sourceSha\":\"00797370c327ef20fb02cf83d901b93f6bbc26f1\",\"version\":\"1.652.3\",\"publicationDate\":\"2026-12-04T18:09:30.798Z\",\"releaseId\":\"469540251\",\"releaseCommitSha\":\"e75442b2c9cf51bb544b6c6bb618cf9907880778\"} -->"
   }
 ]
