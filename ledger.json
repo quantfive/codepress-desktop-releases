@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "0ec971317b723fc39429c19032620c224abe9aa7",
+  "cursorSha": "6de5bd81d2df43d0caf729ed1116e75de22728ec",
   "highWaterVersion": "1.667.0",
   "rows": [
     {
@@ -229889,6 +229889,18 @@
       "sourceSha": "0ec971317b723fc39429c19032620c224abe9aa7",
       "sourcePackageVersion": "1.667.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "fdff18937c6218addc87f066b7301c58ecd852b0",
+      "sourcePackageVersion": "1.667.0",
+      "intentIds": [
+        "ptmp-logs-hook-hygiene:838d34398b01f4d1ebc85853762040ea0605dc3c7ae12c88995693b17da86621"
+      ]
+    },
+    {
+      "sourceSha": "6de5bd81d2df43d0caf729ed1116e75de22728ec",
+      "sourcePackageVersion": "1.667.0",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -247155,6 +247167,14 @@
       "summary": "A teammate reading a Team project that is waiting on its plan approval now sees a Ready to build card above their composer. They can start the build from there, ask for changes, or open the design. If the owner's machine is offline, or its Terminal needs an update, the card says so.",
       "sourceSha": "8040d47b881fca304e444f30875e418c7c78ebe7",
       "identity": "teammate-start-build-card:93286139779ab4dfa422eac24c6dc755a377f4caf7fa1f8fcbef4947f5243090"
+    },
+    {
+      "id": "ptmp-logs-hook-hygiene",
+      "digest": "838d34398b01f4d1ebc85853762040ea0605dc3c7ae12c88995693b17da86621",
+      "type": "patch",
+      "summary": "Low disk now frees settled workers' temp folders and worktrees at once instead of after 15 minutes, and cleanup removes temp folders that hold read-only test files. Finished projects' temp folders are no longer crowded out by thousands of tiny unknown folders. `terminal-worktree.log` and `sync-agent-session.log` are capped at 10 MB, and expired hook and gate state files older than 7 days are deleted.",
+      "sourceSha": "fdff18937c6218addc87f066b7301c58ecd852b0",
+      "identity": "ptmp-logs-hook-hygiene:838d34398b01f4d1ebc85853762040ea0605dc3c7ae12c88995693b17da86621"
     }
   ],
   "consumedIntentIds": [
