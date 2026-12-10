@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "0356ab1c6c863a117cae6a1b45ed37992285df89",
+  "cursorSha": "325dd208476a2256274a0c8290d76b3397e3ab4d",
   "highWaterVersion": "1.670.1",
   "rows": [
     {
@@ -230536,6 +230536,13 @@
       "sourceSha": "0356ab1c6c863a117cae6a1b45ed37992285df89",
       "sourcePackageVersion": "1.670.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "325dd208476a2256274a0c8290d76b3397e3ab4d",
+      "sourcePackageVersion": "1.670.0",
+      "intentIds": [
+        "handoff-temp-index-checkpoints:507ec6cceba3123e6b10ff9025ff32011b0ef394a5fe8fd8ced8339a501af332"
+      ]
     }
   ],
   "intents": [
@@ -247874,6 +247881,14 @@
       "summary": "Support Direct Session WebSocket Hub transport for local-device agent sessions and make-before-break dual-WebSocket handoff in chat viewers so live sessions stream across hub deploys without showing a reconnect prompt.",
       "sourceSha": "e4b10e743e5a44e5131bcdffc7b1da885079a52e",
       "identity": "runner-ws-hub-cutover:5bcbd1759180bc5bbf6652548df77d9a2e64cb4b246ddd699ff171fef831a4e5"
+    },
+    {
+      "id": "handoff-temp-index-checkpoints",
+      "digest": "507ec6cceba3123e6b10ff9025ff32011b0ef394a5fe8fd8ced8339a501af332",
+      "type": "patch",
+      "summary": "Handing off a session or moving an Orchestrator project no longer fails because the repository's commit hook rejects work in progress, Git has no name or email set, or `pnpm` is missing from your shell. Uncommitted work is now saved on the side without touching your checkout's staged files, HEAD or branch, and it arrives on the other machine as the same uncommitted changes, with no extra commit in the history. Another agent working in the same folder no longer blocks a handoff, and a project move stops the project's own helper or QA tabs in a worker's folder for you instead of refusing.",
+      "sourceSha": "325dd208476a2256274a0c8290d76b3397e3ab4d",
+      "identity": "handoff-temp-index-checkpoints:507ec6cceba3123e6b10ff9025ff32011b0ef394a5fe8fd8ced8339a501af332"
     }
   ],
   "consumedIntentIds": [
