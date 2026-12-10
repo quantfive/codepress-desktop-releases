@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "7252f4f40d7c355bfa7bdce68dc75fee5aa315f4",
+  "cursorSha": "61b40e123190196dfeb7d5db4d5a3b9027c78150",
   "highWaterVersion": "1.671.2",
   "rows": [
     {
@@ -231007,6 +231007,18 @@
       "intentIds": [
         "window-no-per-org-reads:0c07ea8cb8dbdd9d5ae6272a9becafc6a0679452cd889c063fd9fad78cd4c259"
       ]
+    },
+    {
+      "sourceSha": "4054ffe1f84667672e931f89491d58c113b5e389",
+      "sourcePackageVersion": "1.671.0",
+      "intentIds": [
+        "handoff-cache-parity:287b4f1e5c45632a49e1eac19dda15f6c8457f39d6ca5002fad204f9ee7cc6eb"
+      ]
+    },
+    {
+      "sourceSha": "61b40e123190196dfeb7d5db4d5a3b9027c78150",
+      "sourcePackageVersion": "1.671.0",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -248409,6 +248421,14 @@
       "summary": "The Terminal window no longer reads every organization at launch or when it regains focus. The organization picker uses your organization list, the Share… menu asks once which organization this machine is shared in, and Settings → Computers reads every organization's Team computers setting in one request, so a person in hundreds of organizations sends the same few requests as a person in one.",
       "sourceSha": "7252f4f40d7c355bfa7bdce68dc75fee5aa315f4",
       "identity": "window-no-per-org-reads:0c07ea8cb8dbdd9d5ae6272a9becafc6a0679452cd889c063fd9fad78cd4c259"
+    },
+    {
+      "id": "handoff-cache-parity",
+      "digest": "287b4f1e5c45632a49e1eac19dda15f6c8457f39d6ca5002fad204f9ee7cc6eb",
+      "type": "patch",
+      "summary": "Moving a project or Local Chat to another machine, or picking it up from its cloud copy, now keeps the same conversations on their prompt caches: the Orchestrator's and a chat's conversation is found and restored for pooled subscription accounts, project workers resume with the model, effort and system prompt they ran with, and each one stays on the account it ran on when that account is usable there.",
+      "sourceSha": "4054ffe1f84667672e931f89491d58c113b5e389",
+      "identity": "handoff-cache-parity:287b4f1e5c45632a49e1eac19dda15f6c8457f39d6ca5002fad204f9ee7cc6eb"
     }
   ],
   "consumedIntentIds": [
