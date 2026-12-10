@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "232f1457b5b31023a09ec56831095084cfd295a5",
-  "highWaterVersion": "1.668.0",
+  "highWaterVersion": "1.669.0",
   "rows": [
     {
       "schemaVersion": 1,
@@ -125397,6 +125397,49 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:232f1457b5b31023a09ec56831095084cfd295a5",
+      "kind": "main",
+      "sequence": 2969,
+      "sourceSha": "232f1457b5b31023a09ec56831095084cfd295a5",
+      "sourcePackageVersion": "1.668.0",
+      "version": "1.669.0",
+      "batch": {
+        "intentIds": [
+          "managed-clones-blobless-cleanup:1f0901cfdb06f1b191c6a96b45ffe2de70d375f435cce35a0cd2ffe1cec7f210"
+        ],
+        "notesIntentIds": [
+          "managed-clones-blobless-cleanup:1f0901cfdb06f1b191c6a96b45ffe2de70d375f435cce35a0cd2ffe1cec7f210"
+        ],
+        "throughSourceSha": "232f1457b5b31023a09ec56831095084cfd295a5",
+        "previousThroughSourceSha": "194355d47fb42719145a0001f0e3ce6f79bd0716",
+        "baselineVersion": "1.668.0",
+        "type": "minor"
+      },
+      "publicationDate": "2026-12-10T03:27:43.837Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "48464447919",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-11T03:27:33.879Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -249696,7 +249739,8 @@
     "ptmp-logs-hook-hygiene:838d34398b01f4d1ebc85853762040ea0605dc3c7ae12c88995693b17da86621",
     "lean-pm-session-worktrees:1d815e0aca768e2f206ddb45e243f85a04c3c3855f9a944ddfe7a0ca988e4962",
     "reclaim-sync-handoff-pm-agy-leftovers:452a0dde8633dc03aad74393daf9053353d007a05a3a7c9185bf48a36af6eaff",
-    "cow-worktree-checkouts:400e1ae5821fa80f1328a1ffcd2fbb3f0c30fc5e7134727a0e85aaca9bc9d3ed"
+    "cow-worktree-checkouts:400e1ae5821fa80f1328a1ffcd2fbb3f0c30fc5e7134727a0e85aaca9bc9d3ed",
+    "managed-clones-blobless-cleanup:1f0901cfdb06f1b191c6a96b45ffe2de70d375f435cce35a0cd2ffe1cec7f210"
   ],
-  "consumedThroughSha": "194355d47fb42719145a0001f0e3ce6f79bd0716"
+  "consumedThroughSha": "232f1457b5b31023a09ec56831095084cfd295a5"
 }
