@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "33de98a56fc3ae69bc1b45186fc4981ad31ed5cd",
-  "highWaterVersion": "1.671.0",
+  "highWaterVersion": "1.671.1",
   "rows": [
     {
       "schemaVersion": 1,
@@ -125730,6 +125730,51 @@
         "dispatch": null,
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:33de98a56fc3ae69bc1b45186fc4981ad31ed5cd",
+      "kind": "main",
+      "sequence": 2975,
+      "sourceSha": "33de98a56fc3ae69bc1b45186fc4981ad31ed5cd",
+      "sourcePackageVersion": "1.671.0",
+      "version": "1.671.1",
+      "batch": {
+        "intentIds": [
+          "lifecycle-fanout-shared-projection:256f5585faa22c6e5effb6464aecee3ca0943857eee38fb449a5672cdc03ec51",
+          "remote-start-refusal-wording:2ec35f43693950f10f377d9d6480bc231730ad6af84b177798431afcadaa8015"
+        ],
+        "notesIntentIds": [
+          "lifecycle-fanout-shared-projection:256f5585faa22c6e5effb6464aecee3ca0943857eee38fb449a5672cdc03ec51",
+          "remote-start-refusal-wording:2ec35f43693950f10f377d9d6480bc231730ad6af84b177798431afcadaa8015"
+        ],
+        "throughSourceSha": "33de98a56fc3ae69bc1b45186fc4981ad31ed5cd",
+        "previousThroughSourceSha": "65ce4bd49dcc71e6b8585fcfe4c3fb84490ae7b7",
+        "baselineVersion": "1.671.0",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-10T07:25:16.304Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "48495375243",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-11T07:25:06.149Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -250418,7 +250463,9 @@
     "handoff-temp-index-checkpoints:507ec6cceba3123e6b10ff9025ff32011b0ef394a5fe8fd8ced8339a501af332",
     "checkout-inspect-burst:d8a12b87dfe5b435a3e690dfed80f216c444a4d5b7ff796a79a4438173c34128",
     "apply-gemini-compaction-windows:f2f7724a3c20b8cf6866b31524901d07d031d92097b5389a2013332a2a851d93",
-    "handoff-source-blockers-auto-heals:a9ec2db2a26cfa3952486ccf57b6984e1d9c32a3c374d0a60e7f284ad32bb2a6"
+    "handoff-source-blockers-auto-heals:a9ec2db2a26cfa3952486ccf57b6984e1d9c32a3c374d0a60e7f284ad32bb2a6",
+    "lifecycle-fanout-shared-projection:256f5585faa22c6e5effb6464aecee3ca0943857eee38fb449a5672cdc03ec51",
+    "remote-start-refusal-wording:2ec35f43693950f10f377d9d6480bc231730ad6af84b177798431afcadaa8015"
   ],
-  "consumedThroughSha": "65ce4bd49dcc71e6b8585fcfe4c3fb84490ae7b7"
+  "consumedThroughSha": "33de98a56fc3ae69bc1b45186fc4981ad31ed5cd"
 }
