@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "4fba1e7c3bc9af271033de5db9ca11eb6a1fdb39",
+  "cursorSha": "3cbeb0dc6edc011139a230e792eb3de5846d50b6",
   "highWaterVersion": "1.674.14",
   "rows": [
     {
@@ -233756,6 +233756,18 @@
       "sourceSha": "4fba1e7c3bc9af271033de5db9ca11eb6a1fdb39",
       "sourcePackageVersion": "1.674.13",
       "intentIds": []
+    },
+    {
+      "sourceSha": "7139c20c7d240f05855ac003280246510cbf73ef",
+      "sourcePackageVersion": "1.674.13",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "3cbeb0dc6edc011139a230e792eb3de5846d50b6",
+      "sourcePackageVersion": "1.674.13",
+      "intentIds": [
+        "chat-cloud-terminal:965e7dacaeb1c7d1eb55eb49306b4484bd590a17ad7f27ad46f679dfa6453c34"
+      ]
     }
   ],
   "intents": [
@@ -251374,6 +251386,14 @@
       "summary": "On a headless machine, `codepress-terminal login` signs in again as the machine its Terminal service already is: an enrolled config dir keeps its machine id and key instead of refusing. Login, logout and status run without `--config-dir` use the service's own config dir and say so. A different `--config-dir` on the same data folder is refused for login and logout, so they can't sign in for another machine or clear the service's tunnel.",
       "sourceSha": "8297d35fcdc971c8c64f6f98feb899add15f0c5a",
       "identity": "headless-login-service-config-dir:1a5e48eb443f4d756e31436ef4bdb7f394cf74077edea0c8fe19565b542372fe"
+    },
+    {
+      "id": "chat-cloud-terminal",
+      "digest": "965e7dacaeb1c7d1eb55eb49306b4484bd590a17ad7f27ad46f679dfa6453c34",
+      "type": "patch",
+      "summary": "New chat in Chat mode can now run on CodePress Cloud. Runs on lists Cloud right after This machine; with Cloud picked, Send starts a cloud chat and shows \"Starting…\", then opens the chat in place and lists it under Chats. Terminal remembers the Cloud pick like your other Runs on picks. Files are uploaded before the chat starts. Files over the Cloud limit, and @mentions the cloud can't read (Terminal tabs, files on this machine, chats that live only on a machine), are refused before anything is sent, and your draft is kept. A workspace with no paying access shows Cloud · Needs a card, starts nothing, and keeps the draft. The usage ring shows your Cloud subscription for the chat's model.",
+      "sourceSha": "3cbeb0dc6edc011139a230e792eb3de5846d50b6",
+      "identity": "chat-cloud-terminal:965e7dacaeb1c7d1eb55eb49306b4484bd590a17ad7f27ad46f679dfa6453c34"
     }
   ],
   "consumedIntentIds": [
