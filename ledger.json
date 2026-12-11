@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "ff6b89784bacd80686182bead658b1da999fa3da",
+  "cursorSha": "2410ad3fc306b9ac7f104cf8fcc6c309ae69775b",
   "highWaterVersion": "1.674.1",
   "rows": [
     {
@@ -232452,6 +232452,13 @@
       "sourceSha": "ff6b89784bacd80686182bead658b1da999fa3da",
       "sourcePackageVersion": "1.674.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "2410ad3fc306b9ac7f104cf8fcc6c309ae69775b",
+      "sourcePackageVersion": "1.674.1",
+      "intentIds": [
+        "artifact-download-bridge-fallback:655c20373f79d60fccc918ffcb5eb8dacc0fcd51d0914b02eb2c2a01ce49aa97"
+      ]
     }
   ],
   "intents": [
@@ -249958,6 +249965,14 @@
       "summary": "Download on an artifact from another machine's synced project now saves the file even when its cloud copy can't be fetched: the app reads the file from the machine it lives on instead, into the file you already picked, showing \"Downloading…\" as it goes. The app may now read the conversation-archive storage directly, so once that storage admits the app the cloud copy streams straight to the file. When a download still fails, the reason is logged to the console.",
       "sourceSha": "8428466b5601fcdc98281ccb8f64b8dc7a80689d",
       "identity": "artifact-download-falls-back-to-home:990ff204fb09ea52d95561e416ad224db6c53fbadcac4caa235c469559b59394"
+    },
+    {
+      "id": "artifact-download-bridge-fallback",
+      "digest": "655c20373f79d60fccc918ffcb5eb8dacc0fcd51d0914b02eb2c2a01ce49aa97",
+      "type": "patch",
+      "summary": "Download saves the file again after a window's connection to the app falls back to its backup channel, which used to make every Download in that window fail until a restart. A download that still fails now says why on its error line and is written to Terminal's log.",
+      "sourceSha": "2410ad3fc306b9ac7f104cf8fcc6c309ae69775b",
+      "identity": "artifact-download-bridge-fallback:655c20373f79d60fccc918ffcb5eb8dacc0fcd51d0914b02eb2c2a01ce49aa97"
     }
   ],
   "consumedIntentIds": [
