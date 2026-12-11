@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "1638092a1e0abb6581af5d19a3adc1dbd006f9d8",
+  "cursorSha": "82e3fd6c27ee65ffb44c5b01b679af472431e8fc",
   "highWaterVersion": "1.675.1",
   "rows": [
     {
@@ -234732,6 +234732,13 @@
       "intentIds": [
         "codex-sdk-0-177-1:0dfaf1d279feb0563c26591ae2eba1ae1319c58684502b70f411f06ad3acaaba"
       ]
+    },
+    {
+      "sourceSha": "82e3fd6c27ee65ffb44c5b01b679af472431e8fc",
+      "sourcePackageVersion": "1.675.0",
+      "intentIds": [
+        "terminal-docs-folder-setting:f0db18948174c98244409f601c7e3c3304ea3c661998c83348c6a4dd9885a11d"
+      ]
     }
   ],
   "intents": [
@@ -252414,6 +252421,14 @@
       "summary": "Update the Codex SDK and CLI to 0.177.1.",
       "sourceSha": "1638092a1e0abb6581af5d19a3adc1dbd006f9d8",
       "identity": "codex-sdk-0-177-1:0dfaf1d279feb0563c26591ae2eba1ae1319c58684502b70f411f06ad3acaaba"
+    },
+    {
+      "id": "terminal-docs-folder-setting",
+      "digest": "f0db18948174c98244409f601c7e3c3304ea3c661998c83348c6a4dd9885a11d",
+      "type": "minor",
+      "summary": "Settings → Repositories has a Docs folder field on each account rule card. An admin sets it on an organization rule (such as `acme-co/*`), and a person can set their own or leave it on the organization's default. An invalid path is refused before anything is sent, and a card says when a repository's checkout commits its own `.codepress/docs.json`, which wins. Agents, workers and Orchestrators launched in those repositories get the folder as `CODEPRESS_DOCS_FOLDER`, and Orchestrators write decisions under it. The `get_repository_rules` and `update_repository_rules` tools read and set `docs_folder`.",
+      "sourceSha": "82e3fd6c27ee65ffb44c5b01b679af472431e8fc",
+      "identity": "terminal-docs-folder-setting:f0db18948174c98244409f601c7e3c3304ea3c661998c83348c6a4dd9885a11d"
     }
   ],
   "consumedIntentIds": [
