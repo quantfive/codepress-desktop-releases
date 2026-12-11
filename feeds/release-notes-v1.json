@@ -1,7 +1,7 @@
 [
   {
     "tag_name": "v1.674.9",
-    "prerelease": true,
+    "prerelease": false,
     "published_at": "2026-12-11T07:29:44Z",
     "body": "See the assets to download this desktop release.\n\nOn a shared machine, a teammate's Orchestrator can now publish and read its design pages: the page goes up to CodePress as that teammate, its page list and plan issue follow, and reading a page back works. Before, each of these was refused because no Terminal window served a teammate's Orchestrator. When the machine can't publish for them right now, the Orchestrator is told why in one sentence.\n\nA headless Terminal (CLI or service) no longer signs itself out the first time a background connection is refused with a 401. It first asks CodePress with one sign-in refresh and signs out only if that refresh is refused too. A CodePress outage or a network error now keeps the machine signed in, so its Personal accounts and Orchestrators keep working.\n\n<!-- terminal-release-run: 48735307364 -->\n<!-- terminal-delivery: {\"key\":\"batch:b6dc384e19b95674365f7efb93d059bd03b17fb1\",\"sourceSha\":\"b6dc384e19b95674365f7efb93d059bd03b17fb1\",\"version\":\"1.674.9\",\"publicationDate\":\"2026-12-11T07:19:43.289Z\",\"releaseId\":\"477803311\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:b6dc384e19b95674365f7efb93d059bd03b17fb1\",\"sourceSha\":\"b6dc384e19b95674365f7efb93d059bd03b17fb1\",\"version\":\"1.674.9\",\"publicationDate\":\"2026-12-11T07:19:43.289Z\",\"releaseId\":\"477803311\",\"releaseCommitSha\":\"b415299e1c04aaabe8ab32ef56510b6ba696b5b5\"} -->"
   },
