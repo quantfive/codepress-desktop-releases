@@ -1,7 +1,7 @@
 [
   {
     "tag_name": "v1.673.0",
-    "prerelease": true,
+    "prerelease": false,
     "published_at": "2026-12-10T23:58:49Z",
     "body": "See the assets to download this desktop release.\n\nChat, Orchestrator and shell panels drop lines that repeated what the screen already shows, such as \"No unsaved edits\" beside a disabled Save and the \"chose Previous\" chip under its own heading.\n\nAn Orchestrator can now see what another Orchestrator tried to do: `read_orchestrator_chat` takes `detail: \"inputs\"` or `\"full\"` to show each reply's tool calls with their redacted inputs, errors and results. It also reads projects in any organization you belong to (`organization`), here or on your other machines, and accepts a codepress.dev dashboard link or replica id. When a read fails it now says why: `not_found` (with the organizations searched), `not_a_member`, `personal`, `machine_offline`, `account_sign_in_needed` or `needs_update`.\n\n<!-- terminal-release-run: 48675384631 -->\n<!-- terminal-delivery: {\"key\":\"batch:d974301ecdc4aa47b422fe412273d1a6177d74eb\",\"sourceSha\":\"d974301ecdc4aa47b422fe412273d1a6177d74eb\",\"version\":\"1.673.0\",\"publicationDate\":\"2026-12-10T23:45:59.849Z\",\"releaseId\":\"477476029\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:d974301ecdc4aa47b422fe412273d1a6177d74eb\",\"sourceSha\":\"d974301ecdc4aa47b422fe412273d1a6177d74eb\",\"version\":\"1.673.0\",\"publicationDate\":\"2026-12-10T23:45:59.849Z\",\"releaseId\":\"477476029\",\"releaseCommitSha\":\"d5f75a70d48c1e8a38011fa9f9c4c5af95ae483c\"} -->"
   },
