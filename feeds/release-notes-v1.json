@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.674.20",
+    "prerelease": true,
+    "published_at": "2026-12-11T18:27:54Z",
+    "body": "See the assets to download this desktop release.\n\n`check_page` now lays a page out with no scrollbar taking width, the way a phone does. A 390-wide page taller than the screen is reported and captured 390 wide instead of 375, and overflow past the right edge is measured against the full width. A page wider than the viewport is still reported as scrolling sideways.\n\n<!-- terminal-release-run: 48845666475 -->\n<!-- terminal-delivery: {\"key\":\"batch:9c2d8672d44fb107b57bbd5ba408a924ba93b609\",\"sourceSha\":\"9c2d8672d44fb107b57bbd5ba408a924ba93b609\",\"version\":\"1.674.20\",\"publicationDate\":\"2026-12-11T18:18:19.351Z\",\"releaseId\":\"478657254\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:9c2d8672d44fb107b57bbd5ba408a924ba93b609\",\"sourceSha\":\"9c2d8672d44fb107b57bbd5ba408a924ba93b609\",\"version\":\"1.674.20\",\"publicationDate\":\"2026-12-11T18:18:19.351Z\",\"releaseId\":\"478657254\",\"releaseCommitSha\":\"faacf779970a035175224fbc2e72a59c2721e56e\"} -->"
+  },
+  {
     "tag_name": "v1.674.19",
     "prerelease": true,
     "published_at": "2026-12-11T18:09:53Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-05T22:52:40Z",
     "body": "See the assets to download this desktop release.\n\nThe agents' browser now recovers when a page stops responding. If a navigate, evaluate, snapshot, click, fill, press or screenshot call times out, Terminal checks whether the browser, its cookie store or just that agent's tab stopped answering. It replaces a stuck tab or restarts a browser that stopped answering, then tries the call once more. When it can't fix the problem, the error now says why, for example that Chrome's cookie store is waiting on a locked system keyring, instead of a bare timeout.\n\n<!-- terminal-release-run: 47577714030 -->\n<!-- terminal-delivery: {\"key\":\"batch:98301dbbe048b844a7c0461f3d88ddd3e1742ef3\",\"sourceSha\":\"98301dbbe048b844a7c0461f3d88ddd3e1742ef3\",\"version\":\"1.655.3\",\"publicationDate\":\"2026-12-05T22:35:36.114Z\",\"releaseId\":\"470711439\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:98301dbbe048b844a7c0461f3d88ddd3e1742ef3\",\"sourceSha\":\"98301dbbe048b844a7c0461f3d88ddd3e1742ef3\",\"version\":\"1.655.3\",\"publicationDate\":\"2026-12-05T22:35:36.114Z\",\"releaseId\":\"470711439\",\"releaseCommitSha\":\"3b3a3fd3f4faec9b829971a0e69c9bb74397baf9\"} -->"
-  },
-  {
-    "tag_name": "v1.655.2",
-    "prerelease": true,
-    "published_at": "2026-12-05T22:26:28Z",
-    "body": "See the assets to download this desktop release.\n\nOn Linux, the background browser and the sign-in windows no longer hang when the system keyring is locked. Terminal now starts Chrome with its own cookie key instead of asking the keyring, so pages load again. A background browser left running by an older version is replaced the first time it is used. Sites whose cookies were saved with the keyring's key ask you to sign in once more.\n\n<!-- terminal-release-run: 47575176383 -->\n<!-- terminal-delivery: {\"key\":\"batch:d65c83c4bd8e0d3d390a3f121c85ee7018cfc0e7\",\"sourceSha\":\"d65c83c4bd8e0d3d390a3f121c85ee7018cfc0e7\",\"version\":\"1.655.2\",\"publicationDate\":\"2026-12-05T22:09:17.773Z\",\"releaseId\":\"470697078\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:d65c83c4bd8e0d3d390a3f121c85ee7018cfc0e7\",\"sourceSha\":\"d65c83c4bd8e0d3d390a3f121c85ee7018cfc0e7\",\"version\":\"1.655.2\",\"publicationDate\":\"2026-12-05T22:09:17.773Z\",\"releaseId\":\"470697078\",\"releaseCommitSha\":\"b6e70cc0da59e6aa57f26b55086c6d949ff68387\"} -->"
   }
 ]
