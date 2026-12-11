@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "4bea9d8e9e474b832cc9d1ea2b1936e0608bee2c",
+  "cursorSha": "9c2d8672d44fb107b57bbd5ba408a924ba93b609",
   "highWaterVersion": "1.674.19",
   "rows": [
     {
@@ -234396,6 +234396,13 @@
       "sourceSha": "4bea9d8e9e474b832cc9d1ea2b1936e0608bee2c",
       "sourcePackageVersion": "1.674.18",
       "intentIds": []
+    },
+    {
+      "sourceSha": "9c2d8672d44fb107b57bbd5ba408a924ba93b609",
+      "sourcePackageVersion": "1.674.18",
+      "intentIds": [
+        "check-page-phone-scrollbar:2dc487fccf9d304e2f20b3870abc353f0abde1b9e4d90ccae46d4853b258bf3b"
+      ]
     }
   ],
   "intents": [
@@ -252054,6 +252061,14 @@
       "summary": "Starting a new chat or project no longer briefly shows the gray loading bars between your first message and the real thread. This holds on this machine and in Cloud. Your message and \"Starting…\" now stay up until the thread can show it, even when a refresh of the list briefly leaves out the new chat, or a new Cloud chat takes a moment to connect. If a new chat on this machine fails its first read, the thread now says why instead of staying on \"Starting…\".",
       "sourceSha": "da6d97197a90963af20667ef967c2cce9e0c9e15",
       "identity": "new-chat-start-no-loading-flash:bc68750c72c8e3621659a79c6d24c8680bababa6ebf1d12921b0dd85f16325d0"
+    },
+    {
+      "id": "check-page-phone-scrollbar",
+      "digest": "2dc487fccf9d304e2f20b3870abc353f0abde1b9e4d90ccae46d4853b258bf3b",
+      "type": "patch",
+      "summary": "`check_page` now lays a page out with no scrollbar taking width, the way a phone does. A 390-wide page taller than the screen is reported and captured 390 wide instead of 375, and overflow past the right edge is measured against the full width. A page wider than the viewport is still reported as scrolling sideways.",
+      "sourceSha": "9c2d8672d44fb107b57bbd5ba408a924ba93b609",
+      "identity": "check-page-phone-scrollbar:2dc487fccf9d304e2f20b3870abc353f0abde1b9e4d90ccae46d4853b258bf3b"
     }
   ],
   "consumedIntentIds": [
