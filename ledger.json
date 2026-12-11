@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "9c2d8672d44fb107b57bbd5ba408a924ba93b609",
-  "highWaterVersion": "1.674.19",
+  "highWaterVersion": "1.674.20",
   "rows": [
     {
       "schemaVersion": 1,
@@ -127439,6 +127439,49 @@
         "dispatch": null,
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:9c2d8672d44fb107b57bbd5ba408a924ba93b609",
+      "kind": "main",
+      "sequence": 3006,
+      "sourceSha": "9c2d8672d44fb107b57bbd5ba408a924ba93b609",
+      "sourcePackageVersion": "1.674.18",
+      "version": "1.674.20",
+      "batch": {
+        "intentIds": [
+          "check-page-phone-scrollbar:2dc487fccf9d304e2f20b3870abc353f0abde1b9e4d90ccae46d4853b258bf3b"
+        ],
+        "notesIntentIds": [
+          "check-page-phone-scrollbar:2dc487fccf9d304e2f20b3870abc353f0abde1b9e4d90ccae46d4853b258bf3b"
+        ],
+        "throughSourceSha": "9c2d8672d44fb107b57bbd5ba408a924ba93b609",
+        "previousThroughSourceSha": "da6d97197a90963af20667ef967c2cce9e0c9e15",
+        "baselineVersion": "1.674.19",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-11T18:18:19.351Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "48845666475",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-12T18:18:09.049Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -254278,7 +254321,8 @@
     "owner-sign-in-refused-not-access:6a243fb528084cfde376922347b24d1b5f7d8e8b1951e8bde932eaf87a56de41",
     "teammate-orchestrator-artifacts:cad291251907fa467f5bf303d37f4bd01ac180f70e69d8795b6ac84bf143b326",
     "refused-chat-half-written-worktree:c49a9e88846cbf3a32f5ef3b4768b83961645e3f636b61a8546cab00eb06b8da",
-    "new-chat-start-no-loading-flash:bc68750c72c8e3621659a79c6d24c8680bababa6ebf1d12921b0dd85f16325d0"
+    "new-chat-start-no-loading-flash:bc68750c72c8e3621659a79c6d24c8680bababa6ebf1d12921b0dd85f16325d0",
+    "check-page-phone-scrollbar:2dc487fccf9d304e2f20b3870abc353f0abde1b9e4d90ccae46d4853b258bf3b"
   ],
-  "consumedThroughSha": "da6d97197a90963af20667ef967c2cce9e0c9e15"
+  "consumedThroughSha": "9c2d8672d44fb107b57bbd5ba408a924ba93b609"
 }
