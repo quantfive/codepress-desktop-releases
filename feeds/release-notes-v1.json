@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.675.0",
+    "prerelease": true,
+    "published_at": "2026-12-11T18:45:07Z",
+    "body": "See the assets to download this desktop release.\n\nOrchestrators record and look up people's decisions in the repository's docs folder (`codepress factory docs-folder`) instead of a fixed `codepress_documentation/`. Repositories that have `codepress_documentation/` keep it; others get `documentation/`, or the folder `.codepress/docs.json` names.\n\n<!-- terminal-release-run: 48848791312 -->\n<!-- terminal-delivery: {\"key\":\"batch:bad69abf70b235fa6c09b309ed1afb72fd40217b\",\"sourceSha\":\"bad69abf70b235fa6c09b309ed1afb72fd40217b\",\"version\":\"1.675.0\",\"publicationDate\":\"2026-12-11T18:35:21.825Z\",\"releaseId\":\"478675615\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:bad69abf70b235fa6c09b309ed1afb72fd40217b\",\"sourceSha\":\"bad69abf70b235fa6c09b309ed1afb72fd40217b\",\"version\":\"1.675.0\",\"publicationDate\":\"2026-12-11T18:35:21.825Z\",\"releaseId\":\"478675615\",\"releaseCommitSha\":\"0584d4be0548d995edfd3b2cd690d092d582c454\"} -->"
+  },
+  {
     "tag_name": "v1.674.20",
     "prerelease": true,
     "published_at": "2026-12-11T18:27:54Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-05T23:52:30Z",
     "body": "See the assets to download this desktop release.\n\nThe agents' browser now recovers when a page stops responding. If a navigate, evaluate, snapshot, click, fill, press or screenshot call times out, Terminal checks whether the browser, its cookie store or just that agent's tab stopped answering. It replaces a stuck tab or restarts a browser that stopped answering, then tries the call once more. When it can't fix the problem, the error now says why, for example that Chrome's cookie store is waiting on a locked system keyring, instead of a bare timeout.\n\nA Personal or Team Google account you use in Terminal now shows its Gemini usage on the web and the phone (You → Agent accounts → Google). When this machine reads the account's usage, it sends the 5-hour, weekly and shared Claude & GPT readings to CodePress, and reads them again shortly after a Gemini turn ends. Only the percentages, reset times and labels are sent. The reading is for display only, so a full week never changes which account is used.\n\n<!-- terminal-release-run: 47583282385 -->\n<!-- terminal-delivery: {\"key\":\"batch:34ea36db3ae54566309694dd541f411fe9340d71\",\"sourceSha\":\"34ea36db3ae54566309694dd541f411fe9340d71\",\"version\":\"1.655.4\",\"publicationDate\":\"2026-12-05T23:36:36.757Z\",\"releaseId\":\"470743126\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:34ea36db3ae54566309694dd541f411fe9340d71\",\"sourceSha\":\"34ea36db3ae54566309694dd541f411fe9340d71\",\"version\":\"1.655.4\",\"publicationDate\":\"2026-12-05T23:36:36.757Z\",\"releaseId\":\"470743126\",\"releaseCommitSha\":\"22bd2bf2092e627bf4974e9d47427292cdcd54ef\"} -->"
-  },
-  {
-    "tag_name": "v1.655.3",
-    "prerelease": true,
-    "published_at": "2026-12-05T22:52:40Z",
-    "body": "See the assets to download this desktop release.\n\nThe agents' browser now recovers when a page stops responding. If a navigate, evaluate, snapshot, click, fill, press or screenshot call times out, Terminal checks whether the browser, its cookie store or just that agent's tab stopped answering. It replaces a stuck tab or restarts a browser that stopped answering, then tries the call once more. When it can't fix the problem, the error now says why, for example that Chrome's cookie store is waiting on a locked system keyring, instead of a bare timeout.\n\n<!-- terminal-release-run: 47577714030 -->\n<!-- terminal-delivery: {\"key\":\"batch:98301dbbe048b844a7c0461f3d88ddd3e1742ef3\",\"sourceSha\":\"98301dbbe048b844a7c0461f3d88ddd3e1742ef3\",\"version\":\"1.655.3\",\"publicationDate\":\"2026-12-05T22:35:36.114Z\",\"releaseId\":\"470711439\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:98301dbbe048b844a7c0461f3d88ddd3e1742ef3\",\"sourceSha\":\"98301dbbe048b844a7c0461f3d88ddd3e1742ef3\",\"version\":\"1.655.3\",\"publicationDate\":\"2026-12-05T22:35:36.114Z\",\"releaseId\":\"470711439\",\"releaseCommitSha\":\"3b3a3fd3f4faec9b829971a0e69c9bb74397baf9\"} -->"
   }
 ]
