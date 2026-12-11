@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.674.10",
+    "prerelease": true,
+    "published_at": "2026-12-11T08:35:51Z",
+    "body": "See the assets to download this desktop release.\n\nOrchestrators no longer merge a pull request that needs a person to do something on their own merge authority. Workers now list any step a person must take outside the pull request (run a command, rotate a credential, change a setting, deploy by hand) under `## Human steps` in their description, saying what, who and when. The Orchestrator reads that section with `read_pull_request` and asks the person before it merges such a pull request, or one whose delivery is unverified. A step due after the merge is raised to the person, and the project does not land until it is done or waived. Pull requests with no human step still merge on authority as before.\n\n<!-- terminal-release-run: 48744713234 -->\n<!-- terminal-delivery: {\"key\":\"batch:7d177cf5ee2d5674e3048e0321fb541bd652dc7a\",\"sourceSha\":\"7d177cf5ee2d5674e3048e0321fb541bd652dc7a\",\"version\":\"1.674.10\",\"publicationDate\":\"2026-12-11T08:26:22.202Z\",\"releaseId\":\"477875792\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:7d177cf5ee2d5674e3048e0321fb541bd652dc7a\",\"sourceSha\":\"7d177cf5ee2d5674e3048e0321fb541bd652dc7a\",\"version\":\"1.674.10\",\"publicationDate\":\"2026-12-11T08:26:22.202Z\",\"releaseId\":\"477875792\",\"releaseCommitSha\":\"89ba4d115210a21f6b55eb1c458ba9cd4eb81863\"} -->"
+  },
+  {
     "tag_name": "v1.674.9",
     "prerelease": false,
     "published_at": "2026-12-11T07:29:44Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-05T04:58:22Z",
     "body": "See the assets to download this desktop release.\n\nGuard malformed `broker-selected.json` records in `BrokerGenerationManager.spawnTab` so they fall back to a connected broker or report unavailable instead of claiming a broker generation is connecting forever, and soften the connecting-timeout relaunch refusal so it no longer assumes an update is in progress.\n\n<!-- terminal-release-run: 47480313933 -->\n<!-- terminal-delivery: {\"key\":\"batch:44115750001ef7ef3bc8424e6181b253f866184d\",\"sourceSha\":\"44115750001ef7ef3bc8424e6181b253f866184d\",\"version\":\"1.654.4\",\"publicationDate\":\"2026-12-05T04:46:09.204Z\",\"releaseId\":\"470029706\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:44115750001ef7ef3bc8424e6181b253f866184d\",\"sourceSha\":\"44115750001ef7ef3bc8424e6181b253f866184d\",\"version\":\"1.654.4\",\"publicationDate\":\"2026-12-05T04:46:09.204Z\",\"releaseId\":\"470029706\",\"releaseCommitSha\":\"ba1b495fb4198a452b4be53a8607aea5d8e84218\"} -->"
-  },
-  {
-    "tag_name": "v1.654.3",
-    "prerelease": true,
-    "published_at": "2026-12-05T04:34:51Z",
-    "body": "See the assets to download this desktop release.\n\nAutomations: run status pills use the theme's status colours, triggers read as \"GitHub · PR opened\" or the schedule in words, an automation's Overview gains a Connections card and its last three runs, the landing lists what needs attention first, and run tables turn into cards wherever their columns stop fitting. A run's steps graph now loads when a run opens, not with the Automations page.\n\nAllow initiative `parent` metadata and organization reference mentions through the remote-tool bridge without tripping `nested_forwarding_refused`, and advertise `remote_kickoff_parent_v1.bridge_v1` so Auto placement skips older machines cleanly.\n\n<!-- terminal-release-run: 47478240936 -->\n<!-- terminal-delivery: {\"key\":\"batch:119e0c8eaf00f783ab7d4948a762e6bb23626601\",\"sourceSha\":\"119e0c8eaf00f783ab7d4948a762e6bb23626601\",\"version\":\"1.654.3\",\"publicationDate\":\"2026-12-05T04:22:29.616Z\",\"releaseId\":\"470017524\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:119e0c8eaf00f783ab7d4948a762e6bb23626601\",\"sourceSha\":\"119e0c8eaf00f783ab7d4948a762e6bb23626601\",\"version\":\"1.654.3\",\"publicationDate\":\"2026-12-05T04:22:29.616Z\",\"releaseId\":\"470017524\",\"releaseCommitSha\":\"fd51d10c8342173c6b6abc6504176dcaefa73d9c\"} -->"
   }
 ]
