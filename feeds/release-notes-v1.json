@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.674.14",
+    "prerelease": true,
+    "published_at": "2026-12-11T10:58:40Z",
+    "body": "See the assets to download this desktop release.\n\nOn a headless machine, `codepress-terminal login` signs in again as the machine its Terminal service already is: an enrolled config dir keeps its machine id and key instead of refusing. Login, logout and status run without `--config-dir` use the service's own config dir and say so. A different `--config-dir` on the same data folder is refused for login and logout, so they can't sign in for another machine or clear the service's tunnel.\n\n<!-- terminal-release-run: 48767367295 -->\n<!-- terminal-delivery: {\"key\":\"batch:8c8a9f33a0a328109cd54908883994fdd94291ce\",\"sourceSha\":\"8c8a9f33a0a328109cd54908883994fdd94291ce\",\"version\":\"1.674.14\",\"publicationDate\":\"2026-12-11T10:50:24.967Z\",\"releaseId\":\"478038637\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:8c8a9f33a0a328109cd54908883994fdd94291ce\",\"sourceSha\":\"8c8a9f33a0a328109cd54908883994fdd94291ce\",\"version\":\"1.674.14\",\"publicationDate\":\"2026-12-11T10:50:24.967Z\",\"releaseId\":\"478038637\",\"releaseCommitSha\":\"d3f1f2e197d24a242874d06dd6d97100695b5136\"} -->"
+  },
+  {
     "tag_name": "v1.674.13",
     "prerelease": true,
     "published_at": "2026-12-11T10:43:25Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-05T08:00:15Z",
     "body": "See the assets to download this desktop release.\n\nSmart notifications, voice dictation and Talk, Tailscale hostnames, IP allowlists, local Kimi Orchestrators, Team subscription leases and sub-agent management no longer wait on organization feature flags; they are always available.\n\n<!-- terminal-release-run: 47495646870 -->\n<!-- terminal-delivery: {\"key\":\"batch:d97bc485b41c490d3cbb9c1dc8a3a6a0121b2da2\",\"sourceSha\":\"d97bc485b41c490d3cbb9c1dc8a3a6a0121b2da2\",\"version\":\"1.654.8\",\"publicationDate\":\"2026-12-05T07:46:10.752Z\",\"releaseId\":\"470128889\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:d97bc485b41c490d3cbb9c1dc8a3a6a0121b2da2\",\"sourceSha\":\"d97bc485b41c490d3cbb9c1dc8a3a6a0121b2da2\",\"version\":\"1.654.8\",\"publicationDate\":\"2026-12-05T07:46:10.752Z\",\"releaseId\":\"470128889\",\"releaseCommitSha\":\"61bb52eb5e9ea67c203663bd8fb730b46909f3ab\"} -->"
-  },
-  {
-    "tag_name": "v1.654.7",
-    "prerelease": true,
-    "published_at": "2026-12-05T07:37:46Z",
-    "body": "See the assets to download this desktop release.\n\nWhile an agent works, its current tool group shows its newest three calls under the summary line, with the running one spinning, and folds back to the summary once the group settles. Calls made in parallel each spin until they finish, the detail text after \"·\" is easier to read, and a sub-agent transcript shows a call's output without a tool icon or a second \"failed\".\n\n<!-- terminal-release-run: 47493892077 -->\n<!-- terminal-delivery: {\"key\":\"batch:1b5c0c689468ee12af54ac4c612f7ecedc328fe4\",\"sourceSha\":\"1b5c0c689468ee12af54ac4c612f7ecedc328fe4\",\"version\":\"1.654.7\",\"publicationDate\":\"2026-12-05T07:25:14.801Z\",\"releaseId\":\"470117766\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:1b5c0c689468ee12af54ac4c612f7ecedc328fe4\",\"sourceSha\":\"1b5c0c689468ee12af54ac4c612f7ecedc328fe4\",\"version\":\"1.654.7\",\"publicationDate\":\"2026-12-05T07:25:14.801Z\",\"releaseId\":\"470117766\",\"releaseCommitSha\":\"233a66e6f05e92848898c730975f93ff3fb3b5fa\"} -->"
   }
 ]
