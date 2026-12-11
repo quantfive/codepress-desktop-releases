@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.674.17",
+    "prerelease": true,
+    "published_at": "2026-12-11T12:06:06Z",
+    "body": "See the assets to download this desktop release.\n\nOn a shared machine, a teammate's Orchestrator can now publish, list and delete files in its project's Artifacts tab, and the teammate sees and opens them from the shared machine's window. The files stay in the teammate's own account on that machine.\n\n<!-- terminal-release-run: 48777526401 -->\n<!-- terminal-delivery: {\"key\":\"batch:684e05956d7fe489df84bb3d53172c2d0187bdc0\",\"sourceSha\":\"684e05956d7fe489df84bb3d53172c2d0187bdc0\",\"version\":\"1.674.17\",\"publicationDate\":\"2026-12-11T11:56:14.110Z\",\"releaseId\":\"478107861\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:684e05956d7fe489df84bb3d53172c2d0187bdc0\",\"sourceSha\":\"684e05956d7fe489df84bb3d53172c2d0187bdc0\",\"version\":\"1.674.17\",\"publicationDate\":\"2026-12-11T11:56:14.110Z\",\"releaseId\":\"478107861\",\"releaseCommitSha\":\"44e97478c7b8d011b6df2f6165c3efa94e5c9145\"} -->"
+  },
+  {
     "tag_name": "v1.674.16",
     "prerelease": true,
     "published_at": "2026-12-11T11:45:44Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-05T19:52:38Z",
     "body": "See the assets to download this desktop release.\n\nLinux capacity hosts joined with `host join --slots auto` fit more agents: each session and automation job now reserves a smaller CPU share (700m) instead of its full CPU limit, while a per-guest CPU cap lets each guest burst to 2 cores. Admission uses measured boot time, VM overhead and CPU pressure, the live memory check respects the service's cgroup memory limit, and a host runs at most 4 sessions at once however much room it has. Hosts joined earlier keep their current CPU reservation until they join again; the 4-session cap applies to them too.\n\n<!-- terminal-release-run: 47560637311 -->\n<!-- terminal-delivery: {\"key\":\"batch:8b5c5d76921d45c627f7294e97ddfda7242bb090\",\"sourceSha\":\"8b5c5d76921d45c627f7294e97ddfda7242bb090\",\"version\":\"1.655.0\",\"publicationDate\":\"2026-12-05T19:37:51.732Z\",\"releaseId\":\"470606815\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:8b5c5d76921d45c627f7294e97ddfda7242bb090\",\"sourceSha\":\"8b5c5d76921d45c627f7294e97ddfda7242bb090\",\"version\":\"1.655.0\",\"publicationDate\":\"2026-12-05T19:37:51.732Z\",\"releaseId\":\"470606815\",\"releaseCommitSha\":\"6d3e056b9baf2f0f9b98859aea6ad06c64a00fab\"} -->"
-  },
-  {
-    "tag_name": "v1.654.10",
-    "prerelease": false,
-    "published_at": "2026-12-05T18:34:11Z",
-    "body": "See the assets to download this desktop release.\n\nA stock `host join` on a small Linux machine now sizes its memory budget to fit the available memory doctor checks, so the new host passes `host doctor`.\n\n<!-- terminal-release-run: 47552978773 -->\n<!-- terminal-delivery: {\"key\":\"batch:c0ce3d35692387bfb61269a9bf6ce98de4738884\",\"sourceSha\":\"c0ce3d35692387bfb61269a9bf6ce98de4738884\",\"version\":\"1.654.10\",\"publicationDate\":\"2026-12-05T18:19:46.019Z\",\"releaseId\":\"470558866\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:c0ce3d35692387bfb61269a9bf6ce98de4738884\",\"sourceSha\":\"c0ce3d35692387bfb61269a9bf6ce98de4738884\",\"version\":\"1.654.10\",\"publicationDate\":\"2026-12-05T18:19:46.019Z\",\"releaseId\":\"470558866\",\"releaseCommitSha\":\"2a21867515d5a3dd02894600ee3c2febb2170398\"} -->"
   }
 ]
