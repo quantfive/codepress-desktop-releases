@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "dcc74c97adff297c77ef26559375319ab34586dc",
+  "cursorSha": "519605e9742656dc5bfef486fdf3c7950f7d7754",
   "highWaterVersion": "1.674.12",
   "rows": [
     {
@@ -233610,6 +233610,13 @@
       "sourceSha": "dcc74c97adff297c77ef26559375319ab34586dc",
       "sourcePackageVersion": "1.674.12",
       "intentIds": []
+    },
+    {
+      "sourceSha": "519605e9742656dc5bfef486fdf3c7950f7d7754",
+      "sourcePackageVersion": "1.674.12",
+      "intentIds": [
+        "teammate-owner-signed-out:c3cca49d60fffc87294d5395a7099a893f2d2425add47cbf4f7f8b0b190be904"
+      ]
     }
   ],
   "intents": [
@@ -251212,6 +251219,14 @@
       "summary": "On a shared machine, a teammate's window now shows the Designs tab for their own projects: the pages their Orchestrator published load from their own Orchestrator on that machine, read from CodePress as the teammate. Someone a teammate shared a project with can view its designs too.",
       "sourceSha": "a76cd209fd766947b376fb13c649139839e770de",
       "identity": "teammate-designs-member-window:b8046f6c9c467f143971c0b8d1639bfad08f8800b2dc3ac895dee6f47345fe2c"
+    },
+    {
+      "id": "teammate-owner-signed-out",
+      "digest": "c3cca49d60fffc87294d5395a7099a893f2d2425add47cbf4f7f8b0b190be904",
+      "type": "patch",
+      "summary": "A teammate on a shared computer whose owner is signed out of CodePress now reads that the owner must sign in on that computer (on a server: `codepress-terminal login`), and `codepress-terminal status` says teammates' sessions cannot start until the owner signs in.",
+      "sourceSha": "519605e9742656dc5bfef486fdf3c7950f7d7754",
+      "identity": "teammate-owner-signed-out:c3cca49d60fffc87294d5395a7099a893f2d2425add47cbf4f7f8b0b190be904"
     }
   ],
   "consumedIntentIds": [
