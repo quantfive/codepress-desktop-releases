@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "4bbe17d9ddee340b8532149a7ff35545b6749f92",
-  "highWaterVersion": "1.674.0",
+  "highWaterVersion": "1.674.1",
   "rows": [
     {
       "schemaVersion": 1,
@@ -126403,6 +126403,49 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:4bbe17d9ddee340b8532149a7ff35545b6749f92",
+      "kind": "main",
+      "sequence": 2987,
+      "sourceSha": "4bbe17d9ddee340b8532149a7ff35545b6749f92",
+      "sourcePackageVersion": "1.674.0",
+      "version": "1.674.1",
+      "batch": {
+        "intentIds": [
+          "artifact-download-falls-back-to-home:990ff204fb09ea52d95561e416ad224db6c53fbadcac4caa235c469559b59394"
+        ],
+        "notesIntentIds": [
+          "artifact-download-falls-back-to-home:990ff204fb09ea52d95561e416ad224db6c53fbadcac4caa235c469559b59394"
+        ],
+        "throughSourceSha": "4bbe17d9ddee340b8532149a7ff35545b6749f92",
+        "previousThroughSourceSha": "a0d9001e578982ae0f7559209aeca3be0bab12b8",
+        "baselineVersion": "1.674.0",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-11T03:03:08.125Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "48702779353",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-12T03:02:57.311Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -252037,7 +252080,8 @@
     "remove-redundant-status-text:75a8bae2adb5ec609358937faea7af41e585d4bfd42e0254566411753b020b62",
     "remove-redundant-panel-text:9b526062569a2569f66a15a7a78a40e45cd86db247d6eea72fc1f33f736f7ca0",
     "read-chat-tool-detail-any-organization:a650a5360da6f699231505bf89133df7a432ce72ebb6d5ee728cff6b3b1c7b06",
-    "read-chat-link-tool:1dccf83d9e1be928b7885d8f321089a6e6c40b5ea2eca9cd7f1e618d2db07a63"
+    "read-chat-link-tool:1dccf83d9e1be928b7885d8f321089a6e6c40b5ea2eca9cd7f1e618d2db07a63",
+    "artifact-download-falls-back-to-home:990ff204fb09ea52d95561e416ad224db6c53fbadcac4caa235c469559b59394"
   ],
-  "consumedThroughSha": "a0d9001e578982ae0f7559209aeca3be0bab12b8"
+  "consumedThroughSha": "4bbe17d9ddee340b8532149a7ff35545b6749f92"
 }
