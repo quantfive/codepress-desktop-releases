@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "da6d97197a90963af20667ef967c2cce9e0c9e15",
-  "highWaterVersion": "1.674.18",
+  "highWaterVersion": "1.674.19",
   "rows": [
     {
       "schemaVersion": 1,
@@ -127392,6 +127392,49 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:da6d97197a90963af20667ef967c2cce9e0c9e15",
+      "kind": "main",
+      "sequence": 3005,
+      "sourceSha": "da6d97197a90963af20667ef967c2cce9e0c9e15",
+      "sourcePackageVersion": "1.674.18",
+      "version": "1.674.19",
+      "batch": {
+        "intentIds": [
+          "new-chat-start-no-loading-flash:bc68750c72c8e3621659a79c6d24c8680bababa6ebf1d12921b0dd85f16325d0"
+        ],
+        "notesIntentIds": [
+          "new-chat-start-no-loading-flash:bc68750c72c8e3621659a79c6d24c8680bababa6ebf1d12921b0dd85f16325d0"
+        ],
+        "throughSourceSha": "da6d97197a90963af20667ef967c2cce9e0c9e15",
+        "previousThroughSourceSha": "5678f896aa706240ad1bd6c58c4f12820e35e24c",
+        "baselineVersion": "1.674.18",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-11T17:59:54.508Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "48842284411",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-12T17:59:44.214Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -254200,7 +254243,8 @@
     "chat-cloud-terminal:965e7dacaeb1c7d1eb55eb49306b4484bd590a17ad7f27ad46f679dfa6453c34",
     "owner-sign-in-refused-not-access:6a243fb528084cfde376922347b24d1b5f7d8e8b1951e8bde932eaf87a56de41",
     "teammate-orchestrator-artifacts:cad291251907fa467f5bf303d37f4bd01ac180f70e69d8795b6ac84bf143b326",
-    "refused-chat-half-written-worktree:c49a9e88846cbf3a32f5ef3b4768b83961645e3f636b61a8546cab00eb06b8da"
+    "refused-chat-half-written-worktree:c49a9e88846cbf3a32f5ef3b4768b83961645e3f636b61a8546cab00eb06b8da",
+    "new-chat-start-no-loading-flash:bc68750c72c8e3621659a79c6d24c8680bababa6ebf1d12921b0dd85f16325d0"
   ],
-  "consumedThroughSha": "5678f896aa706240ad1bd6c58c4f12820e35e24c"
+  "consumedThroughSha": "da6d97197a90963af20667ef967c2cce9e0c9e15"
 }
