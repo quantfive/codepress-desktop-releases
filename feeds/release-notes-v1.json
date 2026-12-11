@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.674.18",
+    "prerelease": true,
+    "published_at": "2026-12-11T16:59:37Z",
+    "body": "See the assets to download this desktop release.\n\nA chat start refused while its worktree was being created no longer leaves a half-written worktree behind on Windows: Terminal removes the refused chat's own folder and its git registration even when git was stopped before it finished writing them.\n\n<!-- terminal-release-run: 48829425064 -->\n<!-- terminal-delivery: {\"key\":\"batch:5678f896aa706240ad1bd6c58c4f12820e35e24c\",\"sourceSha\":\"5678f896aa706240ad1bd6c58c4f12820e35e24c\",\"version\":\"1.674.18\",\"publicationDate\":\"2026-12-11T16:50:46.580Z\",\"releaseId\":\"478524619\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:5678f896aa706240ad1bd6c58c4f12820e35e24c\",\"sourceSha\":\"5678f896aa706240ad1bd6c58c4f12820e35e24c\",\"version\":\"1.674.18\",\"publicationDate\":\"2026-12-11T16:50:46.580Z\",\"releaseId\":\"478524619\",\"releaseCommitSha\":\"4d3c023a39572da5ab25575812f6f2a09079092a\"} -->"
+  },
+  {
     "tag_name": "v1.674.17",
     "prerelease": false,
     "published_at": "2026-12-11T12:06:06Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-05T21:10:52Z",
     "body": "See the assets to download this desktop release.\n\nThe team integrations MCP that Terminal gives agents (`codepress-team`) now lists its four tools with a title and the standard MCP hints (read-only, destructive, idempotent, open-world), matching the CodePress backend, so agent clients can tell which calls are safe to run without asking.\n\n<!-- terminal-release-run: 47568181590 -->\n<!-- terminal-delivery: {\"key\":\"batch:0111c688ce11c461e1db3af47517b819297a7d1c\",\"sourceSha\":\"0111c688ce11c461e1db3af47517b819297a7d1c\",\"version\":\"1.655.1\",\"publicationDate\":\"2026-12-05T20:55:58.656Z\",\"releaseId\":\"470654285\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:0111c688ce11c461e1db3af47517b819297a7d1c\",\"sourceSha\":\"0111c688ce11c461e1db3af47517b819297a7d1c\",\"version\":\"1.655.1\",\"publicationDate\":\"2026-12-05T20:55:58.656Z\",\"releaseId\":\"470654285\",\"releaseCommitSha\":\"8c6583a7f7def2afd50631673905aee727092f07\"} -->"
-  },
-  {
-    "tag_name": "v1.655.0",
-    "prerelease": true,
-    "published_at": "2026-12-05T19:52:38Z",
-    "body": "See the assets to download this desktop release.\n\nLinux capacity hosts joined with `host join --slots auto` fit more agents: each session and automation job now reserves a smaller CPU share (700m) instead of its full CPU limit, while a per-guest CPU cap lets each guest burst to 2 cores. Admission uses measured boot time, VM overhead and CPU pressure, the live memory check respects the service's cgroup memory limit, and a host runs at most 4 sessions at once however much room it has. Hosts joined earlier keep their current CPU reservation until they join again; the 4-session cap applies to them too.\n\n<!-- terminal-release-run: 47560637311 -->\n<!-- terminal-delivery: {\"key\":\"batch:8b5c5d76921d45c627f7294e97ddfda7242bb090\",\"sourceSha\":\"8b5c5d76921d45c627f7294e97ddfda7242bb090\",\"version\":\"1.655.0\",\"publicationDate\":\"2026-12-05T19:37:51.732Z\",\"releaseId\":\"470606815\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:8b5c5d76921d45c627f7294e97ddfda7242bb090\",\"sourceSha\":\"8b5c5d76921d45c627f7294e97ddfda7242bb090\",\"version\":\"1.655.0\",\"publicationDate\":\"2026-12-05T19:37:51.732Z\",\"releaseId\":\"470606815\",\"releaseCommitSha\":\"6d3e056b9baf2f0f9b98859aea6ad06c64a00fab\"} -->"
   }
 ]
