@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "cd3c5e615b9217d552bd2ce48724547e0c29987a",
-  "highWaterVersion": "1.674.4",
+  "highWaterVersion": "1.674.5",
   "rows": [
     {
       "schemaVersion": 1,
@@ -126617,6 +126617,52 @@
         "dispatch": null,
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:cd3c5e615b9217d552bd2ce48724547e0c29987a",
+      "kind": "main",
+      "sequence": 2991,
+      "sourceSha": "cd3c5e615b9217d552bd2ce48724547e0c29987a",
+      "sourcePackageVersion": "1.674.1",
+      "version": "1.674.5",
+      "batch": {
+        "intentIds": [
+          "thread-typing-click-responsiveness:d24db72258ef035f5a87a2b3f3b3b507e5c9b540be7e773e9d736a7da713dacb"
+        ],
+        "notesIntentIds": [
+          "artifact-download-bridge-fallback:655c20373f79d60fccc918ffcb5eb8dacc0fcd51d0914b02eb2c2a01ce49aa97",
+          "feed-boot-starvation:4b29197622261de34a239d8e04874ac77037b05b58a61f5758af5547c33b4e1e",
+          "terminal-window-before-background-service:81bd6f387ae31072f3ed3d8b202a90500eba951d46e7755b91601c07cdd6399e",
+          "thread-typing-click-responsiveness:d24db72258ef035f5a87a2b3f3b3b507e5c9b540be7e773e9d736a7da713dacb"
+        ],
+        "throughSourceSha": "cd3c5e615b9217d552bd2ce48724547e0c29987a",
+        "previousThroughSourceSha": "77e60f47700c2c2f6533d7266eaa08257fda4806",
+        "baselineVersion": "1.674.4",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-11T05:11:41.856Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "48718695251",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-12T05:11:30.868Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -252435,7 +252481,8 @@
     "artifact-download-falls-back-to-home:990ff204fb09ea52d95561e416ad224db6c53fbadcac4caa235c469559b59394",
     "artifact-download-bridge-fallback:655c20373f79d60fccc918ffcb5eb8dacc0fcd51d0914b02eb2c2a01ce49aa97",
     "feed-boot-starvation:4b29197622261de34a239d8e04874ac77037b05b58a61f5758af5547c33b4e1e",
-    "terminal-window-before-background-service:81bd6f387ae31072f3ed3d8b202a90500eba951d46e7755b91601c07cdd6399e"
+    "terminal-window-before-background-service:81bd6f387ae31072f3ed3d8b202a90500eba951d46e7755b91601c07cdd6399e",
+    "thread-typing-click-responsiveness:d24db72258ef035f5a87a2b3f3b3b507e5c9b540be7e773e9d736a7da713dacb"
   ],
-  "consumedThroughSha": "77e60f47700c2c2f6533d7266eaa08257fda4806"
+  "consumedThroughSha": "cd3c5e615b9217d552bd2ce48724547e0c29987a"
 }
