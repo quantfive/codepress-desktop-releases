@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "f786ee9b0a67ad24e996aa09fe83c9b370d8a1ed",
+  "cursorSha": "15930e039d3a7a9754281af6a5e5a925a95fe958",
   "highWaterVersion": "1.674.2",
   "rows": [
     {
@@ -232536,6 +232536,13 @@
       "sourceSha": "f786ee9b0a67ad24e996aa09fe83c9b370d8a1ed",
       "sourcePackageVersion": "1.674.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "15930e039d3a7a9754281af6a5e5a925a95fe958",
+      "sourcePackageVersion": "1.674.1",
+      "intentIds": [
+        "feed-boot-starvation:4b29197622261de34a239d8e04874ac77037b05b58a61f5758af5547c33b4e1e"
+      ]
     }
   ],
   "intents": [
@@ -250050,6 +250057,14 @@
       "summary": "Download saves the file again after a window's connection to the app falls back to its backup channel, which used to make every Download in that window fail until a restart. A download that still fails now says why on its error line and is written to Terminal's log.",
       "sourceSha": "2410ad3fc306b9ac7f104cf8fcc6c309ae69775b",
       "identity": "artifact-download-bridge-fallback:655c20373f79d60fccc918ffcb5eb8dacc0fcd51d0914b02eb2c2a01ce49aa97"
+    },
+    {
+      "id": "feed-boot-starvation",
+      "digest": "4b29197622261de34a239d8e04874ac77037b05b58a61f5758af5547c33b4e1e",
+      "type": "patch",
+      "summary": "The feed loads faster at launch: a desktop window waits for its local server before reading the feed instead of sending reads that fail, tab and card changes no longer cancel the feed read that is still loading (they refresh once after it lands), and opening onto Projects or Chats reuses the read the app already started at launch instead of asking for All a second time.",
+      "sourceSha": "15930e039d3a7a9754281af6a5e5a925a95fe958",
+      "identity": "feed-boot-starvation:4b29197622261de34a239d8e04874ac77037b05b58a61f5758af5547c33b4e1e"
     }
   ],
   "consumedIntentIds": [
