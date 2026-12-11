@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "58e4d879b35ca58a0ac9a9ab07c1b884763b4873",
+  "cursorSha": "8ff03c10e231bbebc3c0ccdb7f40dbe6c21397b9",
   "highWaterVersion": "1.674.5",
   "rows": [
     {
@@ -232812,6 +232812,13 @@
       "sourceSha": "58e4d879b35ca58a0ac9a9ab07c1b884763b4873",
       "sourcePackageVersion": "1.674.5",
       "intentIds": []
+    },
+    {
+      "sourceSha": "8ff03c10e231bbebc3c0ccdb7f40dbe6c21397b9",
+      "sourcePackageVersion": "1.674.5",
+      "intentIds": [
+        "daemon-stalls-holder-slices:6cd8271d63c87b801b36b66685a133fb9039e6f0318709d11b89aa74b4f9b5f5"
+      ]
     }
   ],
   "intents": [
@@ -250350,6 +250357,14 @@
       "summary": "Typing in the Orchestrator composer and clicking anywhere in Terminal no longer re-render the whole thread, and the file editor's language features and the desktop views load only when first opened, so the window starts with less code.",
       "sourceSha": "223e022a9fc1422aa2e717134dda4fb4210de64f",
       "identity": "thread-typing-click-responsiveness:d24db72258ef035f5a87a2b3f3b3b507e5c9b540be7e773e9d736a7da713dacb"
+    },
+    {
+      "id": "daemon-stalls-holder-slices",
+      "digest": "6cd8271d63c87b801b36b66685a133fb9039e6f0318709d11b89aa74b4f9b5f5",
+      "type": "patch",
+      "summary": "Terminal's background service stays responsive while it checks which processes use a folder: it reads the machine's open-file list in short slices instead of one long block, finished-project cleanup removes up to four folders at once and shares those checks between them, connections that arrive together are identified with one `lsof`, and old records of stopped Orchestrator hosts are pruned to the newest 16.",
+      "sourceSha": "8ff03c10e231bbebc3c0ccdb7f40dbe6c21397b9",
+      "identity": "daemon-stalls-holder-slices:6cd8271d63c87b801b36b66685a133fb9039e6f0318709d11b89aa74b4f9b5f5"
     }
   ],
   "consumedIntentIds": [
