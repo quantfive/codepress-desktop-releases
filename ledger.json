@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "a0d9001e578982ae0f7559209aeca3be0bab12b8",
-  "highWaterVersion": "1.673.0",
+  "highWaterVersion": "1.674.0",
   "rows": [
     {
       "schemaVersion": 1,
@@ -126348,6 +126348,49 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:a0d9001e578982ae0f7559209aeca3be0bab12b8",
+      "kind": "main",
+      "sequence": 2986,
+      "sourceSha": "a0d9001e578982ae0f7559209aeca3be0bab12b8",
+      "sourcePackageVersion": "1.673.0",
+      "version": "1.674.0",
+      "batch": {
+        "intentIds": [
+          "read-chat-link-tool:1dccf83d9e1be928b7885d8f321089a6e6c40b5ea2eca9cd7f1e618d2db07a63"
+        ],
+        "notesIntentIds": [
+          "read-chat-link-tool:1dccf83d9e1be928b7885d8f321089a6e6c40b5ea2eca9cd7f1e618d2db07a63"
+        ],
+        "throughSourceSha": "a0d9001e578982ae0f7559209aeca3be0bab12b8",
+        "previousThroughSourceSha": "d974301ecdc4aa47b422fe412273d1a6177d74eb",
+        "baselineVersion": "1.673.0",
+        "type": "minor"
+      },
+      "publicationDate": "2026-12-11T00:41:08.325Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "48683436122",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-12T00:40:58.003Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -251816,7 +251859,8 @@
     "check-page-headless:0a257612808b601514ab8509475c10c07a341b04366f1912f479378bcabc9d4b",
     "remove-redundant-status-text:75a8bae2adb5ec609358937faea7af41e585d4bfd42e0254566411753b020b62",
     "remove-redundant-panel-text:9b526062569a2569f66a15a7a78a40e45cd86db247d6eea72fc1f33f736f7ca0",
-    "read-chat-tool-detail-any-organization:a650a5360da6f699231505bf89133df7a432ce72ebb6d5ee728cff6b3b1c7b06"
+    "read-chat-tool-detail-any-organization:a650a5360da6f699231505bf89133df7a432ce72ebb6d5ee728cff6b3b1c7b06",
+    "read-chat-link-tool:1dccf83d9e1be928b7885d8f321089a6e6c40b5ea2eca9cd7f1e618d2db07a63"
   ],
-  "consumedThroughSha": "d974301ecdc4aa47b422fe412273d1a6177d74eb"
+  "consumedThroughSha": "a0d9001e578982ae0f7559209aeca3be0bab12b8"
 }
