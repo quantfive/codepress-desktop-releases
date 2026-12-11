@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "8ff03c10e231bbebc3c0ccdb7f40dbe6c21397b9",
-  "highWaterVersion": "1.674.5",
+  "highWaterVersion": "1.674.6",
   "rows": [
     {
       "schemaVersion": 1,
@@ -126675,6 +126675,49 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:8ff03c10e231bbebc3c0ccdb7f40dbe6c21397b9",
+      "kind": "main",
+      "sequence": 2992,
+      "sourceSha": "8ff03c10e231bbebc3c0ccdb7f40dbe6c21397b9",
+      "sourcePackageVersion": "1.674.5",
+      "version": "1.674.6",
+      "batch": {
+        "intentIds": [
+          "daemon-stalls-holder-slices:6cd8271d63c87b801b36b66685a133fb9039e6f0318709d11b89aa74b4f9b5f5"
+        ],
+        "notesIntentIds": [
+          "daemon-stalls-holder-slices:6cd8271d63c87b801b36b66685a133fb9039e6f0318709d11b89aa74b4f9b5f5"
+        ],
+        "throughSourceSha": "8ff03c10e231bbebc3c0ccdb7f40dbe6c21397b9",
+        "previousThroughSourceSha": "cd3c5e615b9217d552bd2ce48724547e0c29987a",
+        "baselineVersion": "1.674.5",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-11T06:04:43.486Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "48725366799",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-12T06:04:28.839Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -252559,7 +252602,8 @@
     "artifact-download-bridge-fallback:655c20373f79d60fccc918ffcb5eb8dacc0fcd51d0914b02eb2c2a01ce49aa97",
     "feed-boot-starvation:4b29197622261de34a239d8e04874ac77037b05b58a61f5758af5547c33b4e1e",
     "terminal-window-before-background-service:81bd6f387ae31072f3ed3d8b202a90500eba951d46e7755b91601c07cdd6399e",
-    "thread-typing-click-responsiveness:d24db72258ef035f5a87a2b3f3b3b507e5c9b540be7e773e9d736a7da713dacb"
+    "thread-typing-click-responsiveness:d24db72258ef035f5a87a2b3f3b3b507e5c9b540be7e773e9d736a7da713dacb",
+    "daemon-stalls-holder-slices:6cd8271d63c87b801b36b66685a133fb9039e6f0318709d11b89aa74b4f9b5f5"
   ],
-  "consumedThroughSha": "cd3c5e615b9217d552bd2ce48724547e0c29987a"
+  "consumedThroughSha": "8ff03c10e231bbebc3c0ccdb7f40dbe6c21397b9"
 }
