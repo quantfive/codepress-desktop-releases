@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.674.8",
+    "prerelease": true,
+    "published_at": "2026-12-11T07:10:06Z",
+    "body": "See the assets to download this desktop release.\n\nThe first Terminal tab after Terminal starts signed in, or after you sign in, now connects to CodePress as you, without a browser sign-in. Turning the organization's Terminal agent MCP setting on or off reaches the next tab right away. Orchestrator sessions start their CodePress connection faster, team integration calls do fewer lookups, and the project snapshot reports the CodePress servers of Codex and other lazily connecting agents as configured instead of pending until their first tool call.\n\n<!-- terminal-release-run: 48732498977 -->\n<!-- terminal-delivery: {\"key\":\"batch:76eb1e05e2e9de1a31b1693438c614efcedfc454\",\"sourceSha\":\"76eb1e05e2e9de1a31b1693438c614efcedfc454\",\"version\":\"1.674.8\",\"publicationDate\":\"2026-12-11T06:59:11.713Z\",\"releaseId\":\"477786107\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:76eb1e05e2e9de1a31b1693438c614efcedfc454\",\"sourceSha\":\"76eb1e05e2e9de1a31b1693438c614efcedfc454\",\"version\":\"1.674.8\",\"publicationDate\":\"2026-12-11T06:59:11.713Z\",\"releaseId\":\"477786107\",\"releaseCommitSha\":\"52f7355ae6c323a6d11ac200558884c704be9528\"} -->"
+  },
+  {
     "tag_name": "v1.674.7",
     "prerelease": true,
     "published_at": "2026-12-11T06:46:28Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-05T04:11:52Z",
     "body": "See the assets to download this desktop release.\n\nAllow PTY broker startup and retirement on user-owned symlinked `.codepress.noindex` data roots (with TOCTOU-safe directory descriptor pinning), report dead/missing brokers honestly instead of \"connecting\" forever, and add automatic daemon-to-app broker recovery on macOS and Linux.\n\n<!-- terminal-release-run: 47476112582 -->\n<!-- terminal-delivery: {\"key\":\"batch:d0a14410fc7314a7f4020907c8f2f0c78b566cd8\",\"sourceSha\":\"d0a14410fc7314a7f4020907c8f2f0c78b566cd8\",\"version\":\"1.654.2\",\"publicationDate\":\"2026-12-05T03:59:07.394Z\",\"releaseId\":\"470004484\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:d0a14410fc7314a7f4020907c8f2f0c78b566cd8\",\"sourceSha\":\"d0a14410fc7314a7f4020907c8f2f0c78b566cd8\",\"version\":\"1.654.2\",\"publicationDate\":\"2026-12-05T03:59:07.394Z\",\"releaseId\":\"470004484\",\"releaseCommitSha\":\"fd35b1d8ffbba047832106c8f3e11104b7a14b47\"} -->"
-  },
-  {
-    "tag_name": "v1.654.1",
-    "prerelease": false,
-    "published_at": "2026-12-05T01:47:24Z",
-    "body": "See the assets to download this desktop release.\n\nAgent hooks keep working after Terminal updates. On a CLI install, hook commands now start Terminal's `current` node instead of one release's own node, which the updater later removes. Before any hook is written, Terminal checks that its node exists. Terminal also counts a hook whose node is missing as not installed, and the running Terminal rewrites it within about five minutes, without a restart. An older Terminal no longer replaces a newer Terminal's working hooks.\n\nAgents on this machine no longer hit \"command not found\" for missing toolchains: when Node.js (npm, npx), pnpm, Yarn, Bun, Python (pip), uv, Go or Rust is not installed, Terminal installs the version the repository declares into its own data folder the first time it is used, says so in one line, and reuses it after. Tools you installed yourself always run instead, your own mise setup is left alone, and the `terminal.managedToolchains` setting turns it off for this machine. Cloud chats placed on this machine are told in their first prompt.\n\n<!-- terminal-release-run: 47462313968 -->\n<!-- terminal-delivery: {\"key\":\"batch:b7433cc464e58123ba32b46fd3baa7b871c1fb56\",\"sourceSha\":\"b7433cc464e58123ba32b46fd3baa7b871c1fb56\",\"version\":\"1.654.1\",\"publicationDate\":\"2026-12-05T01:36:13.579Z\",\"releaseId\":\"469925440\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:b7433cc464e58123ba32b46fd3baa7b871c1fb56\",\"sourceSha\":\"b7433cc464e58123ba32b46fd3baa7b871c1fb56\",\"version\":\"1.654.1\",\"publicationDate\":\"2026-12-05T01:36:13.579Z\",\"releaseId\":\"469925440\",\"releaseCommitSha\":\"1edf987081fa6cb7a54f388a9d1ebc8bc9786083\"} -->"
   }
 ]
