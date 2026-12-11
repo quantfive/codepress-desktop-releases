@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "fd9f85ca5a24f2e7cc343dbef30808b281f597d6",
+  "cursorSha": "5678f896aa706240ad1bd6c58c4f12820e35e24c",
   "highWaterVersion": "1.674.17",
   "rows": [
     {
@@ -234180,6 +234180,13 @@
       "sourceSha": "fd9f85ca5a24f2e7cc343dbef30808b281f597d6",
       "sourcePackageVersion": "1.674.17",
       "intentIds": []
+    },
+    {
+      "sourceSha": "5678f896aa706240ad1bd6c58c4f12820e35e24c",
+      "sourcePackageVersion": "1.674.17",
+      "intentIds": [
+        "refused-chat-half-written-worktree:c49a9e88846cbf3a32f5ef3b4768b83961645e3f636b61a8546cab00eb06b8da"
+      ]
     }
   ],
   "intents": [
@@ -251822,6 +251829,14 @@
       "summary": "On a shared machine, a teammate's Orchestrator can now publish, list and delete files in its project's Artifacts tab, and the teammate sees and opens them from the shared machine's window. The files stay in the teammate's own account on that machine.",
       "sourceSha": "684e05956d7fe489df84bb3d53172c2d0187bdc0",
       "identity": "teammate-orchestrator-artifacts:cad291251907fa467f5bf303d37f4bd01ac180f70e69d8795b6ac84bf143b326"
+    },
+    {
+      "id": "refused-chat-half-written-worktree",
+      "digest": "c49a9e88846cbf3a32f5ef3b4768b83961645e3f636b61a8546cab00eb06b8da",
+      "type": "patch",
+      "summary": "A chat start refused while its worktree was being created no longer leaves a half-written worktree behind on Windows: Terminal removes the refused chat's own folder and its git registration even when git was stopped before it finished writing them.",
+      "sourceSha": "5678f896aa706240ad1bd6c58c4f12820e35e24c",
+      "identity": "refused-chat-half-written-worktree:c49a9e88846cbf3a32f5ef3b4768b83961645e3f636b61a8546cab00eb06b8da"
     }
   ],
   "consumedIntentIds": [
