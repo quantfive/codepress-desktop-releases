@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.674.9",
+    "prerelease": true,
+    "published_at": "2026-12-11T07:29:44Z",
+    "body": "See the assets to download this desktop release.\n\nOn a shared machine, a teammate's Orchestrator can now publish and read its design pages: the page goes up to CodePress as that teammate, its page list and plan issue follow, and reading a page back works. Before, each of these was refused because no Terminal window served a teammate's Orchestrator. When the machine can't publish for them right now, the Orchestrator is told why in one sentence.\n\nA headless Terminal (CLI or service) no longer signs itself out the first time a background connection is refused with a 401. It first asks CodePress with one sign-in refresh and signs out only if that refresh is refused too. A CodePress outage or a network error now keeps the machine signed in, so its Personal accounts and Orchestrators keep working.\n\n<!-- terminal-release-run: 48735307364 -->\n<!-- terminal-delivery: {\"key\":\"batch:b6dc384e19b95674365f7efb93d059bd03b17fb1\",\"sourceSha\":\"b6dc384e19b95674365f7efb93d059bd03b17fb1\",\"version\":\"1.674.9\",\"publicationDate\":\"2026-12-11T07:19:43.289Z\",\"releaseId\":\"477803311\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:b6dc384e19b95674365f7efb93d059bd03b17fb1\",\"sourceSha\":\"b6dc384e19b95674365f7efb93d059bd03b17fb1\",\"version\":\"1.674.9\",\"publicationDate\":\"2026-12-11T07:19:43.289Z\",\"releaseId\":\"477803311\",\"releaseCommitSha\":\"b415299e1c04aaabe8ab32ef56510b6ba696b5b5\"} -->"
+  },
+  {
     "tag_name": "v1.674.8",
     "prerelease": true,
     "published_at": "2026-12-11T07:10:06Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-05T04:34:51Z",
     "body": "See the assets to download this desktop release.\n\nAutomations: run status pills use the theme's status colours, triggers read as \"GitHub · PR opened\" or the schedule in words, an automation's Overview gains a Connections card and its last three runs, the landing lists what needs attention first, and run tables turn into cards wherever their columns stop fitting. A run's steps graph now loads when a run opens, not with the Automations page.\n\nAllow initiative `parent` metadata and organization reference mentions through the remote-tool bridge without tripping `nested_forwarding_refused`, and advertise `remote_kickoff_parent_v1.bridge_v1` so Auto placement skips older machines cleanly.\n\n<!-- terminal-release-run: 47478240936 -->\n<!-- terminal-delivery: {\"key\":\"batch:119e0c8eaf00f783ab7d4948a762e6bb23626601\",\"sourceSha\":\"119e0c8eaf00f783ab7d4948a762e6bb23626601\",\"version\":\"1.654.3\",\"publicationDate\":\"2026-12-05T04:22:29.616Z\",\"releaseId\":\"470017524\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:119e0c8eaf00f783ab7d4948a762e6bb23626601\",\"sourceSha\":\"119e0c8eaf00f783ab7d4948a762e6bb23626601\",\"version\":\"1.654.3\",\"publicationDate\":\"2026-12-05T04:22:29.616Z\",\"releaseId\":\"470017524\",\"releaseCommitSha\":\"fd51d10c8342173c6b6abc6504176dcaefa73d9c\"} -->"
-  },
-  {
-    "tag_name": "v1.654.2",
-    "prerelease": true,
-    "published_at": "2026-12-05T04:11:52Z",
-    "body": "See the assets to download this desktop release.\n\nAllow PTY broker startup and retirement on user-owned symlinked `.codepress.noindex` data roots (with TOCTOU-safe directory descriptor pinning), report dead/missing brokers honestly instead of \"connecting\" forever, and add automatic daemon-to-app broker recovery on macOS and Linux.\n\n<!-- terminal-release-run: 47476112582 -->\n<!-- terminal-delivery: {\"key\":\"batch:d0a14410fc7314a7f4020907c8f2f0c78b566cd8\",\"sourceSha\":\"d0a14410fc7314a7f4020907c8f2f0c78b566cd8\",\"version\":\"1.654.2\",\"publicationDate\":\"2026-12-05T03:59:07.394Z\",\"releaseId\":\"470004484\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:d0a14410fc7314a7f4020907c8f2f0c78b566cd8\",\"sourceSha\":\"d0a14410fc7314a7f4020907c8f2f0c78b566cd8\",\"version\":\"1.654.2\",\"publicationDate\":\"2026-12-05T03:59:07.394Z\",\"releaseId\":\"470004484\",\"releaseCommitSha\":\"fd35b1d8ffbba047832106c8f3e11104b7a14b47\"} -->"
   }
 ]
