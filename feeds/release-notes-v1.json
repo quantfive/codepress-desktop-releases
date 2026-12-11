@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.674.11",
+    "prerelease": true,
+    "published_at": "2026-12-11T08:52:15Z",
+    "body": "See the assets to download this desktop release.\n\nSigning in again with `codepress-terminal login` on a headless machine keeps the machine's device id: login now enrolls as the device id the data folder already has (with a new key you approve), so Team and Personal accounts activate after a re-login instead of being refused with \"can only mint credentials for its own device\". A backend that does not support this, or a machine whose hardware id can't be read, signs in the older way and says why. A refused account lease now logs its route and the device id it sent.\n\n<!-- terminal-release-run: 48747082474 -->\n<!-- terminal-delivery: {\"key\":\"batch:670578438443261f0883110ad87f7fca291738dd\",\"sourceSha\":\"670578438443261f0883110ad87f7fca291738dd\",\"version\":\"1.674.11\",\"publicationDate\":\"2026-12-11T08:41:55.008Z\",\"releaseId\":\"477898091\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:670578438443261f0883110ad87f7fca291738dd\",\"sourceSha\":\"670578438443261f0883110ad87f7fca291738dd\",\"version\":\"1.674.11\",\"publicationDate\":\"2026-12-11T08:41:55.008Z\",\"releaseId\":\"477898091\",\"releaseCommitSha\":\"16c34d52fccf9938acfa4d8643f4c8c72010ede5\"} -->"
+  },
+  {
     "tag_name": "v1.674.10",
     "prerelease": true,
     "published_at": "2026-12-11T08:35:51Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-05T05:25:19Z",
     "body": "See the assets to download this desktop release.\n\nStore Terminal PR origin metadata out-of-band instead of stamping hidden HTML comments into GitHub PR bodies, stop emitting `codepress-pr-source: terminal`, default omitted source markers on agent-owned PRs to `terminal`, strip legacy Terminal metadata comments, and strip `claude.ai` session links from PR bodies.\n\n<!-- terminal-release-run: 47482611104 -->\n<!-- terminal-delivery: {\"key\":\"batch:d33af86ed59ec1d290c57ab1ee2d0fc55469e8fd\",\"sourceSha\":\"d33af86ed59ec1d290c57ab1ee2d0fc55469e8fd\",\"version\":\"1.654.5\",\"publicationDate\":\"2026-12-05T05:13:16.174Z\",\"releaseId\":\"470044599\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:d33af86ed59ec1d290c57ab1ee2d0fc55469e8fd\",\"sourceSha\":\"d33af86ed59ec1d290c57ab1ee2d0fc55469e8fd\",\"version\":\"1.654.5\",\"publicationDate\":\"2026-12-05T05:13:16.174Z\",\"releaseId\":\"470044599\",\"releaseCommitSha\":\"82bf2379ba3bf6306f8c8e22e813f90085c6152d\"} -->"
-  },
-  {
-    "tag_name": "v1.654.4",
-    "prerelease": true,
-    "published_at": "2026-12-05T04:58:22Z",
-    "body": "See the assets to download this desktop release.\n\nGuard malformed `broker-selected.json` records in `BrokerGenerationManager.spawnTab` so they fall back to a connected broker or report unavailable instead of claiming a broker generation is connecting forever, and soften the connecting-timeout relaunch refusal so it no longer assumes an update is in progress.\n\n<!-- terminal-release-run: 47480313933 -->\n<!-- terminal-delivery: {\"key\":\"batch:44115750001ef7ef3bc8424e6181b253f866184d\",\"sourceSha\":\"44115750001ef7ef3bc8424e6181b253f866184d\",\"version\":\"1.654.4\",\"publicationDate\":\"2026-12-05T04:46:09.204Z\",\"releaseId\":\"470029706\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:44115750001ef7ef3bc8424e6181b253f866184d\",\"sourceSha\":\"44115750001ef7ef3bc8424e6181b253f866184d\",\"version\":\"1.654.4\",\"publicationDate\":\"2026-12-05T04:46:09.204Z\",\"releaseId\":\"470029706\",\"releaseCommitSha\":\"ba1b495fb4198a452b4be53a8607aea5d8e84218\"} -->"
   }
 ]
