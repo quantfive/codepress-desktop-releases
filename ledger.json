@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "76eb1e05e2e9de1a31b1693438c614efcedfc454",
-  "highWaterVersion": "1.674.7",
+  "highWaterVersion": "1.674.8",
   "rows": [
     {
       "schemaVersion": 1,
@@ -126777,6 +126777,49 @@
         "dispatch": null,
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:76eb1e05e2e9de1a31b1693438c614efcedfc454",
+      "kind": "main",
+      "sequence": 2994,
+      "sourceSha": "76eb1e05e2e9de1a31b1693438c614efcedfc454",
+      "sourcePackageVersion": "1.674.7",
+      "version": "1.674.8",
+      "batch": {
+        "intentIds": [
+          "terminal-agent-mcp-first-tab-warm:e9c7e6ebfd760dcd103e9e53a0628059a6e6d3db8f43dd9457181110cb2be616"
+        ],
+        "notesIntentIds": [
+          "terminal-agent-mcp-first-tab-warm:e9c7e6ebfd760dcd103e9e53a0628059a6e6d3db8f43dd9457181110cb2be616"
+        ],
+        "throughSourceSha": "76eb1e05e2e9de1a31b1693438c614efcedfc454",
+        "previousThroughSourceSha": "da4dda7994ee1d644d7d1e3b6f513f6e334bc7c3",
+        "baselineVersion": "1.674.7",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-11T06:59:11.713Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "48732498977",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-12T06:58:58.269Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -252798,7 +252841,8 @@
     "terminal-window-before-background-service:81bd6f387ae31072f3ed3d8b202a90500eba951d46e7755b91601c07cdd6399e",
     "thread-typing-click-responsiveness:d24db72258ef035f5a87a2b3f3b3b507e5c9b540be7e773e9d736a7da713dacb",
     "daemon-stalls-holder-slices:6cd8271d63c87b801b36b66685a133fb9039e6f0318709d11b89aa74b4f9b5f5",
-    "terminal-mcp-catalog-once:208f1cea6eea71d6947c6aef4c180bc01f7e337e69dd6e0fcc7d4109179cb5bf"
+    "terminal-mcp-catalog-once:208f1cea6eea71d6947c6aef4c180bc01f7e337e69dd6e0fcc7d4109179cb5bf",
+    "terminal-agent-mcp-first-tab-warm:e9c7e6ebfd760dcd103e9e53a0628059a6e6d3db8f43dd9457181110cb2be616"
   ],
-  "consumedThroughSha": "da4dda7994ee1d644d7d1e3b6f513f6e334bc7c3"
+  "consumedThroughSha": "76eb1e05e2e9de1a31b1693438c614efcedfc454"
 }
