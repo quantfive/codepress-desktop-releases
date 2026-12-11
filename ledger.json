@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "6ab24bf83a9f06556f83f82502970b6e60b188cd",
+  "cursorSha": "7d177cf5ee2d5674e3048e0321fb541bd652dc7a",
   "highWaterVersion": "1.674.9",
   "rows": [
     {
@@ -233319,6 +233319,13 @@
       "sourceSha": "6ab24bf83a9f06556f83f82502970b6e60b188cd",
       "sourcePackageVersion": "1.674.9",
       "intentIds": []
+    },
+    {
+      "sourceSha": "7d177cf5ee2d5674e3048e0321fb541bd652dc7a",
+      "sourcePackageVersion": "1.674.9",
+      "intentIds": [
+        "merge-hold-human-steps:5a8fc18c8410cfc5e15f7c2e28bfb0607a6a6c19fd4df595596c7b84ba0cac45"
+      ]
     }
   ],
   "intents": [
@@ -250897,6 +250904,14 @@
       "summary": "A headless Terminal (CLI or service) no longer signs itself out the first time a background connection is refused with a 401. It first asks CodePress with one sign-in refresh and signs out only if that refresh is refused too. A CodePress outage or a network error now keeps the machine signed in, so its Personal accounts and Orchestrators keep working.",
       "sourceSha": "bf82aa932bfe89f5197fd76a958728e7e0e0a21c",
       "identity": "headless-401-confirm:8844f7f52a4b567962f1fc2b8a41c04c45daff6dfc4fd11bb28b4087448b0cf1"
+    },
+    {
+      "id": "merge-hold-human-steps",
+      "digest": "5a8fc18c8410cfc5e15f7c2e28bfb0607a6a6c19fd4df595596c7b84ba0cac45",
+      "type": "patch",
+      "summary": "Orchestrators no longer merge a pull request that needs a person to do something on their own merge authority. Workers now list any step a person must take outside the pull request (run a command, rotate a credential, change a setting, deploy by hand) under `## Human steps` in their description, saying what, who and when. The Orchestrator reads that section with `read_pull_request` and asks the person before it merges such a pull request, or one whose delivery is unverified. A step due after the merge is raised to the person, and the project does not land until it is done or waived. Pull requests with no human step still merge on authority as before.",
+      "sourceSha": "7d177cf5ee2d5674e3048e0321fb541bd652dc7a",
+      "identity": "merge-hold-human-steps:5a8fc18c8410cfc5e15f7c2e28bfb0607a6a6c19fd4df595596c7b84ba0cac45"
     }
   ],
   "consumedIntentIds": [
