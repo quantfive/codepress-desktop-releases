@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "f6a76f421db1fffbad305dc9501fa3eb67c892de",
+  "cursorSha": "f5327f37c7ab75f2f1c1bc9b00bb8bdd67ce44ec",
   "highWaterVersion": "1.674.15",
   "rows": [
     {
@@ -233861,6 +233861,13 @@
       "sourceSha": "f6a76f421db1fffbad305dc9501fa3eb67c892de",
       "sourcePackageVersion": "1.674.15",
       "intentIds": []
+    },
+    {
+      "sourceSha": "f5327f37c7ab75f2f1c1bc9b00bb8bdd67ce44ec",
+      "sourcePackageVersion": "1.674.15",
+      "intentIds": [
+        "owner-sign-in-refused-not-access:6a243fb528084cfde376922347b24d1b5f7d8e8b1951e8bde932eaf87a56de41"
+      ]
     }
   ],
   "intents": [
@@ -251487,6 +251494,14 @@
       "summary": "New chat in Chat mode can now run on CodePress Cloud. Runs on lists Cloud right after This machine; with Cloud picked, Send starts a cloud chat and shows \"Starting…\", then opens the chat in place and lists it under Chats. Terminal remembers the Cloud pick like your other Runs on picks. Files are uploaded before the chat starts. Files over the Cloud limit, and @mentions the cloud can't read (Terminal tabs, files on this machine, chats that live only on a machine), are refused before anything is sent, and your draft is kept. A workspace with no paying access shows Cloud · Needs a card, starts nothing, and keeps the draft. The usage ring shows your Cloud subscription for the chat's model.",
       "sourceSha": "3cbeb0dc6edc011139a230e792eb3de5846d50b6",
       "identity": "chat-cloud-terminal:965e7dacaeb1c7d1eb55eb49306b4484bd590a17ad7f27ad46f679dfa6453c34"
+    },
+    {
+      "id": "owner-sign-in-refused-not-access",
+      "digest": "6a243fb528084cfde376922347b24d1b5f7d8e8b1951e8bde932eaf87a56de41",
+      "type": "patch",
+      "summary": "When CodePress refuses a shared computer's own sign-in, teammates keep their access and running work instead of being told their access ended: a teammate's next message reads that the owner must sign in on that computer again (on a server: `codepress-terminal login`), and their Orchestrator starts as soon as the owner does. A server whose saved sign-in belongs to another machine record logs a warning and says so in `codepress-terminal status`.",
+      "sourceSha": "f5327f37c7ab75f2f1c1bc9b00bb8bdd67ce44ec",
+      "identity": "owner-sign-in-refused-not-access:6a243fb528084cfde376922347b24d1b5f7d8e8b1951e8bde932eaf87a56de41"
     }
   ],
   "consumedIntentIds": [
