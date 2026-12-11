@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "3edbf5fec62ef40e8c6692b14097f3af3c92ceba",
+  "cursorSha": "764ee83b7c7030b91f0f2704b292a01dca989fe9",
   "highWaterVersion": "1.676.0",
   "rows": [
     {
@@ -234834,6 +234834,13 @@
       "sourceSha": "3edbf5fec62ef40e8c6692b14097f3af3c92ceba",
       "sourcePackageVersion": "1.675.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "764ee83b7c7030b91f0f2704b292a01dca989fe9",
+      "sourcePackageVersion": "1.675.1",
+      "intentIds": [
+        "gpt-6-3-astra:24b56978d4e0004dccb9267a06fb0747f644d9d9478116afd22027664a23ef61"
+      ]
     }
   ],
   "intents": [
@@ -252524,6 +252531,14 @@
       "summary": "Settings → Repositories has a Docs folder field on each account rule card. An admin sets it on an organization rule (such as `acme-co/*`), and a person can set their own or leave it on the organization's default. An invalid path is refused before anything is sent, and a card says when a repository's checkout commits its own `.codepress/docs.json`, which wins. Agents, workers and Orchestrators launched in those repositories get the folder as `CODEPRESS_DOCS_FOLDER`, and Orchestrators write decisions under it. The `get_repository_rules` and `update_repository_rules` tools read and set `docs_folder`.",
       "sourceSha": "82e3fd6c27ee65ffb44c5b01b679af472431e8fc",
       "identity": "terminal-docs-folder-setting:f0db18948174c98244409f601c7e3c3304ea3c661998c83348c6a4dd9885a11d"
+    },
+    {
+      "id": "gpt-6-3-astra",
+      "digest": "24b56978d4e0004dccb9267a06fb0747f644d9d9478116afd22027664a23ef61",
+      "type": "patch",
+      "summary": "Usage and cost totals price GPT-6.3 Astra at $8 input, $0.40 cached input and $40 output per million tokens, with OpenAI's long-context rates above 272,000 input tokens.",
+      "sourceSha": "764ee83b7c7030b91f0f2704b292a01dca989fe9",
+      "identity": "gpt-6-3-astra:24b56978d4e0004dccb9267a06fb0747f644d9d9478116afd22027664a23ef61"
     }
   ],
   "consumedIntentIds": [
