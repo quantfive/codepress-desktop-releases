@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.674.5",
+    "prerelease": true,
+    "published_at": "2026-12-11T05:26:51Z",
+    "body": "See the assets to download this desktop release.\n\nDownload saves the file again after a window's connection to the app falls back to its backup channel, which used to make every Download in that window fail until a restart. A download that still fails now says why on its error line and is written to Terminal's log.\n\nThe feed loads faster at launch: a desktop window waits for its local server before reading the feed instead of sending reads that fail, tab and card changes no longer cancel the feed read that is still loading (they refresh once after it lands), and opening onto Projects or Chats reuses the read the app already started at launch instead of asking for All a second time.\n\nThe Terminal window appears sooner at launch: it no longer waits hidden while the background service is checked and the updated runtime is linked, which now happen after the window is on screen. The shell's health checks of its own sessions server reuse one connection instead of opening a new one each time, and ignore any system HTTP proxy.\n\nTyping in the Orchestrator composer and clicking anywhere in Terminal no longer re-render the whole thread, and the file editor's language features and the desktop views load only when first opened, so the window starts with less code.\n\n<!-- terminal-release-run: 48718695251 -->\n<!-- terminal-delivery: {\"key\":\"batch:cd3c5e615b9217d552bd2ce48724547e0c29987a\",\"sourceSha\":\"cd3c5e615b9217d552bd2ce48724547e0c29987a\",\"version\":\"1.674.5\",\"publicationDate\":\"2026-12-11T05:11:41.856Z\",\"releaseId\":\"477707928\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:cd3c5e615b9217d552bd2ce48724547e0c29987a\",\"sourceSha\":\"cd3c5e615b9217d552bd2ce48724547e0c29987a\",\"version\":\"1.674.5\",\"publicationDate\":\"2026-12-11T05:11:41.856Z\",\"releaseId\":\"477707928\",\"releaseCommitSha\":\"eefa632ef8b152cb70ce6bcf327fad220a7fef16\"} -->"
+  },
+  {
     "tag_name": "v1.674.1",
     "prerelease": false,
     "published_at": "2026-12-11T03:17:47Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-05T01:07:24Z",
     "body": "See the assets to download this desktop release.\n\nAn App whose build failed now says \"Build failed\" with the reason on its card and App page, instead of \"Building your app\" forever. The App page adds Retry build, Ask agent to fix (opens the App's chat with the failure) and Build logs.\n\n<!-- terminal-release-run: 47457803587 -->\n<!-- terminal-delivery: {\"key\":\"batch:3e120bccfbf7b8a3d5fdfe2538051d2cb78d099f\",\"sourceSha\":\"3e120bccfbf7b8a3d5fdfe2538051d2cb78d099f\",\"version\":\"1.653.4\",\"publicationDate\":\"2026-12-05T00:55:55.605Z\",\"releaseId\":\"469902817\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:3e120bccfbf7b8a3d5fdfe2538051d2cb78d099f\",\"sourceSha\":\"3e120bccfbf7b8a3d5fdfe2538051d2cb78d099f\",\"version\":\"1.653.4\",\"publicationDate\":\"2026-12-05T00:55:55.605Z\",\"releaseId\":\"469902817\",\"releaseCommitSha\":\"3532c3b115d857b4cd9aa55be242d30d01b07380\"} -->"
-  },
-  {
-    "tag_name": "v1.653.3",
-    "prerelease": true,
-    "published_at": "2026-12-05T00:41:44Z",
-    "body": "See the assets to download this desktop release.\n\nApps: a Deploy that waits for a free build slot now reads \"Deploy queued\" with why it waits, in the Add-from-repository dialog and the App's hosting panel, and starts by itself instead of failing. A build-limit refusal says when to try again in your local time.\n\n<!-- terminal-release-run: 47454956982 -->\n<!-- terminal-delivery: {\"key\":\"batch:0adaa30999f3434730b51a807d6a88b0fb23351a\",\"sourceSha\":\"0adaa30999f3434730b51a807d6a88b0fb23351a\",\"version\":\"1.653.3\",\"publicationDate\":\"2026-12-05T00:31:48.783Z\",\"releaseId\":\"469887211\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:0adaa30999f3434730b51a807d6a88b0fb23351a\",\"sourceSha\":\"0adaa30999f3434730b51a807d6a88b0fb23351a\",\"version\":\"1.653.3\",\"publicationDate\":\"2026-12-05T00:31:48.783Z\",\"releaseId\":\"469887211\",\"releaseCommitSha\":\"61ad462b4ea07a3cf66b56532215a4933fbad117\"} -->"
   }
 ]
