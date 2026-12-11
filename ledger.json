@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "2a66c7f614ab65557d6a1bcc467579424683247c",
+  "cursorSha": "d821af3de20fb5a5e1c57503dc1cd89b777e4bfc",
   "highWaterVersion": "1.674.8",
   "rows": [
     {
@@ -233110,6 +233110,13 @@
       "sourceSha": "2a66c7f614ab65557d6a1bcc467579424683247c",
       "sourcePackageVersion": "1.674.7",
       "intentIds": []
+    },
+    {
+      "sourceSha": "d821af3de20fb5a5e1c57503dc1cd89b777e4bfc",
+      "sourcePackageVersion": "1.674.7",
+      "intentIds": [
+        "teammate-designs-on-shared-machine:82e8dfa4913778c83188ad5ddbf0ecaef2c7a110ae4857bb77f7e375d9a1720e"
+      ]
     }
   ],
   "intents": [
@@ -250672,6 +250679,14 @@
       "summary": "The first Terminal tab after Terminal starts signed in, or after you sign in, now connects to CodePress as you, without a browser sign-in. Turning the organization's Terminal agent MCP setting on or off reaches the next tab right away. Orchestrator sessions start their CodePress connection faster, team integration calls do fewer lookups, and the project snapshot reports the CodePress servers of Codex and other lazily connecting agents as configured instead of pending until their first tool call.",
       "sourceSha": "d7fd8cbd689ab1822b9993d54da5864262b4557f",
       "identity": "terminal-agent-mcp-first-tab-warm:e9c7e6ebfd760dcd103e9e53a0628059a6e6d3db8f43dd9457181110cb2be616"
+    },
+    {
+      "id": "teammate-designs-on-shared-machine",
+      "digest": "82e8dfa4913778c83188ad5ddbf0ecaef2c7a110ae4857bb77f7e375d9a1720e",
+      "type": "patch",
+      "summary": "On a shared machine, a teammate's Orchestrator can now publish and read its design pages: the page goes up to CodePress as that teammate, its page list and plan issue follow, and reading a page back works. Before, each of these was refused because no Terminal window served a teammate's Orchestrator. When the machine can't publish for them right now, the Orchestrator is told why in one sentence.",
+      "sourceSha": "d821af3de20fb5a5e1c57503dc1cd89b777e4bfc",
+      "identity": "teammate-designs-on-shared-machine:82e8dfa4913778c83188ad5ddbf0ecaef2c7a110ae4857bb77f7e375d9a1720e"
     }
   ],
   "consumedIntentIds": [
