@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "670578438443261f0883110ad87f7fca291738dd",
-  "highWaterVersion": "1.674.10",
+  "highWaterVersion": "1.674.11",
   "rows": [
     {
       "schemaVersion": 1,
@@ -126944,6 +126944,49 @@
         "dispatch": null,
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:670578438443261f0883110ad87f7fca291738dd",
+      "kind": "main",
+      "sequence": 2997,
+      "sourceSha": "670578438443261f0883110ad87f7fca291738dd",
+      "sourcePackageVersion": "1.674.9",
+      "version": "1.674.11",
+      "batch": {
+        "intentIds": [
+          "headless-login-same-device:96a4579e45838b001b73b306c4549269b791b36cfafdc2f1dd9eac262478ac73"
+        ],
+        "notesIntentIds": [
+          "headless-login-same-device:96a4579e45838b001b73b306c4549269b791b36cfafdc2f1dd9eac262478ac73"
+        ],
+        "throughSourceSha": "670578438443261f0883110ad87f7fca291738dd",
+        "previousThroughSourceSha": "7d177cf5ee2d5674e3048e0321fb541bd652dc7a",
+        "baselineVersion": "1.674.10",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-11T08:41:55.008Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "48747082474",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-12T08:41:43.971Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -253194,7 +253237,8 @@
     "terminal-agent-mcp-first-tab-warm:e9c7e6ebfd760dcd103e9e53a0628059a6e6d3db8f43dd9457181110cb2be616",
     "teammate-designs-on-shared-machine:82e8dfa4913778c83188ad5ddbf0ecaef2c7a110ae4857bb77f7e375d9a1720e",
     "headless-401-confirm:8844f7f52a4b567962f1fc2b8a41c04c45daff6dfc4fd11bb28b4087448b0cf1",
-    "merge-hold-human-steps:5a8fc18c8410cfc5e15f7c2e28bfb0607a6a6c19fd4df595596c7b84ba0cac45"
+    "merge-hold-human-steps:5a8fc18c8410cfc5e15f7c2e28bfb0607a6a6c19fd4df595596c7b84ba0cac45",
+    "headless-login-same-device:96a4579e45838b001b73b306c4549269b791b36cfafdc2f1dd9eac262478ac73"
   ],
-  "consumedThroughSha": "7d177cf5ee2d5674e3048e0321fb541bd652dc7a"
+  "consumedThroughSha": "670578438443261f0883110ad87f7fca291738dd"
 }
