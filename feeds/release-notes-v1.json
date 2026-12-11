@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.674.7",
+    "prerelease": true,
+    "published_at": "2026-12-11T06:46:28Z",
+    "body": "See the assets to download this desktop release.\n\nTerminal's local MCP server answers agents faster and no longer stalls the app on each request: it builds its tool list once instead of on every call. Keeping agent configs up to date no longer holds their file locks while checking for closed Terminal windows.\n\n<!-- terminal-release-run: 48729637484 -->\n<!-- terminal-delivery: {\"key\":\"batch:da4dda7994ee1d644d7d1e3b6f513f6e334bc7c3\",\"sourceSha\":\"da4dda7994ee1d644d7d1e3b6f513f6e334bc7c3\",\"version\":\"1.674.7\",\"publicationDate\":\"2026-12-11T06:37:10.553Z\",\"releaseId\":\"477767601\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:da4dda7994ee1d644d7d1e3b6f513f6e334bc7c3\",\"sourceSha\":\"da4dda7994ee1d644d7d1e3b6f513f6e334bc7c3\",\"version\":\"1.674.7\",\"publicationDate\":\"2026-12-11T06:37:10.553Z\",\"releaseId\":\"477767601\",\"releaseCommitSha\":\"c936fbad01887baee4336d30b01572e24ed7a922\"} -->"
+  },
+  {
     "tag_name": "v1.674.6",
     "prerelease": false,
     "published_at": "2026-12-11T06:17:10Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-05T01:47:24Z",
     "body": "See the assets to download this desktop release.\n\nAgent hooks keep working after Terminal updates. On a CLI install, hook commands now start Terminal's `current` node instead of one release's own node, which the updater later removes. Before any hook is written, Terminal checks that its node exists. Terminal also counts a hook whose node is missing as not installed, and the running Terminal rewrites it within about five minutes, without a restart. An older Terminal no longer replaces a newer Terminal's working hooks.\n\nAgents on this machine no longer hit \"command not found\" for missing toolchains: when Node.js (npm, npx), pnpm, Yarn, Bun, Python (pip), uv, Go or Rust is not installed, Terminal installs the version the repository declares into its own data folder the first time it is used, says so in one line, and reuses it after. Tools you installed yourself always run instead, your own mise setup is left alone, and the `terminal.managedToolchains` setting turns it off for this machine. Cloud chats placed on this machine are told in their first prompt.\n\n<!-- terminal-release-run: 47462313968 -->\n<!-- terminal-delivery: {\"key\":\"batch:b7433cc464e58123ba32b46fd3baa7b871c1fb56\",\"sourceSha\":\"b7433cc464e58123ba32b46fd3baa7b871c1fb56\",\"version\":\"1.654.1\",\"publicationDate\":\"2026-12-05T01:36:13.579Z\",\"releaseId\":\"469925440\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:b7433cc464e58123ba32b46fd3baa7b871c1fb56\",\"sourceSha\":\"b7433cc464e58123ba32b46fd3baa7b871c1fb56\",\"version\":\"1.654.1\",\"publicationDate\":\"2026-12-05T01:36:13.579Z\",\"releaseId\":\"469925440\",\"releaseCommitSha\":\"1edf987081fa6cb7a54f388a9d1ebc8bc9786083\"} -->"
-  },
-  {
-    "tag_name": "v1.654.0",
-    "prerelease": true,
-    "published_at": "2026-12-05T01:29:45Z",
-    "body": "See the assets to download this desktop release.\n\nAn automation run's steps show as a graph and a timeline: parallel branches side by side in a group, a map's items as a group, child automation runs as links, and each step's duration on a time axis. Narrow panes get a vertical list and a compact timeline.\n\n<!-- terminal-release-run: 47460234219 -->\n<!-- terminal-delivery: {\"key\":\"batch:88a18006cc0b1499fb1b0d18b1c14e61ed03f615\",\"sourceSha\":\"88a18006cc0b1499fb1b0d18b1c14e61ed03f615\",\"version\":\"1.654.0\",\"publicationDate\":\"2026-12-05T01:17:10.735Z\",\"releaseId\":\"469914910\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:88a18006cc0b1499fb1b0d18b1c14e61ed03f615\",\"sourceSha\":\"88a18006cc0b1499fb1b0d18b1c14e61ed03f615\",\"version\":\"1.654.0\",\"publicationDate\":\"2026-12-05T01:17:10.735Z\",\"releaseId\":\"469914910\",\"releaseCommitSha\":\"74be1da9bf6224dc9ecab611c83be783fb2e0a6f\"} -->"
   }
 ]
