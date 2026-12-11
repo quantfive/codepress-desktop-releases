@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "c934365fa97fb897b56aa3484c92c1a21edf3ff0",
+  "cursorSha": "670578438443261f0883110ad87f7fca291738dd",
   "highWaterVersion": "1.674.10",
   "rows": [
     {
@@ -233393,6 +233393,13 @@
       "sourceSha": "c934365fa97fb897b56aa3484c92c1a21edf3ff0",
       "sourcePackageVersion": "1.674.9",
       "intentIds": []
+    },
+    {
+      "sourceSha": "670578438443261f0883110ad87f7fca291738dd",
+      "sourcePackageVersion": "1.674.9",
+      "intentIds": [
+        "headless-login-same-device:96a4579e45838b001b73b306c4549269b791b36cfafdc2f1dd9eac262478ac73"
+      ]
     }
   ],
   "intents": [
@@ -250979,6 +250986,14 @@
       "summary": "Orchestrators no longer merge a pull request that needs a person to do something on their own merge authority. Workers now list any step a person must take outside the pull request (run a command, rotate a credential, change a setting, deploy by hand) under `## Human steps` in their description, saying what, who and when. The Orchestrator reads that section with `read_pull_request` and asks the person before it merges such a pull request, or one whose delivery is unverified. A step due after the merge is raised to the person, and the project does not land until it is done or waived. Pull requests with no human step still merge on authority as before.",
       "sourceSha": "7d177cf5ee2d5674e3048e0321fb541bd652dc7a",
       "identity": "merge-hold-human-steps:5a8fc18c8410cfc5e15f7c2e28bfb0607a6a6c19fd4df595596c7b84ba0cac45"
+    },
+    {
+      "id": "headless-login-same-device",
+      "digest": "96a4579e45838b001b73b306c4549269b791b36cfafdc2f1dd9eac262478ac73",
+      "type": "patch",
+      "summary": "Signing in again with `codepress-terminal login` on a headless machine keeps the machine's device id: login now enrolls as the device id the data folder already has (with a new key you approve), so Team and Personal accounts activate after a re-login instead of being refused with \"can only mint credentials for its own device\". A backend that does not support this, or a machine whose hardware id can't be read, signs in the older way and says why. A refused account lease now logs its route and the device id it sent.",
+      "sourceSha": "670578438443261f0883110ad87f7fca291738dd",
+      "identity": "headless-login-same-device:96a4579e45838b001b73b306c4549269b791b36cfafdc2f1dd9eac262478ac73"
     }
   ],
   "consumedIntentIds": [
