@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "519605e9742656dc5bfef486fdf3c7950f7d7754",
-  "highWaterVersion": "1.674.12",
+  "highWaterVersion": "1.674.13",
   "rows": [
     {
       "schemaVersion": 1,
@@ -127062,6 +127062,49 @@
         },
         "failures": []
       }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:519605e9742656dc5bfef486fdf3c7950f7d7754",
+      "kind": "main",
+      "sequence": 2999,
+      "sourceSha": "519605e9742656dc5bfef486fdf3c7950f7d7754",
+      "sourcePackageVersion": "1.674.12",
+      "version": "1.674.13",
+      "batch": {
+        "intentIds": [
+          "teammate-owner-signed-out:c3cca49d60fffc87294d5395a7099a893f2d2425add47cbf4f7f8b0b190be904"
+        ],
+        "notesIntentIds": [
+          "teammate-owner-signed-out:c3cca49d60fffc87294d5395a7099a893f2d2425add47cbf4f7f8b0b190be904"
+        ],
+        "throughSourceSha": "519605e9742656dc5bfef486fdf3c7950f7d7754",
+        "previousThroughSourceSha": "a76cd209fd766947b376fb13c649139839e770de",
+        "baselineVersion": "1.674.12",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-11T10:34:44.183Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "48764863067",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-12T10:34:31.490Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
     }
   ],
   "preTransition": {
@@ -253429,7 +253472,8 @@
     "headless-401-confirm:8844f7f52a4b567962f1fc2b8a41c04c45daff6dfc4fd11bb28b4087448b0cf1",
     "merge-hold-human-steps:5a8fc18c8410cfc5e15f7c2e28bfb0607a6a6c19fd4df595596c7b84ba0cac45",
     "headless-login-same-device:96a4579e45838b001b73b306c4549269b791b36cfafdc2f1dd9eac262478ac73",
-    "teammate-designs-member-window:b8046f6c9c467f143971c0b8d1639bfad08f8800b2dc3ac895dee6f47345fe2c"
+    "teammate-designs-member-window:b8046f6c9c467f143971c0b8d1639bfad08f8800b2dc3ac895dee6f47345fe2c",
+    "teammate-owner-signed-out:c3cca49d60fffc87294d5395a7099a893f2d2425add47cbf4f7f8b0b190be904"
   ],
-  "consumedThroughSha": "a76cd209fd766947b376fb13c649139839e770de"
+  "consumedThroughSha": "519605e9742656dc5bfef486fdf3c7950f7d7754"
 }
