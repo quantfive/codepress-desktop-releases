@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.676.1",
+    "prerelease": true,
+    "published_at": "2026-12-11T21:19:54Z",
+    "body": "See the assets to download this desktop release.\n\nUsage and cost totals price GPT-6.3 Astra at $8 input, $0.40 cached input and $40 output per million tokens, with OpenAI's long-context rates above 272,000 input tokens.\n\n<!-- terminal-release-run: 48875907838 -->\n<!-- terminal-delivery: {\"key\":\"batch:874b7b1f9e5ffef7b62fe2ff5a818ee362af4a0f\",\"sourceSha\":\"874b7b1f9e5ffef7b62fe2ff5a818ee362af4a0f\",\"version\":\"1.676.1\",\"publicationDate\":\"2026-12-11T21:08:04.591Z\",\"releaseId\":\"478840319\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:874b7b1f9e5ffef7b62fe2ff5a818ee362af4a0f\",\"sourceSha\":\"874b7b1f9e5ffef7b62fe2ff5a818ee362af4a0f\",\"version\":\"1.676.1\",\"publicationDate\":\"2026-12-11T21:08:04.591Z\",\"releaseId\":\"478840319\",\"releaseCommitSha\":\"35a6a60f109c70d8bba26ca4c309c1e4c18dd182\"} -->"
+  },
+  {
     "tag_name": "v1.676.0",
     "prerelease": true,
     "published_at": "2026-12-11T20:56:25Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-06T01:09:37Z",
     "body": "See the assets to download this desktop release.\n\nA Gemini Orchestrator that answers a turn with nothing but Google's quota notice (\"Individual quota reached … Resets in 65h5m36s.\") now stops as a usage limit, with one note naming when the quota resets in your time zone. Worker checks and project checks no longer keep waking it all day while the quota is out; send a message after the reset to continue. When the notice names no reset time, the note says so.\n\nAn Orchestrator can now schedule a wake for any time ahead, such as a week or a month, instead of at most a day. It no longer has to renew its timer every day. While it waits, its workers' reports, questions, results and failures still wake it, and the person's messages do too. Worker checks and pull-request updates wait for the timer, as before.\n\nA project or chat you unpin from the feed's Pinned section now stays unpinned. Before, a feed read that was already on its way when you unpinned could put the row back in Pinned, and so could a Landed row loaded while it was still pinned. Now only your own pin or unpin, or a read that started after it, decides what's in Pinned. Pins you make on another machine still show up after the next read.\n\n<!-- terminal-release-run: 47590258076 -->\n<!-- terminal-delivery: {\"key\":\"batch:2e77669e7f7bacfa13ad14dbcd49c35c598c7927\",\"sourceSha\":\"2e77669e7f7bacfa13ad14dbcd49c35c598c7927\",\"version\":\"1.655.7\",\"publicationDate\":\"2026-12-06T00:55:08.737Z\",\"releaseId\":\"470786378\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:2e77669e7f7bacfa13ad14dbcd49c35c598c7927\",\"sourceSha\":\"2e77669e7f7bacfa13ad14dbcd49c35c598c7927\",\"version\":\"1.655.7\",\"publicationDate\":\"2026-12-06T00:55:08.737Z\",\"releaseId\":\"470786378\",\"releaseCommitSha\":\"15f3bd65ff524192d71e62e22fc10609c0895872\"} -->"
-  },
-  {
-    "tag_name": "v1.655.6",
-    "prerelease": true,
-    "published_at": "2026-12-06T00:43:36Z",
-    "body": "See the assets to download this desktop release.\n\nA Gemini Orchestrator that answers a turn with nothing but Google's quota notice (\"Individual quota reached … Resets in 65h5m36s.\") now stops as a usage limit, with one note naming when the quota resets in your time zone. Worker checks and project checks no longer keep waking it all day while the quota is out; send a message after the reset to continue. When the notice names no reset time, the note says so.\n\nAn Orchestrator can now schedule a wake for any time ahead, such as a week or a month, instead of at most a day. It no longer has to renew its timer every day. While it waits, its workers' reports, questions, results and failures still wake it, and the person's messages do too. Worker checks and pull-request updates wait for the timer, as before.\n\n<!-- terminal-release-run: 47587925279 -->\n<!-- terminal-delivery: {\"key\":\"batch:8731b6bba93b080366a07a8e71ed3277ab9b752f\",\"sourceSha\":\"8731b6bba93b080366a07a8e71ed3277ab9b752f\",\"version\":\"1.655.6\",\"publicationDate\":\"2026-12-06T00:29:26.140Z\",\"releaseId\":\"470772240\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:8731b6bba93b080366a07a8e71ed3277ab9b752f\",\"sourceSha\":\"8731b6bba93b080366a07a8e71ed3277ab9b752f\",\"version\":\"1.655.6\",\"publicationDate\":\"2026-12-06T00:29:26.140Z\",\"releaseId\":\"470772240\",\"releaseCommitSha\":\"18141d58b0f145816f10a085e2cf0bd306760d89\"} -->"
   }
 ]
