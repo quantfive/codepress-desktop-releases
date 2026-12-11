@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.674.0",
+    "prerelease": true,
+    "published_at": "2026-12-11T00:52:07Z",
+    "body": "See the assets to download this desktop release.\n\nOrchestrators and their workers can read any pasted CodePress chat or Orchestrator link in one call with `read_chat_link`. It covers cloud chats, synced Terminal chats, cloud and synced Orchestrators, and live tabs on your other machines, in any organization you belong to, with the tool calls the agent made. A synced Orchestrator whose machine is online is read live there; when that machine is away, the stored copy answers.\n\n<!-- terminal-release-run: 48683436122 -->\n<!-- terminal-delivery: {\"key\":\"batch:a0d9001e578982ae0f7559209aeca3be0bab12b8\",\"sourceSha\":\"a0d9001e578982ae0f7559209aeca3be0bab12b8\",\"version\":\"1.674.0\",\"publicationDate\":\"2026-12-11T00:41:08.325Z\",\"releaseId\":\"477515362\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:a0d9001e578982ae0f7559209aeca3be0bab12b8\",\"sourceSha\":\"a0d9001e578982ae0f7559209aeca3be0bab12b8\",\"version\":\"1.674.0\",\"publicationDate\":\"2026-12-11T00:41:08.325Z\",\"releaseId\":\"477515362\",\"releaseCommitSha\":\"16a7895cac979519941fe1d2fd69d533f16e6eca\"} -->"
+  },
+  {
     "tag_name": "v1.673.0",
     "prerelease": false,
     "published_at": "2026-12-10T23:58:49Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-05T00:26:08Z",
     "body": "See the assets to download this desktop release.\n\nAutomations has a Map: switch the page header from Overview to Map to see every automation you can see, the triggers and events that start each one and the automations it calls, coloured by whether it is running or failed. Select one to see what it connects to and open it. In a narrow pane the Map is a list of chains instead.\n\n<!-- terminal-release-run: 47452756268 -->\n<!-- terminal-delivery: {\"key\":\"batch:7a3a7dd5d500e4738596c7e3c6773ab6e191c0a3\",\"sourceSha\":\"7a3a7dd5d500e4738596c7e3c6773ab6e191c0a3\",\"version\":\"1.653.2\",\"publicationDate\":\"2026-12-05T00:14:01.907Z\",\"releaseId\":\"469876222\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:7a3a7dd5d500e4738596c7e3c6773ab6e191c0a3\",\"sourceSha\":\"7a3a7dd5d500e4738596c7e3c6773ab6e191c0a3\",\"version\":\"1.653.2\",\"publicationDate\":\"2026-12-05T00:14:01.907Z\",\"releaseId\":\"469876222\",\"releaseCommitSha\":\"2b31ba14753bae5c8e6dabb5b6456e40b1135534\"} -->"
-  },
-  {
-    "tag_name": "v1.653.1",
-    "prerelease": true,
-    "published_at": "2026-12-04T23:57:30Z",
-    "body": "See the assets to download this desktop release.\n\nStorage cleanup reads which processes use a folder more cheaply. On Linux it walks `/proc` instead of running a machine-wide `lsof`, which took 15–30 seconds of a full core on busy machines. On macOS the `lsof` and `ps` reads run at the lowest priority, and checks that ask while one is running share the next read instead of each starting their own.\n\nThese now stay on without reading their retired organization flags: Remote Desktop's workbench, host reachability (stay awake on mains power, power reporting and connection retries), the automation runner pool in Settings, and Orchestrator for Apps.\n\n<!-- terminal-release-run: 47448499939 -->\n<!-- terminal-delivery: {\"key\":\"batch:d3abfdfef25995d6b8bcc923e27207650cf019e7\",\"sourceSha\":\"d3abfdfef25995d6b8bcc923e27207650cf019e7\",\"version\":\"1.653.1\",\"publicationDate\":\"2026-12-04T23:43:42.368Z\",\"releaseId\":\"469847799\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:d3abfdfef25995d6b8bcc923e27207650cf019e7\",\"sourceSha\":\"d3abfdfef25995d6b8bcc923e27207650cf019e7\",\"version\":\"1.653.1\",\"publicationDate\":\"2026-12-04T23:43:42.368Z\",\"releaseId\":\"469847799\",\"releaseCommitSha\":\"3d548f4003d1c2cea0988d4018fa2db419976d7e\"} -->"
   }
 ]
