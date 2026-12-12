@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "8914e3862ff502e3411fea52ebeb0693ca8c1874",
+  "cursorSha": "b129c6b93efe4965ef35c22b0fa085b0e77230a7",
   "highWaterVersion": "1.676.4",
   "rows": [
     {
@@ -235552,6 +235552,13 @@
       "sourceSha": "8914e3862ff502e3411fea52ebeb0693ca8c1874",
       "sourcePackageVersion": "1.676.3",
       "intentIds": []
+    },
+    {
+      "sourceSha": "b129c6b93efe4965ef35c22b0fa085b0e77230a7",
+      "sourcePackageVersion": "1.676.3",
+      "intentIds": [
+        "plan-canvas-accessibility-freeze:cf22dd846e1e97a813b8eb47fbf40705bbd024f6bbb53c33ee60684a59818f3c"
+      ]
     }
   ],
   "intents": [
@@ -253274,6 +253281,14 @@
       "summary": "When the provider supports it, the Orchestrator now reads your answers after its current tool call. Send now can also find answers that are still on their way to the running conversation.",
       "sourceSha": "7072518031a2a974f1181926fd1dcde4874e669a",
       "identity": "orchestrator-answer-delivery:a37f5d1f4da689de317fe06a9d238b08a144ed08aff0c88d894d1d129d229951"
+    },
+    {
+      "id": "plan-canvas-accessibility-freeze",
+      "digest": "cf22dd846e1e97a813b8eb47fbf40705bbd024f6bbb53c33ee60684a59818f3c",
+      "type": "patch",
+      "summary": "A plan canvas with a few large design pages no longer freezes the app when an accessibility client is running (Grammarly, Magnet, Raycast, a password manager, VoiceOver).\n\n- `figure --page` no longer leaves a live `aria-modal` in a figure. A figure is a picture (`role=\"img\"`), so a modal dialog drawn in it had no accessible content, and WebKit then searched for a modal again for every object an accessibility client read: with a few such pages on a canvas, seconds of frozen main thread at a time. The attribute is written `data-kit-aria-modal`, and the figure's style sheet selects that name, so the figure looks exactly as before.\n- The plan bridge does the same in pages made with an earlier kit: inside a kit figure, `aria-modal` is renamed as the page loads.\n- Each page box on a plan canvas is one tab stop named by its title (`role=\"group\"`), and the next Tab enters its frame. A page reached by the keyboard shows a ring around it at the same width on screen at any zoom.",
+      "sourceSha": "b129c6b93efe4965ef35c22b0fa085b0e77230a7",
+      "identity": "plan-canvas-accessibility-freeze:cf22dd846e1e97a813b8eb47fbf40705bbd024f6bbb53c33ee60684a59818f3c"
     }
   ],
   "consumedIntentIds": [
