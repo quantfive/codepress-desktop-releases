@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.676.7",
+    "prerelease": true,
+    "published_at": "2026-12-12T12:54:08Z",
+    "body": "See the assets to download this desktop release.\n\nThe Orchestrator's Plans tab draws each design page from its text as a Static Twin, so a plan with many pages keeps only a few designs running at once (one on a phone) while every page in view stays drawn, at any zoom, with no \"Tap to load\". It reads at most six pages at a time, the page in view first. The page you are editing stays live, and a page whose text can't be read still opens from its link.\n\nIn a narrow Plans view, such as a phone turned sideways, the \"updated\" time in the design toolbar now hides sooner, so Fit stays inside the window.\n\n<!-- terminal-release-run: 48975481367 -->\n<!-- terminal-delivery: {\"key\":\"batch:ffb23b44f4b7d6781f7dc03fb54c97e52897157b\",\"sourceSha\":\"ffb23b44f4b7d6781f7dc03fb54c97e52897157b\",\"version\":\"1.676.7\",\"publicationDate\":\"2026-12-12T12:42:40.713Z\",\"releaseId\":\"479466703\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:ffb23b44f4b7d6781f7dc03fb54c97e52897157b\",\"sourceSha\":\"ffb23b44f4b7d6781f7dc03fb54c97e52897157b\",\"version\":\"1.676.7\",\"publicationDate\":\"2026-12-12T12:42:40.713Z\",\"releaseId\":\"479466703\",\"releaseCommitSha\":\"2175e0ba41dd36c71350a15e6ef51ef80c47ef76\"} -->"
+  },
+  {
     "tag_name": "v1.676.6",
     "prerelease": false,
     "published_at": "2026-12-12T07:16:26Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-06T10:39:43Z",
     "body": "See the assets to download this desktop release.\n\nBound storage janitor dry runs with a configurable time budget (`CODEPRESS_STORAGE_DRY_RUN_BUDGET_MS`, default 45s) returning clean partial results when exceeded, replace POSIX-only `du` folder sizing with a cross-platform bounded-concurrency walker, reuse `UsageMeter` cached sizes during dry runs, and stream MCP `notifications/progress` updates from `run_terminal_storage_janitor` when `_meta.progressToken` is provided.\n\n<!-- terminal-release-run: 47638396162 -->\n<!-- terminal-delivery: {\"key\":\"batch:e941989e1f3abc333d136caecfe72b18a5d7875f\",\"sourceSha\":\"e941989e1f3abc333d136caecfe72b18a5d7875f\",\"version\":\"1.655.13\",\"publicationDate\":\"2026-12-06T10:26:25.642Z\",\"releaseId\":\"471091707\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:e941989e1f3abc333d136caecfe72b18a5d7875f\",\"sourceSha\":\"e941989e1f3abc333d136caecfe72b18a5d7875f\",\"version\":\"1.655.13\",\"publicationDate\":\"2026-12-06T10:26:25.642Z\",\"releaseId\":\"471091707\",\"releaseCommitSha\":\"61ab4df57d2a4cc23803077dbf7c20387795871f\"} -->"
-  },
-  {
-    "tag_name": "v1.655.12",
-    "prerelease": true,
-    "published_at": "2026-12-06T10:17:42Z",
-    "body": "See the assets to download this desktop release.\n\nSettings → Computers no longer shows an older list of your computers when an earlier refresh finishes after a newer one, or after you switch workspace.\n\n<!-- terminal-release-run: 47636122361 -->\n<!-- terminal-delivery: {\"key\":\"batch:84d042f83b53aeb21a3a43587c8d344934e74f9c\",\"sourceSha\":\"84d042f83b53aeb21a3a43587c8d344934e74f9c\",\"version\":\"1.655.12\",\"publicationDate\":\"2026-12-06T09:51:12.719Z\",\"releaseId\":\"471077331\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:84d042f83b53aeb21a3a43587c8d344934e74f9c\",\"sourceSha\":\"84d042f83b53aeb21a3a43587c8d344934e74f9c\",\"version\":\"1.655.12\",\"publicationDate\":\"2026-12-06T09:51:12.719Z\",\"releaseId\":\"471077331\",\"releaseCommitSha\":\"20faa7bd3567fafdae7eb5db93ddd8b1f25ffada\"} -->"
   }
 ]
