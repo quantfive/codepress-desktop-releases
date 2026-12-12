@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "1763b172ce34e2b49d75e6156c3fb30b89b5b98b",
+  "cursorSha": "48aad303a01ec8d60657604a6e38706fd255d3d9",
   "highWaterVersion": "1.676.8",
   "rows": [
     {
@@ -236575,6 +236575,13 @@
       "sourceSha": "1763b172ce34e2b49d75e6156c3fb30b89b5b98b",
       "sourcePackageVersion": "1.676.8",
       "intentIds": []
+    },
+    {
+      "sourceSha": "48aad303a01ec8d60657604a6e38706fd255d3d9",
+      "sourcePackageVersion": "1.676.8",
+      "intentIds": [
+        "chat-speed-picker:5d33f2cbe7b29dfc0c8fca7d86cab14ee5f958718107da9b05e37154d818e1e3"
+      ]
     }
   ],
   "intents": [
@@ -254329,6 +254336,14 @@
       "summary": "Projects keep each role’s Fast mode choice across restarts and moves. A change applies to the next Orchestrator turn or a new worker and leaves running workers on their original settings.",
       "sourceSha": "432a431f87d300bf681b003aefcc086696612ef6",
       "identity": "project-role-speed:f4adefd3293eef4b3369d8d4a42a930b4bdd9509463e1c43a867e79503721569"
+    },
+    {
+      "id": "chat-speed-picker",
+      "digest": "5d33f2cbe7b29dfc0c8fca7d86cab14ee5f958718107da9b05e37154d818e1e3",
+      "type": "patch",
+      "summary": "Choose Standard or Fast below Effort in regular chats on supported models and machines. Fast uses more of your plan or costs more, and keeps your reasoning effort unchanged.",
+      "sourceSha": "48aad303a01ec8d60657604a6e38706fd255d3d9",
+      "identity": "chat-speed-picker:5d33f2cbe7b29dfc0c8fca7d86cab14ee5f958718107da9b05e37154d818e1e3"
     }
   ],
   "consumedIntentIds": [
