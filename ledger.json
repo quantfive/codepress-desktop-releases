@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "3afdcc36b49ef0f5aad8d490e24a7febd7ca03e3",
+  "cursorSha": "7072518031a2a974f1181926fd1dcde4874e669a",
   "highWaterVersion": "1.676.3",
   "rows": [
     {
@@ -235458,6 +235458,13 @@
       "sourceSha": "3afdcc36b49ef0f5aad8d490e24a7febd7ca03e3",
       "sourcePackageVersion": "1.676.3",
       "intentIds": []
+    },
+    {
+      "sourceSha": "7072518031a2a974f1181926fd1dcde4874e669a",
+      "sourcePackageVersion": "1.676.3",
+      "intentIds": [
+        "orchestrator-answer-delivery:a37f5d1f4da689de317fe06a9d238b08a144ed08aff0c88d894d1d129d229951"
+      ]
     }
   ],
   "intents": [
@@ -253172,6 +253179,14 @@
       "summary": "Keep the Accounts on menu below its button when you reopen Settings. The list refreshes while open and marks switches as waiting until the machine reports its running account.",
       "sourceSha": "76df1eb1ffc3288e8641c10b50252d1c51896ccd",
       "identity": "accounts-picker-position:5f677fcf37341c177ec7e12b6b99ef60f1de327f3d662b408cbb2408c5898500"
+    },
+    {
+      "id": "orchestrator-answer-delivery",
+      "digest": "a37f5d1f4da689de317fe06a9d238b08a144ed08aff0c88d894d1d129d229951",
+      "type": "patch",
+      "summary": "When the provider supports it, the Orchestrator now reads your answers after its current tool call. Send now can also find answers that are still on their way to the running conversation.",
+      "sourceSha": "7072518031a2a974f1181926fd1dcde4874e669a",
+      "identity": "orchestrator-answer-delivery:a37f5d1f4da689de317fe06a9d238b08a144ed08aff0c88d894d1d129d229951"
     }
   ],
   "consumedIntentIds": [
