@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.676.5",
+    "prerelease": true,
+    "published_at": "2026-12-12T04:35:58Z",
+    "body": "See the assets to download this desktop release.\n\nA plan canvas with a few large design pages no longer freezes the app when an accessibility client is running (Grammarly, Magnet, Raycast, a password manager, VoiceOver).\n\n- `figure --page` no longer leaves a live `aria-modal` in a figure. A figure is a picture (`role=\"img\"`), so a modal dialog drawn in it had no accessible content, and WebKit then searched for a modal again for every object an accessibility client read: with a few such pages on a canvas, seconds of frozen main thread at a time. The attribute is written `data-kit-aria-modal`, and the figure's style sheet selects that name, so the figure looks exactly as before.\n- The plan bridge does the same in pages made with an earlier kit: inside a kit figure, `aria-modal` is renamed as the page loads.\n- Each page box on a plan canvas is one tab stop named by its title (`role=\"group\"`), and the next Tab enters its frame. A page reached by the keyboard shows a ring around it at the same width on screen at any zoom.\n\n<!-- terminal-release-run: 48930397524 -->\n<!-- terminal-delivery: {\"key\":\"batch:b129c6b93efe4965ef35c22b0fa085b0e77230a7\",\"sourceSha\":\"b129c6b93efe4965ef35c22b0fa085b0e77230a7\",\"version\":\"1.676.5\",\"publicationDate\":\"2026-12-12T04:23:34.898Z\",\"releaseId\":\"479156376\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:b129c6b93efe4965ef35c22b0fa085b0e77230a7\",\"sourceSha\":\"b129c6b93efe4965ef35c22b0fa085b0e77230a7\",\"version\":\"1.676.5\",\"publicationDate\":\"2026-12-12T04:23:34.898Z\",\"releaseId\":\"479156376\",\"releaseCommitSha\":\"0460303fadc60c4395c256e411c6566c01c8c8ee\"} -->"
+  },
+  {
     "tag_name": "v1.676.4",
     "prerelease": true,
     "published_at": "2026-12-12T04:06:32Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-06T09:42:19Z",
     "body": "See the assets to download this desktop release.\n\nAdd a built-in cross-platform stale-artifact pruner for idle shared Cargo target slots on stable Cargo, fix Cargo registry and target-slot byte attribution, use disk-allocated block sizes on POSIX, label multi-slot Cargo caches with their common pool path and slot count, and note in Settings → Storage that sizes are approximate when shared or cloned blocks are present.\n\n<!-- terminal-release-run: 47633320181 -->\n<!-- terminal-delivery: {\"key\":\"batch:ba5e7cd3b4c671c8f18264cbfed341fdaa8f7a28\",\"sourceSha\":\"ba5e7cd3b4c671c8f18264cbfed341fdaa8f7a28\",\"version\":\"1.655.11\",\"publicationDate\":\"2026-12-06T09:29:25.832Z\",\"releaseId\":\"471057333\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:ba5e7cd3b4c671c8f18264cbfed341fdaa8f7a28\",\"sourceSha\":\"ba5e7cd3b4c671c8f18264cbfed341fdaa8f7a28\",\"version\":\"1.655.11\",\"publicationDate\":\"2026-12-06T09:29:25.832Z\",\"releaseId\":\"471057333\",\"releaseCommitSha\":\"663fe147a2c6888e5fbcf63483daaf4437d2f173\"} -->"
-  },
-  {
-    "tag_name": "v1.655.10",
-    "prerelease": true,
-    "published_at": "2026-12-06T09:20:53Z",
-    "body": "See the assets to download this desktop release.\n\nUnblock storage cleanup and Settings → Storage → Kept removal from installed `node_modules` Git fixtures and clean copied Git repositories inside finished-project scratch folders (while still saving dirty linked worktrees to `refs/codepress-saved` and keeping dirty or unpushed standalone repositories), and include a `watchman shutdown-server` hint when a `watchman` process holds a kept folder.\n\n<!-- terminal-release-run: 47631359933 -->\n<!-- terminal-delivery: {\"key\":\"batch:2af93c7f9552197c0bbd7bcd9c92faaf6ac991f0\",\"sourceSha\":\"2af93c7f9552197c0bbd7bcd9c92faaf6ac991f0\",\"version\":\"1.655.10\",\"publicationDate\":\"2026-12-06T09:07:24.903Z\",\"releaseId\":\"471044139\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:2af93c7f9552197c0bbd7bcd9c92faaf6ac991f0\",\"sourceSha\":\"2af93c7f9552197c0bbd7bcd9c92faaf6ac991f0\",\"version\":\"1.655.10\",\"publicationDate\":\"2026-12-06T09:07:24.903Z\",\"releaseId\":\"471044139\",\"releaseCommitSha\":\"06eb2071d4d3ba4d0d5446cccda6bda2b710bba8\"} -->"
   }
 ]
