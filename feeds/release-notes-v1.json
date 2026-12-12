@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.676.2",
+    "prerelease": true,
+    "published_at": "2026-12-12T01:47:57Z",
+    "body": "See the assets to download this desktop release.\n\nUsage and cost totals leave a GPT-6.3 Astra turn unpriced, as they already do for GPT-6.2 Sol, when Codex does not report how its cache writes split between 30-minute and 12-hour rates, instead of pricing it at the wrong rate. A dated OpenAI model name, such as a model id followed by a release date, is priced at its model's rate.\n\n<!-- terminal-release-run: 48913793547 -->\n<!-- terminal-delivery: {\"key\":\"batch:d5e5c78b1fd17130dfa6d6230568f5a4f01a6037\",\"sourceSha\":\"d5e5c78b1fd17130dfa6d6230568f5a4f01a6037\",\"version\":\"1.676.2\",\"publicationDate\":\"2026-12-12T01:36:02.345Z\",\"releaseId\":\"479063001\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:d5e5c78b1fd17130dfa6d6230568f5a4f01a6037\",\"sourceSha\":\"d5e5c78b1fd17130dfa6d6230568f5a4f01a6037\",\"version\":\"1.676.2\",\"publicationDate\":\"2026-12-12T01:36:02.345Z\",\"releaseId\":\"479063001\",\"releaseCommitSha\":\"ef59dbf0e6ce877c2799b172d47a4deb301c8b9b\"} -->"
+  },
+  {
     "tag_name": "v1.676.1",
     "prerelease": false,
     "published_at": "2026-12-11T21:19:54Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-06T07:26:56Z",
     "body": "See the assets to download this desktop release.\n\nWhat's new in the update menu now lists each release note once. When several releases between your version and the update repeated the same note, it showed under each of them; now it appears once, under the release that introduced it, and notes your installed version already had are left out.\n\n<!-- terminal-release-run: 47621608207 -->\n<!-- terminal-delivery: {\"key\":\"batch:6cb21c8fcdb820ef032cab18512597c39eef6d39\",\"sourceSha\":\"6cb21c8fcdb820ef032cab18512597c39eef6d39\",\"version\":\"1.655.8\",\"publicationDate\":\"2026-12-06T07:12:04.710Z\",\"releaseId\":\"470980577\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:6cb21c8fcdb820ef032cab18512597c39eef6d39\",\"sourceSha\":\"6cb21c8fcdb820ef032cab18512597c39eef6d39\",\"version\":\"1.655.8\",\"publicationDate\":\"2026-12-06T07:12:04.710Z\",\"releaseId\":\"470980577\",\"releaseCommitSha\":\"7683e8db5afda21d7af6f2157937cbcb56f8b15c\"} -->"
-  },
-  {
-    "tag_name": "v1.655.7",
-    "prerelease": true,
-    "published_at": "2026-12-06T01:09:37Z",
-    "body": "See the assets to download this desktop release.\n\nA Gemini Orchestrator that answers a turn with nothing but Google's quota notice (\"Individual quota reached … Resets in 65h5m36s.\") now stops as a usage limit, with one note naming when the quota resets in your time zone. Worker checks and project checks no longer keep waking it all day while the quota is out; send a message after the reset to continue. When the notice names no reset time, the note says so.\n\nAn Orchestrator can now schedule a wake for any time ahead, such as a week or a month, instead of at most a day. It no longer has to renew its timer every day. While it waits, its workers' reports, questions, results and failures still wake it, and the person's messages do too. Worker checks and pull-request updates wait for the timer, as before.\n\nA project or chat you unpin from the feed's Pinned section now stays unpinned. Before, a feed read that was already on its way when you unpinned could put the row back in Pinned, and so could a Landed row loaded while it was still pinned. Now only your own pin or unpin, or a read that started after it, decides what's in Pinned. Pins you make on another machine still show up after the next read.\n\n<!-- terminal-release-run: 47590258076 -->\n<!-- terminal-delivery: {\"key\":\"batch:2e77669e7f7bacfa13ad14dbcd49c35c598c7927\",\"sourceSha\":\"2e77669e7f7bacfa13ad14dbcd49c35c598c7927\",\"version\":\"1.655.7\",\"publicationDate\":\"2026-12-06T00:55:08.737Z\",\"releaseId\":\"470786378\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:2e77669e7f7bacfa13ad14dbcd49c35c598c7927\",\"sourceSha\":\"2e77669e7f7bacfa13ad14dbcd49c35c598c7927\",\"version\":\"1.655.7\",\"publicationDate\":\"2026-12-06T00:55:08.737Z\",\"releaseId\":\"470786378\",\"releaseCommitSha\":\"15f3bd65ff524192d71e62e22fc10609c0895872\"} -->"
   }
 ]
