@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "e86a8fa320c8a2de53bb75e4a07248424065a9c0",
-  "highWaterVersion": "1.676.10",
+  "highWaterVersion": "1.676.11",
   "rows": [
     {
       "schemaVersion": 1,
@@ -128212,6 +128212,49 @@
           "runId": "49025046927",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:e86a8fa320c8a2de53bb75e4a07248424065a9c0",
+      "kind": "main",
+      "sequence": 3020,
+      "sourceSha": "e86a8fa320c8a2de53bb75e4a07248424065a9c0",
+      "sourcePackageVersion": "1.676.10",
+      "version": "1.676.11",
+      "batch": {
+        "intentIds": [
+          "terminal-banked-reset-usage:83c8367e8fe3a4fb162a804890ceb4656338a2ea35361eb2714ae6ed7d3306b6"
+        ],
+        "notesIntentIds": [
+          "terminal-banked-reset-usage:83c8367e8fe3a4fb162a804890ceb4656338a2ea35361eb2714ae6ed7d3306b6"
+        ],
+        "throughSourceSha": "e86a8fa320c8a2de53bb75e4a07248424065a9c0",
+        "previousThroughSourceSha": "4a971071c41a4b40c3cd21612bd6169cbfa46aa5",
+        "baselineVersion": "1.676.10",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-12T21:40:37.145Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "49029651313",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-13T21:40:26.994Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -256752,7 +256795,8 @@
     "terminal-plans-static-twins:56db8dfac3ec75b7c5c4adf23ec3cae8a4f1ec08bf9663e3f4fb85d61be245e9",
     "project-role-speed:f4adefd3293eef4b3369d8d4a42a930b4bdd9509463e1c43a867e79503721569",
     "chat-speed-picker:5d33f2cbe7b29dfc0c8fca7d86cab14ee5f958718107da9b05e37154d818e1e3",
-    "verified-model-choices:211eacd6023270c1fa59c62ca8fb41bedf3e5c23cc15ac066f30564d90e8bc13"
+    "verified-model-choices:211eacd6023270c1fa59c62ca8fb41bedf3e5c23cc15ac066f30564d90e8bc13",
+    "terminal-banked-reset-usage:83c8367e8fe3a4fb162a804890ceb4656338a2ea35361eb2714ae6ed7d3306b6"
   ],
-  "consumedThroughSha": "4a971071c41a4b40c3cd21612bd6169cbfa46aa5"
+  "consumedThroughSha": "e86a8fa320c8a2de53bb75e4a07248424065a9c0"
 }
