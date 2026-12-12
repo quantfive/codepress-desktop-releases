@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "879fd05bbe5fa6ff7e5ccd671731c77415e44271",
+  "cursorSha": "ffb23b44f4b7d6781f7dc03fb54c97e52897157b",
   "highWaterVersion": "1.676.6",
   "rows": [
     {
@@ -236111,6 +236111,18 @@
       "sourceSha": "879fd05bbe5fa6ff7e5ccd671731c77415e44271",
       "sourcePackageVersion": "1.676.6",
       "intentIds": []
+    },
+    {
+      "sourceSha": "17e7edd1475fc23ef05ecfd57d09a3be42085df5",
+      "sourcePackageVersion": "1.676.6",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "ffb23b44f4b7d6781f7dc03fb54c97e52897157b",
+      "sourcePackageVersion": "1.676.6",
+      "intentIds": [
+        "terminal-plans-static-twins:56db8dfac3ec75b7c5c4adf23ec3cae8a4f1ec08bf9663e3f4fb85d61be245e9"
+      ]
     }
   ],
   "intents": [
@@ -253849,6 +253861,14 @@
       "summary": "Choose Persistent reasoning beside the effort slider for GPT-6.3 Astra in chat and Orchestrator on supported machines. Longer runs may use more quota.",
       "sourceSha": "960eaa4861d990dbacec5b777a91da1ff9fe207b",
       "identity": "astra-persistent-reasoning:298e3290eda39aec39e0e0a6c41b03129d1dce4d928a5f88b7507cd6f12dbefc"
+    },
+    {
+      "id": "terminal-plans-static-twins",
+      "digest": "56db8dfac3ec75b7c5c4adf23ec3cae8a4f1ec08bf9663e3f4fb85d61be245e9",
+      "type": "patch",
+      "summary": "The Orchestrator's Plans tab draws each design page from its text as a Static Twin, so a plan with many pages keeps only a few designs running at once (one on a phone) while every page in view stays drawn, at any zoom, with no \"Tap to load\". It reads at most six pages at a time, the page in view first. The page you are editing stays live, and a page whose text can't be read still opens from its link.\n\nIn a narrow Plans view, such as a phone turned sideways, the \"updated\" time in the design toolbar now hides sooner, so Fit stays inside the window.",
+      "sourceSha": "ffb23b44f4b7d6781f7dc03fb54c97e52897157b",
+      "identity": "terminal-plans-static-twins:56db8dfac3ec75b7c5c4adf23ec3cae8a4f1ec08bf9663e3f4fb85d61be245e9"
     }
   ],
   "consumedIntentIds": [
