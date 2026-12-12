@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "7337972b5115d5e7d46ec6a4e7fd11959866942e",
+  "cursorSha": "76df1eb1ffc3288e8641c10b50252d1c51896ccd",
   "highWaterVersion": "1.676.2",
   "rows": [
     {
@@ -235203,6 +235203,13 @@
       "sourceSha": "7337972b5115d5e7d46ec6a4e7fd11959866942e",
       "sourcePackageVersion": "1.676.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "76df1eb1ffc3288e8641c10b50252d1c51896ccd",
+      "sourcePackageVersion": "1.676.1",
+      "intentIds": [
+        "accounts-picker-position:5f677fcf37341c177ec7e12b6b99ef60f1de327f3d662b408cbb2408c5898500"
+      ]
     }
   ],
   "intents": [
@@ -252909,6 +252916,14 @@
       "summary": "Usage and cost totals leave a GPT-6.3 Astra turn unpriced, as they already do for GPT-6.2 Sol, when Codex does not report how its cache writes split between 30-minute and 12-hour rates, instead of pricing it at the wrong rate. A dated OpenAI model name, such as a model id followed by a release date, is priced at its model's rate.",
       "sourceSha": "d5e5c78b1fd17130dfa6d6230568f5a4f01a6037",
       "identity": "terminal-usage-catalog-price-rules:753be49b30312d7ed5e90740537b93cf0c005af43279e097185945bb4aeafccb"
+    },
+    {
+      "id": "accounts-picker-position",
+      "digest": "5f677fcf37341c177ec7e12b6b99ef60f1de327f3d662b408cbb2408c5898500",
+      "type": "patch",
+      "summary": "Keep the Accounts on menu below its button when you reopen Settings. The list refreshes while open and marks switches as waiting until the machine reports its running account.",
+      "sourceSha": "76df1eb1ffc3288e8641c10b50252d1c51896ccd",
+      "identity": "accounts-picker-position:5f677fcf37341c177ec7e12b6b99ef60f1de327f3d662b408cbb2408c5898500"
     }
   ],
   "consumedIntentIds": [
