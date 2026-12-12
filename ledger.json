@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "b1b90bc69fdb7bec2f7310a2e538fb9b298965cc",
+  "cursorSha": "7ebb7af432bfa66770951744adfb8ed0b10a2cbf",
   "highWaterVersion": "1.676.9",
   "rows": [
     {
@@ -236634,6 +236634,13 @@
       "sourceSha": "b1b90bc69fdb7bec2f7310a2e538fb9b298965cc",
       "sourcePackageVersion": "1.676.8",
       "intentIds": []
+    },
+    {
+      "sourceSha": "7ebb7af432bfa66770951744adfb8ed0b10a2cbf",
+      "sourcePackageVersion": "1.676.8",
+      "intentIds": [
+        "verified-model-choices:211eacd6023270c1fa59c62ca8fb41bedf3e5c23cc15ac066f30564d90e8bc13"
+      ]
     }
   ],
   "intents": [
@@ -254396,6 +254403,14 @@
       "summary": "Choose Standard or Fast below Effort in regular chats on supported models and machines. Fast uses more of your plan or costs more, and keeps your reasoning effort unchanged.",
       "sourceSha": "48aad303a01ec8d60657604a6e38706fd255d3d9",
       "identity": "chat-speed-picker:5d33f2cbe7b29dfc0c8fca7d86cab14ee5f958718107da9b05e37154d818e1e3"
+    },
+    {
+      "id": "verified-model-choices",
+      "digest": "211eacd6023270c1fa59c62ca8fb41bedf3e5c23cc15ac066f30564d90e8bc13",
+      "type": "patch",
+      "summary": "New models appear in Terminal when the installed runtime supports them. Refreshing the model list keeps your existing download settings.",
+      "sourceSha": "7ebb7af432bfa66770951744adfb8ed0b10a2cbf",
+      "identity": "verified-model-choices:211eacd6023270c1fa59c62ca8fb41bedf3e5c23cc15ac066f30564d90e8bc13"
     }
   ],
   "consumedIntentIds": [
