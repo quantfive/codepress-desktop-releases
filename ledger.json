@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "c703f3851c22da4148ec7c22906d1caf0dd240b3",
+  "cursorSha": "432a431f87d300bf681b003aefcc086696612ef6",
   "highWaterVersion": "1.676.7",
   "rows": [
     {
@@ -236473,6 +236473,13 @@
       "sourceSha": "c703f3851c22da4148ec7c22906d1caf0dd240b3",
       "sourcePackageVersion": "1.676.7",
       "intentIds": []
+    },
+    {
+      "sourceSha": "432a431f87d300bf681b003aefcc086696612ef6",
+      "sourcePackageVersion": "1.676.7",
+      "intentIds": [
+        "project-role-speed:f4adefd3293eef4b3369d8d4a42a930b4bdd9509463e1c43a867e79503721569"
+      ]
     }
   ],
   "intents": [
@@ -254219,6 +254226,14 @@
       "summary": "The Orchestrator's Plans tab draws each design page from its text as a Static Twin, so a plan with many pages keeps only a few designs running at once (one on a phone) while every page in view stays drawn, at any zoom, with no \"Tap to load\". It reads at most six pages at a time, the page in view first. The page you are editing stays live, and a page whose text can't be read still opens from its link.\n\nIn a narrow Plans view, such as a phone turned sideways, the \"updated\" time in the design toolbar now hides sooner, so Fit stays inside the window.",
       "sourceSha": "ffb23b44f4b7d6781f7dc03fb54c97e52897157b",
       "identity": "terminal-plans-static-twins:56db8dfac3ec75b7c5c4adf23ec3cae8a4f1ec08bf9663e3f4fb85d61be245e9"
+    },
+    {
+      "id": "project-role-speed",
+      "digest": "f4adefd3293eef4b3369d8d4a42a930b4bdd9509463e1c43a867e79503721569",
+      "type": "patch",
+      "summary": "Projects keep each role’s Fast mode choice across restarts and moves. A change applies to the next Orchestrator turn or a new worker and leaves running workers on their original settings.",
+      "sourceSha": "432a431f87d300bf681b003aefcc086696612ef6",
+      "identity": "project-role-speed:f4adefd3293eef4b3369d8d4a42a930b4bdd9509463e1c43a867e79503721569"
     }
   ],
   "consumedIntentIds": [
