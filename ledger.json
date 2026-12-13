@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "48a007b6f346be22298da42bac7051ef8fb916ec",
+  "cursorSha": "8feb795ff7f7b4c25520620ad16e53ab7a7dc872",
   "highWaterVersion": "1.681.0",
   "rows": [
     {
@@ -238237,6 +238237,13 @@
       "sourceSha": "48a007b6f346be22298da42bac7051ef8fb916ec",
       "sourcePackageVersion": "1.680.2",
       "intentIds": []
+    },
+    {
+      "sourceSha": "8feb795ff7f7b4c25520620ad16e53ab7a7dc872",
+      "sourcePackageVersion": "1.680.2",
+      "intentIds": [
+        "simulator-input-budget:008cdf9005a5dd52a2e58df728c8647febf21236f3aa909493418342bcff861a"
+      ]
     }
   ],
   "intents": [
@@ -256159,6 +256166,14 @@
       "summary": "On x86-64 Linux, and on Windows with WSL 2, the simulator tools can drive an iOS simulator through an x86sim the person installed themselves. It is off by default. An agent that needs an iPhone asks with `request_ios_simulator`, and it turns on only when the person allows it in Terminal; an agent can turn it off again with the agent settings tools. CodePress installs nothing: Apple's license allows its simulators only on Apple-branded computers. No agent is offered the simulator tools yet, and the screen that answers a request comes in a later release.",
       "sourceSha": "144a18d5cf9ba5c2834fde247cb2629b1f045ff9",
       "identity": "simulator-ios-x86sim:d73dc778ae126048218c7a7adcfb54a7fccc20741fae5a132f0893887dcac163"
+    },
+    {
+      "id": "simulator-input-budget",
+      "digest": "008cdf9005a5dd52a2e58df728c8647febf21236f3aa909493418342bcff861a",
+      "type": "patch",
+      "summary": "Simulator tools: every input call (tap, swipe, press button, launch, stop, open URL, type) now answers within 45 s. When the screen read-back is slow, the answer says the action was done and asks for a new snapshot. When the action itself does not finish in time, the answer says its outcome is unknown, and the adb or x86sim command it started is stopped. An emulator that the simulator tools cannot prove is their own boot is no longer forgotten: it is left running and listed in `get_simulator_status` with how to stop it.",
+      "sourceSha": "8feb795ff7f7b4c25520620ad16e53ab7a7dc872",
+      "identity": "simulator-input-budget:008cdf9005a5dd52a2e58df728c8647febf21236f3aa909493418342bcff861a"
     }
   ],
   "consumedIntentIds": [
