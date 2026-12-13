@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "97f9e3bd515963037f319b9291776d39622c6d04",
+  "cursorSha": "6b634b454a49517cdae03356b9e806249e76bfd8",
   "highWaterVersion": "1.684.2",
   "rows": [
     {
@@ -239110,6 +239110,18 @@
       "sourceSha": "97f9e3bd515963037f319b9291776d39622c6d04",
       "sourcePackageVersion": "1.684.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "564aff5d59c227fa7ec8267c288672c6148ce396",
+      "sourcePackageVersion": "1.684.1",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "6b634b454a49517cdae03356b9e806249e76bfd8",
+      "sourcePackageVersion": "1.684.1",
+      "intentIds": [
+        "inbound-pending-this-machine:73dd4f6c87724f2382f1b7b3d258ea05cda56de72d210c75f2ebb4b2e1ff7655"
+      ]
     }
   ],
   "intents": [
@@ -257096,6 +257108,14 @@
       "summary": "A proposal that carries agent-written HTML shows it inline on its card and proposal page, in a sandbox painted with the app's light or dark theme, with **Show as text** and **Open full screen** under it. A report too large to draw inline, or one that fails to load, shows the proposal's text and **Open full screen** instead. The Answer Dock's More shows **Open full screen**.",
       "sourceSha": "de9e4a920bb9ba1aaca58457cfff8642350f1b6d",
       "identity": "proposal-evidence-report:c4198caf7d03fbfff95168fd6af514b9f8fc24de2c3d5a29384c1438499f4bc2"
+    },
+    {
+      "id": "inbound-pending-this-machine",
+      "digest": "73dd4f6c87724f2382f1b7b3d258ea05cda56de72d210c75f2ebb4b2e1ff7655",
+      "type": "patch",
+      "summary": "An archive, restore or delete sent to this machine from another one now arrives even when a machine that has been offline for a while still has many such actions waiting: this machine's check for queued work asks only for its own projects.",
+      "sourceSha": "6b634b454a49517cdae03356b9e806249e76bfd8",
+      "identity": "inbound-pending-this-machine:73dd4f6c87724f2382f1b7b3d258ea05cda56de72d210c75f2ebb4b2e1ff7655"
     }
   ],
   "consumedIntentIds": [
