@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "81c79e70a370a38a31d96bd52746945f33e2daf7",
+  "cursorSha": "da07bfe64567f3e786b11072e2a5ecdc14f85188",
   "highWaterVersion": "1.684.5",
   "rows": [
     {
@@ -239388,6 +239388,13 @@
       "sourceSha": "81c79e70a370a38a31d96bd52746945f33e2daf7",
       "sourcePackageVersion": "1.684.5",
       "intentIds": []
+    },
+    {
+      "sourceSha": "da07bfe64567f3e786b11072e2a5ecdc14f85188",
+      "sourcePackageVersion": "1.684.5",
+      "intentIds": [
+        "new-chat-no-loading-flash:8a41539473fa53cce9c32a865467c274a1e805cd8ba56b86c3a3bb3e49e36163"
+      ]
     }
   ],
   "intents": [
@@ -257406,6 +257413,14 @@
       "summary": "A focused field in the Orchestrator is brought back into view when the page returns from another app with the keyboard up, and the Orchestrator re-reads the keyboard and viewport on that return.",
       "sourceSha": "ffadeda5dca9119f3302c0fad9af391baf759d78",
       "identity": "mobile-keyboard-resume:ac90c71fc46190a7e113244231100d4bcd2c130cc00ac83f122a714d47aaef28"
+    },
+    {
+      "id": "new-chat-no-loading-flash",
+      "digest": "8a41539473fa53cce9c32a865467c274a1e805cd8ba56b86c3a3bb3e49e36163",
+      "type": "patch",
+      "summary": "Starting a new chat or project no longer flashes gray loading placeholders before its thread appears. Your message and \"Starting…\" now stay on screen until the new thread is ready when you start from ⌘N or Send to Fix while a Cloud chat is open, from an Initiative, Talk, Build from chat or a Chat launch card, or when the new project is listed as its synced copy. The sidebar no longer shows placeholder rows when Send switches it to the list holding the new chat, and the Details panel and header no longer show loading placeholders for a project that was just started.",
+      "sourceSha": "da07bfe64567f3e786b11072e2a5ecdc14f85188",
+      "identity": "new-chat-no-loading-flash:8a41539473fa53cce9c32a865467c274a1e805cd8ba56b86c3a3bb3e49e36163"
     }
   ],
   "consumedIntentIds": [
