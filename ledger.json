@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "acf66c759b71170bb92c023af7ac5fc9d9c30c75",
+  "cursorSha": "49919941acb2a1cf567482cc7041c4dda247b3f2",
   "highWaterVersion": "1.684.0",
   "rows": [
     {
@@ -238873,6 +238873,18 @@
       "sourceSha": "acf66c759b71170bb92c023af7ac5fc9d9c30c75",
       "sourcePackageVersion": "1.683.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "95dfcba128ac233402e8f9529418e96a28ea8801",
+      "sourcePackageVersion": "1.683.0",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "49919941acb2a1cf567482cc7041c4dda247b3f2",
+      "sourcePackageVersion": "1.683.0",
+      "intentIds": [
+        "terminal-draft-durability:097d9610353af5eb7ce118de52f7747a975feb2b13979aa8b2f73c0abfdb4023"
+      ]
     }
   ],
   "intents": [
@@ -256843,6 +256855,14 @@
       "summary": "One feed (just you): with the personal switch on, the feed rail shows one list. The Chats and Projects tabs and the Designing group are gone, All reads Threads, and projects that aren't building sit under Today, Yesterday and Earlier among the chats, each status line starting with its stage. Team gets the same tabs.",
       "sourceSha": "7e7f6969210c3f866dffb072b7bb8b1d1efab211",
       "identity": "one-feed-rail:53615e5278ce1930ad5db2ea0f5b32695d0bd63ade400c4f5fe55fc38eae7d48"
+    },
+    {
+      "id": "terminal-draft-durability",
+      "digest": "097d9610353af5eb7ce118de52f7747a975feb2b13979aa8b2f73c0abfdb4023",
+      "type": "patch",
+      "summary": "Unsent words in the New chat composer and in a project's thread now come back after Terminal restarts, signs the same account back in, or installs an update, including words typed just before pressing Update & Restart. Drafts saved by earlier versions are kept.",
+      "sourceSha": "49919941acb2a1cf567482cc7041c4dda247b3f2",
+      "identity": "terminal-draft-durability:097d9610353af5eb7ce118de52f7747a975feb2b13979aa8b2f73c0abfdb4023"
     }
   ],
   "consumedIntentIds": [
