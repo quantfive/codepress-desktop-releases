@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.679.5",
+    "prerelease": true,
+    "published_at": "2026-12-13T09:50:50Z",
+    "body": "See the assets to download this desktop release.\n\nAn Orchestrator or worker whose Claude sign-in expired (\"OAuth access token has expired\") now gets a fresh lease of the same account and runs the turn again, as it already did for a revoked sign-in; a Codex Orchestrator on a leased account is renewed the same way. It stops on the sign-in card only when the renewal changes nothing, and the card's reason now says Terminal could not renew the sign-in by itself. An Orchestrator bound to an account by a repository rule or the project's account setting is never moved to another account, and a bound Claude or Codex Orchestrator that reaches its account's usage limit now stays on that account instead of switching.\n\n<!-- terminal-release-run: 49094040083 -->\n<!-- terminal-delivery: {\"key\":\"batch:6a2d7348aa628cd01e99d46f5807e1c3611705ca\",\"sourceSha\":\"6a2d7348aa628cd01e99d46f5807e1c3611705ca\",\"version\":\"1.679.5\",\"publicationDate\":\"2026-12-13T09:42:13.969Z\",\"releaseId\":\"480269778\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:6a2d7348aa628cd01e99d46f5807e1c3611705ca\",\"sourceSha\":\"6a2d7348aa628cd01e99d46f5807e1c3611705ca\",\"version\":\"1.679.5\",\"publicationDate\":\"2026-12-13T09:42:13.969Z\",\"releaseId\":\"480269778\",\"releaseCommitSha\":\"df5efd0e8057e360013abf30ca3f86c07e990e79\"} -->"
+  },
+  {
     "tag_name": "v1.679.4",
     "prerelease": false,
     "published_at": "2026-12-13T08:41:49Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-08T02:45:11Z",
     "body": "See the assets to download this desktop release.\n\nAgents have a new icon: a person with a small spark replaces the robot head on agent tool rows in the Orchestrator thread (\"Relaunched\", \"Checked\", \"Messaged\"), the feed's automation avatar, teammate badges, the agents sidebar, settings and agent results in the command palette.\n\n<!-- terminal-release-run: 47971416483 -->\n<!-- terminal-delivery: {\"key\":\"batch:4c81346c3fb6dc2a9f335cd74533e37c461a894e\",\"sourceSha\":\"4c81346c3fb6dc2a9f335cd74533e37c461a894e\",\"version\":\"1.659.1\",\"publicationDate\":\"2026-12-08T02:31:26.766Z\",\"releaseId\":\"473157727\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:4c81346c3fb6dc2a9f335cd74533e37c461a894e\",\"sourceSha\":\"4c81346c3fb6dc2a9f335cd74533e37c461a894e\",\"version\":\"1.659.1\",\"publicationDate\":\"2026-12-08T02:31:26.766Z\",\"releaseId\":\"473157727\",\"releaseCommitSha\":\"2d45e09ef5c7904a1b4372a104d0590159e3da3e\"} -->"
-  },
-  {
-    "tag_name": "v1.659.0",
-    "prerelease": true,
-    "published_at": "2026-12-08T02:21:28Z",
-    "body": "See the assets to download this desktop release.\n\nRemove a signed-out MCP server from another device. On a copy of a project that runs on another machine (Terminal on a second machine, the web app or a phone), each removable row of the MCP sign-in list now has Remove. It asks first, naming that machine, and the machine applies it as its own Remove does. While the machine is offline, Remove is held.\n\n<!-- terminal-release-run: 47968387253 -->\n<!-- terminal-delivery: {\"key\":\"batch:15f21ceb2e33e4b6c6ef4c2b92e54c1e876202d7\",\"sourceSha\":\"15f21ceb2e33e4b6c6ef4c2b92e54c1e876202d7\",\"version\":\"1.659.0\",\"publicationDate\":\"2026-12-08T02:09:24.309Z\",\"releaseId\":\"473142193\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:15f21ceb2e33e4b6c6ef4c2b92e54c1e876202d7\",\"sourceSha\":\"15f21ceb2e33e4b6c6ef4c2b92e54c1e876202d7\",\"version\":\"1.659.0\",\"publicationDate\":\"2026-12-08T02:09:24.309Z\",\"releaseId\":\"473142193\",\"releaseCommitSha\":\"0ed74325209a99f1074a0c0ad1c417f992e8fe1c\"} -->"
   }
 ]
