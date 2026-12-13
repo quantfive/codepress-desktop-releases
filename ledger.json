@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "3eaa0fcf3036def3ac4c4e56471ca4e603b578a0",
-  "highWaterVersion": "1.679.2",
+  "highWaterVersion": "1.679.3",
   "rows": [
     {
       "schemaVersion": 1,
@@ -128638,6 +128638,49 @@
           "runId": "49084459321",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:3eaa0fcf3036def3ac4c4e56471ca4e603b578a0",
+      "kind": "main",
+      "sequence": 3028,
+      "sourceSha": "3eaa0fcf3036def3ac4c4e56471ca4e603b578a0",
+      "sourcePackageVersion": "1.679.1",
+      "version": "1.679.3",
+      "batch": {
+        "intentIds": [
+          "stop-card-names-provider:538ab09ea5ee403b84fc69256155dadc340b354201121efc01d66c9963877bc9"
+        ],
+        "notesIntentIds": [
+          "stop-card-names-provider:538ab09ea5ee403b84fc69256155dadc340b354201121efc01d66c9963877bc9"
+        ],
+        "throughSourceSha": "3eaa0fcf3036def3ac4c4e56471ca4e603b578a0",
+        "previousThroughSourceSha": "46aa8e08b191299417a5338ea897c96baaaffe27",
+        "baselineVersion": "1.679.2",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-13T08:15:49.503Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "49086026174",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-14T08:15:39.442Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -257740,7 +257783,8 @@
     "live-app-walkthroughs:6b4f92021a15998853be233385f49519b96e90371f2d50971c791f8189d61299",
     "kickoff-no-repository-line:ea1f2709cb63b2b08ff77bb82484a7b937bdbca531706a96c86f29444d09872b",
     "status-bar-remote-access-button:6e58321676567f07a72074c2d4e675470188394074816dccb16fc0da61a7582e",
-    "chat-history-clock-icon:a7ff7c5e7257a45c72797a1b9672a8ee0debb226472506ede8799a2d78d002ea"
+    "chat-history-clock-icon:a7ff7c5e7257a45c72797a1b9672a8ee0debb226472506ede8799a2d78d002ea",
+    "stop-card-names-provider:538ab09ea5ee403b84fc69256155dadc340b354201121efc01d66c9963877bc9"
   ],
-  "consumedThroughSha": "46aa8e08b191299417a5338ea897c96baaaffe27"
+  "consumedThroughSha": "3eaa0fcf3036def3ac4c4e56471ca4e603b578a0"
 }
