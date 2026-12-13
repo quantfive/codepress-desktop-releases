@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "f5b15c2e9fbc440eaf8cfb37203cd9c312257838",
+  "cursorSha": "045e86acddf9f7683bddc4895503b892675f1730",
   "highWaterVersion": "1.684.3",
   "rows": [
     {
@@ -239205,6 +239205,13 @@
       "sourceSha": "f5b15c2e9fbc440eaf8cfb37203cd9c312257838",
       "sourcePackageVersion": "1.684.3",
       "intentIds": []
+    },
+    {
+      "sourceSha": "045e86acddf9f7683bddc4895503b892675f1730",
+      "sourcePackageVersion": "1.684.3",
+      "intentIds": [
+        "multi-page-speed-analyzer:5b9e7906e80ac58613ac64fb5784f687f1faf7cc64297cb4f017e656d3f29538"
+      ]
     }
   ],
   "intents": [
@@ -257199,6 +257206,14 @@
       "summary": "An archive, restore or delete sent to this machine from another one now arrives even when a machine that has been offline for a while still has many such actions waiting: this machine's check for queued work asks only for its own projects.",
       "sourceSha": "6b634b454a49517cdae03356b9e806249e76bfd8",
       "identity": "inbound-pending-this-machine:73dd4f6c87724f2382f1b7b3d258ea05cda56de72d210c75f2ebb4b2e1ff7655"
+    },
+    {
+      "id": "multi-page-speed-analyzer",
+      "digest": "5b9e7906e80ac58613ac64fb5784f687f1faf7cc64297cb4f017e656d3f29538",
+      "type": "patch",
+      "summary": "Upgrade the Page scores default app into a multi-page Page Speed Analyzer with route switching, custom path testing, plain-English speed diagnosis and audit explanations, selectable route-scoped agent fixes, and a multi-page collection card summary.",
+      "sourceSha": "045e86acddf9f7683bddc4895503b892675f1730",
+      "identity": "multi-page-speed-analyzer:5b9e7906e80ac58613ac64fb5784f687f1faf7cc64297cb4f017e656d3f29538"
     }
   ],
   "consumedIntentIds": [
