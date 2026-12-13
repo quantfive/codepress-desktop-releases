@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "d8b20b0c61afbf6db9371ccf0dbc008780300443",
+  "cursorSha": "93878de7ed391aec14268355241dac1fe97140ef",
   "highWaterVersion": "1.680.0",
   "rows": [
     {
@@ -237993,6 +237993,18 @@
       "sourceSha": "d8b20b0c61afbf6db9371ccf0dbc008780300443",
       "sourcePackageVersion": "1.679.5",
       "intentIds": []
+    },
+    {
+      "sourceSha": "dd0a54439bba3066f7a4e5c0749d916d7ca6a8b2",
+      "sourcePackageVersion": "1.679.5",
+      "intentIds": [
+        "frozen-app-walkthroughs:74fd7012023a479251ad2e0d5b412021c7b7f56c50a2e41beb6229ec32cf1568"
+      ]
+    },
+    {
+      "sourceSha": "93878de7ed391aec14268355241dac1fe97140ef",
+      "sourcePackageVersion": "1.679.5",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -255875,6 +255887,14 @@
       "summary": "Terminal now serves simulator tools at `/simulator-mcp`. An agent in a Terminal tab can boot an Android emulator, install and launch an app, read the screen, tap, type and take screenshots. Each device is held by one agent session at a time, and Terminal shuts down only the emulators it started. No agent is offered these tools yet. `get_simulator_status` shows what is installed and what is missing. The `simulatorToolsEnabled` and `simulatorMaxBootedDevices` settings can be read and changed with the agent settings tools.",
       "sourceSha": "0a40c35bf1a7e8708181352ca476d6ca93874b7e",
       "identity": "simulator-tools-server:7edcfd26b6b0cf73f2c92def68bf837e7f2b6fc4fe4c10a30384674852968190"
+    },
+    {
+      "id": "frozen-app-walkthroughs",
+      "digest": "74fd7012023a479251ad2e0d5b412021c7b7f56c50a2e41beb6229ec32cf1568",
+      "type": "patch",
+      "summary": "Save a reviewed App walkthrough as a private, frozen copy in Artifacts and download it for offline playback.",
+      "sourceSha": "dd0a54439bba3066f7a4e5c0749d916d7ca6a8b2",
+      "identity": "frozen-app-walkthroughs:74fd7012023a479251ad2e0d5b412021c7b7f56c50a2e41beb6229ec32cf1568"
     }
   ],
   "consumedIntentIds": [
