@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "45dfbfa10808586ebfa6733bb4f883e2dc4ca1b0",
+  "cursorSha": "da788bdba121e5efb86a6cd7feeb204ea5297d27",
   "highWaterVersion": "1.680.1",
   "rows": [
     {
@@ -238077,6 +238077,13 @@
       "sourceSha": "45dfbfa10808586ebfa6733bb4f883e2dc4ca1b0",
       "sourcePackageVersion": "1.680.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "da788bdba121e5efb86a6cd7feeb204ea5297d27",
+      "sourcePackageVersion": "1.680.0",
+      "intentIds": [
+        "stop-card-reconnect-account:fb822f8bca7d1f887fbcaaa9861a0f804d97f44b4fd059383aeb66212f5db52f"
+      ]
     }
   ],
   "intents": [
@@ -255975,6 +255982,14 @@
       "summary": "Desktop control no longer refuses every screenshot and click in a window that sits at a half point, which happens on a machine with displays of different scales (such as the Chrome sign-in window on a secondary display). Every refusal of a native window now says why (for example the window moved, closed or its app restarted), and agents are told what to do for each reason and when they may act in a plain sign-in window their own project opened. Native window control is available on macOS only.",
       "sourceSha": "01a6dca917b54160ee5fbc18fdaf51c0bd59743c",
       "identity": "native-window-stale-reasons:12d185b47284e87f473324207fc416138e2d5f663dbd2404bc771a1d5bb86589"
+    },
+    {
+      "id": "stop-card-reconnect-account",
+      "digest": "fb822f8bca7d1f887fbcaaa9861a0f804d97f44b4fd059383aeb66212f5db52f",
+      "type": "patch",
+      "summary": "When the Orchestrator stops because a provider rejected its sign-in, Reconnect now opens Settings on that account and starts its sign-in, on Home too. Once a Claude or Codex account on this machine is signed in again, the stop card says it is connected again and recommends starting the Orchestrator again.",
+      "sourceSha": "da788bdba121e5efb86a6cd7feeb204ea5297d27",
+      "identity": "stop-card-reconnect-account:fb822f8bca7d1f887fbcaaa9861a0f804d97f44b4fd059383aeb66212f5db52f"
     }
   ],
   "consumedIntentIds": [
