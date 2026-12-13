@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.679.4",
+    "prerelease": true,
+    "published_at": "2026-12-13T08:41:49Z",
+    "body": "See the assets to download this desktop release.\n\nThe New tab options arrow beside the plus now has its own 44px touch target on touch screens, an accessible name, and a menu you can work from the keyboard: Up and Down move, Enter or Space chooses, and Escape closes it and returns focus to the arrow.\n\n<!-- terminal-release-run: 49087550141 -->\n<!-- terminal-delivery: {\"key\":\"batch:aac2d08f1dab4058e66efcd38a18f70772f459ab\",\"sourceSha\":\"aac2d08f1dab4058e66efcd38a18f70772f459ab\",\"version\":\"1.679.4\",\"publicationDate\":\"2026-12-13T08:32:31.955Z\",\"releaseId\":\"480225069\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:aac2d08f1dab4058e66efcd38a18f70772f459ab\",\"sourceSha\":\"aac2d08f1dab4058e66efcd38a18f70772f459ab\",\"version\":\"1.679.4\",\"publicationDate\":\"2026-12-13T08:32:31.955Z\",\"releaseId\":\"480225069\",\"releaseCommitSha\":\"40996533fd90a7a9c1a66397675195961ff46663\"} -->"
+  },
+  {
     "tag_name": "v1.679.3",
     "prerelease": true,
     "published_at": "2026-12-13T08:25:44Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-08T02:21:28Z",
     "body": "See the assets to download this desktop release.\n\nRemove a signed-out MCP server from another device. On a copy of a project that runs on another machine (Terminal on a second machine, the web app or a phone), each removable row of the MCP sign-in list now has Remove. It asks first, naming that machine, and the machine applies it as its own Remove does. While the machine is offline, Remove is held.\n\n<!-- terminal-release-run: 47968387253 -->\n<!-- terminal-delivery: {\"key\":\"batch:15f21ceb2e33e4b6c6ef4c2b92e54c1e876202d7\",\"sourceSha\":\"15f21ceb2e33e4b6c6ef4c2b92e54c1e876202d7\",\"version\":\"1.659.0\",\"publicationDate\":\"2026-12-08T02:09:24.309Z\",\"releaseId\":\"473142193\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:15f21ceb2e33e4b6c6ef4c2b92e54c1e876202d7\",\"sourceSha\":\"15f21ceb2e33e4b6c6ef4c2b92e54c1e876202d7\",\"version\":\"1.659.0\",\"publicationDate\":\"2026-12-08T02:09:24.309Z\",\"releaseId\":\"473142193\",\"releaseCommitSha\":\"0ed74325209a99f1074a0c0ad1c417f992e8fe1c\"} -->"
-  },
-  {
-    "tag_name": "v1.658.2",
-    "prerelease": false,
-    "published_at": "2026-12-08T01:27:59Z",
-    "body": "See the assets to download this desktop release.\n\nTerminal's Intel macOS release build no longer stops for good after a build Mac's signing cleanup is cut short. If that cleanup was killed after it removed its ownership marker but before it removed the folder, every later build refused to start with a missing-file error until someone cleared the leftover record by hand. The next build now recognises that empty leftover folder, retires its record and signs normally.\n\nTerminal's Intel macOS release build no longer stops for good after a build Mac's code-signing helper cleanup is cut short. If that cleanup was killed part way through removing its temporary files, every later build refused to start with a missing-file error until someone cleared the leftover record by hand. The next build now retires the half-removed leftovers, still refuses anything that is not exactly what the build created, and signs normally.\n\n<!-- terminal-release-run: 47961096318 -->\n<!-- terminal-delivery: {\"key\":\"batch:3e96d60416ec486a1ba162fd8960af089340ed43\",\"sourceSha\":\"3e96d60416ec486a1ba162fd8960af089340ed43\",\"version\":\"1.658.2\",\"publicationDate\":\"2026-12-08T01:16:46.411Z\",\"releaseId\":\"473105911\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:3e96d60416ec486a1ba162fd8960af089340ed43\",\"sourceSha\":\"3e96d60416ec486a1ba162fd8960af089340ed43\",\"version\":\"1.658.2\",\"publicationDate\":\"2026-12-08T01:16:46.411Z\",\"releaseId\":\"473105911\",\"releaseCommitSha\":\"6a91b90c07d36299bad86ce54db67ea867035485\"} -->"
   }
 ]
