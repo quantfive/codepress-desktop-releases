@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "5fb572b4181f650afd550828d16bce9f0b005e2d",
+  "cursorSha": "01a6dca917b54160ee5fbc18fdaf51c0bd59743c",
   "highWaterVersion": "1.680.1",
   "rows": [
     {
@@ -238057,6 +238057,13 @@
       "sourceSha": "5fb572b4181f650afd550828d16bce9f0b005e2d",
       "sourcePackageVersion": "1.679.5",
       "intentIds": []
+    },
+    {
+      "sourceSha": "01a6dca917b54160ee5fbc18fdaf51c0bd59743c",
+      "sourcePackageVersion": "1.679.5",
+      "intentIds": [
+        "native-window-stale-reasons:12d185b47284e87f473324207fc416138e2d5f663dbd2404bc771a1d5bb86589"
+      ]
     }
   ],
   "intents": [
@@ -255947,6 +255954,14 @@
       "summary": "Save a reviewed App walkthrough as a private, frozen copy in Artifacts and download it for offline playback.",
       "sourceSha": "dd0a54439bba3066f7a4e5c0749d916d7ca6a8b2",
       "identity": "frozen-app-walkthroughs:74fd7012023a479251ad2e0d5b412021c7b7f56c50a2e41beb6229ec32cf1568"
+    },
+    {
+      "id": "native-window-stale-reasons",
+      "digest": "12d185b47284e87f473324207fc416138e2d5f663dbd2404bc771a1d5bb86589",
+      "type": "patch",
+      "summary": "Desktop control no longer refuses every screenshot and click in a window that sits at a half point, which happens on a machine with displays of different scales (such as the Chrome sign-in window on a secondary display). Every refusal of a native window now says why (for example the window moved, closed or its app restarted), and agents are told what to do for each reason and when they may act in a plain sign-in window their own project opened. Native window control is available on macOS only.",
+      "sourceSha": "01a6dca917b54160ee5fbc18fdaf51c0bd59743c",
+      "identity": "native-window-stale-reasons:12d185b47284e87f473324207fc416138e2d5f663dbd2404bc771a1d5bb86589"
     }
   ],
   "consumedIntentIds": [
