@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.680.2",
+    "prerelease": true,
+    "published_at": "2026-12-13T10:44:30Z",
+    "body": "See the assets to download this desktop release.\n\nDesktop control no longer refuses every screenshot and click in a window that sits at a half point, which happens on a machine with displays of different scales (such as the Chrome sign-in window on a secondary display). Every refusal of a native window now says why (for example the window moved, closed or its app restarted), and agents are told what to do for each reason and when they may act in a plain sign-in window their own project opened. Native window control is available on macOS only.\n\nWhen the Orchestrator stops because a provider rejected its sign-in, Reconnect now opens Settings on that account and starts its sign-in, on Home too. Once a Claude or Codex account on this machine is signed in again, the stop card says it is connected again and recommends starting the Orchestrator again.\n\n<!-- terminal-release-run: 49099010477 -->\n<!-- terminal-delivery: {\"key\":\"batch:fcf2e56e1dd41037abdec3738889f7bcede12237\",\"sourceSha\":\"fcf2e56e1dd41037abdec3738889f7bcede12237\",\"version\":\"1.680.2\",\"publicationDate\":\"2026-12-13T10:35:40.480Z\",\"releaseId\":\"480306058\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:fcf2e56e1dd41037abdec3738889f7bcede12237\",\"sourceSha\":\"fcf2e56e1dd41037abdec3738889f7bcede12237\",\"version\":\"1.680.2\",\"publicationDate\":\"2026-12-13T10:35:40.480Z\",\"releaseId\":\"480306058\",\"releaseCommitSha\":\"a1adf1d60fd53f34c3a05b13604f98865619b217\"} -->"
+  },
+  {
     "tag_name": "v1.680.1",
     "prerelease": true,
     "published_at": "2026-12-13T10:26:01Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-08T05:37:34Z",
     "body": "See the assets to download this desktop release.\n\nA file sent to a project from a synced copy now streams straight to disk on its home machine, instead of being held in memory. It is attached by reference with this machine's own limits: 2 GB per file, 4 GB per message and 10 MB per image. The home also reports that it can take large files.\n\n<!-- terminal-release-run: 47993837676 -->\n<!-- terminal-delivery: {\"key\":\"batch:2be7c21c94e934dd51a19324a64ab7960c3a4e67\",\"sourceSha\":\"2be7c21c94e934dd51a19324a64ab7960c3a4e67\",\"version\":\"1.659.4\",\"publicationDate\":\"2026-12-08T05:23:51.409Z\",\"releaseId\":\"473275822\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:2be7c21c94e934dd51a19324a64ab7960c3a4e67\",\"sourceSha\":\"2be7c21c94e934dd51a19324a64ab7960c3a4e67\",\"version\":\"1.659.4\",\"publicationDate\":\"2026-12-08T05:23:51.409Z\",\"releaseId\":\"473275822\",\"releaseCommitSha\":\"1306fc0ffc9ca20fb3c159662e9d8e01c614b062\"} -->"
-  },
-  {
-    "tag_name": "v1.659.3",
-    "prerelease": false,
-    "published_at": "2026-12-08T04:01:36Z",
-    "body": "See the assets to download this desktop release.\n\nAn Orchestrator whose project spans several repositories no longer stops when one repository's rule names an account reserved for that repository's owner. Its rule is now chosen from all of the project's repositories: when they fall under different rules (or some under none) it starts on the project's own account or the machine default, and the account it gets no longer depends on the order of its work items. Its workers still follow their own repository's rule, and a rule that blocks the provider still refuses it.\n\n<!-- terminal-release-run: 47980942165 -->\n<!-- terminal-delivery: {\"key\":\"batch:f8a7aedaabf45eb850a15fcb879c7e4156165875\",\"sourceSha\":\"f8a7aedaabf45eb850a15fcb879c7e4156165875\",\"version\":\"1.659.3\",\"publicationDate\":\"2026-12-08T03:43:29.473Z\",\"releaseId\":\"473208223\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:f8a7aedaabf45eb850a15fcb879c7e4156165875\",\"sourceSha\":\"f8a7aedaabf45eb850a15fcb879c7e4156165875\",\"version\":\"1.659.3\",\"publicationDate\":\"2026-12-08T03:43:29.473Z\",\"releaseId\":\"473208223\",\"releaseCommitSha\":\"1e5a47c1fa90891a37980b4a2131c6cf035f8f4f\"} -->"
   }
 ]
