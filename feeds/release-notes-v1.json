@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.681.0",
+    "prerelease": true,
+    "published_at": "2026-12-13T10:58:29Z",
+    "body": "See the assets to download this desktop release.\n\nAgents can now sign in with a password Chrome saved in the agent's own browser. Sign in to a site once in the sign-in window and choose Save when Chrome offers; from then on an agent's new `fill_saved_login` browser tool fills that login on exactly that site and never sees the password, which shows as `[redacted]` in everything the agent reads. The sign-in window's instructions now ask you to choose Save.\n\nOn x86-64 Linux, and on Windows with WSL 2, the simulator tools can drive an iOS simulator through an x86sim the person installed themselves. It is off by default. An agent that needs an iPhone asks with `request_ios_simulator`, and it turns on only when the person allows it in Terminal; an agent can turn it off again with the agent settings tools. CodePress installs nothing: Apple's license allows its simulators only on Apple-branded computers. No agent is offered the simulator tools yet, and the screen that answers a request comes in a later release.\n\n<!-- terminal-release-run: 49100362028 -->\n<!-- terminal-delivery: {\"key\":\"batch:2e948b27de2addec7fe93048af3672c7e9d50953\",\"sourceSha\":\"2e948b27de2addec7fe93048af3672c7e9d50953\",\"version\":\"1.681.0\",\"publicationDate\":\"2026-12-13T10:50:26.361Z\",\"releaseId\":\"480315869\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:2e948b27de2addec7fe93048af3672c7e9d50953\",\"sourceSha\":\"2e948b27de2addec7fe93048af3672c7e9d50953\",\"version\":\"1.681.0\",\"publicationDate\":\"2026-12-13T10:50:26.361Z\",\"releaseId\":\"480315869\",\"releaseCommitSha\":\"b181eff2c282a8e28b0a52a327786bcbbe04649f\"} -->"
+  },
+  {
     "tag_name": "v1.680.2",
     "prerelease": true,
     "published_at": "2026-12-13T10:44:30Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-08T06:00:08Z",
     "body": "See the assets to download this desktop release.\n\nOrchestrator: a parent Orchestrator can now pause a project it started that runs on another of your machines, such as an initiative's project on another machine or a project that moved there. The pause happens on that machine, and the project's thread there names the parent and its reason. If that machine is offline, the parent is told to try again or ask you. If CodePress there is too old, the parent is told it needs an update. The parent's initiative view shows the project as paused, and it still counts toward the initiative's projects at once. Only you resume it.\n\n<!-- terminal-release-run: 47996755873 -->\n<!-- terminal-delivery: {\"key\":\"batch:7c0dd021e143521114e481a1ea2e2cb24aa315d4\",\"sourceSha\":\"7c0dd021e143521114e481a1ea2e2cb24aa315d4\",\"version\":\"1.660.0\",\"publicationDate\":\"2026-12-08T05:46:15.401Z\",\"releaseId\":\"473291499\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:7c0dd021e143521114e481a1ea2e2cb24aa315d4\",\"sourceSha\":\"7c0dd021e143521114e481a1ea2e2cb24aa315d4\",\"version\":\"1.660.0\",\"publicationDate\":\"2026-12-08T05:46:15.401Z\",\"releaseId\":\"473291499\",\"releaseCommitSha\":\"75fdb86e2006fa6037a55c91f10f4b5dfc0cd934\"} -->"
-  },
-  {
-    "tag_name": "v1.659.4",
-    "prerelease": true,
-    "published_at": "2026-12-08T05:37:34Z",
-    "body": "See the assets to download this desktop release.\n\nA file sent to a project from a synced copy now streams straight to disk on its home machine, instead of being held in memory. It is attached by reference with this machine's own limits: 2 GB per file, 4 GB per message and 10 MB per image. The home also reports that it can take large files.\n\n<!-- terminal-release-run: 47993837676 -->\n<!-- terminal-delivery: {\"key\":\"batch:2be7c21c94e934dd51a19324a64ab7960c3a4e67\",\"sourceSha\":\"2be7c21c94e934dd51a19324a64ab7960c3a4e67\",\"version\":\"1.659.4\",\"publicationDate\":\"2026-12-08T05:23:51.409Z\",\"releaseId\":\"473275822\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:2be7c21c94e934dd51a19324a64ab7960c3a4e67\",\"sourceSha\":\"2be7c21c94e934dd51a19324a64ab7960c3a4e67\",\"version\":\"1.659.4\",\"publicationDate\":\"2026-12-08T05:23:51.409Z\",\"releaseId\":\"473275822\",\"releaseCommitSha\":\"1306fc0ffc9ca20fb3c159662e9d8e01c614b062\"} -->"
   }
 ]
