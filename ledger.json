@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "acf66c759b71170bb92c023af7ac5fc9d9c30c75",
-  "highWaterVersion": "1.683.0",
+  "highWaterVersion": "1.684.0",
   "rows": [
     {
       "schemaVersion": 1,
@@ -129301,6 +129301,49 @@
           "runId": "49156614395",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:acf66c759b71170bb92c023af7ac5fc9d9c30c75",
+      "kind": "main",
+      "sequence": 3040,
+      "sourceSha": "acf66c759b71170bb92c023af7ac5fc9d9c30c75",
+      "sourcePackageVersion": "1.683.0",
+      "version": "1.684.0",
+      "batch": {
+        "intentIds": [
+          "one-feed-rail:53615e5278ce1930ad5db2ea0f5b32695d0bd63ade400c4f5fe55fc38eae7d48"
+        ],
+        "notesIntentIds": [
+          "one-feed-rail:53615e5278ce1930ad5db2ea0f5b32695d0bd63ade400c4f5fe55fc38eae7d48"
+        ],
+        "throughSourceSha": "acf66c759b71170bb92c023af7ac5fc9d9c30c75",
+        "previousThroughSourceSha": "804c705472e9ffeea2bbcb6c5710ddc5513cd2a9",
+        "baselineVersion": "1.683.0",
+        "type": "minor"
+      },
+      "publicationDate": "2026-12-13T20:22:31.638Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "49159085611",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-14T20:22:21.363Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -259043,7 +259086,8 @@
     "app-chat-walkthroughs:49088735e3d26762c33fdd3b490a103a1e4f71c230870ce3b54b053f323d2eae",
     "simulator-ios-xcode:3f2f26a74b1cd38020824d3bfe810fdac2f80697fa6dde3bb28e4ddd1544941d",
     "one-feed-local-projects:bef466302c272dbff7bb9879f7d92007a29c683068aad2dd8cee02ff3f56b4e3",
-    "simulator-tools-settings:5b8f3f87c627026558a02fcc1022745ce76787c9c9e475b400449d209800730a"
+    "simulator-tools-settings:5b8f3f87c627026558a02fcc1022745ce76787c9c9e475b400449d209800730a",
+    "one-feed-rail:53615e5278ce1930ad5db2ea0f5b32695d0bd63ade400c4f5fe55fc38eae7d48"
   ],
-  "consumedThroughSha": "804c705472e9ffeea2bbcb6c5710ddc5513cd2a9"
+  "consumedThroughSha": "acf66c759b71170bb92c023af7ac5fc9d9c30c75"
 }
