@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "3eaa0fcf3036def3ac4c4e56471ca4e603b578a0",
+  "cursorSha": "8d352247d4f66ac1ea9d375c6cb343f198c00e0c",
   "highWaterVersion": "1.679.3",
   "rows": [
     {
@@ -237705,6 +237705,13 @@
       "sourceSha": "3eaa0fcf3036def3ac4c4e56471ca4e603b578a0",
       "sourcePackageVersion": "1.679.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "8d352247d4f66ac1ea9d375c6cb343f198c00e0c",
+      "sourcePackageVersion": "1.679.1",
+      "intentIds": [
+        "new-tab-options-touch-keyboard:07d42c5e129a0c6c2dc5383bdbd16e1056ff7cdf02f33bc8cba788047b194b85"
+      ]
     }
   ],
   "intents": [
@@ -255555,6 +255562,14 @@
       "summary": "When the Orchestrator stops because a provider rejected its sign-in or key, the stop card, the red status line and the Trouble header now name the provider, and the card leads with that provider's fix. For a signed-in account (Claude, Codex, Muse, Kimi, Grok, Gemini) the button is Reconnect. For a key (Z.ai, MiniMax, Mistral Vibe, Qwen, GitHub Copilot, Cursor, Kiro) it is Update key. Either button opens that provider's tab in Agent accounts. Claude Code's \"OAuth access token has expired\" failure is now recognised, and the card names the account that was signed in. Other errors from a provider's API now say which provider they came from (\"a Claude API error\").",
       "sourceSha": "31e2e2f5a2f9747c1851dc8ed21dd96a311b41c0",
       "identity": "stop-card-names-provider:538ab09ea5ee403b84fc69256155dadc340b354201121efc01d66c9963877bc9"
+    },
+    {
+      "id": "new-tab-options-touch-keyboard",
+      "digest": "07d42c5e129a0c6c2dc5383bdbd16e1056ff7cdf02f33bc8cba788047b194b85",
+      "type": "patch",
+      "summary": "The New tab options arrow beside the plus now has its own 44px touch target on touch screens, an accessible name, and a menu you can work from the keyboard: Up and Down move, Enter or Space chooses, and Escape closes it and returns focus to the arrow.",
+      "sourceSha": "8d352247d4f66ac1ea9d375c6cb343f198c00e0c",
+      "identity": "new-tab-options-touch-keyboard:07d42c5e129a0c6c2dc5383bdbd16e1056ff7cdf02f33bc8cba788047b194b85"
     }
   ],
   "consumedIntentIds": [
