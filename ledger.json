@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "1c903020708f1565cf3de64fe888f921779d22c3",
+  "cursorSha": "482dc906d397fe24d897c0fc8e20e0ec3d6762c0",
   "highWaterVersion": "1.679.5",
   "rows": [
     {
@@ -237914,6 +237914,18 @@
       "sourceSha": "1c903020708f1565cf3de64fe888f921779d22c3",
       "sourcePackageVersion": "1.679.4",
       "intentIds": []
+    },
+    {
+      "sourceSha": "0a40c35bf1a7e8708181352ca476d6ca93874b7e",
+      "sourcePackageVersion": "1.679.4",
+      "intentIds": [
+        "simulator-tools-server:7edcfd26b6b0cf73f2c92def68bf837e7f2b6fc4fe4c10a30384674852968190"
+      ]
+    },
+    {
+      "sourceSha": "482dc906d397fe24d897c0fc8e20e0ec3d6762c0",
+      "sourcePackageVersion": "1.679.4",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -255788,6 +255800,14 @@
       "summary": "Agents can finish \"Sign in with Google\" in their own browser. The agent browser now follows the sign-in popups and new tabs a page opens, so the agent can read and click inside them and returns to the page when they close, and Chrome's Google account chooser shows up as accounts the agent can pick. Clicks on Google's sign-in button inside another site's page now reach it right after the page loads. When that browser is already signed in to Google, agents pick the account themselves and only ask you when Google refuses or a step needs you.",
       "sourceSha": "9657f7862c60c7bd906ebf6bc213bf68647afba9",
       "identity": "agent-browser-sign-in-popups:de721703859d5ab19beb1ca62bd8871d4c80d7c0dffc02e5e89afeef1609bb44"
+    },
+    {
+      "id": "simulator-tools-server",
+      "digest": "7edcfd26b6b0cf73f2c92def68bf837e7f2b6fc4fe4c10a30384674852968190",
+      "type": "minor",
+      "summary": "Terminal now serves simulator tools at `/simulator-mcp`. An agent in a Terminal tab can boot an Android emulator, install and launch an app, read the screen, tap, type and take screenshots. Each device is held by one agent session at a time, and Terminal shuts down only the emulators it started. No agent is offered these tools yet. `get_simulator_status` shows what is installed and what is missing. The `simulatorToolsEnabled` and `simulatorMaxBootedDevices` settings can be read and changed with the agent settings tools.",
+      "sourceSha": "0a40c35bf1a7e8708181352ca476d6ca93874b7e",
+      "identity": "simulator-tools-server:7edcfd26b6b0cf73f2c92def68bf837e7f2b6fc4fe4c10a30384674852968190"
     }
   ],
   "consumedIntentIds": [
