@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.681.1",
+    "prerelease": true,
+    "published_at": "2026-12-13T11:15:05Z",
+    "body": "See the assets to download this desktop release.\n\nSimulator tools: every input call (tap, swipe, press button, launch, stop, open URL, type) now answers within 45 s. When the screen read-back is slow, the answer says the action was done and asks for a new snapshot. When the action itself does not finish in time, the answer says its outcome is unknown, and the adb or x86sim command it started is stopped. An emulator that the simulator tools cannot prove is their own boot is no longer forgotten: it is left running and listed in `get_simulator_status` with how to stop it.\n\n<!-- terminal-release-run: 49101679722 -->\n<!-- terminal-delivery: {\"key\":\"batch:dc0d68dd9eff33be2b299114bf74fc0a6bbf8633\",\"sourceSha\":\"dc0d68dd9eff33be2b299114bf74fc0a6bbf8633\",\"version\":\"1.681.1\",\"publicationDate\":\"2026-12-13T11:04:58.752Z\",\"releaseId\":\"480326513\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:dc0d68dd9eff33be2b299114bf74fc0a6bbf8633\",\"sourceSha\":\"dc0d68dd9eff33be2b299114bf74fc0a6bbf8633\",\"version\":\"1.681.1\",\"publicationDate\":\"2026-12-13T11:04:58.752Z\",\"releaseId\":\"480326513\",\"releaseCommitSha\":\"db5f70e1fc11fdf49911ed5f3e8429aefec2954c\"} -->"
+  },
+  {
     "tag_name": "v1.681.0",
     "prerelease": true,
     "published_at": "2026-12-13T10:58:29Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-08T06:41:23Z",
     "body": "See the assets to download this desktop release.\n\nWhen the Orchestrator asks you for a secret that an automation will use, the secret card can now arrive with the Agent Vault and that automation already chosen. You can still change both before saving. After you save, the Orchestrator is told the automation may use the secret only when CodePress shows the grant; otherwise it hears that the automation was not granted it.\n\n<!-- terminal-release-run: 48002377962 -->\n<!-- terminal-delivery: {\"key\":\"batch:49e826a3ae5157050d9a64ce00b056769a7a4ccc\",\"sourceSha\":\"49e826a3ae5157050d9a64ce00b056769a7a4ccc\",\"version\":\"1.660.1\",\"publicationDate\":\"2026-12-08T06:28:32.492Z\",\"releaseId\":\"473325441\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:49e826a3ae5157050d9a64ce00b056769a7a4ccc\",\"sourceSha\":\"49e826a3ae5157050d9a64ce00b056769a7a4ccc\",\"version\":\"1.660.1\",\"publicationDate\":\"2026-12-08T06:28:32.492Z\",\"releaseId\":\"473325441\",\"releaseCommitSha\":\"cc23418539cdd6231295411312953f8c8bc99c62\"} -->"
-  },
-  {
-    "tag_name": "v1.660.0",
-    "prerelease": false,
-    "published_at": "2026-12-08T06:00:08Z",
-    "body": "See the assets to download this desktop release.\n\nOrchestrator: a parent Orchestrator can now pause a project it started that runs on another of your machines, such as an initiative's project on another machine or a project that moved there. The pause happens on that machine, and the project's thread there names the parent and its reason. If that machine is offline, the parent is told to try again or ask you. If CodePress there is too old, the parent is told it needs an update. The parent's initiative view shows the project as paused, and it still counts toward the initiative's projects at once. Only you resume it.\n\n<!-- terminal-release-run: 47996755873 -->\n<!-- terminal-delivery: {\"key\":\"batch:7c0dd021e143521114e481a1ea2e2cb24aa315d4\",\"sourceSha\":\"7c0dd021e143521114e481a1ea2e2cb24aa315d4\",\"version\":\"1.660.0\",\"publicationDate\":\"2026-12-08T05:46:15.401Z\",\"releaseId\":\"473291499\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:7c0dd021e143521114e481a1ea2e2cb24aa315d4\",\"sourceSha\":\"7c0dd021e143521114e481a1ea2e2cb24aa315d4\",\"version\":\"1.660.0\",\"publicationDate\":\"2026-12-08T05:46:15.401Z\",\"releaseId\":\"473291499\",\"releaseCommitSha\":\"75fdb86e2006fa6037a55c91f10f4b5dfc0cd934\"} -->"
   }
 ]
