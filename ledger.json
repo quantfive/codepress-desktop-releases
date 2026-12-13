@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "4ff86211b49b3a6c2ee425c22a36e9e8d4a60ac5",
+  "cursorSha": "144a18d5cf9ba5c2834fde247cb2629b1f045ff9",
   "highWaterVersion": "1.680.2",
   "rows": [
     {
@@ -238163,6 +238163,13 @@
       "sourceSha": "4ff86211b49b3a6c2ee425c22a36e9e8d4a60ac5",
       "sourcePackageVersion": "1.680.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "144a18d5cf9ba5c2834fde247cb2629b1f045ff9",
+      "sourcePackageVersion": "1.680.1",
+      "intentIds": [
+        "simulator-ios-x86sim:d73dc778ae126048218c7a7adcfb54a7fccc20741fae5a132f0893887dcac163"
+      ]
     }
   ],
   "intents": [
@@ -256077,6 +256084,14 @@
       "summary": "Agents can now sign in with a password Chrome saved in the agent's own browser. Sign in to a site once in the sign-in window and choose Save when Chrome offers; from then on an agent's new `fill_saved_login` browser tool fills that login on exactly that site and never sees the password, which shows as `[redacted]` in everything the agent reads. The sign-in window's instructions now ask you to choose Save.",
       "sourceSha": "58806316a104d43985dd4b74387da6f770b8b5b8",
       "identity": "agent-saved-logins:129312e90ac7a8a45b4b73fca08c080b3131c605499741fa12c685d808c460b4"
+    },
+    {
+      "id": "simulator-ios-x86sim",
+      "digest": "d73dc778ae126048218c7a7adcfb54a7fccc20741fae5a132f0893887dcac163",
+      "type": "minor",
+      "summary": "On x86-64 Linux, and on Windows with WSL 2, the simulator tools can drive an iOS simulator through an x86sim the person installed themselves. It is off by default. An agent that needs an iPhone asks with `request_ios_simulator`, and it turns on only when the person allows it in Terminal; an agent can turn it off again with the agent settings tools. CodePress installs nothing: Apple's license allows its simulators only on Apple-branded computers. No agent is offered the simulator tools yet, and the screen that answers a request comes in a later release.",
+      "sourceSha": "144a18d5cf9ba5c2834fde247cb2629b1f045ff9",
+      "identity": "simulator-ios-x86sim:d73dc778ae126048218c7a7adcfb54a7fccc20741fae5a132f0893887dcac163"
     }
   ],
   "consumedIntentIds": [
