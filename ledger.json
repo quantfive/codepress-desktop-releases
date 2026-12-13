@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "e64422035e225f00d19270db2abd09007efa3cff",
+  "cursorSha": "9657f7862c60c7bd906ebf6bc213bf68647afba9",
   "highWaterVersion": "1.679.5",
   "rows": [
     {
@@ -237902,6 +237902,13 @@
       "sourceSha": "e64422035e225f00d19270db2abd09007efa3cff",
       "sourcePackageVersion": "1.679.4",
       "intentIds": []
+    },
+    {
+      "sourceSha": "9657f7862c60c7bd906ebf6bc213bf68647afba9",
+      "sourcePackageVersion": "1.679.4",
+      "intentIds": [
+        "agent-browser-sign-in-popups:de721703859d5ab19beb1ca62bd8871d4c80d7c0dffc02e5e89afeef1609bb44"
+      ]
     }
   ],
   "intents": [
@@ -255768,6 +255775,14 @@
       "summary": "An Orchestrator or worker whose Claude sign-in expired (\"OAuth access token has expired\") now gets a fresh lease of the same account and runs the turn again, as it already did for a revoked sign-in; a Codex Orchestrator on a leased account is renewed the same way. It stops on the sign-in card only when the renewal changes nothing, and the card's reason now says Terminal could not renew the sign-in by itself. An Orchestrator bound to an account by a repository rule or the project's account setting is never moved to another account, and a bound Claude or Codex Orchestrator that reaches its account's usage limit now stays on that account instead of switching.",
       "sourceSha": "6a2d7348aa628cd01e99d46f5807e1c3611705ca",
       "identity": "renew-expired-sign-in:974797c790afb86210e010a107505b6018976505bfc0e6ae30db298b94c15a88"
+    },
+    {
+      "id": "agent-browser-sign-in-popups",
+      "digest": "de721703859d5ab19beb1ca62bd8871d4c80d7c0dffc02e5e89afeef1609bb44",
+      "type": "minor",
+      "summary": "Agents can finish \"Sign in with Google\" in their own browser. The agent browser now follows the sign-in popups and new tabs a page opens, so the agent can read and click inside them and returns to the page when they close, and Chrome's Google account chooser shows up as accounts the agent can pick. Clicks on Google's sign-in button inside another site's page now reach it right after the page loads. When that browser is already signed in to Google, agents pick the account themselves and only ask you when Google refuses or a step needs you.",
+      "sourceSha": "9657f7862c60c7bd906ebf6bc213bf68647afba9",
+      "identity": "agent-browser-sign-in-popups:de721703859d5ab19beb1ca62bd8871d4c80d7c0dffc02e5e89afeef1609bb44"
     }
   ],
   "consumedIntentIds": [
