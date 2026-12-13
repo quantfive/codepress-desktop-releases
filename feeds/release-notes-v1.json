@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.679.2",
+    "prerelease": true,
+    "published_at": "2026-12-13T08:07:40Z",
+    "body": "See the assets to download this desktop release.\n\nIn a narrow window, a project's chat-history button now shows a clock instead of a second hamburger, so it no longer looks like the sidebar button above it.\n\n<!-- terminal-release-run: 49084459321 -->\n<!-- terminal-delivery: {\"key\":\"batch:46aa8e08b191299417a5338ea897c96baaaffe27\",\"sourceSha\":\"46aa8e08b191299417a5338ea897c96baaaffe27\",\"version\":\"1.679.2\",\"publicationDate\":\"2026-12-13T07:58:35.395Z\",\"releaseId\":\"480204398\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:46aa8e08b191299417a5338ea897c96baaaffe27\",\"sourceSha\":\"46aa8e08b191299417a5338ea897c96baaaffe27\",\"version\":\"1.679.2\",\"publicationDate\":\"2026-12-13T07:58:35.395Z\",\"releaseId\":\"480204398\",\"releaseCommitSha\":\"af6cc7f05768cec7b9f78027ee4eb422e270b447\"} -->"
+  },
+  {
     "tag_name": "v1.679.1",
     "prerelease": true,
     "published_at": "2026-12-13T07:44:04Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-07T23:32:21Z",
     "body": "See the assets to download this desktop release.\n\nSettings: the app's appearance now lives in Preferences → General. Its Appearance block holds Light, Dark or System and the theme each mode uses, with Import, so the theme picker sits next to the mode instead of far down Preferences → Terminal. Signed out, This computer → General shows the same block.\n\nAn Orchestrator can now pause a project it started on this machine, when that project is stuck, looping or off its brief, or when you ask it to. The paused project's thread says which Orchestrator paused it and why, and the parent's thread records the pause. Only you resume it, with **Resume** or by sending it a message. A project you paused yourself stays as it is.\n\nThe feed now backs off when the cloud is struggling. After a busy answer (503 or another 5xx) or a request that timed out, this machine stops asking the cloud for the feed. It waits at least as long as the server's Retry-After, then for a jittered delay that doubles after each failure. Windows show the last copy meanwhile, and the feed returns to its usual pace after the first successful read.\n\nRemove a signed-out MCP server from your agents on this machine. Each row of the MCP sign-in list and card now has Remove: Orchestrators and workers started afterwards leave that server out, for Claude Code and Codex alike, without changing your Claude Code or Codex setup. Settings → Agent MCPs lists what you removed under \"Removed from agents\", with Restore.\n\n<!-- terminal-release-run: 47942783461 -->\n<!-- terminal-delivery: {\"key\":\"batch:f83b7bd3c5fa596c0145bc36082d4825c60538f1\",\"sourceSha\":\"f83b7bd3c5fa596c0145bc36082d4825c60538f1\",\"version\":\"1.658.0\",\"publicationDate\":\"2026-12-07T23:17:34.893Z\",\"releaseId\":\"473017695\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:f83b7bd3c5fa596c0145bc36082d4825c60538f1\",\"sourceSha\":\"f83b7bd3c5fa596c0145bc36082d4825c60538f1\",\"version\":\"1.658.0\",\"publicationDate\":\"2026-12-07T23:17:34.893Z\",\"releaseId\":\"473017695\",\"releaseCommitSha\":\"3b646ab807b86c73215346262d38abdb43ba225a\"} -->"
-  },
-  {
-    "tag_name": "v1.656.9",
-    "prerelease": true,
-    "published_at": "2026-12-07T18:41:27Z",
-    "body": "See the assets to download this desktop release.\n\nOn Windows, **Use a passkey** no longer fails at once with \"Something went wrong\" when the passkey was made on another device: Windows' picker now offers a phone (QR code) or a security key for it. When no passkey can be used on this machine, **Confirm it's you** says so under the button instead of closing quietly.\n\n<!-- terminal-release-run: 47890647055 -->\n<!-- terminal-delivery: {\"key\":\"batch:0776093588f51f72968df932f18d0e919a351800\",\"sourceSha\":\"0776093588f51f72968df932f18d0e919a351800\",\"version\":\"1.656.9\",\"publicationDate\":\"2026-12-07T18:27:01.728Z\",\"releaseId\":\"472732762\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:0776093588f51f72968df932f18d0e919a351800\",\"sourceSha\":\"0776093588f51f72968df932f18d0e919a351800\",\"version\":\"1.656.9\",\"publicationDate\":\"2026-12-07T18:27:01.728Z\",\"releaseId\":\"472732762\",\"releaseCommitSha\":\"c210083bf9255c57286b809bac3b48ef281c0809\"} -->"
   }
 ]
