@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "2b38a2241ddbaca245efb5863914a098321d1e81",
+  "cursorSha": "20a0afd98a6a98de116eba9b06616d5f17230182",
   "highWaterVersion": "1.683.0",
   "rows": [
     {
@@ -238804,6 +238804,18 @@
       "sourceSha": "2b38a2241ddbaca245efb5863914a098321d1e81",
       "sourcePackageVersion": "1.682.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "7e7f6969210c3f866dffb072b7bb8b1d1efab211",
+      "sourcePackageVersion": "1.682.1",
+      "intentIds": [
+        "one-feed-rail:53615e5278ce1930ad5db2ea0f5b32695d0bd63ade400c4f5fe55fc38eae7d48"
+      ]
+    },
+    {
+      "sourceSha": "20a0afd98a6a98de116eba9b06616d5f17230182",
+      "sourcePackageVersion": "1.682.1",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -256766,6 +256778,14 @@
       "summary": "Agents can now use simulators and emulators on this machine. Terminal adds the `codepress-simulator` tools to agent configurations when it can run a device, and Settings → This computer → Agents → Behavior has a new Simulators group to turn them on or off. On Linux and Windows, an agent can ask to use the iOS simulator of an x86sim you installed yourself, and you allow it or choose Not now on a card at the top of the window.",
       "sourceSha": "804c705472e9ffeea2bbcb6c5710ddc5513cd2a9",
       "identity": "simulator-tools-settings:5b8f3f87c627026558a02fcc1022745ce76787c9c9e475b400449d209800730a"
+    },
+    {
+      "id": "one-feed-rail",
+      "digest": "53615e5278ce1930ad5db2ea0f5b32695d0bd63ade400c4f5fe55fc38eae7d48",
+      "type": "minor",
+      "summary": "One feed (just you): with the personal switch on, the feed rail shows one list. The Chats and Projects tabs and the Designing group are gone, All reads Threads, and projects that aren't building sit under Today, Yesterday and Earlier among the chats, each status line starting with its stage. Team gets the same tabs.",
+      "sourceSha": "7e7f6969210c3f866dffb072b7bb8b1d1efab211",
+      "identity": "one-feed-rail:53615e5278ce1930ad5db2ea0f5b32695d0bd63ade400c4f5fe55fc38eae7d48"
     }
   ],
   "consumedIntentIds": [
