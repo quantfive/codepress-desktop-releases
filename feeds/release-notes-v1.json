@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.680.0",
+    "prerelease": true,
+    "published_at": "2026-12-13T10:09:57Z",
+    "body": "See the assets to download this desktop release.\n\nAgents can finish \"Sign in with Google\" in their own browser. The agent browser now follows the sign-in popups and new tabs a page opens, so the agent can read and click inside them and returns to the page when they close, and Chrome's Google account chooser shows up as accounts the agent can pick. Clicks on Google's sign-in button inside another site's page now reach it right after the page loads. When that browser is already signed in to Google, agents pick the account themselves and only ask you when Google refuses or a step needs you.\n\nTerminal now serves simulator tools at `/simulator-mcp`. An agent in a Terminal tab can boot an Android emulator, install and launch an app, read the screen, tap, type and take screenshots. Each device is held by one agent session at a time, and Terminal shuts down only the emulators it started. No agent is offered these tools yet. `get_simulator_status` shows what is installed and what is missing. The `simulatorToolsEnabled` and `simulatorMaxBootedDevices` settings can be read and changed with the agent settings tools.\n\n<!-- terminal-release-run: 49095597961 -->\n<!-- terminal-delivery: {\"key\":\"batch:d8b20b0c61afbf6db9371ccf0dbc008780300443\",\"sourceSha\":\"d8b20b0c61afbf6db9371ccf0dbc008780300443\",\"version\":\"1.680.0\",\"publicationDate\":\"2026-12-13T09:59:18.034Z\",\"releaseId\":\"480281353\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:d8b20b0c61afbf6db9371ccf0dbc008780300443\",\"sourceSha\":\"d8b20b0c61afbf6db9371ccf0dbc008780300443\",\"version\":\"1.680.0\",\"publicationDate\":\"2026-12-13T09:59:18.034Z\",\"releaseId\":\"480281353\",\"releaseCommitSha\":\"16ccbddaafd3292dc0a31fbc149c798b6850b1b6\"} -->"
+  },
+  {
     "tag_name": "v1.679.5",
     "prerelease": true,
     "published_at": "2026-12-13T09:50:50Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-08T03:34:39Z",
     "body": "See the assets to download this desktop release.\n\nAllowing a secret to go to a host from another device now reaches the Orchestrator when the project's home machine is signed in to CodePress as a machine: the home checks the Allow against the secret's entry in your usable secrets instead of retrying and giving up.\n\nInitiative check-ins can be set to any time: the check-in picker on an initiative's Overview and Setup chips now takes any time of day for the daily, weekday and weekly choices, any day of the week, and any number of weeks from 1 to 1000, saved with one Save button.\n\n<!-- terminal-release-run: 47978078183 -->\n<!-- terminal-delivery: {\"key\":\"batch:8d0a8c12a8cf0212de6902eb2c3e9648936151aa\",\"sourceSha\":\"8d0a8c12a8cf0212de6902eb2c3e9648936151aa\",\"version\":\"1.659.2\",\"publicationDate\":\"2026-12-08T03:23:37.025Z\",\"releaseId\":\"473194724\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:8d0a8c12a8cf0212de6902eb2c3e9648936151aa\",\"sourceSha\":\"8d0a8c12a8cf0212de6902eb2c3e9648936151aa\",\"version\":\"1.659.2\",\"publicationDate\":\"2026-12-08T03:23:37.025Z\",\"releaseId\":\"473194724\",\"releaseCommitSha\":\"018b9ee360872b9512ed50a092f32c1e8d9f0c7e\"} -->"
-  },
-  {
-    "tag_name": "v1.659.1",
-    "prerelease": false,
-    "published_at": "2026-12-08T02:45:11Z",
-    "body": "See the assets to download this desktop release.\n\nAgents have a new icon: a person with a small spark replaces the robot head on agent tool rows in the Orchestrator thread (\"Relaunched\", \"Checked\", \"Messaged\"), the feed's automation avatar, teammate badges, the agents sidebar, settings and agent results in the command palette.\n\n<!-- terminal-release-run: 47971416483 -->\n<!-- terminal-delivery: {\"key\":\"batch:4c81346c3fb6dc2a9f335cd74533e37c461a894e\",\"sourceSha\":\"4c81346c3fb6dc2a9f335cd74533e37c461a894e\",\"version\":\"1.659.1\",\"publicationDate\":\"2026-12-08T02:31:26.766Z\",\"releaseId\":\"473157727\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:4c81346c3fb6dc2a9f335cd74533e37c461a894e\",\"sourceSha\":\"4c81346c3fb6dc2a9f335cd74533e37c461a894e\",\"version\":\"1.659.1\",\"publicationDate\":\"2026-12-08T02:31:26.766Z\",\"releaseId\":\"473157727\",\"releaseCommitSha\":\"2d45e09ef5c7904a1b4372a104d0590159e3da3e\"} -->"
   }
 ]
