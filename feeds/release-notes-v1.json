@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.684.0",
+    "prerelease": true,
+    "published_at": "2026-12-13T20:31:04Z",
+    "body": "See the assets to download this desktop release.\n\nOne feed (just you): with the personal switch on, the feed rail shows one list. The Chats and Projects tabs and the Designing group are gone, All reads Threads, and projects that aren't building sit under Today, Yesterday and Earlier among the chats, each status line starting with its stage. Team gets the same tabs.\n\n<!-- terminal-release-run: 49159085611 -->\n<!-- terminal-delivery: {\"key\":\"batch:acf66c759b71170bb92c023af7ac5fc9d9c30c75\",\"sourceSha\":\"acf66c759b71170bb92c023af7ac5fc9d9c30c75\",\"version\":\"1.684.0\",\"publicationDate\":\"2026-12-13T20:22:31.638Z\",\"releaseId\":\"480778019\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:acf66c759b71170bb92c023af7ac5fc9d9c30c75\",\"sourceSha\":\"acf66c759b71170bb92c023af7ac5fc9d9c30c75\",\"version\":\"1.684.0\",\"publicationDate\":\"2026-12-13T20:22:31.638Z\",\"releaseId\":\"480778019\",\"releaseCommitSha\":\"e30f092935c6e16565a30e7c61e0940e6db9648f\"} -->"
+  },
+  {
     "tag_name": "v1.683.0",
     "prerelease": true,
     "published_at": "2026-12-13T20:12:22Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-08T13:27:44Z",
     "body": "See the assets to download this desktop release.\n\nTerminal now repairs a damaged Orchestrator record (`orchestrator.sqlite`) by itself. It copies every row it can still read into a new record and keeps the damaged file beside it as `orchestrator.sqlite.damaged-<time>`. The Orchestrator then works again without a restart. The repair runs after Terminal is up, so startup and updates are not held back. `get_terminal_diagnostics` reports `orchestrator_store.state` as `repaired`, with how many rows each table kept and skipped. When the disk has less free space than the record's size, or the repair fails, Terminal leaves the damaged file untouched and reports why.\n\n<!-- terminal-release-run: 48067534740 -->\n<!-- terminal-delivery: {\"key\":\"batch:c533a0b6fd3272acca34721bdf2838396e6e6250\",\"sourceSha\":\"c533a0b6fd3272acca34721bdf2838396e6e6250\",\"version\":\"1.660.6\",\"publicationDate\":\"2026-12-08T13:12:37.872Z\",\"releaseId\":\"473763092\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:c533a0b6fd3272acca34721bdf2838396e6e6250\",\"sourceSha\":\"c533a0b6fd3272acca34721bdf2838396e6e6250\",\"version\":\"1.660.6\",\"publicationDate\":\"2026-12-08T13:12:37.872Z\",\"releaseId\":\"473763092\",\"releaseCommitSha\":\"e63e6f1f31200381917fbabdd812cb4d0fcac6ec\"} -->"
-  },
-  {
-    "tag_name": "v1.660.5",
-    "prerelease": false,
-    "published_at": "2026-12-08T10:17:43Z",
-    "body": "See the assets to download this desktop release.\n\nWhat's new in the update menu reads release notes from a published notes file first, so it no longer shows \"Couldn't load the notes.\" when GitHub's anonymous API limit is reached.\n\n<!-- terminal-release-run: 48035551715 -->\n<!-- terminal-delivery: {\"key\":\"batch:40021b80b5020019594753a4c8a6919e96445c5b\",\"sourceSha\":\"40021b80b5020019594753a4c8a6919e96445c5b\",\"version\":\"1.660.5\",\"publicationDate\":\"2026-12-08T10:03:18.199Z\",\"releaseId\":\"473538934\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:40021b80b5020019594753a4c8a6919e96445c5b\",\"sourceSha\":\"40021b80b5020019594753a4c8a6919e96445c5b\",\"version\":\"1.660.5\",\"publicationDate\":\"2026-12-08T10:03:18.199Z\",\"releaseId\":\"473538934\",\"releaseCommitSha\":\"4aa9e88de56cfb5b629c65120e8c0b1152dc3b8f\"} -->"
   }
 ]
