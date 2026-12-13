@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "2f8fae016c03b4b726ad49ede6abd1a719cda3c1",
-  "highWaterVersion": "1.679.0",
+  "highWaterVersion": "1.679.1",
   "rows": [
     {
       "schemaVersion": 1,
@@ -128526,6 +128526,51 @@
           "runId": "49081022617",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:2f8fae016c03b4b726ad49ede6abd1a719cda3c1",
+      "kind": "main",
+      "sequence": 3026,
+      "sourceSha": "2f8fae016c03b4b726ad49ede6abd1a719cda3c1",
+      "sourcePackageVersion": "1.678.0",
+      "version": "1.679.1",
+      "batch": {
+        "intentIds": [
+          "kickoff-no-repository-line:ea1f2709cb63b2b08ff77bb82484a7b937bdbca531706a96c86f29444d09872b",
+          "status-bar-remote-access-button:6e58321676567f07a72074c2d4e675470188394074816dccb16fc0da61a7582e"
+        ],
+        "notesIntentIds": [
+          "kickoff-no-repository-line:ea1f2709cb63b2b08ff77bb82484a7b937bdbca531706a96c86f29444d09872b",
+          "status-bar-remote-access-button:6e58321676567f07a72074c2d4e675470188394074816dccb16fc0da61a7582e"
+        ],
+        "throughSourceSha": "2f8fae016c03b4b726ad49ede6abd1a719cda3c1",
+        "previousThroughSourceSha": "eab2a030c7a7c61e78b45e355bc1c0e226ec4ae2",
+        "baselineVersion": "1.679.0",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-13T07:35:27.626Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "49082521474",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-14T07:35:17.112Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -257520,7 +257565,9 @@
     "team-usage-reset-approval:b5688500d1b43c9b11fae287d4bce0a5d8c09aab461e8edfc4af0af0d5442ef9",
     "present-current-app-view:16d2abc5b71b17f601f1400cfca2824e30ea289fe6b1a7d94e36aabd79a7d669",
     "repository-picker-load-more:4b2e4e7a21cf254b19be693a030be0d644334dd73e1c2a4b175b871566fdb1c7",
-    "live-app-walkthroughs:6b4f92021a15998853be233385f49519b96e90371f2d50971c791f8189d61299"
+    "live-app-walkthroughs:6b4f92021a15998853be233385f49519b96e90371f2d50971c791f8189d61299",
+    "kickoff-no-repository-line:ea1f2709cb63b2b08ff77bb82484a7b937bdbca531706a96c86f29444d09872b",
+    "status-bar-remote-access-button:6e58321676567f07a72074c2d4e675470188394074816dccb16fc0da61a7582e"
   ],
-  "consumedThroughSha": "eab2a030c7a7c61e78b45e355bc1c0e226ec4ae2"
+  "consumedThroughSha": "2f8fae016c03b4b726ad49ede6abd1a719cda3c1"
 }
