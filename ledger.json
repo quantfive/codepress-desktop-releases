@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "dc0d68dd9eff33be2b299114bf74fc0a6bbf8633",
-  "highWaterVersion": "1.681.0",
+  "highWaterVersion": "1.681.1",
   "rows": [
     {
       "schemaVersion": 1,
@@ -129029,6 +129029,49 @@
           "runId": "49100362028",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:dc0d68dd9eff33be2b299114bf74fc0a6bbf8633",
+      "kind": "main",
+      "sequence": 3035,
+      "sourceSha": "dc0d68dd9eff33be2b299114bf74fc0a6bbf8633",
+      "sourcePackageVersion": "1.680.2",
+      "version": "1.681.1",
+      "batch": {
+        "intentIds": [
+          "simulator-input-budget:008cdf9005a5dd52a2e58df728c8647febf21236f3aa909493418342bcff861a"
+        ],
+        "notesIntentIds": [
+          "simulator-input-budget:008cdf9005a5dd52a2e58df728c8647febf21236f3aa909493418342bcff861a"
+        ],
+        "throughSourceSha": "dc0d68dd9eff33be2b299114bf74fc0a6bbf8633",
+        "previousThroughSourceSha": "2e948b27de2addec7fe93048af3672c7e9d50953",
+        "baselineVersion": "1.681.0",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-13T11:04:58.752Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "49101679722",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-14T11:04:48.885Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -258421,7 +258464,8 @@
     "native-window-stale-reasons:12d185b47284e87f473324207fc416138e2d5f663dbd2404bc771a1d5bb86589",
     "stop-card-reconnect-account:fb822f8bca7d1f887fbcaaa9861a0f804d97f44b4fd059383aeb66212f5db52f",
     "agent-saved-logins:129312e90ac7a8a45b4b73fca08c080b3131c605499741fa12c685d808c460b4",
-    "simulator-ios-x86sim:d73dc778ae126048218c7a7adcfb54a7fccc20741fae5a132f0893887dcac163"
+    "simulator-ios-x86sim:d73dc778ae126048218c7a7adcfb54a7fccc20741fae5a132f0893887dcac163",
+    "simulator-input-budget:008cdf9005a5dd52a2e58df728c8647febf21236f3aa909493418342bcff861a"
   ],
-  "consumedThroughSha": "2e948b27de2addec7fe93048af3672c7e9d50953"
+  "consumedThroughSha": "dc0d68dd9eff33be2b299114bf74fc0a6bbf8633"
 }
