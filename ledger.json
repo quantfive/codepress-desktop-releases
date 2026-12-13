@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "f4246051ef812e142336b3a9d7f13395acfb9ada",
+  "cursorSha": "6a2d7348aa628cd01e99d46f5807e1c3611705ca",
   "highWaterVersion": "1.679.4",
   "rows": [
     {
@@ -237843,6 +237843,13 @@
       "sourceSha": "f4246051ef812e142336b3a9d7f13395acfb9ada",
       "sourcePackageVersion": "1.679.4",
       "intentIds": []
+    },
+    {
+      "sourceSha": "6a2d7348aa628cd01e99d46f5807e1c3611705ca",
+      "sourcePackageVersion": "1.679.4",
+      "intentIds": [
+        "renew-expired-sign-in:974797c790afb86210e010a107505b6018976505bfc0e6ae30db298b94c15a88"
+      ]
     }
   ],
   "intents": [
@@ -255701,6 +255708,14 @@
       "summary": "The New tab options arrow beside the plus now has its own 44px touch target on touch screens, an accessible name, and a menu you can work from the keyboard: Up and Down move, Enter or Space chooses, and Escape closes it and returns focus to the arrow.",
       "sourceSha": "8d352247d4f66ac1ea9d375c6cb343f198c00e0c",
       "identity": "new-tab-options-touch-keyboard:07d42c5e129a0c6c2dc5383bdbd16e1056ff7cdf02f33bc8cba788047b194b85"
+    },
+    {
+      "id": "renew-expired-sign-in",
+      "digest": "974797c790afb86210e010a107505b6018976505bfc0e6ae30db298b94c15a88",
+      "type": "patch",
+      "summary": "An Orchestrator or worker whose Claude sign-in expired (\"OAuth access token has expired\") now gets a fresh lease of the same account and runs the turn again, as it already did for a revoked sign-in; a Codex Orchestrator on a leased account is renewed the same way. It stops on the sign-in card only when the renewal changes nothing, and the card's reason now says Terminal could not renew the sign-in by itself. An Orchestrator bound to an account by a repository rule or the project's account setting is never moved to another account, and a bound Claude or Codex Orchestrator that reaches its account's usage limit now stays on that account instead of switching.",
+      "sourceSha": "6a2d7348aa628cd01e99d46f5807e1c3611705ca",
+      "identity": "renew-expired-sign-in:974797c790afb86210e010a107505b6018976505bfc0e6ae30db298b94c15a88"
     }
   ],
   "consumedIntentIds": [
