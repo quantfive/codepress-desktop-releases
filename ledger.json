@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "951551929a3a1d26ec275f47a95caa81ee3e2333",
+  "cursorSha": "aff5ec31e556791fd8807c42ec8e70fbc9b8e09b",
   "highWaterVersion": "1.684.21",
   "rows": [
     {
@@ -240883,6 +240883,13 @@
       "sourceSha": "951551929a3a1d26ec275f47a95caa81ee3e2333",
       "sourcePackageVersion": "1.684.21",
       "intentIds": []
+    },
+    {
+      "sourceSha": "aff5ec31e556791fd8807c42ec8e70fbc9b8e09b",
+      "sourcePackageVersion": "1.684.21",
+      "intentIds": [
+        "shimmer-mask-sweep:c23699d13dd4e3e572fbd1ba6474d6cd785aa63501abbf3c5390ee6c7fabb3e3"
+      ]
     }
   ],
   "intents": [
@@ -259045,6 +259052,14 @@
       "summary": "Worker briefs now say that checking behavior in production (a real device, a signed-in account, production logs or Sentry, other machines) is not a human step and goes under `## Could not verify`, so a pull request whose only open checks need production is not held for your yes. Running a command, creating or rotating a credential, changing a setting and deploying by hand are still human steps.",
       "sourceSha": "6b10b71649962f96790510e8b74e3dae2f85538b",
       "identity": "human-steps-production-checks-brief:844fda8065e52d145f642c360c12db608d2488de5210ce659b89a3895f8b32ad"
+    },
+    {
+      "id": "shimmer-mask-sweep",
+      "digest": "c23699d13dd4e3e572fbd1ba6474d6cd785aa63501abbf3c5390ee6c7fabb3e3",
+      "type": "patch",
+      "summary": "Working labels shimmer with the sharper sweep they had before, instead of the slightly blurry band. The shimmer still stops while the app is in the background.",
+      "sourceSha": "aff5ec31e556791fd8807c42ec8e70fbc9b8e09b",
+      "identity": "shimmer-mask-sweep:c23699d13dd4e3e572fbd1ba6474d6cd785aa63501abbf3c5390ee6c7fabb3e3"
     }
   ],
   "consumedIntentIds": [
