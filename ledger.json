@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "bbdfc3f247f708b35eacc6f493ccb9f688f869a4",
-  "highWaterVersion": "1.691.4",
+  "highWaterVersion": "1.691.5",
   "rows": [
     {
       "schemaVersion": 1,
@@ -131916,6 +131916,49 @@
           "runId": "49420993283",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:bbdfc3f247f708b35eacc6f493ccb9f688f869a4",
+      "kind": "main",
+      "sequence": 3087,
+      "sourceSha": "bbdfc3f247f708b35eacc6f493ccb9f688f869a4",
+      "sourcePackageVersion": "1.691.3",
+      "version": "1.691.5",
+      "batch": {
+        "intentIds": [
+          "repository-instructions-sections:a6ab3ca7a66738ad0b2f5540eb543602cc7e5d0c7acae01c079d61296cb3968e"
+        ],
+        "notesIntentIds": [
+          "repository-instructions-sections:a6ab3ca7a66738ad0b2f5540eb543602cc7e5d0c7acae01c079d61296cb3968e"
+        ],
+        "throughSourceSha": "bbdfc3f247f708b35eacc6f493ccb9f688f869a4",
+        "previousThroughSourceSha": "c0cedb9503bfed8349b930b5b2d1e7dfe0ea2c9e",
+        "baselineVersion": "1.691.4",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-14T23:57:10.737Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "49424216770",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-15T23:56:59.719Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -264357,7 +264400,8 @@
     "one-feed-no-mode-pill:2a08601a4e36c29cadc715320d1d6cbec856fd669b0fed46d37e98202db82d41",
     "github-stats-coalesce-publishes:dffc3bd5fb8ab79b18111e3295304462dec160bcc53c6d39c6fd8ce17b8cedb0",
     "design-ready-clears-on-typed-changes:f688ab80afdde72093c82bcaf15420dbc069e2be460fbfee2eec4ba605b50f65",
-    "github-stats-skip-unchanged:bde0b43cac43c0d6c2599ec3c071c8b2505c9a8721b886a8487c8bccff8c0693"
+    "github-stats-skip-unchanged:bde0b43cac43c0d6c2599ec3c071c8b2505c9a8721b886a8487c8bccff8c0693",
+    "repository-instructions-sections:a6ab3ca7a66738ad0b2f5540eb543602cc7e5d0c7acae01c079d61296cb3968e"
   ],
-  "consumedThroughSha": "c0cedb9503bfed8349b930b5b2d1e7dfe0ea2c9e"
+  "consumedThroughSha": "bbdfc3f247f708b35eacc6f493ccb9f688f869a4"
 }
