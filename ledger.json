@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "a420216e6483862cacf9b95b14fcd9fc2885baa1",
+  "cursorSha": "2e77a5990883b68cc587abf8002d57f5f859548b",
   "highWaterVersion": "1.684.26",
   "rows": [
     {
@@ -241460,6 +241460,25 @@
       "sourceSha": "a420216e6483862cacf9b95b14fcd9fc2885baa1",
       "sourcePackageVersion": "1.684.25",
       "intentIds": []
+    },
+    {
+      "sourceSha": "75d2cee2059cc42c16cfd906957234d1cb4c21bf",
+      "sourcePackageVersion": "1.684.25",
+      "intentIds": [
+        "design-kit-app:4735a0bbf53bbb2ef69fedb6093650a8c8894dd642ede795734416004673f005"
+      ]
+    },
+    {
+      "sourceSha": "557fc803e42ca25ebb75fa2e1a5b9e99980a8b2f",
+      "sourcePackageVersion": "1.684.25",
+      "intentIds": [
+        "quiet-single-thread-loader:2a889ce867d31e13a485ae1ba8d32791ae11c19b43ca78c1a2138d9d5c84e9f4"
+      ]
+    },
+    {
+      "sourceSha": "2e77a5990883b68cc587abf8002d57f5f859548b",
+      "sourcePackageVersion": "1.684.25",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -259702,6 +259721,22 @@
       "summary": "Add the \"Watch a repository\" brief setup dialog and \"By repository\" grouping on Automations → Map when `local_repo_automations_enabled` is enabled.",
       "sourceSha": "7aaa6f04bdf66ab18b95afb6eddbea2c557c51e0",
       "identity": "repo-watchers-setup-and-map:202c421a9767158746ffbfbe4c6b88783fb1239eee552e00843adfa01ddd6dcd"
+    },
+    {
+      "id": "design-kit-app",
+      "digest": "4735a0bbf53bbb2ef69fedb6093650a8c8894dd642ede795734416004673f005",
+      "type": "minor",
+      "summary": "Apps has a built-in Design Kit App: every screen of a repository's app from its newest CI build, on one canvas, with a Global State switch (Default, Loading, Empty, Error) that flips every screen at once, a Components list and a New CI build button that swaps in only the screens that changed. An App whose repository has a design kit also gets a Design Kit view. Design change copies a brief for a new Orchestrator project.",
+      "sourceSha": "75d2cee2059cc42c16cfd906957234d1cb4c21bf",
+      "identity": "design-kit-app:4735a0bbf53bbb2ef69fedb6093650a8c8894dd642ede795734416004673f005"
+    },
+    {
+      "id": "quiet-single-thread-loader",
+      "digest": "2a889ce867d31e13a485ae1ba8d32791ae11c19b43ca78c1a2138d9d5c84e9f4",
+      "type": "patch",
+      "summary": "Switching to or opening a project no longer flashes extra loading bars: the proposal banner reads quietly with no skeleton, it never shows above a chat or project that is starting, and the header's plan line and the details panel stay blank while the project loads, so the thread is the only place that shows loading.",
+      "sourceSha": "557fc803e42ca25ebb75fa2e1a5b9e99980a8b2f",
+      "identity": "quiet-single-thread-loader:2a889ce867d31e13a485ae1ba8d32791ae11c19b43ca78c1a2138d9d5c84e9f4"
     }
   ],
   "consumedIntentIds": [
