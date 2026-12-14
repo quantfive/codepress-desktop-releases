@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "a5ec81183d1f3639015f2e404c352445a5832d9b",
+  "cursorSha": "27cf30743c3559f1423209fb850e588d240b2699",
   "highWaterVersion": "1.690.1",
   "rows": [
     {
@@ -242731,6 +242731,13 @@
       "sourceSha": "a5ec81183d1f3639015f2e404c352445a5832d9b",
       "sourcePackageVersion": "1.689.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "27cf30743c3559f1423209fb850e588d240b2699",
+      "sourcePackageVersion": "1.689.1",
+      "intentIds": [
+        "orchestrator-rail-freeze-many-projects:6455ed463d18284d2318b3768e90ba7c8be0eca6c67679e7404afc1f0222eb8b"
+      ]
     }
   ],
   "intents": [
@@ -261141,6 +261148,14 @@
       "summary": "When the Terminal window freezes for a second or more, Terminal's log now records it: how long the window was unresponsive and which screen was showing, at most one line a minute. This makes a frozen window possible to diagnose afterwards. Nothing leaves this machine.",
       "sourceSha": "054567e1b0140ee9c33dd3819cbf497b1d85664f",
       "identity": "terminal-renderer-stall-log:038c05a443d1cfb751a5f72b9b577259d57e6f91e3d564246586579b640c0f53"
+    },
+    {
+      "id": "orchestrator-rail-freeze-many-projects",
+      "digest": "6455ed463d18284d2318b3768e90ba7c8be0eca6c67679e7404afc1f0222eb8b",
+      "type": "patch",
+      "summary": "The Terminal window no longer freezes on each Orchestrator rail refresh when you have more than 2,000 projects across your local, cloud and synced lists.",
+      "sourceSha": "27cf30743c3559f1423209fb850e588d240b2699",
+      "identity": "orchestrator-rail-freeze-many-projects:6455ed463d18284d2318b3768e90ba7c8be0eca6c67679e7404afc1f0222eb8b"
     }
   ],
   "consumedIntentIds": [
