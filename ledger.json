@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "7e68a5bbe0fc432dc7b4035b88eb60e6f1f9b6bf",
+  "cursorSha": "4c4ad10ef321e5ff1e5eddfd6664c639faff65f9",
   "highWaterVersion": "1.688.1",
   "rows": [
     {
@@ -242312,6 +242312,13 @@
       "sourceSha": "7e68a5bbe0fc432dc7b4035b88eb60e6f1f9b6bf",
       "sourcePackageVersion": "1.688.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "4c4ad10ef321e5ff1e5eddfd6664c639faff65f9",
+      "sourcePackageVersion": "1.688.1",
+      "intentIds": [
+        "unify-orchestrator-chat-loading-states:f87806e618ef41e17e18b059720e344a139b1d6bb60a3592582d73c5cdd49ef7"
+      ]
     }
   ],
   "intents": [
@@ -260682,6 +260689,14 @@
       "summary": "The shared shell now has a Connected devices row for Settings → This device. CodePress Mobile draws it only in internal Connected Devices builds, and Terminal draws nothing new.",
       "sourceSha": "4762991a9df99d8e6afe69ad5bd5107f003128a4",
       "identity": "connected-devices-row:5f97a1b90a597212954b645b96adf5e153399a54ca07d517debe829be81e65f7"
+    },
+    {
+      "id": "unify-orchestrator-chat-loading-states",
+      "digest": "f87806e618ef41e17e18b059720e344a139b1d6bb60a3592582d73c5cdd49ef7",
+      "type": "patch",
+      "summary": "Switching chats and projects in the Orchestrator now has one loading state. The rail, the chat's title and a disabled composer stay on screen, and only the delayed loading rows show, after 150 ms. This covers a chat moved to the cloud, a chat whose screen is still loading, and another project on a teammate's shared computer. New projects started from an Initiative, Talk or Build from chat open as this machine's from their first frame. A proposal page is no longer read while a project is starting, or for chats, this machine's projects, synced copies, or projects with no proposal. Two Cloud chats starting at the same time no longer clear each other's \"Starting…\".",
+      "sourceSha": "4c4ad10ef321e5ff1e5eddfd6664c639faff65f9",
+      "identity": "unify-orchestrator-chat-loading-states:f87806e618ef41e17e18b059720e344a139b1d6bb60a3592582d73c5cdd49ef7"
     }
   ],
   "consumedIntentIds": [
