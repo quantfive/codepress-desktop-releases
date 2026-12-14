@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "b0b58e1ae98d40c482e7f7520f9b79a4ffa05c53",
+  "cursorSha": "a835917f5fd27d2cb141411a45edd1c0282c16de",
   "highWaterVersion": "1.684.22",
   "rows": [
     {
@@ -240996,6 +240996,13 @@
       "sourceSha": "b0b58e1ae98d40c482e7f7520f9b79a4ffa05c53",
       "sourcePackageVersion": "1.684.21",
       "intentIds": []
+    },
+    {
+      "sourceSha": "a835917f5fd27d2cb141411a45edd1c0282c16de",
+      "sourcePackageVersion": "1.684.21",
+      "intentIds": [
+        "local-team-chat-attachments:d314833bcdd31674fe6fa938da912d5d57b333ec209310903230cd4e107c078d"
+      ]
     }
   ],
   "intents": [
@@ -259182,6 +259189,14 @@
       "summary": "Interaction recording in the desktop app now reads the machine's telemetry setting from the local server, so it starts when telemetry is on, and it marks an update restart so the relaunched window can be compared with the one before it.",
       "sourceSha": "cb9486be37a63b7ce3b0e65817fc30390ed04332",
       "identity": "terminal-interactions-consent-restart:0f9e2964c3ecf7771bdf7d4756037d18b0afb78f72e4d0298e3e4ce091453aba"
+    },
+    {
+      "id": "local-team-chat-attachments",
+      "digest": "d314833bcdd31674fe6fa938da912d5d57b333ec209310903230cd4e107c078d",
+      "type": "patch",
+      "summary": "A local Orchestrator or chat can attach files from this machine when it messages a teammate's Team chat, a project on a teammate's machine or a cloud Team project. Secret-looking files, files in CodePress's own data folder and missing files are refused before anything is sent. Messaging a teammate's cloud project with message_orchestrator now says to use message_team_chat at its team:orchestrator: address.",
+      "sourceSha": "a835917f5fd27d2cb141411a45edd1c0282c16de",
+      "identity": "local-team-chat-attachments:d314833bcdd31674fe6fa938da912d5d57b333ec209310903230cd4e107c078d"
     }
   ],
   "consumedIntentIds": [
