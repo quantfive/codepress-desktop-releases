@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.690.2",
+    "prerelease": true,
+    "published_at": "2026-12-14T19:38:10Z",
+    "body": "See the assets to download this desktop release.\n\nThe Terminal window no longer freezes on each Orchestrator rail refresh when you have more than 2,000 projects across your local, cloud and synced lists.\n\n<!-- terminal-release-run: 49372855310 -->\n<!-- terminal-delivery: {\"key\":\"batch:01feb339ca47570e74862957b2adbde97a0e3c2b\",\"sourceSha\":\"01feb339ca47570e74862957b2adbde97a0e3c2b\",\"version\":\"1.690.2\",\"publicationDate\":\"2026-12-14T19:28:38.736Z\",\"releaseId\":\"482186392\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:01feb339ca47570e74862957b2adbde97a0e3c2b\",\"sourceSha\":\"01feb339ca47570e74862957b2adbde97a0e3c2b\",\"version\":\"1.690.2\",\"publicationDate\":\"2026-12-14T19:28:38.736Z\",\"releaseId\":\"482186392\",\"releaseCommitSha\":\"2752ea250009d1a35a6c9d243dacc9f84bbe0ded\"} -->"
+  },
+  {
     "tag_name": "v1.690.1",
     "prerelease": true,
     "published_at": "2026-12-14T19:22:16Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-10T07:58:24Z",
     "body": "See the assets to download this desktop release.\n\nKeep the Terminal server responsive on machines with hundreds of Synced projects: project sync's reconcile pass and health check now read cards a slice at a time and let other work run between slices, instead of holding the main thread for a second or more. A new index on the Orchestrator store cuts a large project's thread read from several seconds to well under one.\n\n<!-- terminal-release-run: 48498414949 -->\n<!-- terminal-delivery: {\"key\":\"batch:b4440558221af3052d04df9fdde89f7271499fb3\",\"sourceSha\":\"b4440558221af3052d04df9fdde89f7271499fb3\",\"version\":\"1.671.2\",\"publicationDate\":\"2026-12-10T07:46:37.207Z\",\"releaseId\":\"476327180\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:b4440558221af3052d04df9fdde89f7271499fb3\",\"sourceSha\":\"b4440558221af3052d04df9fdde89f7271499fb3\",\"version\":\"1.671.2\",\"publicationDate\":\"2026-12-10T07:46:37.207Z\",\"releaseId\":\"476327180\",\"releaseCommitSha\":\"0782834892730f4909341a3b5fc558233bb5e2c2\"} -->"
-  },
-  {
-    "tag_name": "v1.671.1",
-    "prerelease": true,
-    "published_at": "2026-12-10T07:37:46Z",
-    "body": "See the assets to download this desktop release.\n\nA busy machine's Terminal server no longer freezes for seconds while fleet workers' turns end: a burst of agent hook events now checks every fleet worker once, against one shared view of the machine's agents, instead of rebuilding that view for each worker. A slow check is named `fleet:worker-lifecycle-fanout` in the event-loop long-task log.\n\nWhen another of your machines refuses to start an Orchestrator project, the kickoff composer now says why in plain words, whether anything started there, and what to do next (sign in again, try again in a moment, update CodePress there, or pick another machine under Runs on). A refusal with no sentence of its own shows its reason code. Each failed remote start writes one `[remote-kickoff]` line to the log. Under Runs on, Auto now says a machine \"didn't answer in time\" when it did not answer the check for its copy of the repository, instead of saying the repository is not checked out there.\n\n<!-- terminal-release-run: 48495375243 -->\n<!-- terminal-delivery: {\"key\":\"batch:33de98a56fc3ae69bc1b45186fc4981ad31ed5cd\",\"sourceSha\":\"33de98a56fc3ae69bc1b45186fc4981ad31ed5cd\",\"version\":\"1.671.1\",\"publicationDate\":\"2026-12-10T07:25:16.304Z\",\"releaseId\":\"476308363\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:33de98a56fc3ae69bc1b45186fc4981ad31ed5cd\",\"sourceSha\":\"33de98a56fc3ae69bc1b45186fc4981ad31ed5cd\",\"version\":\"1.671.1\",\"publicationDate\":\"2026-12-10T07:25:16.304Z\",\"releaseId\":\"476308363\",\"releaseCommitSha\":\"2fd7a1e8f2d17cd2011de395192618eb3e24e05c\"} -->"
   }
 ]
