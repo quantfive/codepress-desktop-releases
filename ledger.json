@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "7bcc335fe70ff0268b4c6c8fd0f639860895d1f3",
+  "cursorSha": "78beccaf5d0e9b667f1a9dbb8e537828493f3d18",
   "highWaterVersion": "1.684.16",
   "rows": [
     {
@@ -240398,6 +240398,13 @@
       "sourceSha": "7bcc335fe70ff0268b4c6c8fd0f639860895d1f3",
       "sourcePackageVersion": "1.684.16",
       "intentIds": []
+    },
+    {
+      "sourceSha": "78beccaf5d0e9b667f1a9dbb8e537828493f3d18",
+      "sourcePackageVersion": "1.684.16",
+      "intentIds": [
+        "composer-typing-isolation:97e0353ca759791be84f349ffc3a0821e87bf96a799fff623728d05eb92775b7"
+      ]
     }
   ],
   "intents": [
@@ -258520,6 +258527,14 @@
       "summary": "Reserve horizontal side-toolbar gutters (`CANVAS_TOOLBAR_GUTTER = 96` on top of `CANVAS_GAP = 48`) and Fit/focus right room (`insetRight` / `toolbarRightReserve`) for plan canvas pages with actions, slim desktop toolbar buttons to 24 px (`30 × 78 px` at 100%) with smooth zoom-proportional scaling (`toolbarScale`, down to `~20 × 52 px` at 25%), fold touch toolbars below 50% to a single compact outside `⋯` button, and eliminate `\"inside\"` design overlap in favor of two-sided clearance checks and `\"outside-hover\"` reveal on hover, keyboard focus, editing, or active touch tap.",
       "sourceSha": "bbd524623a5856e812d65a4ea124a1882d741124",
       "identity": "canvas-toolbar-spacing-sizing:2e0af474f5c5fc19fae601482cf9b7d65b9f2d4ba4f2f43c4762bf9369fe4cb2"
+    },
+    {
+      "id": "composer-typing-isolation",
+      "digest": "97e0353ca759791be84f349ffc3a0821e87bf96a799fff623728d05eb92775b7",
+      "type": "patch",
+      "summary": "Typing in New chat and in a thread's message box is smoother on long threads: a keystroke now redraws only the box you are typing in, not the conversation, side panel or rail around it, and drafts are still saved when you switch, send or quit.",
+      "sourceSha": "78beccaf5d0e9b667f1a9dbb8e537828493f3d18",
+      "identity": "composer-typing-isolation:97e0353ca759791be84f349ffc3a0821e87bf96a799fff623728d05eb92775b7"
     }
   ],
   "consumedIntentIds": [
