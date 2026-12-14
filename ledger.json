@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "1a42249867d5d8c8d178b8e7d4377010d8d4767e",
+  "cursorSha": "cb4a1feb0cd16b7c3de6443f5e8b66c7d9f0b960",
   "highWaterVersion": "1.691.4",
   "rows": [
     {
@@ -243522,6 +243522,13 @@
       "sourceSha": "1a42249867d5d8c8d178b8e7d4377010d8d4767e",
       "sourcePackageVersion": "1.691.3",
       "intentIds": []
+    },
+    {
+      "sourceSha": "cb4a1feb0cd16b7c3de6443f5e8b66c7d9f0b960",
+      "sourcePackageVersion": "1.691.3",
+      "intentIds": [
+        "repository-instructions-sections:a6ab3ca7a66738ad0b2f5540eb543602cc7e5d0c7acae01c079d61296cb3968e"
+      ]
     }
   ],
   "intents": [
@@ -261996,6 +262003,14 @@
       "summary": "Shared GitHub stats now publish only rows that changed: a sync where nothing changed on GitHub no longer re-sends every repository's state, and a pull request whose commits are unchanged no longer re-sends its commits and links.",
       "sourceSha": "972f6c6ebde564216163b9b894b93b0155253ada",
       "identity": "github-stats-skip-unchanged:bde0b43cac43c0d6c2599ec3c071c8b2505c9a8721b886a8487c8bccff8c0693"
+    },
+    {
+      "id": "repository-instructions-sections",
+      "digest": "a6ab3ca7a66738ad0b2f5540eb543602cc7e5d0c7acae01c079d61296cb3968e",
+      "type": "patch",
+      "summary": "Agents can add, replace or remove one section of a repository's Orchestrator instructions with `update_repository_instructions({ sections })`, without resending the whole prompt document.",
+      "sourceSha": "cb4a1feb0cd16b7c3de6443f5e8b66c7d9f0b960",
+      "identity": "repository-instructions-sections:a6ab3ca7a66738ad0b2f5540eb543602cc7e5d0c7acae01c079d61296cb3968e"
     }
   ],
   "consumedIntentIds": [
