@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.691.0",
+    "prerelease": true,
+    "published_at": "2026-12-14T21:32:25Z",
+    "body": "See the assets to download this desktop release.\n\nArchive and Unarchive now work on another machine's synced project from any of your machines. The rail's menu sends the archive to the project's home machine, which applies it right away when it is online or when it next wakes, and the row leaves Designing at once. A machine whose CodePress is too old to apply it says so, and the row stays. Agents can archive projects on any of your machines in one `set_orchestrator_projects_archived` call (each row says archived or queued), and `list_orchestrators` with `all_machines` lists every machine's projects in one call.\n\n<!-- terminal-release-run: 49396080147 -->\n<!-- terminal-delivery: {\"key\":\"batch:a2aba2b67a1f48c619d7b3c3ede488f881ff9977\",\"sourceSha\":\"a2aba2b67a1f48c619d7b3c3ede488f881ff9977\",\"version\":\"1.691.0\",\"publicationDate\":\"2026-12-14T21:23:22.988Z\",\"releaseId\":\"482320326\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:a2aba2b67a1f48c619d7b3c3ede488f881ff9977\",\"sourceSha\":\"a2aba2b67a1f48c619d7b3c3ede488f881ff9977\",\"version\":\"1.691.0\",\"publicationDate\":\"2026-12-14T21:23:22.988Z\",\"releaseId\":\"482320326\",\"releaseCommitSha\":\"346904169f8b3671e27ec1352dfa0992f08b4ed0\"} -->"
+  },
+  {
     "tag_name": "v1.690.4",
     "prerelease": false,
     "published_at": "2026-12-14T20:27:29Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-10T09:51:08Z",
     "body": "See the assets to download this desktop release.\n\nTerminal now cleans up the files left behind when a background orchestrator launch is interrupted, which could use tens of GB of disk.\n\n<!-- terminal-release-run: 48516621483 -->\n<!-- terminal-delivery: {\"key\":\"batch:91c6c729120d1dc1d62cde6c76b2b43b110ba167\",\"sourceSha\":\"91c6c729120d1dc1d62cde6c76b2b43b110ba167\",\"version\":\"1.671.5\",\"publicationDate\":\"2026-12-10T09:39:19.622Z\",\"releaseId\":\"476446904\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:91c6c729120d1dc1d62cde6c76b2b43b110ba167\",\"sourceSha\":\"91c6c729120d1dc1d62cde6c76b2b43b110ba167\",\"version\":\"1.671.5\",\"publicationDate\":\"2026-12-10T09:39:19.622Z\",\"releaseId\":\"476446904\",\"releaseCommitSha\":\"db4d44b7e014331a7de5a1348ff8a96591b9648f\"} -->"
-  },
-  {
-    "tag_name": "v1.671.4",
-    "prerelease": false,
-    "published_at": "2026-12-10T09:09:09Z",
-    "body": "See the assets to download this desktop release.\n\nTerminal now reads your organizations' flags and stored Orchestrator instructions with one request for your whole account, instead of a read for each organization. Accounts in many organizations launch and refresh with the same few requests as accounts in a few, and the machine-work and Remote Desktop lock-screen settings are read for every organization (previously only the first 20 were read).\n\n<!-- terminal-release-run: 48509220645 -->\n<!-- terminal-delivery: {\"key\":\"batch:4e60ef991648919f24db65831cf6b09d4616b4ea\",\"sourceSha\":\"4e60ef991648919f24db65831cf6b09d4616b4ea\",\"version\":\"1.671.4\",\"publicationDate\":\"2026-12-10T08:55:56.123Z\",\"releaseId\":\"476398401\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:4e60ef991648919f24db65831cf6b09d4616b4ea\",\"sourceSha\":\"4e60ef991648919f24db65831cf6b09d4616b4ea\",\"version\":\"1.671.4\",\"publicationDate\":\"2026-12-10T08:55:56.123Z\",\"releaseId\":\"476398401\",\"releaseCommitSha\":\"1bf226b0931e2bfcf9270545105d751762545aa0\"} -->"
   }
 ]
