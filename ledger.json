@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "b1c59eeadbdc03c7eff464a1157278b0931803f1",
-  "highWaterVersion": "1.684.12",
+  "highWaterVersion": "1.684.13",
   "rows": [
     {
       "schemaVersion": 1,
@@ -130038,6 +130038,49 @@
           "runId": "49201140869",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:b1c59eeadbdc03c7eff464a1157278b0931803f1",
+      "kind": "main",
+      "sequence": 3053,
+      "sourceSha": "b1c59eeadbdc03c7eff464a1157278b0931803f1",
+      "sourcePackageVersion": "1.684.12",
+      "version": "1.684.13",
+      "batch": {
+        "intentIds": [
+          "gemini-orchestrator-compaction:aa67d23acca83c7d126d506f3c2196518c178fc996cbe541b0bafd2d89e09d4a"
+        ],
+        "notesIntentIds": [
+          "gemini-orchestrator-compaction:aa67d23acca83c7d126d506f3c2196518c178fc996cbe541b0bafd2d89e09d4a"
+        ],
+        "throughSourceSha": "b1c59eeadbdc03c7eff464a1157278b0931803f1",
+        "previousThroughSourceSha": "91bda0887025a5d6ccee9b037875b45f7c7f12c3",
+        "baselineVersion": "1.684.12",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-14T03:07:48.817Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "49203031219",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-15T03:07:37.332Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -260398,7 +260441,8 @@
     "sync-working-line-model:732c23671ca1aa42bdd93c284fefe0be7b0a650ee9df1221453023feb442123a",
     "twin-css-preserve:c5b1e43c8c1e13ab58fda5f4c1b6de06eedef1cf2e4ae695f6aff66b96037cd9",
     "page-switcher-dropdown:93a15b38a33e973ecf8badd28856bfc0c5143c5dc81a95acb9228c055ce533b4",
-    "canvas-desktop-twin-stability:2c87c1274ca5ead034fd58b9dcbb93111326660866636b583ea977efb3c126d4"
+    "canvas-desktop-twin-stability:2c87c1274ca5ead034fd58b9dcbb93111326660866636b583ea977efb3c126d4",
+    "gemini-orchestrator-compaction:aa67d23acca83c7d126d506f3c2196518c178fc996cbe541b0bafd2d89e09d4a"
   ],
-  "consumedThroughSha": "91bda0887025a5d6ccee9b037875b45f7c7f12c3"
+  "consumedThroughSha": "b1c59eeadbdc03c7eff464a1157278b0931803f1"
 }
