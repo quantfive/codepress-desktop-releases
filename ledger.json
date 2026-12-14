@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "9d05cf3f9026f18c935a8679f464133889e6477e",
+  "cursorSha": "3877c2603cb008b54552d5628fba9dc14be0ca4b",
   "highWaterVersion": "1.686.0",
   "rows": [
     {
@@ -241779,6 +241779,13 @@
       "sourceSha": "9d05cf3f9026f18c935a8679f464133889e6477e",
       "sourcePackageVersion": "1.685.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "3877c2603cb008b54552d5628fba9dc14be0ca4b",
+      "sourcePackageVersion": "1.685.0",
+      "intentIds": [
+        "fast-new-chat-open-and-send:91268b9adc6c93d1d2cbc26e5433b80fd8ddb9fd60eebfada09ed078e2429eca"
+      ]
     }
   ],
   "intents": [
@@ -260101,6 +260108,14 @@
       "summary": "Agents can now preview and land an Orchestrator project, and preview and delete one, through the same actions as each project's ⋯ menu Land project… and Delete (`get_orchestrator_project_land_preview`, `land_orchestrator_project`, `preview_delete_orchestrator_project`, `delete_orchestrator_project`). An agent lands only when the person has granted the project merge authority, never cancels unfinished work that has an open pull request in an \"Always ask me\" repository, and its landed post says an agent landed it. A delete needs the preview's confirm token, and explicit confirmations to stop the project's workers and to discard work they would lose. An Orchestrator can never land or delete its own project this way, and an Orchestrator's workers cannot use these tools.",
       "sourceSha": "78e076d1ed14108b8a698fe7bb0625432c630601",
       "identity": "agent-project-land-delete-tools:a3882d2240758af74d85ffaf627c43baa10448305b6bf4eec9af7c495b51a2dc"
+    },
+    {
+      "id": "fast-new-chat-open-and-send",
+      "digest": "91268b9adc6c93d1d2cbc26e5433b80fd8ddb9fd60eebfada09ed078e2429eca",
+      "type": "patch",
+      "summary": "New chat opens and sends faster. Opening New chat again within 30 seconds shows your saved models, folders and each CLI's sign-in status at once instead of reading them all again, and the GitHub Copilot, Cursor, Kiro, Mistral Vibe and Qwen Code statuses are read in one request. Pressing Send on a model whose CLI is already set up starts the chat right away instead of checking setup first; a CLI that is still installing, failed or not yet checked is still set up before the chat starts. Returning to the window re-reads these statuses at most once every 15 seconds.",
+      "sourceSha": "3877c2603cb008b54552d5628fba9dc14be0ca4b",
+      "identity": "fast-new-chat-open-and-send:91268b9adc6c93d1d2cbc26e5433b80fd8ddb9fd60eebfada09ed078e2429eca"
     }
   ],
   "consumedIntentIds": [
