@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.690.1",
+    "prerelease": true,
+    "published_at": "2026-12-14T19:22:16Z",
+    "body": "See the assets to download this desktop release.\n\nWhen the Terminal window freezes for a second or more, Terminal's log now records it: how long the window was unresponsive and which screen was showing, at most one line a minute. This makes a frozen window possible to diagnose afterwards. Nothing leaves this machine.\n\n<!-- terminal-release-run: 49369150115 -->\n<!-- terminal-delivery: {\"key\":\"batch:c31393c5fca10e5d037b13b7d01d2ac9d23ace73\",\"sourceSha\":\"c31393c5fca10e5d037b13b7d01d2ac9d23ace73\",\"version\":\"1.690.1\",\"publicationDate\":\"2026-12-14T19:10:40.909Z\",\"releaseId\":\"482164402\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:c31393c5fca10e5d037b13b7d01d2ac9d23ace73\",\"sourceSha\":\"c31393c5fca10e5d037b13b7d01d2ac9d23ace73\",\"version\":\"1.690.1\",\"publicationDate\":\"2026-12-14T19:10:40.909Z\",\"releaseId\":\"482164402\",\"releaseCommitSha\":\"ac54dd90c933266ec322b2a89db80b9bead50cf9\"} -->"
+  },
+  {
     "tag_name": "v1.690.0",
     "prerelease": true,
     "published_at": "2026-12-14T18:57:26Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-10T07:37:46Z",
     "body": "See the assets to download this desktop release.\n\nA busy machine's Terminal server no longer freezes for seconds while fleet workers' turns end: a burst of agent hook events now checks every fleet worker once, against one shared view of the machine's agents, instead of rebuilding that view for each worker. A slow check is named `fleet:worker-lifecycle-fanout` in the event-loop long-task log.\n\nWhen another of your machines refuses to start an Orchestrator project, the kickoff composer now says why in plain words, whether anything started there, and what to do next (sign in again, try again in a moment, update CodePress there, or pick another machine under Runs on). A refusal with no sentence of its own shows its reason code. Each failed remote start writes one `[remote-kickoff]` line to the log. Under Runs on, Auto now says a machine \"didn't answer in time\" when it did not answer the check for its copy of the repository, instead of saying the repository is not checked out there.\n\n<!-- terminal-release-run: 48495375243 -->\n<!-- terminal-delivery: {\"key\":\"batch:33de98a56fc3ae69bc1b45186fc4981ad31ed5cd\",\"sourceSha\":\"33de98a56fc3ae69bc1b45186fc4981ad31ed5cd\",\"version\":\"1.671.1\",\"publicationDate\":\"2026-12-10T07:25:16.304Z\",\"releaseId\":\"476308363\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:33de98a56fc3ae69bc1b45186fc4981ad31ed5cd\",\"sourceSha\":\"33de98a56fc3ae69bc1b45186fc4981ad31ed5cd\",\"version\":\"1.671.1\",\"publicationDate\":\"2026-12-10T07:25:16.304Z\",\"releaseId\":\"476308363\",\"releaseCommitSha\":\"2fd7a1e8f2d17cd2011de395192618eb3e24e05c\"} -->"
-  },
-  {
-    "tag_name": "v1.671.0",
-    "prerelease": true,
-    "published_at": "2026-12-10T07:11:15Z",
-    "body": "See the assets to download this desktop release.\n\nGemini workers and the Gemini Orchestrator now compact at your saved window (or the 400,000 default) on Antigravity CLI 1.5.15 and later. Settings shows the window that applies and the agy version it was verified on.\n\nHand off no longer marks a healthy machine \"Can't take it\" when the project or chat itself can't move (a transfer already running, a worker that can't be carried, a chat whose conversation can't travel): it says why once, above the machines, with Check again, and the button reads \"This project can't hand off right now.\" When a machine really can't take it, Auto now skips it and picks the next machine that can, then Cloud, and Hand off for a Local Chat offers Auto too.\n\n<!-- terminal-release-run: 48491721779 -->\n<!-- terminal-delivery: {\"key\":\"batch:65ce4bd49dcc71e6b8585fcfe4c3fb84490ae7b7\",\"sourceSha\":\"65ce4bd49dcc71e6b8585fcfe4c3fb84490ae7b7\",\"version\":\"1.671.0\",\"publicationDate\":\"2026-12-10T06:59:25.485Z\",\"releaseId\":\"476286049\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:65ce4bd49dcc71e6b8585fcfe4c3fb84490ae7b7\",\"sourceSha\":\"65ce4bd49dcc71e6b8585fcfe4c3fb84490ae7b7\",\"version\":\"1.671.0\",\"publicationDate\":\"2026-12-10T06:59:25.485Z\",\"releaseId\":\"476286049\",\"releaseCommitSha\":\"f8e8a577026c92f43ac840d1ee49f2527e274398\"} -->"
   }
 ]
