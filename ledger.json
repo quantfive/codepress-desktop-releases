@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "c0988ad0c32e3a62ca3e1830782b76f282d04553",
+  "cursorSha": "6b10b71649962f96790510e8b74e3dae2f85538b",
   "highWaterVersion": "1.684.20",
   "rows": [
     {
@@ -240773,6 +240773,13 @@
       "sourceSha": "c0988ad0c32e3a62ca3e1830782b76f282d04553",
       "sourcePackageVersion": "1.684.19",
       "intentIds": []
+    },
+    {
+      "sourceSha": "6b10b71649962f96790510e8b74e3dae2f85538b",
+      "sourcePackageVersion": "1.684.19",
+      "intentIds": [
+        "human-steps-production-checks-brief:844fda8065e52d145f642c360c12db608d2488de5210ce659b89a3895f8b32ad"
+      ]
     }
   ],
   "intents": [
@@ -258927,6 +258934,14 @@
       "summary": "With merge authority on, the Orchestrator now merges a pull request whose only unverified checks need production (a real phone build, a signed-in account, production Sentry, two paired machines) instead of asking you first. It checks those itself after the merge where it can, and lists what it could not check in the landing. Pull requests that need you to do something under `## Human steps` are still held for your yes.",
       "sourceSha": "9733f80efb7e59daa8000fdf6f3aad6ec0823fd2",
       "identity": "merge-authority-production-only-checks:0727cb1e121f1301d9478a91eaf0bc9cc2ad53b49930459cecebdd925353c90d"
+    },
+    {
+      "id": "human-steps-production-checks-brief",
+      "digest": "844fda8065e52d145f642c360c12db608d2488de5210ce659b89a3895f8b32ad",
+      "type": "patch",
+      "summary": "Worker briefs now say that checking behavior in production (a real device, a signed-in account, production logs or Sentry, other machines) is not a human step and goes under `## Could not verify`, so a pull request whose only open checks need production is not held for your yes. Running a command, creating or rotating a credential, changing a setting and deploying by hand are still human steps.",
+      "sourceSha": "6b10b71649962f96790510e8b74e3dae2f85538b",
+      "identity": "human-steps-production-checks-brief:844fda8065e52d145f642c360c12db608d2488de5210ce659b89a3895f8b32ad"
     }
   ],
   "consumedIntentIds": [
