@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.684.16",
+    "prerelease": true,
+    "published_at": "2026-12-14T04:19:49Z",
+    "body": "See the assets to download this desktop release.\n\nReserve horizontal side-toolbar gutters (`CANVAS_TOOLBAR_GUTTER = 96` on top of `CANVAS_GAP = 48`) and Fit/focus right room (`insetRight` / `toolbarRightReserve`) for plan canvas pages with actions, slim desktop toolbar buttons to 24 px (`30 × 78 px` at 100%) with smooth zoom-proportional scaling (`toolbarScale`, down to `~20 × 52 px` at 25%), fold touch toolbars below 50% to a single compact outside `⋯` button, and eliminate `\"inside\"` design overlap in favor of two-sided clearance checks and `\"outside-hover\"` reveal on hover, keyboard focus, editing, or active touch tap.\n\n<!-- terminal-release-run: 49209887490 -->\n<!-- terminal-delivery: {\"key\":\"batch:5c56617f90a0f478e981dc95f664ce8586bbb2d7\",\"sourceSha\":\"5c56617f90a0f478e981dc95f664ce8586bbb2d7\",\"version\":\"1.684.16\",\"publicationDate\":\"2026-12-14T04:07:00.165Z\",\"releaseId\":\"481095586\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:5c56617f90a0f478e981dc95f664ce8586bbb2d7\",\"sourceSha\":\"5c56617f90a0f478e981dc95f664ce8586bbb2d7\",\"version\":\"1.684.16\",\"publicationDate\":\"2026-12-14T04:07:00.165Z\",\"releaseId\":\"481095586\",\"releaseCommitSha\":\"163f0498e19f8ed5ebaa07e958999da36638563c\"} -->"
+  },
+  {
     "tag_name": "v1.684.15",
     "prerelease": true,
     "published_at": "2026-12-14T04:00:07Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-09T11:19:35Z",
     "body": "See the assets to download this desktop release.\n\nOpening an automation no longer downloads its full run list or its handler source: the header and stat cards draw from what the Automations list already has, and Run History reads its runs when you open that tab. Past 1,000 runs Run History reads \"1,000+ runs\" and Next keeps going, and it shows no count until its first read lands. A linked App that cannot be found is asked once instead of every 5 seconds, and the automations rail no longer redraws every row on each refresh.\n\n<!-- terminal-release-run: 48287467020 -->\n<!-- terminal-delivery: {\"key\":\"batch:aa8161007731f304a40eaf2dca3e99fe32b82ead\",\"sourceSha\":\"aa8161007731f304a40eaf2dca3e99fe32b82ead\",\"version\":\"1.664.4\",\"publicationDate\":\"2026-12-09T11:04:14.242Z\",\"releaseId\":\"475058997\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:aa8161007731f304a40eaf2dca3e99fe32b82ead\",\"sourceSha\":\"aa8161007731f304a40eaf2dca3e99fe32b82ead\",\"version\":\"1.664.4\",\"publicationDate\":\"2026-12-09T11:04:14.242Z\",\"releaseId\":\"475058997\",\"releaseCommitSha\":\"8a39328fc9a956ac545599a7c4856a131cb8c612\"} -->"
-  },
-  {
-    "tag_name": "v1.664.3",
-    "prerelease": true,
-    "published_at": "2026-12-09T10:55:16Z",
-    "body": "See the assets to download this desktop release.\n\nHosted App links no longer go dead because of a Browser tab kept open behind the App page. On macOS and Linux the window's web engine allows only 100 address changes per 10 seconds across all its pages, and a site in the Browser tab could use them all up. Now the Browser tab is closed while an App or artifact page is shown and reopens at its address when you go back to it. Its address and sign-ins are kept. Its scroll position, unsaved form input, playing media, a dev server's hot-reload state and its back/forward list are not. Agent, Settings and the other screens keep the Browser tab open as before.\n\n<!-- terminal-release-run: 48283225363 -->\n<!-- terminal-delivery: {\"key\":\"batch:164e1ce21f94b7da794e46452ce23b0556387c4b\",\"sourceSha\":\"164e1ce21f94b7da794e46452ce23b0556387c4b\",\"version\":\"1.664.3\",\"publicationDate\":\"2026-12-09T10:39:16.234Z\",\"releaseId\":\"475029921\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:164e1ce21f94b7da794e46452ce23b0556387c4b\",\"sourceSha\":\"164e1ce21f94b7da794e46452ce23b0556387c4b\",\"version\":\"1.664.3\",\"publicationDate\":\"2026-12-09T10:39:16.234Z\",\"releaseId\":\"475029921\",\"releaseCommitSha\":\"2e28af83da7abe876e047198d1c767f579d100d4\"} -->"
   }
 ]
