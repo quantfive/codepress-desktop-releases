@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "e44fc18d207c0ce8e5ebca316df697f1865f0f8f",
+  "cursorSha": "934ef560492dff28f1ff144f865783c81aee554f",
   "highWaterVersion": "1.684.15",
   "rows": [
     {
@@ -240263,6 +240263,18 @@
       "sourceSha": "e44fc18d207c0ce8e5ebca316df697f1865f0f8f",
       "sourcePackageVersion": "1.684.14",
       "intentIds": []
+    },
+    {
+      "sourceSha": "bbd524623a5856e812d65a4ea124a1882d741124",
+      "sourcePackageVersion": "1.684.14",
+      "intentIds": [
+        "canvas-toolbar-spacing-sizing:2e0af474f5c5fc19fae601482cf9b7d65b9f2d4ba4f2f43c4762bf9369fe4cb2"
+      ]
+    },
+    {
+      "sourceSha": "934ef560492dff28f1ff144f865783c81aee554f",
+      "sourcePackageVersion": "1.684.14",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -258377,6 +258389,14 @@
       "summary": "Pass `loading` on queued pages and keep `PlanCanvasPage.key` stable across fetch arrival and presigned URL query rotation across `HtmlPlanView`, `SharedPlanCanvas`, and the standalone `@codepress/design-kit` viewer, and apply `planPagePaper` to both twins and iframes in `HtmlPlanView` (removing hardcoded `bg-white`).",
       "sourceSha": "5fadf7156f433b8c2db58c6828d4ee273e689623",
       "identity": "canvas-hosts-loading-keys-paper:55e9267c31fac94f76342d5664ee15b9cb5274713d8e8c465ecda20c84f0d02f"
+    },
+    {
+      "id": "canvas-toolbar-spacing-sizing",
+      "digest": "2e0af474f5c5fc19fae601482cf9b7d65b9f2d4ba4f2f43c4762bf9369fe4cb2",
+      "type": "patch",
+      "summary": "Reserve horizontal side-toolbar gutters (`CANVAS_TOOLBAR_GUTTER = 96` on top of `CANVAS_GAP = 48`) and Fit/focus right room (`insetRight` / `toolbarRightReserve`) for plan canvas pages with actions, slim desktop toolbar buttons to 24 px (`30 × 78 px` at 100%) with smooth zoom-proportional scaling (`toolbarScale`, down to `~20 × 52 px` at 25%), fold touch toolbars below 50% to a single compact outside `⋯` button, and eliminate `\"inside\"` design overlap in favor of two-sided clearance checks and `\"outside-hover\"` reveal on hover, keyboard focus, editing, or active touch tap.",
+      "sourceSha": "bbd524623a5856e812d65a4ea124a1882d741124",
+      "identity": "canvas-toolbar-spacing-sizing:2e0af474f5c5fc19fae601482cf9b7d65b9f2d4ba4f2f43c4762bf9369fe4cb2"
     }
   ],
   "consumedIntentIds": [
