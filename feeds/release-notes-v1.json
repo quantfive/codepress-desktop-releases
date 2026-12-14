@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.684.23",
+    "prerelease": true,
+    "published_at": "2026-12-14T07:15:55Z",
+    "body": "See the assets to download this desktop release.\n\nAllow owner-created Automations to pin notice cards (with run links and optional \"Build with Orchestrator\" kickoff composer launch), send dialog-safe messages to running local agent tabs, and start an idempotent local Orchestrator project from a tab when `local_repo_automations_enabled` is enabled.\n\nInteraction recording in the desktop app now reads the machine's telemetry setting from the local server, so it starts when telemetry is on, and it marks an update restart so the relaunched window can be compared with the one before it.\n\nA local Orchestrator or chat can attach files from this machine when it messages a teammate's Team chat, a project on a teammate's machine or a cloud Team project. Secret-looking files, files in CodePress's own data folder and missing files are refused before anything is sent. Messaging a teammate's cloud project with message_orchestrator now says to use message_team_chat at its team:orchestrator: address.\n\n<!-- terminal-release-run: 49231636934 -->\n<!-- terminal-delivery: {\"key\":\"batch:3377a2ff4a9ebbb0f93d052a630a57fdeb7eb268\",\"sourceSha\":\"3377a2ff4a9ebbb0f93d052a630a57fdeb7eb268\",\"version\":\"1.684.23\",\"publicationDate\":\"2026-12-14T07:01:59.002Z\",\"releaseId\":\"481226845\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:3377a2ff4a9ebbb0f93d052a630a57fdeb7eb268\",\"sourceSha\":\"3377a2ff4a9ebbb0f93d052a630a57fdeb7eb268\",\"version\":\"1.684.23\",\"publicationDate\":\"2026-12-14T07:01:59.002Z\",\"releaseId\":\"481226845\",\"releaseCommitSha\":\"d454b9b801e6d6d7328700c506be013306a824c2\"} -->"
+  },
+  {
     "tag_name": "v1.684.22",
     "prerelease": true,
     "published_at": "2026-12-14T06:49:24Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-09T22:20:10Z",
     "body": "See the assets to download this desktop release.\n\nOn a Team project that runs on your machine, a teammate's message now revises the plan, and a teammate's approving reply starts the build. The thread names the teammate who approved it. A teammate's agent still approves nothing. Your settings, merges, landing, secrets, sign-ins and every other ask stay yours.\n\n<!-- terminal-release-run: 48416077005 -->\n<!-- terminal-delivery: {\"key\":\"batch:deff6269df98c049e9a5c9120263665d4070c432\",\"sourceSha\":\"deff6269df98c049e9a5c9120263665d4070c432\",\"version\":\"1.666.0\",\"publicationDate\":\"2026-12-09T22:04:54.587Z\",\"releaseId\":\"475889928\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:deff6269df98c049e9a5c9120263665d4070c432\",\"sourceSha\":\"deff6269df98c049e9a5c9120263665d4070c432\",\"version\":\"1.666.0\",\"publicationDate\":\"2026-12-09T22:04:54.587Z\",\"releaseId\":\"475889928\",\"releaseCommitSha\":\"c98c091f51d495606fd6e00160bc96e32e3cf766\"} -->"
-  },
-  {
-    "tag_name": "v1.665.4",
-    "prerelease": true,
-    "published_at": "2026-12-09T21:56:58Z",
-    "body": "See the assets to download this desktop release.\n\nWhile Runs on → Auto is still choosing where a kickoff runs, the chip's own Auto label shimmers instead of an amber \"Auto is choosing where to run\" line under it. Send stays live: a press waits on Send's spinner and starts once, on the machine Auto picks; changing the words takes the press back.\n\nChats free their repository folder after six idle hours. With Reclaim idle project folders on, a chat started on a repository releases its checkout after six hours without a turn; unsaved work is saved first. The folder is recreated from the latest default branch when you send the next message, and the repository's skills stay in the `/` menu while it is released.\n\nMake switching between Cloud chats, Team replicas, synced copies, and local Orchestrator projects paint immediately from persistent account-fenced caches with idle top-5 warming, pointerdown/hover prefetching with in-flight read joining, and RowParking virtualization parity for Cloud and Team threads.\n\n<!-- terminal-release-run: 48411556104 -->\n<!-- terminal-delivery: {\"key\":\"batch:e66d630e6f59acf1fe91c372cdd3ab489d428ead\",\"sourceSha\":\"e66d630e6f59acf1fe91c372cdd3ab489d428ead\",\"version\":\"1.665.4\",\"publicationDate\":\"2026-12-09T21:41:16.562Z\",\"releaseId\":\"475867264\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:e66d630e6f59acf1fe91c372cdd3ab489d428ead\",\"sourceSha\":\"e66d630e6f59acf1fe91c372cdd3ab489d428ead\",\"version\":\"1.665.4\",\"publicationDate\":\"2026-12-09T21:41:16.562Z\",\"releaseId\":\"475867264\",\"releaseCommitSha\":\"383b2b6e58ef935d7f5731e4ca435cacb77031b5\"} -->"
   }
 ]
