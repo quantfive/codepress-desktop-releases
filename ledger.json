@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "6671cc2469018b09788a16f1467baea2d7d4c789",
+  "cursorSha": "1a0eb068de5f3c592aaa6d4984134ec7cf986660",
   "highWaterVersion": "1.684.23",
   "rows": [
     {
@@ -241126,6 +241126,18 @@
       "intentIds": [
         "orchestrator-prompt-updates-apply-themselves:86b3d38c09cc405db39ca7f1189701af6b1f2dcc64e1f5dbe4d4401e82a58745"
       ]
+    },
+    {
+      "sourceSha": "c2c4790f6fe734ba56ebf54b00b6eedfad445508",
+      "sourcePackageVersion": "1.684.22",
+      "intentIds": [
+        "one-feed-proposals-separate:9cf67eda3d14feeeb7ed12744b7803cfe504ab7e3cae14494c7399f11e17b5f2"
+      ]
+    },
+    {
+      "sourceSha": "1a0eb068de5f3c592aaa6d4984134ec7cf986660",
+      "sourcePackageVersion": "1.684.22",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -259336,6 +259348,14 @@
       "summary": "Orchestrator prompt updates with no real conflict now apply themselves. When Terminal reads your account and finds a customized repository prompt whose update only touches sections you never edited, or merges line by line with your edits, it saves the updated prompt for you and keeps the previous text, so \"Updated automatically to Terminal <version> · Undo\" in the instructions editor puts it back. The prompt update notice, and the list agents read, now show only repositories with a section you and Terminal both rewrote.",
       "sourceSha": "6671cc2469018b09788a16f1467baea2d7d4c789",
       "identity": "orchestrator-prompt-updates-apply-themselves:86b3d38c09cc405db39ca7f1189701af6b1f2dcc64e1f5dbe4d4401e82a58745"
+    },
+    {
+      "id": "one-feed-proposals-separate",
+      "digest": "9cf67eda3d14feeeb7ed12744b7803cfe504ab7e3cae14494c7399f11e17b5f2",
+      "type": "patch",
+      "summary": "Keep agent proposals out of Threads during live updates, optimistic hides, pinned/following rows, and local feed merges when One feed is enabled.",
+      "sourceSha": "c2c4790f6fe734ba56ebf54b00b6eedfad445508",
+      "identity": "one-feed-proposals-separate:9cf67eda3d14feeeb7ed12744b7803cfe504ab7e3cae14494c7399f11e17b5f2"
     }
   ],
   "consumedIntentIds": [
