@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "f88524c88fa6dcd032f888d7f37d8856a6c63354",
+  "cursorSha": "4762991a9df99d8e6afe69ad5bd5107f003128a4",
   "highWaterVersion": "1.688.0",
   "rows": [
     {
@@ -242135,6 +242135,13 @@
       "sourceSha": "f88524c88fa6dcd032f888d7f37d8856a6c63354",
       "sourcePackageVersion": "1.688.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "4762991a9df99d8e6afe69ad5bd5107f003128a4",
+      "sourcePackageVersion": "1.688.0",
+      "intentIds": [
+        "connected-devices-row:5f97a1b90a597212954b645b96adf5e153399a54ca07d517debe829be81e65f7"
+      ]
     }
   ],
   "intents": [
@@ -260497,6 +260504,14 @@
       "summary": "Messaging a teammate's agent now takes `@` mentions of your chats, projects, Apps, automations and people, `/` skills of the teammate's cloud chat or project, and files without words. The file limits (20 files, 32 MB in all, 10 MB per image) are checked before upload, and your mentions stay with the draft through a fold, a mode switch or a reload.",
       "sourceSha": "b348d9222c561c27afedb7a19b6ee8fab0b4d287",
       "identity": "teammate-message-mentions-skills:fbaa557e46ad9c2928423a77df2aecc539354e36f002ff2ed3e174f2fd2a6129"
+    },
+    {
+      "id": "connected-devices-row",
+      "digest": "5f97a1b90a597212954b645b96adf5e153399a54ca07d517debe829be81e65f7",
+      "type": "patch",
+      "summary": "The shared shell now has a Connected devices row for Settings → This device. CodePress Mobile draws it only in internal Connected Devices builds, and Terminal draws nothing new.",
+      "sourceSha": "4762991a9df99d8e6afe69ad5bd5107f003128a4",
+      "identity": "connected-devices-row:5f97a1b90a597212954b645b96adf5e153399a54ca07d517debe829be81e65f7"
     }
   ],
   "consumedIntentIds": [
