@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.684.12",
+    "prerelease": true,
+    "published_at": "2026-12-14T02:40:53Z",
+    "body": "See the assets to download this desktop release.\n\nReplace the expanded Pages in this app card in Page scores with a compact searchable Page switcher dropdown so the four score gauges and speed diagnosis sit immediately above the fold on desktop and phone.\n\nKeep desktop Static Twins painted across CSS transform pans and zooms (moving `content-visibility: auto` to touch screens only), retain already-mounted desktop twins in a bounded LRU cache (`PLAN_DESKTOP_TWIN_CAP = 16`) while keeping 4-per-frame mount pacing (`PLAN_TWINS_PER_FRAME = 4`), add an additive `loading?: boolean` prop on `PlanCanvasPage` so queued pages render `PendingPage` inside the twin engine, and eliminate twin-to-live and live-to-twin flashes with a 120 ms hover-intent debounce (`PLAN_HOVER_PROMOTE_MS`), load-gated reveal with a safety fallback timer, a 2-rAF twin cover overlap, and zero Shadow DOM teardown when evicting un-interacted live frames.\n\n<!-- terminal-release-run: 49198651363 -->\n<!-- terminal-delivery: {\"key\":\"batch:91bda0887025a5d6ccee9b037875b45f7c7f12c3\",\"sourceSha\":\"91bda0887025a5d6ccee9b037875b45f7c7f12c3\",\"version\":\"1.684.12\",\"publicationDate\":\"2026-12-14T02:29:09.942Z\",\"releaseId\":\"481027787\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:91bda0887025a5d6ccee9b037875b45f7c7f12c3\",\"sourceSha\":\"91bda0887025a5d6ccee9b037875b45f7c7f12c3\",\"version\":\"1.684.12\",\"publicationDate\":\"2026-12-14T02:29:09.942Z\",\"releaseId\":\"481027787\",\"releaseCommitSha\":\"1de4e40b70ad4a3d4ef187c31c22b5cc2b292c9f\"} -->"
+  },
+  {
     "tag_name": "v1.684.11",
     "prerelease": true,
     "published_at": "2026-12-14T02:18:12Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-09T05:36:27Z",
     "body": "See the assets to download this desktop release.\n\nAn App's Settings → Who can visit, in Invited mode, now lists Viewers: who opened the site, who signed in but never got there, who never signed in, and who signed in before view tracking started. Open a viewer to see their sign-ins and the pages they read.\n\n<!-- terminal-release-run: 48234294384 -->\n<!-- terminal-delivery: {\"key\":\"batch:40576f95d5824ca94612aaf39e329ad94f0b508b\",\"sourceSha\":\"40576f95d5824ca94612aaf39e329ad94f0b508b\",\"version\":\"1.664.0\",\"publicationDate\":\"2026-12-09T05:13:52.171Z\",\"releaseId\":\"474716997\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:40576f95d5824ca94612aaf39e329ad94f0b508b\",\"sourceSha\":\"40576f95d5824ca94612aaf39e329ad94f0b508b\",\"version\":\"1.664.0\",\"publicationDate\":\"2026-12-09T05:13:52.171Z\",\"releaseId\":\"474716997\",\"releaseCommitSha\":\"2bea2fcd89ed2607ae81f69288c83eb51fbc9cb2\"} -->"
-  },
-  {
-    "tag_name": "v1.663.2",
-    "prerelease": false,
-    "published_at": "2026-12-09T04:24:49Z",
-    "body": "See the assets to download this desktop release.\n\nA chat started while this machine is already cloning the same repository now waits for that clone instead of failing with \"repository clone failed\", and says the checkout is still in progress while it runs. Clones of large repositories now get up to 30 minutes.\n\n<!-- terminal-release-run: 48226083138 -->\n<!-- terminal-delivery: {\"key\":\"batch:4635fe5d86d621446c2b2131e330480c71959d58\",\"sourceSha\":\"4635fe5d86d621446c2b2131e330480c71959d58\",\"version\":\"1.663.2\",\"publicationDate\":\"2026-12-09T04:08:29.416Z\",\"releaseId\":\"474670815\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:4635fe5d86d621446c2b2131e330480c71959d58\",\"sourceSha\":\"4635fe5d86d621446c2b2131e330480c71959d58\",\"version\":\"1.663.2\",\"publicationDate\":\"2026-12-09T04:08:29.416Z\",\"releaseId\":\"474670815\",\"releaseCommitSha\":\"52f0b987e4be393246d7c8c2072773af1fdeae67\"} -->"
   }
 ]
