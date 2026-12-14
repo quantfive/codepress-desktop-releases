@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "972a12a1cbacbc1b0ab487b6e93a263269f2bd9c",
-  "highWaterVersion": "1.684.17",
+  "highWaterVersion": "1.684.18",
   "rows": [
     {
       "schemaVersion": 1,
@@ -130297,6 +130297,49 @@
           "runId": "49212823400",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:972a12a1cbacbc1b0ab487b6e93a263269f2bd9c",
+      "kind": "main",
+      "sequence": 3058,
+      "sourceSha": "972a12a1cbacbc1b0ab487b6e93a263269f2bd9c",
+      "sourcePackageVersion": "1.684.17",
+      "version": "1.684.18",
+      "batch": {
+        "intentIds": [
+          "local-repo-watchers-collision-card:e062bed428d18241ee12152e2184a4fe43804f99f2d61b788ac3e6e24bf53d61"
+        ],
+        "notesIntentIds": [
+          "local-repo-watchers-collision-card:e062bed428d18241ee12152e2184a4fe43804f99f2d61b788ac3e6e24bf53d61"
+        ],
+        "throughSourceSha": "972a12a1cbacbc1b0ab487b6e93a263269f2bd9c",
+        "previousThroughSourceSha": "78beccaf5d0e9b667f1a9dbb8e537828493f3d18",
+        "baselineVersion": "1.684.17",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-14T04:50:03.200Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "49214958989",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-15T04:49:52.690Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -260880,7 +260923,8 @@
     "idle-webview-cpu:6af831af812c60e2978f87d18a59e5a6d9882ea0af0d23445062f108571fe427",
     "canvas-hosts-loading-keys-paper:55e9267c31fac94f76342d5664ee15b9cb5274713d8e8c465ecda20c84f0d02f",
     "canvas-toolbar-spacing-sizing:2e0af474f5c5fc19fae601482cf9b7d65b9f2d4ba4f2f43c4762bf9369fe4cb2",
-    "composer-typing-isolation:97e0353ca759791be84f349ffc3a0821e87bf96a799fff623728d05eb92775b7"
+    "composer-typing-isolation:97e0353ca759791be84f349ffc3a0821e87bf96a799fff623728d05eb92775b7",
+    "local-repo-watchers-collision-card:e062bed428d18241ee12152e2184a4fe43804f99f2d61b788ac3e6e24bf53d61"
   ],
-  "consumedThroughSha": "78beccaf5d0e9b667f1a9dbb8e537828493f3d18"
+  "consumedThroughSha": "972a12a1cbacbc1b0ab487b6e93a263269f2bd9c"
 }
