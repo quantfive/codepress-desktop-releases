@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.684.15",
+    "prerelease": true,
+    "published_at": "2026-12-14T04:00:07Z",
+    "body": "See the assets to download this desktop release.\n\nPass `loading` on queued pages and keep `PlanCanvasPage.key` stable across fetch arrival and presigned URL query rotation across `HtmlPlanView`, `SharedPlanCanvas`, and the standalone `@codepress/design-kit` viewer, and apply `planPagePaper` to both twins and iframes in `HtmlPlanView` (removing hardcoded `bg-white`).\n\n<!-- terminal-release-run: 49207645578 -->\n<!-- terminal-delivery: {\"key\":\"batch:4e372944ab5ef9ec1902fe6ffe32d4461270b19b\",\"sourceSha\":\"4e372944ab5ef9ec1902fe6ffe32d4461270b19b\",\"version\":\"1.684.15\",\"publicationDate\":\"2026-12-14T03:47:30.699Z\",\"releaseId\":\"481082705\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:4e372944ab5ef9ec1902fe6ffe32d4461270b19b\",\"sourceSha\":\"4e372944ab5ef9ec1902fe6ffe32d4461270b19b\",\"version\":\"1.684.15\",\"publicationDate\":\"2026-12-14T03:47:30.699Z\",\"releaseId\":\"481082705\",\"releaseCommitSha\":\"59421faf95f02c81f0fcf5800017a0d9327d51c5\"} -->"
+  },
+  {
     "tag_name": "v1.684.14",
     "prerelease": true,
     "published_at": "2026-12-14T03:39:50Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-09T10:55:16Z",
     "body": "See the assets to download this desktop release.\n\nHosted App links no longer go dead because of a Browser tab kept open behind the App page. On macOS and Linux the window's web engine allows only 100 address changes per 10 seconds across all its pages, and a site in the Browser tab could use them all up. Now the Browser tab is closed while an App or artifact page is shown and reopens at its address when you go back to it. Its address and sign-ins are kept. Its scroll position, unsaved form input, playing media, a dev server's hot-reload state and its back/forward list are not. Agent, Settings and the other screens keep the Browser tab open as before.\n\n<!-- terminal-release-run: 48283225363 -->\n<!-- terminal-delivery: {\"key\":\"batch:164e1ce21f94b7da794e46452ce23b0556387c4b\",\"sourceSha\":\"164e1ce21f94b7da794e46452ce23b0556387c4b\",\"version\":\"1.664.3\",\"publicationDate\":\"2026-12-09T10:39:16.234Z\",\"releaseId\":\"475029921\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:164e1ce21f94b7da794e46452ce23b0556387c4b\",\"sourceSha\":\"164e1ce21f94b7da794e46452ce23b0556387c4b\",\"version\":\"1.664.3\",\"publicationDate\":\"2026-12-09T10:39:16.234Z\",\"releaseId\":\"475029921\",\"releaseCommitSha\":\"2e28af83da7abe876e047198d1c767f579d100d4\"} -->"
-  },
-  {
-    "tag_name": "v1.664.2",
-    "prerelease": true,
-    "published_at": "2026-12-09T08:41:50Z",
-    "body": "See the assets to download this desktop release.\n\nAsking for more work in a landed project's chat now starts a follow-up project instead of reopening the landed one. The landed project keeps its plan, work items and landing summary as they shipped, and its chat links to the new project.\n\n<!-- terminal-release-run: 48260923687 -->\n<!-- terminal-delivery: {\"key\":\"batch:05560239d47c212311b2aa0a46d8100dcb9fadef\",\"sourceSha\":\"05560239d47c212311b2aa0a46d8100dcb9fadef\",\"version\":\"1.664.2\",\"publicationDate\":\"2026-12-09T08:27:48.994Z\",\"releaseId\":\"474878078\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:05560239d47c212311b2aa0a46d8100dcb9fadef\",\"sourceSha\":\"05560239d47c212311b2aa0a46d8100dcb9fadef\",\"version\":\"1.664.2\",\"publicationDate\":\"2026-12-09T08:27:48.994Z\",\"releaseId\":\"474878078\",\"releaseCommitSha\":\"6c7b4d7942e7df1618dd2a1b07d699a674cf34a1\"} -->"
   }
 ]
