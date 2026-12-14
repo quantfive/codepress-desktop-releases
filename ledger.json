@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "0e6d88b72b3b3e14c450503e104a89997af5b40b",
+  "cursorSha": "8baa1a54163dd93c7635200aa907336ef9dfe386",
   "highWaterVersion": "1.684.7",
   "rows": [
     {
@@ -239539,6 +239539,13 @@
       "sourceSha": "0e6d88b72b3b3e14c450503e104a89997af5b40b",
       "sourcePackageVersion": "1.684.6",
       "intentIds": []
+    },
+    {
+      "sourceSha": "8baa1a54163dd93c7635200aa907336ef9dfe386",
+      "sourcePackageVersion": "1.684.6",
+      "intentIds": [
+        "terminal-daemon-poll-cost:e104257e265cee5f60b171db398409f71a44e77ede984ab3f84bf21bc233ea36"
+      ]
     }
   ],
   "intents": [
@@ -257573,6 +257580,14 @@
       "summary": "Clicking a link inside a live plan page, or tapping a page's preview over one, no longer takes the page away from the plan. Captured app pages keep their real links (such as \"/dashboard/…\" in a sidebar); following one used to replace the page with Terminal's \"Browser origin is not allowed for local control\" error, or with an unrelated screen on a shared plan. Links to other plan pages still move the canvas to that page, links to a spot on the same page still scroll to it, and buttons and links that switch a mockup's state still switch it. Forms in a plan page no longer navigate it either.",
       "sourceSha": "7167363d73d12f1c0a2fbcabee8ef54c4c1a8c57",
       "identity": "plan-frame-links-stay:84d4dbaebab0a4dbff763e74138ed941119d5f81fbadbecd27822111d6c4f038"
+    },
+    {
+      "id": "terminal-daemon-poll-cost",
+      "digest": "e104257e265cee5f60b171db398409f71a44e77ede984ab3f84bf21bc233ea36",
+      "type": "patch",
+      "summary": "Terminal's background service uses less CPU while it sits idle. A project view that has not changed no longer lists skills from disk on every check, the feed reuses its rows until something changes, SQLite keeps its scratch work in memory instead of writing it to disk, and the saved tab list is written in a smaller compact format.",
+      "sourceSha": "8baa1a54163dd93c7635200aa907336ef9dfe386",
+      "identity": "terminal-daemon-poll-cost:e104257e265cee5f60b171db398409f71a44e77ede984ab3f84bf21bc233ea36"
     }
   ],
   "consumedIntentIds": [
