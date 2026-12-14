@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.688.1",
+    "prerelease": true,
+    "published_at": "2026-12-14T12:42:50Z",
+    "body": "See the assets to download this desktop release.\n\nThe shared shell now has a Connected devices row for Settings → This device. CodePress Mobile draws it only in internal Connected Devices builds, and Terminal draws nothing new.\n\n<!-- terminal-release-run: 49286896241 -->\n<!-- terminal-delivery: {\"key\":\"batch:4762991a9df99d8e6afe69ad5bd5107f003128a4\",\"sourceSha\":\"4762991a9df99d8e6afe69ad5bd5107f003128a4\",\"version\":\"1.688.1\",\"publicationDate\":\"2026-12-14T12:32:43.337Z\",\"releaseId\":\"481618181\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:4762991a9df99d8e6afe69ad5bd5107f003128a4\",\"sourceSha\":\"4762991a9df99d8e6afe69ad5bd5107f003128a4\",\"version\":\"1.688.1\",\"publicationDate\":\"2026-12-14T12:32:43.337Z\",\"releaseId\":\"481618181\",\"releaseCommitSha\":\"1ce1080c95f23caa9f7f3569a7b67ab93780db2f\"} -->"
+  },
+  {
     "tag_name": "v1.688.0",
     "prerelease": false,
     "published_at": "2026-12-14T12:08:23Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-10T05:01:17Z",
     "body": "See the assets to download this desktop release.\n\nSettings → Storage now shows managed repository clones and Terminal's own data (SQLite databases, runtime generations, sync and handoff folders) in the usage bar and a new card, measures busy projects first, and lets you switch Managed repository clones cleanup and its minimum age. Terminal's large SQLite databases now switch to incremental vacuum up to 4 GiB when the disk has room, and usage events older than 90 days that the cloud already holds are pruned.\n\n<!-- terminal-release-run: 48474498798 -->\n<!-- terminal-delivery: {\"key\":\"batch:e254a9319c360cc0b85655d1e894f7a4a83f249d\",\"sourceSha\":\"e254a9319c360cc0b85655d1e894f7a4a83f249d\",\"version\":\"1.670.0\",\"publicationDate\":\"2026-12-10T04:49:24.232Z\",\"releaseId\":\"476189852\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:e254a9319c360cc0b85655d1e894f7a4a83f249d\",\"sourceSha\":\"e254a9319c360cc0b85655d1e894f7a4a83f249d\",\"version\":\"1.670.0\",\"publicationDate\":\"2026-12-10T04:49:24.232Z\",\"releaseId\":\"476189852\",\"releaseCommitSha\":\"d80770c275328cddd012058b6cb31f9f96b407b6\"} -->"
-  },
-  {
-    "tag_name": "v1.669.0",
-    "prerelease": false,
-    "published_at": "2026-12-10T03:49:10Z",
-    "body": "See the assets to download this desktop release.\n\nTerminal's own repository clones now use much less disk. New clones made with gh skip historical file contents and fetch them on demand (falling back to a full clone when the server refuses; `CODEPRESS_MANAGED_CLONE_FILTER=none` turns this off). Storage cleanup gains a managed clones target, on by default: a clone no open project or chat uses, with no attached worktree, nothing running in it and no use for 14 days (1–365, configurable) is removed and cloned again when next needed. A clone holding uncommitted or unpushed work is listed under Kept instead, removable with Remove, and a kept clone's own `.turbo` and `node_modules` folders are freed while nothing uses them.\n\n<!-- terminal-release-run: 48465767654 -->\n<!-- terminal-delivery: {\"key\":\"batch:232f1457b5b31023a09ec56831095084cfd295a5\",\"sourceSha\":\"232f1457b5b31023a09ec56831095084cfd295a5\",\"version\":\"1.669.0\",\"publicationDate\":\"2026-12-10T03:27:43.837Z\",\"releaseId\":\"476139945\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:232f1457b5b31023a09ec56831095084cfd295a5\",\"sourceSha\":\"232f1457b5b31023a09ec56831095084cfd295a5\",\"version\":\"1.669.0\",\"publicationDate\":\"2026-12-10T03:27:43.837Z\",\"releaseId\":\"476139945\",\"releaseCommitSha\":\"1363ada260395ac35bed6ca796bfa4e03669182a\"} -->"
   }
 ]
