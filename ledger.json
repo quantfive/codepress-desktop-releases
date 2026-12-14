@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "587b1549c151be90c84219dba22811d9a396b645",
+  "cursorSha": "5fadf7156f433b8c2db58c6828d4ee273e689623",
   "highWaterVersion": "1.684.14",
   "rows": [
     {
@@ -240166,6 +240166,13 @@
       "sourceSha": "587b1549c151be90c84219dba22811d9a396b645",
       "sourcePackageVersion": "1.684.13",
       "intentIds": []
+    },
+    {
+      "sourceSha": "5fadf7156f433b8c2db58c6828d4ee273e689623",
+      "sourcePackageVersion": "1.684.13",
+      "intentIds": [
+        "canvas-hosts-loading-keys-paper:55e9267c31fac94f76342d5664ee15b9cb5274713d8e8c465ecda20c84f0d02f"
+      ]
     }
   ],
   "intents": [
@@ -258272,6 +258279,14 @@
       "summary": "The Terminal uses far less CPU while it sits idle with Orchestrator open: an unchanged session update no longer redraws the Orchestrator, the feed stops measuring its rows when nothing moved, and the running-now shimmer and pulsing dots pause while the app is in the background.",
       "sourceSha": "38539f5d674b495efef9385475b77006dcc3003a",
       "identity": "idle-webview-cpu:6af831af812c60e2978f87d18a59e5a6d9882ea0af0d23445062f108571fe427"
+    },
+    {
+      "id": "canvas-hosts-loading-keys-paper",
+      "digest": "55e9267c31fac94f76342d5664ee15b9cb5274713d8e8c465ecda20c84f0d02f",
+      "type": "patch",
+      "summary": "Pass `loading` on queued pages and keep `PlanCanvasPage.key` stable across fetch arrival and presigned URL query rotation across `HtmlPlanView`, `SharedPlanCanvas`, and the standalone `@codepress/design-kit` viewer, and apply `planPagePaper` to both twins and iframes in `HtmlPlanView` (removing hardcoded `bg-white`).",
+      "sourceSha": "5fadf7156f433b8c2db58c6828d4ee273e689623",
+      "identity": "canvas-hosts-loading-keys-paper:55e9267c31fac94f76342d5664ee15b9cb5274713d8e8c465ecda20c84f0d02f"
     }
   ],
   "consumedIntentIds": [
