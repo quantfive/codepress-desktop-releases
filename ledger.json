@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "3ff36ae0113efc97ca1e86b3bdf3be9f1af793de",
+  "cursorSha": "26b0d975f4885ea13c9454ff506379949bb0bfcf",
   "highWaterVersion": "1.689.1",
   "rows": [
     {
@@ -242593,6 +242593,13 @@
       "sourceSha": "3ff36ae0113efc97ca1e86b3bdf3be9f1af793de",
       "sourcePackageVersion": "1.689.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "26b0d975f4885ea13c9454ff506379949bb0bfcf",
+      "sourcePackageVersion": "1.689.1",
+      "intentIds": [
+        "agent-cloud-project-menu-tools:bced89111b01802a91807710615a7fca71c3dd7edab7bbea5bd5b92c1572dc09"
+      ]
     }
   ],
   "intents": [
@@ -260987,6 +260994,14 @@
       "summary": "Terminal's background service uses much less CPU when idle and stalls less often. It checks which app opened a local connection far less often. It reuses recent process and memory checks instead of repeating them. Disk-usage scans run more slowly and are remembered across updates. It skips re-sending project state when nothing changed.",
       "sourceSha": "09f095152fdd53e4e1722c10bba27c5ad5a44ed7",
       "identity": "terminal-daemon-idle-cpu:d955d6a2a271adee927a26ad75ed2e7a48eed45ecaa5ac5874bcbace8d77fd61"
+    },
+    {
+      "id": "agent-cloud-project-menu-tools",
+      "digest": "bced89111b01802a91807710615a7fca71c3dd7edab7bbea5bd5b92c1572dc09",
+      "type": "minor",
+      "summary": "Agents can now archive, pin, rename, pause, land and delete your cloud Orchestrator projects, as each project's menu does. They name the project by its `cloud:orchestrator:<id>` address, and Terminal acts as your signed-in account with the same safety checks the menu tools use.",
+      "sourceSha": "26b0d975f4885ea13c9454ff506379949bb0bfcf",
+      "identity": "agent-cloud-project-menu-tools:bced89111b01802a91807710615a7fca71c3dd7edab7bbea5bd5b92c1572dc09"
     }
   ],
   "consumedIntentIds": [
