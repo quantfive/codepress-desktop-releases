@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "e5c632741f7693f44a0e7e78b4d5340b795e6113",
+  "cursorSha": "98b870274f993c624d74ffe829320c2166851171",
   "highWaterVersion": "1.691.3",
   "rows": [
     {
@@ -243430,6 +243430,18 @@
       "sourceSha": "e5c632741f7693f44a0e7e78b4d5340b795e6113",
       "sourcePackageVersion": "1.691.2",
       "intentIds": []
+    },
+    {
+      "sourceSha": "972f6c6ebde564216163b9b894b93b0155253ada",
+      "sourcePackageVersion": "1.691.2",
+      "intentIds": [
+        "github-stats-skip-unchanged:bde0b43cac43c0d6c2599ec3c071c8b2505c9a8721b886a8487c8bccff8c0693"
+      ]
+    },
+    {
+      "sourceSha": "98b870274f993c624d74ffe829320c2166851171",
+      "sourcePackageVersion": "1.691.2",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -261896,6 +261908,14 @@
       "summary": "Asking for changes to a finished design now always puts the project back to Designing. Before, only a press of Ask for changes did; a change typed in the thread or in the card's box left the project reading Design ready while the Orchestrator revised. Now the plan approval steps aside while the Orchestrator answers your message (or a teammate's) and comes back when it is done: the revised plan if it changed, otherwise the same card.",
       "sourceSha": "f05517561a46a2985079021954f9b40890a6b5b2",
       "identity": "design-ready-clears-on-typed-changes:f688ab80afdde72093c82bcaf15420dbc069e2be460fbfee2eec4ba605b50f65"
+    },
+    {
+      "id": "github-stats-skip-unchanged",
+      "digest": "bde0b43cac43c0d6c2599ec3c071c8b2505c9a8721b886a8487c8bccff8c0693",
+      "type": "patch",
+      "summary": "Shared GitHub stats now publish only rows that changed: a sync where nothing changed on GitHub no longer re-sends every repository's state, and a pull request whose commits are unchanged no longer re-sends its commits and links.",
+      "sourceSha": "972f6c6ebde564216163b9b894b93b0155253ada",
+      "identity": "github-stats-skip-unchanged:bde0b43cac43c0d6c2599ec3c071c8b2505c9a8721b886a8487c8bccff8c0693"
     }
   ],
   "consumedIntentIds": [
