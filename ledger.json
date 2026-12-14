@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "45dfb77517d83f9a60a46b619ccb529f58410425",
+  "cursorSha": "b1c59eeadbdc03c7eff464a1157278b0931803f1",
   "highWaterVersion": "1.684.12",
   "rows": [
     {
@@ -240030,6 +240030,13 @@
       "sourceSha": "45dfb77517d83f9a60a46b619ccb529f58410425",
       "sourcePackageVersion": "1.684.12",
       "intentIds": []
+    },
+    {
+      "sourceSha": "b1c59eeadbdc03c7eff464a1157278b0931803f1",
+      "sourcePackageVersion": "1.684.12",
+      "intentIds": [
+        "gemini-orchestrator-compaction:aa67d23acca83c7d126d506f3c2196518c178fc996cbe541b0bafd2d89e09d4a"
+      ]
     }
   ],
   "intents": [
@@ -258120,6 +258127,14 @@
       "summary": "Keep desktop Static Twins painted across CSS transform pans and zooms (moving `content-visibility: auto` to touch screens only), retain already-mounted desktop twins in a bounded LRU cache (`PLAN_DESKTOP_TWIN_CAP = 16`) while keeping 4-per-frame mount pacing (`PLAN_TWINS_PER_FRAME = 4`), add an additive `loading?: boolean` prop on `PlanCanvasPage` so queued pages render `PendingPage` inside the twin engine, and eliminate twin-to-live and live-to-twin flashes with a 120 ms hover-intent debounce (`PLAN_HOVER_PROMOTE_MS`), load-gated reveal with a safety fallback timer, a 2-rAF twin cover overlap, and zero Shadow DOM teardown when evicting un-interacted live frames.",
       "sourceSha": "553d38cb49e212fbac232f566b6ddc5347119b04",
       "identity": "canvas-desktop-twin-stability:2c87c1274ca5ead034fd58b9dcbb93111326660866636b583ea977efb3c126d4"
+    },
+    {
+      "id": "gemini-orchestrator-compaction",
+      "digest": "aa67d23acca83c7d126d506f3c2196518c178fc996cbe541b0bafd2d89e09d4a",
+      "type": "patch",
+      "summary": "Local Gemini Orchestrators now automatically compact between turns via ACP `/compact` when a completed turn reaches the configured compaction threshold (400,000 tokens by default or the saved window/exception), and the Orchestrator Status context meter now displays Gemini's 1M context window. Settings → Agents → Compaction windows now accurately reports between-turn `/compact` compaction for Gemini Orchestrators beside the verified TUI worker line.",
+      "sourceSha": "b1c59eeadbdc03c7eff464a1157278b0931803f1",
+      "identity": "gemini-orchestrator-compaction:aa67d23acca83c7d126d506f3c2196518c178fc996cbe541b0bafd2d89e09d4a"
     }
   ],
   "consumedIntentIds": [
