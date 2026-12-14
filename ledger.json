@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "7ff85b39094abf4c39154cfd7bfdbc58a5b2c2d9",
-  "highWaterVersion": "1.684.10",
+  "highWaterVersion": "1.684.11",
   "rows": [
     {
       "schemaVersion": 1,
@@ -129910,6 +129910,49 @@
           "runId": "49193969623",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:7ff85b39094abf4c39154cfd7bfdbc58a5b2c2d9",
+      "kind": "main",
+      "sequence": 3051,
+      "sourceSha": "7ff85b39094abf4c39154cfd7bfdbc58a5b2c2d9",
+      "sourcePackageVersion": "1.684.9",
+      "version": "1.684.11",
+      "batch": {
+        "intentIds": [
+          "twin-css-preserve:c5b1e43c8c1e13ab58fda5f4c1b6de06eedef1cf2e4ae695f6aff66b96037cd9"
+        ],
+        "notesIntentIds": [
+          "twin-css-preserve:c5b1e43c8c1e13ab58fda5f4c1b6de06eedef1cf2e4ae695f6aff66b96037cd9"
+        ],
+        "throughSourceSha": "7ff85b39094abf4c39154cfd7bfdbc58a5b2c2d9",
+        "previousThroughSourceSha": "0b5fa63cade8492631cb874c3b62e49b2af0d156",
+        "baselineVersion": "1.684.10",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-14T02:05:22.117Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "49195899175",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-15T02:05:11.130Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -260180,7 +260223,8 @@
     "terminal-daemon-poll-cost:e104257e265cee5f60b171db398409f71a44e77ede984ab3f84bf21bc233ea36",
     "hub-follow-ups-over-rest:971da8abb4549ed87b57e013a979710a315b4adf9e2b2799cac43fbe874826e5",
     "webview-memory-bounds:c57013cdab8437470dd5b9474695ceb3820e64b8c85fe53790ff80b0e66ed237",
-    "sync-working-line-model:732c23671ca1aa42bdd93c284fefe0be7b0a650ee9df1221453023feb442123a"
+    "sync-working-line-model:732c23671ca1aa42bdd93c284fefe0be7b0a650ee9df1221453023feb442123a",
+    "twin-css-preserve:c5b1e43c8c1e13ab58fda5f4c1b6de06eedef1cf2e4ae695f6aff66b96037cd9"
   ],
-  "consumedThroughSha": "0b5fa63cade8492631cb874c3b62e49b2af0d156"
+  "consumedThroughSha": "7ff85b39094abf4c39154cfd7bfdbc58a5b2c2d9"
 }
