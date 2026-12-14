@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "aff5ec31e556791fd8807c42ec8e70fbc9b8e09b",
-  "highWaterVersion": "1.684.21",
+  "highWaterVersion": "1.684.22",
   "rows": [
     {
       "schemaVersion": 1,
@@ -130533,6 +130533,49 @@
           "runId": "49226964229",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:aff5ec31e556791fd8807c42ec8e70fbc9b8e09b",
+      "kind": "main",
+      "sequence": 3062,
+      "sourceSha": "aff5ec31e556791fd8807c42ec8e70fbc9b8e09b",
+      "sourcePackageVersion": "1.684.21",
+      "version": "1.684.22",
+      "batch": {
+        "intentIds": [
+          "shimmer-mask-sweep:c23699d13dd4e3e572fbd1ba6474d6cd785aa63501abbf3c5390ee6c7fabb3e3"
+        ],
+        "notesIntentIds": [
+          "shimmer-mask-sweep:c23699d13dd4e3e572fbd1ba6474d6cd785aa63501abbf3c5390ee6c7fabb3e3"
+        ],
+        "throughSourceSha": "aff5ec31e556791fd8807c42ec8e70fbc9b8e09b",
+        "previousThroughSourceSha": "6b10b71649962f96790510e8b74e3dae2f85538b",
+        "baselineVersion": "1.684.21",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-14T06:36:40.707Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "49228259876",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-15T06:36:29.675Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -261332,7 +261375,8 @@
     "local-repo-watchers-collision-card:e062bed428d18241ee12152e2184a4fe43804f99f2d61b788ac3e6e24bf53d61",
     "hidden-automations-summary-poll:47524abd211833d0179ead6e1f17fa4b37805c86e7b1b7fd3974b5dadebe64b5",
     "merge-authority-production-only-checks:0727cb1e121f1301d9478a91eaf0bc9cc2ad53b49930459cecebdd925353c90d",
-    "human-steps-production-checks-brief:844fda8065e52d145f642c360c12db608d2488de5210ce659b89a3895f8b32ad"
+    "human-steps-production-checks-brief:844fda8065e52d145f642c360c12db608d2488de5210ce659b89a3895f8b32ad",
+    "shimmer-mask-sweep:c23699d13dd4e3e572fbd1ba6474d6cd785aa63501abbf3c5390ee6c7fabb3e3"
   ],
-  "consumedThroughSha": "6b10b71649962f96790510e8b74e3dae2f85538b"
+  "consumedThroughSha": "aff5ec31e556791fd8807c42ec8e70fbc9b8e09b"
 }
