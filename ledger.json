@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "266098fb568acfaeb1990a0876ba355404e63b9b",
+  "cursorSha": "ad5f5dae0bfad8d09643accbad266e7f371b456e",
   "highWaterVersion": "1.687.1",
   "rows": [
     {
@@ -241951,6 +241951,13 @@
       "intentIds": [
         "flat-broker-canonical-port-cold-pm:86fd68139b735f82aa6558ba9b7c37bdcba9601686dc3faab2ae6137b4ab1b71"
       ]
+    },
+    {
+      "sourceSha": "ad5f5dae0bfad8d09643accbad266e7f371b456e",
+      "sourcePackageVersion": "1.687.0",
+      "intentIds": [
+        "webview-cpu-cascades:20e10dd5ea9d085359b113ee229501245eceda46ba460e9eefafcd6d042375bd"
+      ]
     }
   ],
   "intents": [
@@ -260297,6 +260304,14 @@
       "summary": "Terminal updates now keep one PTY broker and the usual 6783 port instead of adding a broker and a port with each update. Idle Gemini Orchestrators let go of their processes and no longer start five extra Node helpers. Orchestrators with nothing owed or watched step out of memory until their next message. Closed tabs' leftover background processes are now cleaned up by default, even across an update.",
       "sourceSha": "266098fb568acfaeb1990a0876ba355404e63b9b",
       "identity": "flat-broker-canonical-port-cold-pm:86fd68139b735f82aa6558ba9b7c37bdcba9601686dc3faab2ae6137b4ab1b71"
+    },
+    {
+      "id": "webview-cpu-cascades",
+      "digest": "20e10dd5ea9d085359b113ee229501245eceda46ba460e9eefafcd6d042375bd",
+      "type": "patch",
+      "summary": "Terminal's window uses less CPU while agents stream, terminals print and automations run. Terminal output and heartbeats no longer wake every window listener, the Orchestrator view no longer redraws whole for the automations clock, an agent tab flipping between working and waiting re-reads the feed at most every 1.5 seconds, and the interaction recorder skips streaming transcripts, the plan canvas and hidden layers. While Orchestrator or Cloud is on screen, the hidden Terminal mode's tabs can be released like any other hidden terminal and are rebuilt when you come back.",
+      "sourceSha": "ad5f5dae0bfad8d09643accbad266e7f371b456e",
+      "identity": "webview-cpu-cascades:20e10dd5ea9d085359b113ee229501245eceda46ba460e9eefafcd6d042375bd"
     }
   ],
   "consumedIntentIds": [
