@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "50cbeaea246413b491380114ff7ac49a2684a3e3",
-  "highWaterVersion": "1.691.0",
+  "highWaterVersion": "1.691.1",
   "rows": [
     {
       "schemaVersion": 1,
@@ -131696,6 +131696,49 @@
           "runId": "49396080147",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:50cbeaea246413b491380114ff7ac49a2684a3e3",
+      "kind": "main",
+      "sequence": 3083,
+      "sourceSha": "50cbeaea246413b491380114ff7ac49a2684a3e3",
+      "sourcePackageVersion": "1.691.0",
+      "version": "1.691.1",
+      "batch": {
+        "intentIds": [
+          "one-feed-no-mode-pill:2a08601a4e36c29cadc715320d1d6cbec856fd669b0fed46d37e98202db82d41"
+        ],
+        "notesIntentIds": [
+          "one-feed-no-mode-pill:2a08601a4e36c29cadc715320d1d6cbec856fd669b0fed46d37e98202db82d41"
+        ],
+        "throughSourceSha": "50cbeaea246413b491380114ff7ac49a2684a3e3",
+        "previousThroughSourceSha": "a2aba2b67a1f48c619d7b3c3ede488f881ff9977",
+        "baselineVersion": "1.691.0",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-14T21:42:02.162Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "49399840773",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-15T21:41:50.764Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -263868,7 +263911,8 @@
     "orchestrator-rail-freeze-many-projects:6455ed463d18284d2318b3768e90ba7c8be0eca6c67679e7404afc1f0222eb8b",
     "terminal-remote-start-freeze:e7a71af843a07176263ae5d045eb373b94b2bed5a20cf351289ca9537b2b0595",
     "moved-project-opens-live-copy:1c91a7af9fbb4e2178bb39c68498cd83c50d3d011ec8d0819121ec5484c9cb6b",
-    "archive-from-any-machine:1b113a97b20463d578c4d44a83239de2c2ded6aa30c0872c65c1a1fde0326109"
+    "archive-from-any-machine:1b113a97b20463d578c4d44a83239de2c2ded6aa30c0872c65c1a1fde0326109",
+    "one-feed-no-mode-pill:2a08601a4e36c29cadc715320d1d6cbec856fd669b0fed46d37e98202db82d41"
   ],
-  "consumedThroughSha": "a2aba2b67a1f48c619d7b3c3ede488f881ff9977"
+  "consumedThroughSha": "50cbeaea246413b491380114ff7ac49a2684a3e3"
 }
