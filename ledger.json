@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "c14ef112e74a23fdd5958bd3e3683a97e76f0546",
+  "cursorSha": "7ff85b39094abf4c39154cfd7bfdbc58a5b2c2d9",
   "highWaterVersion": "1.684.10",
   "rows": [
     {
@@ -239839,6 +239839,13 @@
       "sourceSha": "c14ef112e74a23fdd5958bd3e3683a97e76f0546",
       "sourcePackageVersion": "1.684.9",
       "intentIds": []
+    },
+    {
+      "sourceSha": "7ff85b39094abf4c39154cfd7bfdbc58a5b2c2d9",
+      "sourcePackageVersion": "1.684.9",
+      "intentIds": [
+        "twin-css-preserve:c5b1e43c8c1e13ab58fda5f4c1b6de06eedef1cf2e4ae695f6aff66b96037cd9"
+      ]
     }
   ],
   "intents": [
@@ -257905,6 +257912,14 @@
       "summary": "Switching the Orchestrator or local Chat model mid-conversation now updates the working indicator's running model badge and clears the composer's pending state immediately as soon as the new turn claims the selection, instead of staying pinned to the previous model. Local, cloud, and live synced project settings also refresh automatically on model, effort, speed (Standard/Fast), build-start, and session-restart changes.",
       "sourceSha": "6a12ac2e02ffaa31f0c4bf93fffd87480346a1ec",
       "identity": "sync-working-line-model:732c23671ca1aa42bdd93c284fefe0be7b0a650ee9df1221453023feb442123a"
+    },
+    {
+      "id": "twin-css-preserve",
+      "digest": "c5b1e43c8c1e13ab58fda5f4c1b6de06eedef1cf2e4ae695f6aff66b96037cd9",
+      "type": "patch",
+      "summary": "Inactive design-kit pages and embedded kit figures on a plan canvas are styled again. A page's stylesheet was dropped whenever its CSS held text that looks like a tag, which every Tailwind v4 stylesheet does (`@property … { syntax: \"<length>\" }`), as do `data:` SVG images and comments such as `/* <div> */`, so inactive pages showed raw blue links and unstyled icons. A page's own `<style>` now keeps its full CSS in its Static Twin, in a kit figure, and when the design kit composes a page; a `<style>` inside an SVG or MathML element that holds markup is still dropped.",
+      "sourceSha": "7ff85b39094abf4c39154cfd7bfdbc58a5b2c2d9",
+      "identity": "twin-css-preserve:c5b1e43c8c1e13ab58fda5f4c1b6de06eedef1cf2e4ae695f6aff66b96037cd9"
     }
   ],
   "consumedIntentIds": [
