@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "5dfae39f00fa8bc6d4e68bf433e390bfef20457d",
-  "highWaterVersion": "1.684.8",
+  "highWaterVersion": "1.684.9",
   "rows": [
     {
       "schemaVersion": 1,
@@ -129816,6 +129816,49 @@
           "runId": "49188873651",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:5dfae39f00fa8bc6d4e68bf433e390bfef20457d",
+      "kind": "main",
+      "sequence": 3049,
+      "sourceSha": "5dfae39f00fa8bc6d4e68bf433e390bfef20457d",
+      "sourcePackageVersion": "1.684.8",
+      "version": "1.684.9",
+      "batch": {
+        "intentIds": [
+          "webview-memory-bounds:c57013cdab8437470dd5b9474695ceb3820e64b8c85fe53790ff80b0e66ed237"
+        ],
+        "notesIntentIds": [
+          "webview-memory-bounds:c57013cdab8437470dd5b9474695ceb3820e64b8c85fe53790ff80b0e66ed237"
+        ],
+        "throughSourceSha": "5dfae39f00fa8bc6d4e68bf433e390bfef20457d",
+        "previousThroughSourceSha": "70add8add6d7f6d270245884d06cc7094ba6a55a",
+        "baselineVersion": "1.684.8",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-14T01:25:55.219Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "49191555419",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-15T01:25:44.672Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -260021,7 +260064,8 @@
     "new-chat-no-loading-flash:8a41539473fa53cce9c32a865467c274a1e805cd8ba56b86c3a3bb3e49e36163",
     "plan-frame-links-stay:84d4dbaebab0a4dbff763e74138ed941119d5f81fbadbecd27822111d6c4f038",
     "terminal-daemon-poll-cost:e104257e265cee5f60b171db398409f71a44e77ede984ab3f84bf21bc233ea36",
-    "hub-follow-ups-over-rest:971da8abb4549ed87b57e013a979710a315b4adf9e2b2799cac43fbe874826e5"
+    "hub-follow-ups-over-rest:971da8abb4549ed87b57e013a979710a315b4adf9e2b2799cac43fbe874826e5",
+    "webview-memory-bounds:c57013cdab8437470dd5b9474695ceb3820e64b8c85fe53790ff80b0e66ed237"
   ],
-  "consumedThroughSha": "70add8add6d7f6d270245884d06cc7094ba6a55a"
+  "consumedThroughSha": "5dfae39f00fa8bc6d4e68bf433e390bfef20457d"
 }
