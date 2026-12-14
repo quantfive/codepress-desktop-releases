@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.684.22",
+    "prerelease": true,
+    "published_at": "2026-12-14T06:49:24Z",
+    "body": "See the assets to download this desktop release.\n\nWorking labels shimmer with the sharper sweep they had before, instead of the slightly blurry band. The shimmer still stops while the app is in the background.\n\n<!-- terminal-release-run: 49228259876 -->\n<!-- terminal-delivery: {\"key\":\"batch:aff5ec31e556791fd8807c42ec8e70fbc9b8e09b\",\"sourceSha\":\"aff5ec31e556791fd8807c42ec8e70fbc9b8e09b\",\"version\":\"1.684.22\",\"publicationDate\":\"2026-12-14T06:36:40.707Z\",\"releaseId\":\"481205594\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:aff5ec31e556791fd8807c42ec8e70fbc9b8e09b\",\"sourceSha\":\"aff5ec31e556791fd8807c42ec8e70fbc9b8e09b\",\"version\":\"1.684.22\",\"publicationDate\":\"2026-12-14T06:36:40.707Z\",\"releaseId\":\"481205594\",\"releaseCommitSha\":\"1cb4b2d6afb39212893dce12cca3a49ea15d7df9\"} -->"
+  },
+  {
     "tag_name": "v1.684.21",
     "prerelease": true,
     "published_at": "2026-12-14T06:17:27Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-09T21:56:58Z",
     "body": "See the assets to download this desktop release.\n\nWhile Runs on → Auto is still choosing where a kickoff runs, the chip's own Auto label shimmers instead of an amber \"Auto is choosing where to run\" line under it. Send stays live: a press waits on Send's spinner and starts once, on the machine Auto picks; changing the words takes the press back.\n\nChats free their repository folder after six idle hours. With Reclaim idle project folders on, a chat started on a repository releases its checkout after six hours without a turn; unsaved work is saved first. The folder is recreated from the latest default branch when you send the next message, and the repository's skills stay in the `/` menu while it is released.\n\nMake switching between Cloud chats, Team replicas, synced copies, and local Orchestrator projects paint immediately from persistent account-fenced caches with idle top-5 warming, pointerdown/hover prefetching with in-flight read joining, and RowParking virtualization parity for Cloud and Team threads.\n\n<!-- terminal-release-run: 48411556104 -->\n<!-- terminal-delivery: {\"key\":\"batch:e66d630e6f59acf1fe91c372cdd3ab489d428ead\",\"sourceSha\":\"e66d630e6f59acf1fe91c372cdd3ab489d428ead\",\"version\":\"1.665.4\",\"publicationDate\":\"2026-12-09T21:41:16.562Z\",\"releaseId\":\"475867264\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:e66d630e6f59acf1fe91c372cdd3ab489d428ead\",\"sourceSha\":\"e66d630e6f59acf1fe91c372cdd3ab489d428ead\",\"version\":\"1.665.4\",\"publicationDate\":\"2026-12-09T21:41:16.562Z\",\"releaseId\":\"475867264\",\"releaseCommitSha\":\"383b2b6e58ef935d7f5731e4ca435cacb77031b5\"} -->"
-  },
-  {
-    "tag_name": "v1.665.1",
-    "prerelease": true,
-    "published_at": "2026-12-09T20:45:35Z",
-    "body": "See the assets to download this desktop release.\n\nSpeed up navigation between rail links in the unified shell: preload visible native page chunks on idle and hover/focus, highlight clicked rail entries immediately via React transitions, reuse cached section state with a 10-second reveal cooldown, keep visited Settings modal sections warm across switches, and skip hidden terminal/webview resize work during cross-mode navigation while refitting Terminal synchronously before paint on return.\n\nRuns on → Auto now stays on the machine it picked while that machine can take the work and is under your busy limit, instead of switching between similar machines as their load moves.\n\nStorage cleanup now holds the shared pnpm store to its budget: when `pnpm store prune` alone leaves it over, it frees node_modules and .turbo in idle CodePress worktrees, least recently used first, and prunes again until the store fits. Your own checkouts are never touched; the ones that still link the store are listed in Settings → Storage → Kept with the space they link.\n\n<!-- terminal-release-run: 48398137170 -->\n<!-- terminal-delivery: {\"key\":\"batch:bbec3a75903873a811f3ec9944e73f34f61015c7\",\"sourceSha\":\"bbec3a75903873a811f3ec9944e73f34f61015c7\",\"version\":\"1.665.1\",\"publicationDate\":\"2026-12-09T20:30:02.280Z\",\"releaseId\":\"475788149\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:bbec3a75903873a811f3ec9944e73f34f61015c7\",\"sourceSha\":\"bbec3a75903873a811f3ec9944e73f34f61015c7\",\"version\":\"1.665.1\",\"publicationDate\":\"2026-12-09T20:30:02.280Z\",\"releaseId\":\"475788149\",\"releaseCommitSha\":\"5c6c3f94577eef7cac8a3057d4d066d7ce3916cd\"} -->"
   }
 ]
