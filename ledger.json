@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "f4084830853054d4c4d803f800bb468105dbcc6e",
-  "highWaterVersion": "1.687.1",
+  "highWaterVersion": "1.687.2",
   "rows": [
     {
       "schemaVersion": 1,
@@ -131037,6 +131037,51 @@
           "runId": "49272944097",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:f4084830853054d4c4d803f800bb468105dbcc6e",
+      "kind": "main",
+      "sequence": 3071,
+      "sourceSha": "f4084830853054d4c4d803f800bb468105dbcc6e",
+      "sourcePackageVersion": "1.687.1",
+      "version": "1.687.2",
+      "batch": {
+        "intentIds": [
+          "flat-broker-canonical-port-cold-pm:86fd68139b735f82aa6558ba9b7c37bdcba9601686dc3faab2ae6137b4ab1b71",
+          "webview-cpu-cascades:20e10dd5ea9d085359b113ee229501245eceda46ba460e9eefafcd6d042375bd"
+        ],
+        "notesIntentIds": [
+          "flat-broker-canonical-port-cold-pm:86fd68139b735f82aa6558ba9b7c37bdcba9601686dc3faab2ae6137b4ab1b71",
+          "webview-cpu-cascades:20e10dd5ea9d085359b113ee229501245eceda46ba460e9eefafcd6d042375bd"
+        ],
+        "throughSourceSha": "f4084830853054d4c4d803f800bb468105dbcc6e",
+        "previousThroughSourceSha": "7bfa66afb38956d4c6c83e31b1686652c553df78",
+        "baselineVersion": "1.687.1",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-14T11:34:48.583Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "49276795089",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-15T11:34:37.394Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -262636,7 +262681,9 @@
     "remove-app-update-ui-mcp:b0d68c53a2237dafe26d2a47a36fa0c2df407a243ccb67f1512352f4a8035b03",
     "agent-project-land-delete-tools:a3882d2240758af74d85ffaf627c43baa10448305b6bf4eec9af7c495b51a2dc",
     "fast-new-chat-open-and-send:91268b9adc6c93d1d2cbc26e5433b80fd8ddb9fd60eebfada09ed078e2429eca",
-    "insert-panel-design-kit-previews:c49e613a66e14fbe67caf2c72857a6e8d1fbe2ba4aeb18a83be147af20301284"
+    "insert-panel-design-kit-previews:c49e613a66e14fbe67caf2c72857a6e8d1fbe2ba4aeb18a83be147af20301284",
+    "flat-broker-canonical-port-cold-pm:86fd68139b735f82aa6558ba9b7c37bdcba9601686dc3faab2ae6137b4ab1b71",
+    "webview-cpu-cascades:20e10dd5ea9d085359b113ee229501245eceda46ba460e9eefafcd6d042375bd"
   ],
-  "consumedThroughSha": "7bfa66afb38956d4c6c83e31b1686652c553df78"
+  "consumedThroughSha": "f4084830853054d4c4d803f800bb468105dbcc6e"
 }
