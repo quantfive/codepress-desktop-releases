@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "5c56617f90a0f478e981dc95f664ce8586bbb2d7",
-  "highWaterVersion": "1.684.15",
+  "highWaterVersion": "1.684.16",
   "rows": [
     {
       "schemaVersion": 1,
@@ -130187,6 +130187,49 @@
           "runId": "49207645578",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:5c56617f90a0f478e981dc95f664ce8586bbb2d7",
+      "kind": "main",
+      "sequence": 3056,
+      "sourceSha": "5c56617f90a0f478e981dc95f664ce8586bbb2d7",
+      "sourcePackageVersion": "1.684.14",
+      "version": "1.684.16",
+      "batch": {
+        "intentIds": [
+          "canvas-toolbar-spacing-sizing:2e0af474f5c5fc19fae601482cf9b7d65b9f2d4ba4f2f43c4762bf9369fe4cb2"
+        ],
+        "notesIntentIds": [
+          "canvas-toolbar-spacing-sizing:2e0af474f5c5fc19fae601482cf9b7d65b9f2d4ba4f2f43c4762bf9369fe4cb2"
+        ],
+        "throughSourceSha": "5c56617f90a0f478e981dc95f664ce8586bbb2d7",
+        "previousThroughSourceSha": "4e372944ab5ef9ec1902fe6ffe32d4461270b19b",
+        "baselineVersion": "1.684.15",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-14T04:07:00.165Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "49209887490",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-15T04:06:49.434Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -260708,7 +260751,8 @@
     "canvas-desktop-twin-stability:2c87c1274ca5ead034fd58b9dcbb93111326660866636b583ea977efb3c126d4",
     "gemini-orchestrator-compaction:aa67d23acca83c7d126d506f3c2196518c178fc996cbe541b0bafd2d89e09d4a",
     "idle-webview-cpu:6af831af812c60e2978f87d18a59e5a6d9882ea0af0d23445062f108571fe427",
-    "canvas-hosts-loading-keys-paper:55e9267c31fac94f76342d5664ee15b9cb5274713d8e8c465ecda20c84f0d02f"
+    "canvas-hosts-loading-keys-paper:55e9267c31fac94f76342d5664ee15b9cb5274713d8e8c465ecda20c84f0d02f",
+    "canvas-toolbar-spacing-sizing:2e0af474f5c5fc19fae601482cf9b7d65b9f2d4ba4f2f43c4762bf9369fe4cb2"
   ],
-  "consumedThroughSha": "4e372944ab5ef9ec1902fe6ffe32d4461270b19b"
+  "consumedThroughSha": "5c56617f90a0f478e981dc95f664ce8586bbb2d7"
 }
