@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "185c75f48a4c4a2102f1c26c013820eae8964f95",
+  "cursorSha": "cb9486be37a63b7ce3b0e65817fc30390ed04332",
   "highWaterVersion": "1.684.22",
   "rows": [
     {
@@ -240959,6 +240959,18 @@
       "intentIds": [
         "repo-watchers-terminal-actions:c0befcf611e535ac2d1ca3c232776c18ba01ce2fe12c5836cd414eca531249bd"
       ]
+    },
+    {
+      "sourceSha": "fba1398c2913e7ca0c29a9fb913161dc6d8ed620",
+      "sourcePackageVersion": "1.684.21",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "cb9486be37a63b7ce3b0e65817fc30390ed04332",
+      "sourcePackageVersion": "1.684.21",
+      "intentIds": [
+        "terminal-interactions-consent-restart:0f9e2964c3ecf7771bdf7d4756037d18b0afb78f72e4d0298e3e4ce091453aba"
+      ]
     }
   ],
   "intents": [
@@ -259137,6 +259149,14 @@
       "summary": "Allow owner-created Automations to pin notice cards (with run links and optional \"Build with Orchestrator\" kickoff composer launch), send dialog-safe messages to running local agent tabs, and start an idempotent local Orchestrator project from a tab when `local_repo_automations_enabled` is enabled.",
       "sourceSha": "185c75f48a4c4a2102f1c26c013820eae8964f95",
       "identity": "repo-watchers-terminal-actions:c0befcf611e535ac2d1ca3c232776c18ba01ce2fe12c5836cd414eca531249bd"
+    },
+    {
+      "id": "terminal-interactions-consent-restart",
+      "digest": "0f9e2964c3ecf7771bdf7d4756037d18b0afb78f72e4d0298e3e4ce091453aba",
+      "type": "patch",
+      "summary": "Interaction recording in the desktop app now reads the machine's telemetry setting from the local server, so it starts when telemetry is on, and it marks an update restart so the relaunched window can be compared with the one before it.",
+      "sourceSha": "cb9486be37a63b7ce3b0e65817fc30390ed04332",
+      "identity": "terminal-interactions-consent-restart:0f9e2964c3ecf7771bdf7d4756037d18b0afb78f72e4d0298e3e4ce091453aba"
     }
   ],
   "consumedIntentIds": [
