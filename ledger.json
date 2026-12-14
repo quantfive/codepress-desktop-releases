@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "888385e0191dad8564b2908278dbeea81a4c2248",
+  "cursorSha": "6a12ac2e02ffaa31f0c4bf93fffd87480346a1ec",
   "highWaterVersion": "1.684.9",
   "rows": [
     {
@@ -239767,6 +239767,13 @@
       "sourceSha": "888385e0191dad8564b2908278dbeea81a4c2248",
       "sourcePackageVersion": "1.684.8",
       "intentIds": []
+    },
+    {
+      "sourceSha": "6a12ac2e02ffaa31f0c4bf93fffd87480346a1ec",
+      "sourcePackageVersion": "1.684.8",
+      "intentIds": [
+        "sync-working-line-model:732c23671ca1aa42bdd93c284fefe0be7b0a650ee9df1221453023feb442123a"
+      ]
     }
   ],
   "intents": [
@@ -257825,6 +257832,14 @@
       "summary": "Long Terminal sessions no longer grow the app's memory by gigabytes. A streaming Orchestrator reply now folds only its new rows and redraws about ten times a second instead of rebuilding the whole turn every frame. Terminal tab limits apply from launch, and new worker tabs count toward them. Closed terminals release their buffers. Projects you switch away from keep only their recent tail and read the rest again when you return. Card, feed and host caches have size limits. A thread keeps at most six HTML post frames live, so scrolling no longer piles up hidden frames.",
       "sourceSha": "5dfae39f00fa8bc6d4e68bf433e390bfef20457d",
       "identity": "webview-memory-bounds:c57013cdab8437470dd5b9474695ceb3820e64b8c85fe53790ff80b0e66ed237"
+    },
+    {
+      "id": "sync-working-line-model",
+      "digest": "732c23671ca1aa42bdd93c284fefe0be7b0a650ee9df1221453023feb442123a",
+      "type": "patch",
+      "summary": "Switching the Orchestrator or local Chat model mid-conversation now updates the working indicator's running model badge and clears the composer's pending state immediately as soon as the new turn claims the selection, instead of staying pinned to the previous model. Local, cloud, and live synced project settings also refresh automatically on model, effort, speed (Standard/Fast), build-start, and session-restart changes.",
+      "sourceSha": "6a12ac2e02ffaa31f0c4bf93fffd87480346a1ec",
+      "identity": "sync-working-line-model:732c23671ca1aa42bdd93c284fefe0be7b0a650ee9df1221453023feb442123a"
     }
   ],
   "consumedIntentIds": [
