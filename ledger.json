@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "36cb037935d1db223e8d65088c9f93b78e94efc4",
-  "highWaterVersion": "1.684.19",
+  "highWaterVersion": "1.684.20",
   "rows": [
     {
       "schemaVersion": 1,
@@ -130407,6 +130407,49 @@
           "runId": "49219165940",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:36cb037935d1db223e8d65088c9f93b78e94efc4",
+      "kind": "main",
+      "sequence": 3060,
+      "sourceSha": "36cb037935d1db223e8d65088c9f93b78e94efc4",
+      "sourcePackageVersion": "1.684.18",
+      "version": "1.684.20",
+      "batch": {
+        "intentIds": [
+          "merge-authority-production-only-checks:0727cb1e121f1301d9478a91eaf0bc9cc2ad53b49930459cecebdd925353c90d"
+        ],
+        "notesIntentIds": [
+          "merge-authority-production-only-checks:0727cb1e121f1301d9478a91eaf0bc9cc2ad53b49930459cecebdd925353c90d"
+        ],
+        "throughSourceSha": "36cb037935d1db223e8d65088c9f93b78e94efc4",
+        "previousThroughSourceSha": "b79858ab5d9f844f7c889855e8afd677d6109bd0",
+        "baselineVersion": "1.684.19",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-14T05:44:52.521Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "49221603133",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-15T05:44:41.340Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -261097,7 +261140,8 @@
     "canvas-toolbar-spacing-sizing:2e0af474f5c5fc19fae601482cf9b7d65b9f2d4ba4f2f43c4762bf9369fe4cb2",
     "composer-typing-isolation:97e0353ca759791be84f349ffc3a0821e87bf96a799fff623728d05eb92775b7",
     "local-repo-watchers-collision-card:e062bed428d18241ee12152e2184a4fe43804f99f2d61b788ac3e6e24bf53d61",
-    "hidden-automations-summary-poll:47524abd211833d0179ead6e1f17fa4b37805c86e7b1b7fd3974b5dadebe64b5"
+    "hidden-automations-summary-poll:47524abd211833d0179ead6e1f17fa4b37805c86e7b1b7fd3974b5dadebe64b5",
+    "merge-authority-production-only-checks:0727cb1e121f1301d9478a91eaf0bc9cc2ad53b49930459cecebdd925353c90d"
   ],
-  "consumedThroughSha": "b79858ab5d9f844f7c889855e8afd677d6109bd0"
+  "consumedThroughSha": "36cb037935d1db223e8d65088c9f93b78e94efc4"
 }
