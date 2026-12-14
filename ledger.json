@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "99e620c16f7738dee2da5c346db8adfe28a79944",
+  "cursorSha": "f48ad5259421e085ace00fe498bce74c67bef70f",
   "highWaterVersion": "1.686.0",
   "rows": [
     {
@@ -241731,6 +241731,13 @@
       "sourceSha": "99e620c16f7738dee2da5c346db8adfe28a79944",
       "sourcePackageVersion": "1.685.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "f48ad5259421e085ace00fe498bce74c67bef70f",
+      "sourcePackageVersion": "1.685.0",
+      "intentIds": [
+        "terminal-webview-watchdog-idle-cloud:06338a2bf4117db5f9379553cb12631c9bd5e24d075b59322c13e02497cdc88d"
+      ]
     }
   ],
   "intents": [
@@ -260021,6 +260028,14 @@
       "summary": "The \"Orchestrator prompt updated\" notice now offers Resolve with agent when your Orchestrator runs on Claude or Codex. One press merges every section that needs a decision in all your repositories, keeping your edits and bringing in Terminal's new guidance, and saves each one. The notice then says \"Prompt update resolved\" with See changes, which opens the merge against your earlier prompt, and Undo, which puts back every repository the agent changed. A repository the agent could not merge stays pending for Review, with the reason.\n\nIn the prompt update review, Resolve the rest with agent sends every repository you have not accepted yet to the agent in one job, across your organizations. The notice then shows the job.",
       "sourceSha": "1284248b8eaafcc0de37debc724d95fe857e3b9a",
       "identity": "orchestrator-prompt-update-resolve-with-agent:e3d146a3e65068f9cb41312736a9977d42eab4dba14c58755f943f072601fbf8"
+    },
+    {
+      "id": "terminal-webview-watchdog-idle-cloud",
+      "digest": "06338a2bf4117db5f9379553cb12631c9bd5e24d075b59322c13e02497cdc88d",
+      "type": "patch",
+      "summary": "Terminal keeps watching the main window for freezes after the Cloud view opens, reads its daemon details and saves sign-in bookkeeping without blocking the window, skips redundant Cloud view resizes, and closes a Cloud view left hidden for 10 minutes so its background processes exit; it reopens on the same page when you come back.",
+      "sourceSha": "f48ad5259421e085ace00fe498bce74c67bef70f",
+      "identity": "terminal-webview-watchdog-idle-cloud:06338a2bf4117db5f9379553cb12631c9bd5e24d075b59322c13e02497cdc88d"
     }
   ],
   "consumedIntentIds": [
