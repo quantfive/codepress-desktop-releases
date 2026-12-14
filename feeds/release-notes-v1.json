@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.684.24",
+    "prerelease": true,
+    "published_at": "2026-12-14T07:39:17Z",
+    "body": "See the assets to download this desktop release.\n\nThe Orchestrator's resting status dots (a live project's lamp, a running subagent, the working line, a running automation) are now still instead of pulsing, so the screen can rest while you read. The \"Starting…\" shimmer and loading spinners are unchanged.\n\nOrchestrator prompt updates with no real conflict now apply themselves. When Terminal reads your account and finds a customized repository prompt whose update only touches sections you never edited, or merges line by line with your edits, it saves the updated prompt for you and keeps the previous text, so \"Updated automatically to Terminal <version> · Undo\" in the instructions editor puts it back. The prompt update notice, and the list agents read, now show only repositories with a section you and Terminal both rewrote.\n\nKeep agent proposals out of Threads during live updates, optimistic hides, pinned/following rows, and local feed merges when One feed is enabled.\n\n<!-- terminal-release-run: 49234974647 -->\n<!-- terminal-delivery: {\"key\":\"batch:0f10936c1906b6405b3428f2d8aff0a20b0b5b5f\",\"sourceSha\":\"0f10936c1906b6405b3428f2d8aff0a20b0b5b5f\",\"version\":\"1.684.24\",\"publicationDate\":\"2026-12-14T07:26:52.748Z\",\"releaseId\":\"481249097\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:0f10936c1906b6405b3428f2d8aff0a20b0b5b5f\",\"sourceSha\":\"0f10936c1906b6405b3428f2d8aff0a20b0b5b5f\",\"version\":\"1.684.24\",\"publicationDate\":\"2026-12-14T07:26:52.748Z\",\"releaseId\":\"481249097\",\"releaseCommitSha\":\"c349e8d1f8afecf74d648b37c73af29719cc1ea1\"} -->"
+  },
+  {
     "tag_name": "v1.684.23",
     "prerelease": true,
     "published_at": "2026-12-14T07:15:55Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-09T22:43:46Z",
     "body": "See the assets to download this desktop release.\n\nSpeed up Terminal desktop startup by resolving window identity and saved mode synchronously on first paint, parallelizing startup IPCs, memoizing root contexts, sharing boot organization and settings reads, and deferring daemon CLI probes until after the first window sync.\n\n<!-- terminal-release-run: 48420435585 -->\n<!-- terminal-delivery: {\"key\":\"batch:3ad1fb7b6b9b045db8dbb18dba10785e278e94be\",\"sourceSha\":\"3ad1fb7b6b9b045db8dbb18dba10785e278e94be\",\"version\":\"1.666.1\",\"publicationDate\":\"2026-12-09T22:28:16.710Z\",\"releaseId\":\"475912333\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:3ad1fb7b6b9b045db8dbb18dba10785e278e94be\",\"sourceSha\":\"3ad1fb7b6b9b045db8dbb18dba10785e278e94be\",\"version\":\"1.666.1\",\"publicationDate\":\"2026-12-09T22:28:16.710Z\",\"releaseId\":\"475912333\",\"releaseCommitSha\":\"6f5348af9acbddb17bfd57b828cde6baa8bb8821\"} -->"
-  },
-  {
-    "tag_name": "v1.666.0",
-    "prerelease": true,
-    "published_at": "2026-12-09T22:20:10Z",
-    "body": "See the assets to download this desktop release.\n\nOn a Team project that runs on your machine, a teammate's message now revises the plan, and a teammate's approving reply starts the build. The thread names the teammate who approved it. A teammate's agent still approves nothing. Your settings, merges, landing, secrets, sign-ins and every other ask stay yours.\n\n<!-- terminal-release-run: 48416077005 -->\n<!-- terminal-delivery: {\"key\":\"batch:deff6269df98c049e9a5c9120263665d4070c432\",\"sourceSha\":\"deff6269df98c049e9a5c9120263665d4070c432\",\"version\":\"1.666.0\",\"publicationDate\":\"2026-12-09T22:04:54.587Z\",\"releaseId\":\"475889928\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:deff6269df98c049e9a5c9120263665d4070c432\",\"sourceSha\":\"deff6269df98c049e9a5c9120263665d4070c432\",\"version\":\"1.666.0\",\"publicationDate\":\"2026-12-09T22:04:54.587Z\",\"releaseId\":\"475889928\",\"releaseCommitSha\":\"c98c091f51d495606fd6e00160bc96e32e3cf766\"} -->"
   }
 ]
