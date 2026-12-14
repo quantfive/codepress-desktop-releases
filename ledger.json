@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "d944d72043ebd41591b169229adee73d69915132",
+  "cursorSha": "84b034c503fe27243eaaffe348459614bc44fff6",
   "highWaterVersion": "1.686.0",
   "rows": [
     {
@@ -241755,6 +241755,13 @@
       "sourceSha": "d944d72043ebd41591b169229adee73d69915132",
       "sourcePackageVersion": "1.685.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "84b034c503fe27243eaaffe348459614bc44fff6",
+      "sourcePackageVersion": "1.685.0",
+      "intentIds": [
+        "remove-app-update-ui-mcp:b0d68c53a2237dafe26d2a47a36fa0c2df407a243ccb67f1512352f4a8035b03"
+      ]
     }
   ],
   "intents": [
@@ -260061,6 +260068,14 @@
       "summary": "Terminal holds far less memory in its window over a long session. Switching back to one of your last 8 chats shows it at once without reading its history again. Only the last three pages you opened in the sidebar stay loaded, and an older one opens again with its rows already on screen. A hidden Designs view closes its live page frames straight away and is let go after 30 seconds, then reopens where you left it. Closing Settings unloads the tabs you visited. Page code now loads in the background one piece at a time, pausing while you type or click.",
       "sourceSha": "7560559c866f8808db8b11b49c3fedda1ef4045b",
       "identity": "webview-memory-bounds:0eb156cb5c2781cb58b4c026b25a6ac51c48d07f1a4ba5d24bb4e239398e1c09"
+    },
+    {
+      "id": "remove-app-update-ui-mcp",
+      "digest": "b0d68c53a2237dafe26d2a47a36fa0c2df407a243ccb67f1512352f4a8035b03",
+      "type": "patch",
+      "summary": "Remove the unused App updates card (`WebsiteBaseAppPanel`) and background App-update fetches from App Settings → Versions while preserving deployment release history and rollback (`WebsiteVersionsPanel`).",
+      "sourceSha": "84b034c503fe27243eaaffe348459614bc44fff6",
+      "identity": "remove-app-update-ui-mcp:b0d68c53a2237dafe26d2a47a36fa0c2df407a243ccb67f1512352f4a8035b03"
     }
   ],
   "consumedIntentIds": [
