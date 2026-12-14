@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "8eca429c458eced12280a8d0f1394c6e83f7901d",
+  "cursorSha": "d42c3fa062f7e8f3768e8a643905db55e7ab6cf0",
   "highWaterVersion": "1.684.24",
   "rows": [
     {
@@ -241249,6 +241249,13 @@
       "sourceSha": "8eca429c458eced12280a8d0f1394c6e83f7901d",
       "sourcePackageVersion": "1.684.23",
       "intentIds": []
+    },
+    {
+      "sourceSha": "d42c3fa062f7e8f3768e8a643905db55e7ab6cf0",
+      "sourcePackageVersion": "1.684.23",
+      "intentIds": [
+        "plan-canvas-smooth-zoom:41f5a134c1ad7924c58f53c7289aa047c5516903f09ed4433a744d4e9eddee48"
+      ]
     }
   ],
   "intents": [
@@ -259475,6 +259482,14 @@
       "summary": "The Orchestrator's standing instructions now plan the cheapest proof for each acceptance criterion (cite or extend an existing test first, pick the lightest test tier, and design a new CI check as a zero-dependency, diff-scoped static script in an existing lint step with wall-clock and memory budgets), and its pull request review now sends back work that adds unneeded CI jobs, heavy per-test setup or unexplained CI cost growth.",
       "sourceSha": "4bbff0221deb92f22a293599b39c2772ad484a58",
       "identity": "orchestrator-minimal-test-ci-plans:c31954291957ca9f7f34ea45dad9848906b7b0b4a8ba3fd4de781d091d8a94db"
+    },
+    {
+      "id": "plan-canvas-smooth-zoom",
+      "digest": "41f5a134c1ad7924c58f53c7289aa047c5516903f09ed4433a744d4e9eddee48",
+      "type": "patch",
+      "summary": "Make plan canvas zoom smooth again (#30796): off a touch screen, a ⌘/Ctrl-wheel or trackpad pinch zoom is drawn on the canvas's transform once per animation frame and committed to React once it settles (150 ms with no more zoom, or at once on any other input), instead of re-rendering every page and toolbar on each wheel event. `usePanZoomInput` takes optional `view`, `heldZoom`, `onZoomDraw` and `zoomOutgrows` and returns `zooming` and `commitZoom`; `usePanZoomView`'s controller gains `heldZoom`, and its `update` commits a held zoom before it runs; `ZOOM_SETTLE_MS` is exported.",
+      "sourceSha": "d42c3fa062f7e8f3768e8a643905db55e7ab6cf0",
+      "identity": "plan-canvas-smooth-zoom:41f5a134c1ad7924c58f53c7289aa047c5516903f09ed4433a744d4e9eddee48"
     }
   ],
   "consumedIntentIds": [
