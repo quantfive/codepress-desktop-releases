@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "38539f5d674b495efef9385475b77006dcc3003a",
-  "highWaterVersion": "1.684.13",
+  "highWaterVersion": "1.684.14",
   "rows": [
     {
       "schemaVersion": 1,
@@ -130077,6 +130077,49 @@
           "runId": "49203031219",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:38539f5d674b495efef9385475b77006dcc3003a",
+      "kind": "main",
+      "sequence": 3054,
+      "sourceSha": "38539f5d674b495efef9385475b77006dcc3003a",
+      "sourcePackageVersion": "1.684.13",
+      "version": "1.684.14",
+      "batch": {
+        "intentIds": [
+          "idle-webview-cpu:6af831af812c60e2978f87d18a59e5a6d9882ea0af0d23445062f108571fe427"
+        ],
+        "notesIntentIds": [
+          "idle-webview-cpu:6af831af812c60e2978f87d18a59e5a6d9882ea0af0d23445062f108571fe427"
+        ],
+        "throughSourceSha": "38539f5d674b495efef9385475b77006dcc3003a",
+        "previousThroughSourceSha": "b1c59eeadbdc03c7eff464a1157278b0931803f1",
+        "baselineVersion": "1.684.13",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-14T03:28:20.486Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "49205452613",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-15T03:28:09.131Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -260476,7 +260519,8 @@
     "twin-css-preserve:c5b1e43c8c1e13ab58fda5f4c1b6de06eedef1cf2e4ae695f6aff66b96037cd9",
     "page-switcher-dropdown:93a15b38a33e973ecf8badd28856bfc0c5143c5dc81a95acb9228c055ce533b4",
     "canvas-desktop-twin-stability:2c87c1274ca5ead034fd58b9dcbb93111326660866636b583ea977efb3c126d4",
-    "gemini-orchestrator-compaction:aa67d23acca83c7d126d506f3c2196518c178fc996cbe541b0bafd2d89e09d4a"
+    "gemini-orchestrator-compaction:aa67d23acca83c7d126d506f3c2196518c178fc996cbe541b0bafd2d89e09d4a",
+    "idle-webview-cpu:6af831af812c60e2978f87d18a59e5a6d9882ea0af0d23445062f108571fe427"
   ],
-  "consumedThroughSha": "b1c59eeadbdc03c7eff464a1157278b0931803f1"
+  "consumedThroughSha": "38539f5d674b495efef9385475b77006dcc3003a"
 }
