@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "09f095152fdd53e4e1722c10bba27c5ad5a44ed7",
-  "highWaterVersion": "1.689.0",
+  "highWaterVersion": "1.689.1",
   "rows": [
     {
       "schemaVersion": 1,
@@ -131330,6 +131330,49 @@
           "runId": "49348674406",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:09f095152fdd53e4e1722c10bba27c5ad5a44ed7",
+      "kind": "main",
+      "sequence": 3076,
+      "sourceSha": "09f095152fdd53e4e1722c10bba27c5ad5a44ed7",
+      "sourcePackageVersion": "1.689.0",
+      "version": "1.689.1",
+      "batch": {
+        "intentIds": [
+          "terminal-daemon-idle-cpu:d955d6a2a271adee927a26ad75ed2e7a48eed45ecaa5ac5874bcbace8d77fd61"
+        ],
+        "notesIntentIds": [
+          "terminal-daemon-idle-cpu:d955d6a2a271adee927a26ad75ed2e7a48eed45ecaa5ac5874bcbace8d77fd61"
+        ],
+        "throughSourceSha": "09f095152fdd53e4e1722c10bba27c5ad5a44ed7",
+        "previousThroughSourceSha": "965f8f19c959d3d6b266e4e5142341b3b44545e9",
+        "baselineVersion": "1.689.0",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-14T18:07:34.533Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "49356112027",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-15T18:07:23.154Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -263207,7 +263250,8 @@
     "teammate-message-mentions-skills:fbaa557e46ad9c2928423a77df2aecc539354e36f002ff2ed3e174f2fd2a6129",
     "connected-devices-row:5f97a1b90a597212954b645b96adf5e153399a54ca07d517debe829be81e65f7",
     "unify-orchestrator-chat-loading-states:f87806e618ef41e17e18b059720e344a139b1d6bb60a3592582d73c5cdd49ef7",
-    "agent-share-link-and-tags:a21b97e834a1a8d514400f8d2568d08e11d6b3dca8e3d486286222b1cdf20e54"
+    "agent-share-link-and-tags:a21b97e834a1a8d514400f8d2568d08e11d6b3dca8e3d486286222b1cdf20e54",
+    "terminal-daemon-idle-cpu:d955d6a2a271adee927a26ad75ed2e7a48eed45ecaa5ac5874bcbace8d77fd61"
   ],
-  "consumedThroughSha": "965f8f19c959d3d6b266e4e5142341b3b44545e9"
+  "consumedThroughSha": "09f095152fdd53e4e1722c10bba27c5ad5a44ed7"
 }
