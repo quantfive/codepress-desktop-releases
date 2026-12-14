@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "1e5614d104f9f5bfdc4d0a5049bf7aa40c9912e6",
+  "cursorSha": "b6f1eceb972a855fcecc9165d93c65174fd656df",
   "highWaterVersion": "1.690.2",
   "rows": [
     {
@@ -242821,6 +242821,13 @@
       "sourceSha": "1e5614d104f9f5bfdc4d0a5049bf7aa40c9912e6",
       "sourcePackageVersion": "1.690.2",
       "intentIds": []
+    },
+    {
+      "sourceSha": "b6f1eceb972a855fcecc9165d93c65174fd656df",
+      "sourcePackageVersion": "1.690.2",
+      "intentIds": [
+        "terminal-remote-start-freeze:e7a71af843a07176263ae5d045eb373b94b2bed5a20cf351289ca9537b2b0595"
+      ]
     }
   ],
   "intents": [
@@ -261239,6 +261246,14 @@
       "summary": "The Terminal window no longer freezes on each Orchestrator rail refresh when you have more than 2,000 projects across your local, cloud and synced lists.",
       "sourceSha": "27cf30743c3559f1423209fb850e588d240b2699",
       "identity": "orchestrator-rail-freeze-many-projects:6455ed463d18284d2318b3768e90ba7c8be0eca6c67679e7404afc1f0222eb8b"
+    },
+    {
+      "id": "terminal-remote-start-freeze",
+      "digest": "e7a71af843a07176263ae5d045eb373b94b2bed5a20cf351289ca9537b2b0595",
+      "type": "patch",
+      "summary": "Starting a chat on another machine and clicking through other machines' projects no longer freezes the window. The wait for another machine's new project now listens for that machine's update and checks the project only twice, instead of re-reading every machine's project list every 2 seconds. A click that can't find a synced copy re-reads only that copy, and the project list no longer builds a date formatter for every row on every redraw.",
+      "sourceSha": "b6f1eceb972a855fcecc9165d93c65174fd656df",
+      "identity": "terminal-remote-start-freeze:e7a71af843a07176263ae5d045eb373b94b2bed5a20cf351289ca9537b2b0595"
     }
   ],
   "consumedIntentIds": [
