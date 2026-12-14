@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "01feb339ca47570e74862957b2adbde97a0e3c2b",
-  "highWaterVersion": "1.690.1",
+  "highWaterVersion": "1.690.2",
   "rows": [
     {
       "schemaVersion": 1,
@@ -131476,6 +131476,49 @@
           "runId": "49369150115",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:01feb339ca47570e74862957b2adbde97a0e3c2b",
+      "kind": "main",
+      "sequence": 3079,
+      "sourceSha": "01feb339ca47570e74862957b2adbde97a0e3c2b",
+      "sourcePackageVersion": "1.689.1",
+      "version": "1.690.2",
+      "batch": {
+        "intentIds": [
+          "orchestrator-rail-freeze-many-projects:6455ed463d18284d2318b3768e90ba7c8be0eca6c67679e7404afc1f0222eb8b"
+        ],
+        "notesIntentIds": [
+          "orchestrator-rail-freeze-many-projects:6455ed463d18284d2318b3768e90ba7c8be0eca6c67679e7404afc1f0222eb8b"
+        ],
+        "throughSourceSha": "01feb339ca47570e74862957b2adbde97a0e3c2b",
+        "previousThroughSourceSha": "c31393c5fca10e5d037b13b7d01d2ac9d23ace73",
+        "baselineVersion": "1.690.1",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-14T19:28:38.736Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "49372855310",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-15T19:28:27.671Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -263464,7 +263507,8 @@
     "agent-share-link-and-tags:a21b97e834a1a8d514400f8d2568d08e11d6b3dca8e3d486286222b1cdf20e54",
     "terminal-daemon-idle-cpu:d955d6a2a271adee927a26ad75ed2e7a48eed45ecaa5ac5874bcbace8d77fd61",
     "agent-cloud-project-menu-tools:bced89111b01802a91807710615a7fca71c3dd7edab7bbea5bd5b92c1572dc09",
-    "terminal-renderer-stall-log:038c05a443d1cfb751a5f72b9b577259d57e6f91e3d564246586579b640c0f53"
+    "terminal-renderer-stall-log:038c05a443d1cfb751a5f72b9b577259d57e6f91e3d564246586579b640c0f53",
+    "orchestrator-rail-freeze-many-projects:6455ed463d18284d2318b3768e90ba7c8be0eca6c67679e7404afc1f0222eb8b"
   ],
-  "consumedThroughSha": "c31393c5fca10e5d037b13b7d01d2ac9d23ace73"
+  "consumedThroughSha": "01feb339ca47570e74862957b2adbde97a0e3c2b"
 }
