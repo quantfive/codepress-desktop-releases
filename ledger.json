@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "697fce9224159126f7286df1c72268ae85cef0c7",
+  "cursorSha": "a37b316ff030fb386737f414fbcb4e05785c2961",
   "highWaterVersion": "1.685.0",
   "rows": [
     {
@@ -241561,6 +241561,18 @@
       "sourceSha": "697fce9224159126f7286df1c72268ae85cef0c7",
       "sourcePackageVersion": "1.684.26",
       "intentIds": []
+    },
+    {
+      "sourceSha": "66c39a175f0d368f7f24ccf38de2ce3b5dad0f3e",
+      "sourcePackageVersion": "1.684.26",
+      "intentIds": [
+        "repo-components-browser:d2981bce51840cacd80d9d3417f672446b9ba0ffc74fe311889b3cbd9821c06d"
+      ]
+    },
+    {
+      "sourceSha": "a37b316ff030fb386737f414fbcb4e05785c2961",
+      "sourcePackageVersion": "1.684.26",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -259819,6 +259831,14 @@
       "summary": "Switching to or opening a project no longer flashes extra loading bars: the proposal banner reads quietly with no skeleton, it never shows above a chat or project that is starting, and the header's plan line and the details panel stay blank while the project loads, so the thread is the only place that shows loading.",
       "sourceSha": "557fc803e42ca25ebb75fa2e1a5b9e99980a8b2f",
       "identity": "quiet-single-thread-loader:2a889ce867d31e13a485ae1ba8d32791ae11c19b43ca78c1a2138d9d5c84e9f4"
+    },
+    {
+      "id": "repo-components-browser",
+      "digest": "d2981bce51840cacd80d9d3417f672446b9ba0ffc74fe311889b3cbd9821c06d",
+      "type": "patch",
+      "summary": "Add the repo-scoped Components browser (`?tab=components` on Apps and connected Repo Apps, plus the built-in `Components` default App with a repository switcher) to browse zero-JS static Design Kit component grids and interactive live JS previews with Reset state, Light/Dark theme, and Desktop/Tablet/Phone viewport switches.",
+      "sourceSha": "66c39a175f0d368f7f24ccf38de2ce3b5dad0f3e",
+      "identity": "repo-components-browser:d2981bce51840cacd80d9d3417f672446b9ba0ffc74fe311889b3cbd9821c06d"
     }
   ],
   "consumedIntentIds": [
