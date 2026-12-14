@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "2c3d501623558a2be027484cb2b7ca4e5aa6c3fd",
+  "cursorSha": "30f88caa3746bc538fc13fd9ea80fb66b8638944",
   "highWaterVersion": "1.687.0",
   "rows": [
     {
@@ -241867,6 +241867,13 @@
       "sourceSha": "2c3d501623558a2be027484cb2b7ca4e5aa6c3fd",
       "sourcePackageVersion": "1.685.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "30f88caa3746bc538fc13fd9ea80fb66b8638944",
+      "sourcePackageVersion": "1.685.0",
+      "intentIds": [
+        "insert-panel-design-kit-previews:c49e613a66e14fbe67caf2c72857a6e8d1fbe2ba4aeb18a83be147af20301284"
+      ]
     }
   ],
   "intents": [
@@ -260197,6 +260204,14 @@
       "summary": "New chat opens and sends faster. Opening New chat again within 30 seconds shows your saved models, folders and each CLI's sign-in status at once instead of reading them all again, and the GitHub Copilot, Cursor, Kiro, Mistral Vibe and Qwen Code statuses are read in one request. Pressing Send on a model whose CLI is already set up starts the chat right away instead of checking setup first; a CLI that is still installing, failed or not yet checked is still set up before the chat starts. Returning to the window re-reads these statuses at most once every 15 seconds.",
       "sourceSha": "3877c2603cb008b54552d5628fba9dc14be0ca4b",
       "identity": "fast-new-chat-open-and-send:91268b9adc6c93d1d2cbc26e5433b80fd8ddb9fd60eebfada09ed078e2429eca"
+    },
+    {
+      "id": "insert-panel-design-kit-previews",
+      "digest": "c49e613a66e14fbe67caf2c72857a6e8d1fbe2ba4aeb18a83be147af20301284",
+      "type": "patch",
+      "summary": "Show Design Kit component previews and a stateful JS repo component picker modal inside Visual Edit's Insert panel.",
+      "sourceSha": "30f88caa3746bc538fc13fd9ea80fb66b8638944",
+      "identity": "insert-panel-design-kit-previews:c49e613a66e14fbe67caf2c72857a6e8d1fbe2ba4aeb18a83be147af20301284"
     }
   ],
   "consumedIntentIds": [
