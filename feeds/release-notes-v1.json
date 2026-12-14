@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.684.11",
+    "prerelease": true,
+    "published_at": "2026-12-14T02:18:12Z",
+    "body": "See the assets to download this desktop release.\n\nInactive design-kit pages and embedded kit figures on a plan canvas are styled again. A page's stylesheet was dropped whenever its CSS held text that looks like a tag, which every Tailwind v4 stylesheet does (`@property … { syntax: \"<length>\" }`), as do `data:` SVG images and comments such as `/* <div> */`, so inactive pages showed raw blue links and unstyled icons. A page's own `<style>` now keeps its full CSS in its Static Twin, in a kit figure, and when the design kit composes a page; a `<style>` inside an SVG or MathML element that holds markup is still dropped.\n\n<!-- terminal-release-run: 49195899175 -->\n<!-- terminal-delivery: {\"key\":\"batch:7ff85b39094abf4c39154cfd7bfdbc58a5b2c2d9\",\"sourceSha\":\"7ff85b39094abf4c39154cfd7bfdbc58a5b2c2d9\",\"version\":\"1.684.11\",\"publicationDate\":\"2026-12-14T02:05:22.117Z\",\"releaseId\":\"481011445\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:7ff85b39094abf4c39154cfd7bfdbc58a5b2c2d9\",\"sourceSha\":\"7ff85b39094abf4c39154cfd7bfdbc58a5b2c2d9\",\"version\":\"1.684.11\",\"publicationDate\":\"2026-12-14T02:05:22.117Z\",\"releaseId\":\"481011445\",\"releaseCommitSha\":\"10405b6db86c3b28044fe776b87e54e146881748\"} -->"
+  },
+  {
     "tag_name": "v1.684.10",
     "prerelease": true,
     "published_at": "2026-12-14T01:57:24Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-09T04:24:49Z",
     "body": "See the assets to download this desktop release.\n\nA chat started while this machine is already cloning the same repository now waits for that clone instead of failing with \"repository clone failed\", and says the checkout is still in progress while it runs. Clones of large repositories now get up to 30 minutes.\n\n<!-- terminal-release-run: 48226083138 -->\n<!-- terminal-delivery: {\"key\":\"batch:4635fe5d86d621446c2b2131e330480c71959d58\",\"sourceSha\":\"4635fe5d86d621446c2b2131e330480c71959d58\",\"version\":\"1.663.2\",\"publicationDate\":\"2026-12-09T04:08:29.416Z\",\"releaseId\":\"474670815\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:4635fe5d86d621446c2b2131e330480c71959d58\",\"sourceSha\":\"4635fe5d86d621446c2b2131e330480c71959d58\",\"version\":\"1.663.2\",\"publicationDate\":\"2026-12-09T04:08:29.416Z\",\"releaseId\":\"474670815\",\"releaseCommitSha\":\"52f0b987e4be393246d7c8c2072773af1fdeae67\"} -->"
-  },
-  {
-    "tag_name": "v1.663.1",
-    "prerelease": false,
-    "published_at": "2026-12-09T02:33:22Z",
-    "body": "See the assets to download this desktop release.\n\nThe Orchestrator's standing instructions now state merge approval, the person's own settings and the rule that a worker's claim needs evidence once each, with the reason, instead of three or four times.\n\n<!-- terminal-release-run: 48212011807 -->\n<!-- terminal-delivery: {\"key\":\"batch:a969bc8112d9277d3f948003cfe91e7e6a85db71\",\"sourceSha\":\"a969bc8112d9277d3f948003cfe91e7e6a85db71\",\"version\":\"1.663.1\",\"publicationDate\":\"2026-12-09T02:19:24.792Z\",\"releaseId\":\"474593906\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:a969bc8112d9277d3f948003cfe91e7e6a85db71\",\"sourceSha\":\"a969bc8112d9277d3f948003cfe91e7e6a85db71\",\"version\":\"1.663.1\",\"publicationDate\":\"2026-12-09T02:19:24.792Z\",\"releaseId\":\"474593906\",\"releaseCommitSha\":\"2d2083c7f1188d289c6df3a2a7cec6888e46da25\"} -->"
   }
 ]
