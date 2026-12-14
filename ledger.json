@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "7bfa66afb38956d4c6c83e31b1686652c553df78",
+  "cursorSha": "266098fb568acfaeb1990a0876ba355404e63b9b",
   "highWaterVersion": "1.687.1",
   "rows": [
     {
@@ -241944,6 +241944,13 @@
       "sourceSha": "7bfa66afb38956d4c6c83e31b1686652c553df78",
       "sourcePackageVersion": "1.687.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "266098fb568acfaeb1990a0876ba355404e63b9b",
+      "sourcePackageVersion": "1.687.0",
+      "intentIds": [
+        "flat-broker-canonical-port-cold-pm:86fd68139b735f82aa6558ba9b7c37bdcba9601686dc3faab2ae6137b4ab1b71"
+      ]
     }
   ],
   "intents": [
@@ -260282,6 +260289,14 @@
       "summary": "Show Design Kit component previews and a stateful JS repo component picker modal inside Visual Edit's Insert panel.",
       "sourceSha": "30f88caa3746bc538fc13fd9ea80fb66b8638944",
       "identity": "insert-panel-design-kit-previews:c49e613a66e14fbe67caf2c72857a6e8d1fbe2ba4aeb18a83be147af20301284"
+    },
+    {
+      "id": "flat-broker-canonical-port-cold-pm",
+      "digest": "86fd68139b735f82aa6558ba9b7c37bdcba9601686dc3faab2ae6137b4ab1b71",
+      "type": "patch",
+      "summary": "Terminal updates now keep one PTY broker and the usual 6783 port instead of adding a broker and a port with each update. Idle Gemini Orchestrators let go of their processes and no longer start five extra Node helpers. Orchestrators with nothing owed or watched step out of memory until their next message. Closed tabs' leftover background processes are now cleaned up by default, even across an update.",
+      "sourceSha": "266098fb568acfaeb1990a0876ba355404e63b9b",
+      "identity": "flat-broker-canonical-port-cold-pm:86fd68139b735f82aa6558ba9b7c37bdcba9601686dc3faab2ae6137b4ab1b71"
     }
   ],
   "consumedIntentIds": [
