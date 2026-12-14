@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "62df0d1a460f1b5935625727cdcb3ba76a5f08b9",
+  "cursorSha": "a27ac541bbb27c79a412b47d4bec80b65fe10fef",
   "highWaterVersion": "1.684.17",
   "rows": [
     {
@@ -240457,6 +240457,13 @@
       "sourceSha": "62df0d1a460f1b5935625727cdcb3ba76a5f08b9",
       "sourcePackageVersion": "1.684.16",
       "intentIds": []
+    },
+    {
+      "sourceSha": "a27ac541bbb27c79a412b47d4bec80b65fe10fef",
+      "sourcePackageVersion": "1.684.16",
+      "intentIds": [
+        "local-repo-watchers-collision-card:e062bed428d18241ee12152e2184a4fe43804f99f2d61b788ac3e6e24bf53d61"
+      ]
     }
   ],
   "intents": [
@@ -258587,6 +258594,14 @@
       "summary": "Typing in New chat and in a thread's message box is smoother on long threads: a keystroke now redraws only the box you are typing in, not the conversation, side panel or rail around it, and drafts are still saved when you switch, send or quit.",
       "sourceSha": "78beccaf5d0e9b667f1a9dbb8e537828493f3d18",
       "identity": "composer-typing-isolation:97e0353ca759791be84f349ffc3a0821e87bf96a799fff623728d05eb92775b7"
+    },
+    {
+      "id": "local-repo-watchers-collision-card",
+      "digest": "e062bed428d18241ee12152e2184a4fe43804f99f2d61b788ac3e6e24bf53d61",
+      "type": "patch",
+      "summary": "Add the default-off organization flag `local_repo_automations_enabled` and built-in, zero-LLM local file-collision notices across active agent tabs, Orchestrator workers, and chat worktrees on this machine.",
+      "sourceSha": "a27ac541bbb27c79a412b47d4bec80b65fe10fef",
+      "identity": "local-repo-watchers-collision-card:e062bed428d18241ee12152e2184a4fe43804f99f2d61b788ac3e6e24bf53d61"
     }
   ],
   "consumedIntentIds": [
