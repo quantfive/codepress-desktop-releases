@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.689.1",
+    "prerelease": true,
+    "published_at": "2026-12-14T18:18:36Z",
+    "body": "See the assets to download this desktop release.\n\nTerminal's background service uses much less CPU when idle and stalls less often. It checks which app opened a local connection far less often. It reuses recent process and memory checks instead of repeating them. Disk-usage scans run more slowly and are remembered across updates. It skips re-sending project state when nothing changed.\n\n<!-- terminal-release-run: 49356112027 -->\n<!-- terminal-delivery: {\"key\":\"batch:09f095152fdd53e4e1722c10bba27c5ad5a44ed7\",\"sourceSha\":\"09f095152fdd53e4e1722c10bba27c5ad5a44ed7\",\"version\":\"1.689.1\",\"publicationDate\":\"2026-12-14T18:07:34.533Z\",\"releaseId\":\"482086422\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:09f095152fdd53e4e1722c10bba27c5ad5a44ed7\",\"sourceSha\":\"09f095152fdd53e4e1722c10bba27c5ad5a44ed7\",\"version\":\"1.689.1\",\"publicationDate\":\"2026-12-14T18:07:34.533Z\",\"releaseId\":\"482086422\",\"releaseCommitSha\":\"15879f9dbbb9ab538d8e8bfd83088ceb71498ac5\"} -->"
+  },
+  {
     "tag_name": "v1.689.0",
     "prerelease": false,
     "published_at": "2026-12-14T17:24:37Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-10T06:51:49Z",
     "body": "See the assets to download this desktop release.\n\nFinding a repository's checkouts on a busy machine no longer freezes Terminal for seconds: recent Project folders are inspected a few at a time, a folder outside any git checkout costs no git process, and an unchanged checkout read again moments later is answered from memory.\n\n<!-- terminal-release-run: 48489078550 -->\n<!-- terminal-delivery: {\"key\":\"batch:12bd4974cbdfd339eeb6e8d56df7c4c0638811f8\",\"sourceSha\":\"12bd4974cbdfd339eeb6e8d56df7c4c0638811f8\",\"version\":\"1.670.3\",\"publicationDate\":\"2026-12-10T06:39:49.190Z\",\"releaseId\":\"476270078\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:12bd4974cbdfd339eeb6e8d56df7c4c0638811f8\",\"sourceSha\":\"12bd4974cbdfd339eeb6e8d56df7c4c0638811f8\",\"version\":\"1.670.3\",\"publicationDate\":\"2026-12-10T06:39:49.190Z\",\"releaseId\":\"476270078\",\"releaseCommitSha\":\"1465f81e6d673ea4433985c859c4e9e36a916ae6\"} -->"
-  },
-  {
-    "tag_name": "v1.670.2",
-    "prerelease": false,
-    "published_at": "2026-12-10T06:07:34Z",
-    "body": "See the assets to download this desktop release.\n\nThe compaction setting now accepts a Gemini / Antigravity model exception (100,000–1,000,000 tokens), and Terminal keeps your compaction setting when one model exception is unusable, ignoring only that exception instead of falling back to the default for every agent.\n\nSupport Direct Session WebSocket Hub transport for local-device agent sessions and make-before-break dual-WebSocket handoff in chat viewers so live sessions stream across hub deploys without showing a reconnect prompt.\n\nHanding off a session or moving an Orchestrator project no longer fails because the repository's commit hook rejects work in progress, Git has no name or email set, or `pnpm` is missing from your shell. Uncommitted work is now saved on the side without touching your checkout's staged files, HEAD or branch, and it arrives on the other machine as the same uncommitted changes, with no extra commit in the history. Another agent working in the same folder no longer blocks a handoff, and a project move stops the project's own helper or QA tabs in a worker's folder for you instead of refusing.\n\n<!-- terminal-release-run: 48483131965 -->\n<!-- terminal-delivery: {\"key\":\"batch:7f4d24866b2da7e55c0022dbca5368f6540c0f66\",\"sourceSha\":\"7f4d24866b2da7e55c0022dbca5368f6540c0f66\",\"version\":\"1.670.2\",\"publicationDate\":\"2026-12-10T05:55:48.384Z\",\"releaseId\":\"476236451\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:7f4d24866b2da7e55c0022dbca5368f6540c0f66\",\"sourceSha\":\"7f4d24866b2da7e55c0022dbca5368f6540c0f66\",\"version\":\"1.670.2\",\"publicationDate\":\"2026-12-10T05:55:48.384Z\",\"releaseId\":\"476236451\",\"releaseCommitSha\":\"b485379f78dec613d3f522502d31bae09cf3fb84\"} -->"
   }
 ]
