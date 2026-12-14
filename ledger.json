@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "a2aba2b67a1f48c619d7b3c3ede488f881ff9977",
-  "highWaterVersion": "1.690.4",
+  "highWaterVersion": "1.691.0",
   "rows": [
     {
       "schemaVersion": 1,
@@ -131657,6 +131657,49 @@
           "runId": "49386536243",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:a2aba2b67a1f48c619d7b3c3ede488f881ff9977",
+      "kind": "main",
+      "sequence": 3082,
+      "sourceSha": "a2aba2b67a1f48c619d7b3c3ede488f881ff9977",
+      "sourcePackageVersion": "1.690.4",
+      "version": "1.691.0",
+      "batch": {
+        "intentIds": [
+          "archive-from-any-machine:1b113a97b20463d578c4d44a83239de2c2ded6aa30c0872c65c1a1fde0326109"
+        ],
+        "notesIntentIds": [
+          "archive-from-any-machine:1b113a97b20463d578c4d44a83239de2c2ded6aa30c0872c65c1a1fde0326109"
+        ],
+        "throughSourceSha": "a2aba2b67a1f48c619d7b3c3ede488f881ff9977",
+        "previousThroughSourceSha": "fa8195c534a7ba4b93d27e98a4a5e7e306c59190",
+        "baselineVersion": "1.690.4",
+        "type": "minor"
+      },
+      "publicationDate": "2026-12-14T21:23:22.988Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "49396080147",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-15T21:23:10.472Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -263770,7 +263813,8 @@
     "terminal-renderer-stall-log:038c05a443d1cfb751a5f72b9b577259d57e6f91e3d564246586579b640c0f53",
     "orchestrator-rail-freeze-many-projects:6455ed463d18284d2318b3768e90ba7c8be0eca6c67679e7404afc1f0222eb8b",
     "terminal-remote-start-freeze:e7a71af843a07176263ae5d045eb373b94b2bed5a20cf351289ca9537b2b0595",
-    "moved-project-opens-live-copy:1c91a7af9fbb4e2178bb39c68498cd83c50d3d011ec8d0819121ec5484c9cb6b"
+    "moved-project-opens-live-copy:1c91a7af9fbb4e2178bb39c68498cd83c50d3d011ec8d0819121ec5484c9cb6b",
+    "archive-from-any-machine:1b113a97b20463d578c4d44a83239de2c2ded6aa30c0872c65c1a1fde0326109"
   ],
-  "consumedThroughSha": "fa8195c534a7ba4b93d27e98a4a5e7e306c59190"
+  "consumedThroughSha": "a2aba2b67a1f48c619d7b3c3ede488f881ff9977"
 }
