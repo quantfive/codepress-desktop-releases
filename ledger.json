@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "cfad3fcd12ebc40ab9334674dda273ab77764b4f",
+  "cursorSha": "0e6d88b72b3b3e14c450503e104a89997af5b40b",
   "highWaterVersion": "1.684.6",
   "rows": [
     {
@@ -239475,6 +239475,23 @@
       "sourceSha": "cfad3fcd12ebc40ab9334674dda273ab77764b4f",
       "sourcePackageVersion": "1.684.6",
       "intentIds": []
+    },
+    {
+      "sourceSha": "bea716177eca899c1da95696d18696dc9fcf3217",
+      "sourcePackageVersion": "1.684.6",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "7167363d73d12f1c0a2fbcabee8ef54c4c1a8c57",
+      "sourcePackageVersion": "1.684.6",
+      "intentIds": [
+        "plan-frame-links-stay:84d4dbaebab0a4dbff763e74138ed941119d5f81fbadbecd27822111d6c4f038"
+      ]
+    },
+    {
+      "sourceSha": "0e6d88b72b3b3e14c450503e104a89997af5b40b",
+      "sourcePackageVersion": "1.684.6",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -257501,6 +257518,14 @@
       "summary": "Starting a new chat or project no longer flashes gray loading placeholders before its thread appears. Your message and \"Starting…\" now stay on screen until the new thread is ready when you start from ⌘N or Send to Fix while a Cloud chat is open, from an Initiative, Talk, Build from chat or a Chat launch card, or when the new project is listed as its synced copy. The sidebar no longer shows placeholder rows when Send switches it to the list holding the new chat, and the Details panel and header no longer show loading placeholders for a project that was just started.",
       "sourceSha": "da07bfe64567f3e786b11072e2a5ecdc14f85188",
       "identity": "new-chat-no-loading-flash:8a41539473fa53cce9c32a865467c274a1e805cd8ba56b86c3a3bb3e49e36163"
+    },
+    {
+      "id": "plan-frame-links-stay",
+      "digest": "84d4dbaebab0a4dbff763e74138ed941119d5f81fbadbecd27822111d6c4f038",
+      "type": "patch",
+      "summary": "Clicking a link inside a live plan page, or tapping a page's preview over one, no longer takes the page away from the plan. Captured app pages keep their real links (such as \"/dashboard/…\" in a sidebar); following one used to replace the page with Terminal's \"Browser origin is not allowed for local control\" error, or with an unrelated screen on a shared plan. Links to other plan pages still move the canvas to that page, links to a spot on the same page still scroll to it, and buttons and links that switch a mockup's state still switch it. Forms in a plan page no longer navigate it either.",
+      "sourceSha": "7167363d73d12f1c0a2fbcabee8ef54c4c1a8c57",
+      "identity": "plan-frame-links-stay:84d4dbaebab0a4dbff763e74138ed941119d5f81fbadbecd27822111d6c4f038"
     }
   ],
   "consumedIntentIds": [
