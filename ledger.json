@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "035287f2887eb1f5a20d1cdb678416b67f38e2cb",
+  "cursorSha": "054567e1b0140ee9c33dd3819cbf497b1d85664f",
   "highWaterVersion": "1.690.0",
   "rows": [
     {
@@ -242662,6 +242662,13 @@
       "sourceSha": "035287f2887eb1f5a20d1cdb678416b67f38e2cb",
       "sourcePackageVersion": "1.689.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "054567e1b0140ee9c33dd3819cbf497b1d85664f",
+      "sourcePackageVersion": "1.689.1",
+      "intentIds": [
+        "terminal-renderer-stall-log:038c05a443d1cfb751a5f72b9b577259d57e6f91e3d564246586579b640c0f53"
+      ]
     }
   ],
   "intents": [
@@ -261064,6 +261071,14 @@
       "summary": "Agents can now archive, pin, rename, pause, land and delete your cloud Orchestrator projects, as each project's menu does. They name the project by its `cloud:orchestrator:<id>` address, and Terminal acts as your signed-in account with the same safety checks the menu tools use.",
       "sourceSha": "26b0d975f4885ea13c9454ff506379949bb0bfcf",
       "identity": "agent-cloud-project-menu-tools:bced89111b01802a91807710615a7fca71c3dd7edab7bbea5bd5b92c1572dc09"
+    },
+    {
+      "id": "terminal-renderer-stall-log",
+      "digest": "038c05a443d1cfb751a5f72b9b577259d57e6f91e3d564246586579b640c0f53",
+      "type": "patch",
+      "summary": "When the Terminal window freezes for a second or more, Terminal's log now records it: how long the window was unresponsive and which screen was showing, at most one line a minute. This makes a frozen window possible to diagnose afterwards. Nothing leaves this machine.",
+      "sourceSha": "054567e1b0140ee9c33dd3819cbf497b1d85664f",
+      "identity": "terminal-renderer-stall-log:038c05a443d1cfb751a5f72b9b577259d57e6f91e3d564246586579b640c0f53"
     }
   ],
   "consumedIntentIds": [
