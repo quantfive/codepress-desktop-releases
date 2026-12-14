@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.687.2",
+    "prerelease": true,
+    "published_at": "2026-12-14T11:44:24Z",
+    "body": "See the assets to download this desktop release.\n\nTerminal updates now keep one PTY broker and the usual 6783 port instead of adding a broker and a port with each update. Idle Gemini Orchestrators let go of their processes and no longer start five extra Node helpers. Orchestrators with nothing owed or watched step out of memory until their next message. Closed tabs' leftover background processes are now cleaned up by default, even across an update.\n\nTerminal's window uses less CPU while agents stream, terminals print and automations run. Terminal output and heartbeats no longer wake every window listener, the Orchestrator view no longer redraws whole for the automations clock, an agent tab flipping between working and waiting re-reads the feed at most every 1.5 seconds, and the interaction recorder skips streaming transcripts, the plan canvas and hidden layers. While Orchestrator or Cloud is on screen, the hidden Terminal mode's tabs can be released like any other hidden terminal and are rebuilt when you come back.\n\n<!-- terminal-release-run: 49276795089 -->\n<!-- terminal-delivery: {\"key\":\"batch:f4084830853054d4c4d803f800bb468105dbcc6e\",\"sourceSha\":\"f4084830853054d4c4d803f800bb468105dbcc6e\",\"version\":\"1.687.2\",\"publicationDate\":\"2026-12-14T11:34:48.583Z\",\"releaseId\":\"481547290\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:f4084830853054d4c4d803f800bb468105dbcc6e\",\"sourceSha\":\"f4084830853054d4c4d803f800bb468105dbcc6e\",\"version\":\"1.687.2\",\"publicationDate\":\"2026-12-14T11:34:48.583Z\",\"releaseId\":\"481547290\",\"releaseCommitSha\":\"e2975d99668c19ffed9cff250174115bbd8dcbc9\"} -->"
+  },
+  {
     "tag_name": "v1.687.1",
     "prerelease": true,
     "published_at": "2026-12-14T11:26:12Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-10T01:59:52Z",
     "body": "See the assets to download this desktop release.\n\nTerminal now frees disk space it used to keep forever once work is finished: cloud-copy snapshots the cloud refused for good, handoff repository clones nothing uses any more, agent runner runtimes a newer runtime replaced, scratch files and clones the Orchestrator only inspected with its own tools in a landed project's folder, and old step dumps and logs in Terminal's private agy homes. Conversations, transcripts, uploads, plan pages and every file the thread links to are kept.\n\nNew worktrees on macOS (APFS) and on Linux filesystems that support reflinks now share disk blocks with a clean per-repository copy instead of writing every tracked file again, so each extra worktree takes almost no new disk space and is created several times faster. Other filesystems and Windows keep the plain Git checkout, and `CODEPRESS_WORKTREE_COW=0` turns the feature off.\n\n<!-- terminal-release-run: 48451370219 -->\n<!-- terminal-delivery: {\"key\":\"batch:194355d47fb42719145a0001f0e3ce6f79bd0716\",\"sourceSha\":\"194355d47fb42719145a0001f0e3ce6f79bd0716\",\"version\":\"1.668.0\",\"publicationDate\":\"2026-12-10T01:49:24.064Z\",\"releaseId\":\"476063316\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:194355d47fb42719145a0001f0e3ce6f79bd0716\",\"sourceSha\":\"194355d47fb42719145a0001f0e3ce6f79bd0716\",\"version\":\"1.668.0\",\"publicationDate\":\"2026-12-10T01:49:24.064Z\",\"releaseId\":\"476063316\",\"releaseCommitSha\":\"6c5e9d746843a1a5a54f4030386d2c86c729758a\"} -->"
-  },
-  {
-    "tag_name": "v1.667.2",
-    "prerelease": true,
-    "published_at": "2026-12-10T01:41:51Z",
-    "body": "See the assets to download this desktop release.\n\nAn Orchestrator project's session worktree, which its PM only reads, no longer starts a dependency install when it is created, and is released after 12 idle hours instead of 7 days (an archived project's once its grace period ends). The project's next PM turn recreates it from the default branch. Worktrees of a project's other repositories are released and recreated with it.\n\n<!-- terminal-release-run: 48448866218 -->\n<!-- terminal-delivery: {\"key\":\"batch:1becaed572311b2161d732175597402c379ea1ce\",\"sourceSha\":\"1becaed572311b2161d732175597402c379ea1ce\",\"version\":\"1.667.2\",\"publicationDate\":\"2026-12-10T01:30:43.894Z\",\"releaseId\":\"476050680\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:1becaed572311b2161d732175597402c379ea1ce\",\"sourceSha\":\"1becaed572311b2161d732175597402c379ea1ce\",\"version\":\"1.667.2\",\"publicationDate\":\"2026-12-10T01:30:43.894Z\",\"releaseId\":\"476050680\",\"releaseCommitSha\":\"cbafc9a3df2ffcb879d4a3437430c4c86ba6f584\"} -->"
   }
 ]
