@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "2755805e3e6f8486349af5217f8d3023eeffa04a",
+  "cursorSha": "865bb70bcb7d4338515fe3a359b604cd637ff98c",
   "highWaterVersion": "1.686.0",
   "rows": [
     {
@@ -241657,6 +241657,18 @@
       "sourceSha": "2755805e3e6f8486349af5217f8d3023eeffa04a",
       "sourcePackageVersion": "1.685.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "246e5af87176cba5bf6ea20af2b08c88e1f36e3e",
+      "sourcePackageVersion": "1.685.0",
+      "intentIds": [
+        "prompt-update-review-back-to-back:87472a5cceae3fcfe279c857e2c13b9deb4f293aee8a8a964ce4ff14a9ac9ede"
+      ]
+    },
+    {
+      "sourceSha": "865bb70bcb7d4338515fe3a359b604cd637ff98c",
+      "sourcePackageVersion": "1.685.0",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -259931,6 +259943,14 @@
       "summary": "Agents can now archive or unarchive up to 100 Orchestrator projects in one call, and pin, rename, pause or resume one, through the same actions as each project's ⋯ menu (`set_orchestrator_projects_archived`, `set_orchestrator_project_pinned`, `rename_orchestrator_project`, `set_orchestrator_project_paused`). An Orchestrator can act on other projects but never its own, and an Orchestrator's workers cannot use these tools. `list_orchestrators` can now find projects by age (`created_before`, `created_after`), by archived state and by pin, so \"archive my designing projects older than a week\" is one list call and one archive call.\n\nBehavior change: after an archive, the cleanup that stops the project's Orchestrator and workers now runs two projects at a time on each machine instead of all at once. The archive itself still applies right away; only the cleanup queues.",
       "sourceSha": "1c86ae4246846f1e6ad64204f0e13cee513e7cbf",
       "identity": "agent-project-menu-tools:cd929fc28944ce15448332a6d2eca07d992193a90aab02fda9ee3e37d0906626"
+    },
+    {
+      "id": "prompt-update-review-back-to-back",
+      "digest": "87472a5cceae3fcfe279c857e2c13b9deb4f293aee8a8a964ce4ff14a9ac9ede",
+      "type": "patch",
+      "summary": "Review on the Orchestrator prompt update notice now opens one session over every repository whose update needs a decision. A bar names them (on a phone it reads \"1 of N\"), Accept & next saves the one on screen and opens the next without closing, choices made on a repository not yet accepted are kept while moving between them, and the last one ends on a short summary with Close. Remind me later puts off only the repositories not yet accepted.",
+      "sourceSha": "246e5af87176cba5bf6ea20af2b08c88e1f36e3e",
+      "identity": "prompt-update-review-back-to-back:87472a5cceae3fcfe279c857e2c13b9deb4f293aee8a8a964ce4ff14a9ac9ede"
     }
   ],
   "consumedIntentIds": [
