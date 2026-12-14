@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.684.8",
+    "prerelease": true,
+    "published_at": "2026-12-14T00:52:58Z",
+    "body": "See the assets to download this desktop release.\n\nTerminal's background service uses less CPU while it sits idle. A project view that has not changed no longer lists skills from disk on every check, the feed reuses its rows until something changes, SQLite keeps its scratch work in memory instead of writing it to disk, and the saved tab list is written in a smaller compact format.\n\nFollow-up messages in cloud chats now reach the chat's agent through the backend for every model, not just Astra. If a message can't be delivered, its text and attachments come back to the composer so it can be sent again.\n\n<!-- terminal-release-run: 49186873238 -->\n<!-- terminal-delivery: {\"key\":\"batch:70add8add6d7f6d270245884d06cc7094ba6a55a\",\"sourceSha\":\"70add8add6d7f6d270245884d06cc7094ba6a55a\",\"version\":\"1.684.8\",\"publicationDate\":\"2026-12-14T00:43:52.940Z\",\"releaseId\":\"480958911\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:70add8add6d7f6d270245884d06cc7094ba6a55a\",\"sourceSha\":\"70add8add6d7f6d270245884d06cc7094ba6a55a\",\"version\":\"1.684.8\",\"publicationDate\":\"2026-12-14T00:43:52.940Z\",\"releaseId\":\"480958911\",\"releaseCommitSha\":\"a94b972158991f30437b68d17fa6581e492b7aa3\"} -->"
+  },
+  {
     "tag_name": "v1.684.7",
     "prerelease": true,
     "published_at": "2026-12-14T00:33:25Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-09T01:01:47Z",
     "body": "See the assets to download this desktop release.\n\nStaff Send to Fix can now send your annotations straight to a chat or project from your feed. The ▾ beside Send to Fix lists New Orchestrator first, then the chats and projects in My feed: no Terminal tabs, workers, Team rows, or anything archived or landed. Type in its filter to find an older chat by its title or by words from its messages. Picking a chat or project sends the marks there at once, as if you had typed them, with the snapshots attached, and Terminal shows that conversation. If that conversation already has an unsent message of yours, nothing is sent and your marks stay. The main Send to Fix button still opens a prefilled new Orchestrator. The popped-out toolbar has the same menu and grows to fit it while it is open.\n\n<!-- terminal-release-run: 48199419571 -->\n<!-- terminal-delivery: {\"key\":\"batch:992935780d1c675aeed61cdb38f5599734236ad3\",\"sourceSha\":\"992935780d1c675aeed61cdb38f5599734236ad3\",\"version\":\"1.662.0\",\"publicationDate\":\"2026-12-09T00:50:02.646Z\",\"releaseId\":\"474530352\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:992935780d1c675aeed61cdb38f5599734236ad3\",\"sourceSha\":\"992935780d1c675aeed61cdb38f5599734236ad3\",\"version\":\"1.662.0\",\"publicationDate\":\"2026-12-09T00:50:02.646Z\",\"releaseId\":\"474530352\",\"releaseCommitSha\":\"bb9948a988bcb42eb279af764201276a57d7d5b9\"} -->"
-  },
-  {
-    "tag_name": "v1.661.0",
-    "prerelease": false,
-    "published_at": "2026-12-09T00:16:09Z",
-    "body": "See the assets to download this desktop release.\n\nHome shows a Landed today section between Waiting on you and All projects: every project that landed since midnight, newest first, with its landing time and how many of its work items merged. Each row opens its project, and a long day shows five with \"Show all\".\n\n<!-- terminal-release-run: 48192412132 -->\n<!-- terminal-delivery: {\"key\":\"batch:eb8dfdee5a43823b9d16bc546953458d846b850a\",\"sourceSha\":\"eb8dfdee5a43823b9d16bc546953458d846b850a\",\"version\":\"1.661.0\",\"publicationDate\":\"2026-12-09T00:03:51.177Z\",\"releaseId\":\"474497174\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:eb8dfdee5a43823b9d16bc546953458d846b850a\",\"sourceSha\":\"eb8dfdee5a43823b9d16bc546953458d846b850a\",\"version\":\"1.661.0\",\"publicationDate\":\"2026-12-09T00:03:51.177Z\",\"releaseId\":\"474497174\",\"releaseCommitSha\":\"991108a4aee3c628e710082d535f044f9c6ec48d\"} -->"
   }
 ]
