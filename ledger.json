@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "a5ba2a1ec0096a9881cd035502b0974dfeb62666",
+  "cursorSha": "7aaa6f04bdf66ab18b95afb6eddbea2c557c51e0",
   "highWaterVersion": "1.684.25",
   "rows": [
     {
@@ -241396,6 +241396,13 @@
       "sourceSha": "a5ba2a1ec0096a9881cd035502b0974dfeb62666",
       "sourcePackageVersion": "1.684.25",
       "intentIds": []
+    },
+    {
+      "sourceSha": "7aaa6f04bdf66ab18b95afb6eddbea2c557c51e0",
+      "sourcePackageVersion": "1.684.25",
+      "intentIds": [
+        "repo-watchers-setup-and-map:202c421a9767158746ffbfbe4c6b88783fb1239eee552e00843adfa01ddd6dcd"
+      ]
     }
   ],
   "intents": [
@@ -259630,6 +259637,14 @@
       "summary": "Make plan canvas zoom smooth again (#30796): off a touch screen, a ⌘/Ctrl-wheel or trackpad pinch zoom is drawn on the canvas's transform once per animation frame and committed to React once it settles (150 ms with no more zoom, or at once on any other input), instead of re-rendering every page and toolbar on each wheel event. `usePanZoomInput` takes optional `view`, `heldZoom`, `onZoomDraw` and `zoomOutgrows` and returns `zooming` and `commitZoom`; `usePanZoomView`'s controller gains `heldZoom`, and its `update` commits a held zoom before it runs; `ZOOM_SETTLE_MS` is exported.",
       "sourceSha": "d42c3fa062f7e8f3768e8a643905db55e7ab6cf0",
       "identity": "plan-canvas-smooth-zoom:41f5a134c1ad7924c58f53c7289aa047c5516903f09ed4433a744d4e9eddee48"
+    },
+    {
+      "id": "repo-watchers-setup-and-map",
+      "digest": "202c421a9767158746ffbfbe4c6b88783fb1239eee552e00843adfa01ddd6dcd",
+      "type": "patch",
+      "summary": "Add the \"Watch a repository\" brief setup dialog and \"By repository\" grouping on Automations → Map when `local_repo_automations_enabled` is enabled.",
+      "sourceSha": "7aaa6f04bdf66ab18b95afb6eddbea2c557c51e0",
+      "identity": "repo-watchers-setup-and-map:202c421a9767158746ffbfbe4c6b88783fb1239eee552e00843adfa01ddd6dcd"
     }
   ],
   "consumedIntentIds": [
