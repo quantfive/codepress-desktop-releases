@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.684.25",
+    "prerelease": true,
+    "published_at": "2026-12-14T08:01:37Z",
+    "body": "See the assets to download this desktop release.\n\nThe Orchestrator's standing instructions now plan the cheapest proof for each acceptance criterion (cite or extend an existing test first, pick the lightest test tier, and design a new CI check as a zero-dependency, diff-scoped static script in an existing lint step with wall-clock and memory budgets), and its pull request review now sends back work that adds unneeded CI jobs, heavy per-test setup or unexplained CI cost growth.\n\nMake plan canvas zoom smooth again (#30796): off a touch screen, a ⌘/Ctrl-wheel or trackpad pinch zoom is drawn on the canvas's transform once per animation frame and committed to React once it settles (150 ms with no more zoom, or at once on any other input), instead of re-rendering every page and toolbar on each wheel event. `usePanZoomInput` takes optional `view`, `heldZoom`, `onZoomDraw` and `zoomOutgrows` and returns `zooming` and `commitZoom`; `usePanZoomView`'s controller gains `heldZoom`, and its `update` commits a held zoom before it runs; `ZOOM_SETTLE_MS` is exported.\n\n<!-- terminal-release-run: 49238305775 -->\n<!-- terminal-delivery: {\"key\":\"batch:5f03dcfa0f4aaa693fd1be452611f91d98b9e350\",\"sourceSha\":\"5f03dcfa0f4aaa693fd1be452611f91d98b9e350\",\"version\":\"1.684.25\",\"publicationDate\":\"2026-12-14T07:49:01.229Z\",\"releaseId\":\"481269648\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:5f03dcfa0f4aaa693fd1be452611f91d98b9e350\",\"sourceSha\":\"5f03dcfa0f4aaa693fd1be452611f91d98b9e350\",\"version\":\"1.684.25\",\"publicationDate\":\"2026-12-14T07:49:01.229Z\",\"releaseId\":\"481269648\",\"releaseCommitSha\":\"a4608fb0479c46f4671ef92277dcd04bac24b64a\"} -->"
+  },
+  {
     "tag_name": "v1.684.24",
     "prerelease": true,
     "published_at": "2026-12-14T07:39:17Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-09T23:07:25Z",
     "body": "See the assets to download this desktop release.\n\nCodex conversations whose tab, worker or project has ended no longer keep their MCP servers running on the shared Codex daemon. Terminal records which conversations each Codex tab holds, asks the daemon to let go of those whose tab is gone (also right after a restart), and, if one stays loaded with no live owner, stops only that conversation's MCP servers, so landing and finished-worker cleanup can remove the worktree and the uv cache is no longer locked. Not available on Windows, where Terminal does not use the shared Codex daemon.\n\nThe owner's Terminal can take a teammate's Start the build on a Team project. When the plan approval the teammate saw is still the open one, the build starts as the owner's own press would, and the thread line names the teammate. Nothing sends it yet.\n\n<!-- terminal-release-run: 48424655723 -->\n<!-- terminal-delivery: {\"key\":\"batch:d1935fbfe5d58c1112c8f373a02062110a151cb5\",\"sourceSha\":\"d1935fbfe5d58c1112c8f373a02062110a151cb5\",\"version\":\"1.666.2\",\"publicationDate\":\"2026-12-09T22:52:37.735Z\",\"releaseId\":\"475934077\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:d1935fbfe5d58c1112c8f373a02062110a151cb5\",\"sourceSha\":\"d1935fbfe5d58c1112c8f373a02062110a151cb5\",\"version\":\"1.666.2\",\"publicationDate\":\"2026-12-09T22:52:37.735Z\",\"releaseId\":\"475934077\",\"releaseCommitSha\":\"8af98f803c073bcf803eeb1a9f08b5646f30f4ba\"} -->"
-  },
-  {
-    "tag_name": "v1.666.1",
-    "prerelease": true,
-    "published_at": "2026-12-09T22:43:46Z",
-    "body": "See the assets to download this desktop release.\n\nSpeed up Terminal desktop startup by resolving window identity and saved mode synchronously on first paint, parallelizing startup IPCs, memoizing root contexts, sharing boot organization and settings reads, and deferring daemon CLI probes until after the first window sync.\n\n<!-- terminal-release-run: 48420435585 -->\n<!-- terminal-delivery: {\"key\":\"batch:3ad1fb7b6b9b045db8dbb18dba10785e278e94be\",\"sourceSha\":\"3ad1fb7b6b9b045db8dbb18dba10785e278e94be\",\"version\":\"1.666.1\",\"publicationDate\":\"2026-12-09T22:28:16.710Z\",\"releaseId\":\"475912333\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:3ad1fb7b6b9b045db8dbb18dba10785e278e94be\",\"sourceSha\":\"3ad1fb7b6b9b045db8dbb18dba10785e278e94be\",\"version\":\"1.666.1\",\"publicationDate\":\"2026-12-09T22:28:16.710Z\",\"releaseId\":\"475912333\",\"releaseCommitSha\":\"6f5348af9acbddb17bfd57b828cde6baa8bb8821\"} -->"
   }
 ]
