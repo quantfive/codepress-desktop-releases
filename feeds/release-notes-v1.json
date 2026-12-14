@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.684.19",
+    "prerelease": true,
+    "published_at": "2026-12-14T05:35:54Z",
+    "body": "See the assets to download this desktop release.\n\nWhile the window is hidden, the automations summary and a saved agent transcript no longer poll, and a running tool's elapsed clock and an agent card's watchdog clock stop ticking; each catches up as soon as the window is shown again.\n\n<!-- terminal-release-run: 49219165940 -->\n<!-- terminal-delivery: {\"key\":\"batch:b79858ab5d9f844f7c889855e8afd677d6109bd0\",\"sourceSha\":\"b79858ab5d9f844f7c889855e8afd677d6109bd0\",\"version\":\"1.684.19\",\"publicationDate\":\"2026-12-14T05:25:28.895Z\",\"releaseId\":\"481149735\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:b79858ab5d9f844f7c889855e8afd677d6109bd0\",\"sourceSha\":\"b79858ab5d9f844f7c889855e8afd677d6109bd0\",\"version\":\"1.684.19\",\"publicationDate\":\"2026-12-14T05:25:28.895Z\",\"releaseId\":\"481149735\",\"releaseCommitSha\":\"75ca8cd6d24b5ce40ef134ed54204a7a348c3083\"} -->"
+  },
+  {
     "tag_name": "v1.684.18",
     "prerelease": false,
     "published_at": "2026-12-14T04:59:41Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-09T19:53:23Z",
     "body": "See the assets to download this desktop release.\n\nSpeed up local agent-runner startup with metadata-only checkout identity verification, a version-scoped V8 compile-cache preload for owner spawns, and a bounded pre-dialed WebSocket pool in the loopback Redis shim.\n\nSpeed up local Orchestrator project opens by caching project skill scans with a short TTL, prioritizing interactive snapshot reads ahead of background feed/home polls in the snapshot worker, and inlining PM runtime status in the local snapshot response.\n\nA new chat or Orchestrator project now reads \"Starting…\" while it starts, with the working shimmer and a timer, wherever it runs. The thread, its list row and its header no longer name the machine during the start. A start that failed, or one another machine started that never synced here, still names the machine to check.\n\nSpeed up local chat worktree preparation by skipping redundant `git remote set-head` and fresh default-branch fetches, fetching only the default branch when stale, and logging per-step preparation timings.\n\n<!-- terminal-release-run: 48387353991 -->\n<!-- terminal-delivery: {\"key\":\"batch:2bd9aa7bd2694b4b257844fd769acd0b02cd40b2\",\"sourceSha\":\"2bd9aa7bd2694b4b257844fd769acd0b02cd40b2\",\"version\":\"1.664.9\",\"publicationDate\":\"2026-12-09T19:35:11.993Z\",\"releaseId\":\"475724901\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:2bd9aa7bd2694b4b257844fd769acd0b02cd40b2\",\"sourceSha\":\"2bd9aa7bd2694b4b257844fd769acd0b02cd40b2\",\"version\":\"1.664.9\",\"publicationDate\":\"2026-12-09T19:35:11.993Z\",\"releaseId\":\"475724901\",\"releaseCommitSha\":\"9f3dbc0db347075fe3778c89b589f443d86e0f15\"} -->"
-  },
-  {
-    "tag_name": "v1.664.7",
-    "prerelease": false,
-    "published_at": "2026-12-09T17:51:56Z",
-    "body": "See the assets to download this desktop release.\n\nA new App chat whose machine has to clone the repository first now says \"Cloning <repository> on <machine>…\" with the elapsed time and Cancel, keeps waiting while the clone runs, and starts the chat when it is ready. A failed clone says why in plain words, and the message goes back to the composer.\n\nA chat start that this machine answers \"still cloning\" no longer builds a chat worktree for that start. The clone keeps going and the retry still uses it. On a large repository, the start after the clone finishes no longer waits behind those extra worktree builds, and the machine is not left with a full worktree for every start that had to wait.\n\n<!-- terminal-release-run: 48363660951 -->\n<!-- terminal-delivery: {\"key\":\"batch:74bea6437e4f742215125214f729b0dd405cf1f7\",\"sourceSha\":\"74bea6437e4f742215125214f729b0dd405cf1f7\",\"version\":\"1.664.7\",\"publicationDate\":\"2026-12-09T17:36:55.896Z\",\"releaseId\":\"475585646\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:74bea6437e4f742215125214f729b0dd405cf1f7\",\"sourceSha\":\"74bea6437e4f742215125214f729b0dd405cf1f7\",\"version\":\"1.664.7\",\"publicationDate\":\"2026-12-09T17:36:55.896Z\",\"releaseId\":\"475585646\",\"releaseCommitSha\":\"4b446f4adbbfdf26acad474c5581156b089e095c\"} -->"
   }
 ]
