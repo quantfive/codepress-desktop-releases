@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "8c1c1c6efd0a5241362e0b7874cda5c1c0b58543",
+  "cursorSha": "d242f5ab63ce2743a3e4e6315fef0fa19d71ff4a",
   "highWaterVersion": "1.684.23",
   "rows": [
     {
@@ -241112,6 +241112,13 @@
       "sourceSha": "8c1c1c6efd0a5241362e0b7874cda5c1c0b58543",
       "sourcePackageVersion": "1.684.22",
       "intentIds": []
+    },
+    {
+      "sourceSha": "d242f5ab63ce2743a3e4e6315fef0fa19d71ff4a",
+      "sourcePackageVersion": "1.684.22",
+      "intentIds": [
+        "static-resting-status-dots:e9539cc6227e2a8deb4b0891d5bc97222a7f041db02a8615125b6169df8d63f5"
+      ]
     }
   ],
   "intents": [
@@ -259306,6 +259313,14 @@
       "summary": "A local Orchestrator or chat can attach files from this machine when it messages a teammate's Team chat, a project on a teammate's machine or a cloud Team project. Secret-looking files, files in CodePress's own data folder and missing files are refused before anything is sent. Messaging a teammate's cloud project with message_orchestrator now says to use message_team_chat at its team:orchestrator: address.",
       "sourceSha": "a835917f5fd27d2cb141411a45edd1c0282c16de",
       "identity": "local-team-chat-attachments:d314833bcdd31674fe6fa938da912d5d57b333ec209310903230cd4e107c078d"
+    },
+    {
+      "id": "static-resting-status-dots",
+      "digest": "e9539cc6227e2a8deb4b0891d5bc97222a7f041db02a8615125b6169df8d63f5",
+      "type": "patch",
+      "summary": "The Orchestrator's resting status dots (a live project's lamp, a running subagent, the working line, a running automation) are now still instead of pulsing, so the screen can rest while you read. The \"Starting…\" shimmer and loading spinners are unchanged.",
+      "sourceSha": "d242f5ab63ce2743a3e4e6315fef0fa19d71ff4a",
+      "identity": "static-resting-status-dots:e9539cc6227e2a8deb4b0891d5bc97222a7f041db02a8615125b6169df8d63f5"
     }
   ],
   "consumedIntentIds": [
