@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "459986b6e0b1280a68d33ffb3344a70dbc15573b",
+  "cursorSha": "9ab13d90c758fa6673c9172f0adb846be4bb3c76",
   "highWaterVersion": "1.695.5",
   "rows": [
     {
@@ -245808,6 +245808,13 @@
       "sourceSha": "459986b6e0b1280a68d33ffb3344a70dbc15573b",
       "sourcePackageVersion": "1.695.5",
       "intentIds": []
+    },
+    {
+      "sourceSha": "9ab13d90c758fa6673c9172f0adb846be4bb3c76",
+      "sourcePackageVersion": "1.695.5",
+      "intentIds": [
+        "github-stats-wrapped-detail:4e963224ceef36561dfa429233005e74589cbf3ad93a60a15cf0fb5562c225e9"
+      ]
     }
   ],
   "intents": [
@@ -264498,6 +264505,14 @@
       "summary": "Add Flow Map to the sidebar and command palette behind the organization `flow_map_enabled` flag, mount the full-bleed native Flow Map view, and handle \"Plan a change here\" handoff links into chat.",
       "sourceSha": "6d2c447276f1584bfb9daba64babb8b2cfbab12f",
       "identity": "flow-map-terminal-route:96c0a76a259a2a108fa13ae5ca129af2a2768be63f558463e93c058496214c9d"
+    },
+    {
+      "id": "github-stats-wrapped-detail",
+      "digest": "4e963224ceef36561dfa429233005e74589cbf3ad93a60a15cf0fb5562c225e9",
+      "type": "patch",
+      "summary": "The computer that collects shared GitHub stats now also records Code Wrapped detail for merged pull requests: head branch, who merged it, labels, milestone, file paths, commit headlines and co-authors, plus each repository's visibility, main language and releases. Pull requests synced earlier are filled in gradually, at most 400 GitHub API points per sync, and this work pauses whenever your GitHub API budget runs low. Stats totals do not change. Older backends without Code Wrapped detail see exactly the same collection as before.",
+      "sourceSha": "9ab13d90c758fa6673c9172f0adb846be4bb3c76",
+      "identity": "github-stats-wrapped-detail:4e963224ceef36561dfa429233005e74589cbf3ad93a60a15cf0fb5562c225e9"
     }
   ],
   "consumedIntentIds": [
