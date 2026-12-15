@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "c7ca36665649c6a58f0a79361a37d42755ad670f",
+  "cursorSha": "f48124a6221bccc00d77bc60dce7260e8a946513",
   "highWaterVersion": "1.691.5",
   "rows": [
     {
@@ -243667,6 +243667,13 @@
       "sourceSha": "c7ca36665649c6a58f0a79361a37d42755ad670f",
       "sourcePackageVersion": "1.691.5",
       "intentIds": []
+    },
+    {
+      "sourceSha": "f48124a6221bccc00d77bc60dce7260e8a946513",
+      "sourcePackageVersion": "1.691.5",
+      "intentIds": [
+        "owner-scope-instructions:33439fb9c157244796cc8607b7c71e35118a09dcd136746c2148bcea62544946"
+      ]
     }
   ],
   "intents": [
@@ -262149,6 +262156,14 @@
       "summary": "Agents can add, replace or remove one section of a repository's Orchestrator instructions with `update_repository_instructions({ sections })`, without resending the whole prompt document.",
       "sourceSha": "cb4a1feb0cd16b7c3de6443f5e8b66c7d9f0b960",
       "identity": "repository-instructions-sections:a6ab3ca7a66738ad0b2f5540eb543602cc7e5d0c7acae01c079d61296cb3968e"
+    },
+    {
+      "id": "owner-scope-instructions",
+      "digest": "33439fb9c157244796cc8607b7c71e35118a09dcd136746c2148bcea62544946",
+      "type": "patch",
+      "summary": "An Orchestrator whose Project folder is not a git repository, and whose GitHub checkouts in that folder all share one owner, now opens with that owner's `owner/*` repository instructions from its first turn instead of Terminal's defaults.",
+      "sourceSha": "f48124a6221bccc00d77bc60dce7260e8a946513",
+      "identity": "owner-scope-instructions:33439fb9c157244796cc8607b7c71e35118a09dcd136746c2148bcea62544946"
     }
   ],
   "consumedIntentIds": [
