@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "5c143d25ab7142979a07c3f794fe9b1da17cc681",
+  "cursorSha": "f21c4508444b8677a1efa5ec4e22944b9bb59279",
   "highWaterVersion": "1.694.0",
   "rows": [
     {
@@ -244922,6 +244922,13 @@
       "intentIds": [
         "designs-scratchpad-drafts:b1cc4395dca93a497955d03925cc26d77c067a8f9defe69ffe38c7b459358dbd"
       ]
+    },
+    {
+      "sourceSha": "f21c4508444b8677a1efa5ec4e22944b9bb59279",
+      "sourcePackageVersion": "1.693.1",
+      "intentIds": [
+        "hide-worker-check-row:e5b5bddbdc7c9c993731416beeeff7039db8d56be72f1c03400bfd4e75194c25"
+      ]
     }
   ],
   "intents": [
@@ -263524,6 +263531,14 @@
       "summary": "Designs: a Scratchpad below the published pages shows the drafts an agent is drawing on this machine, each reloading in place when it is saved. With nothing published yet, the Scratchpad is the design; with published pages, it starts folded to one line and remembers your choice for the session.",
       "sourceSha": "5c143d25ab7142979a07c3f794fe9b1da17cc681",
       "identity": "designs-scratchpad-drafts:b1cc4395dca93a497955d03925cc26d77c067a8f9defe69ffe38c7b459358dbd"
+    },
+    {
+      "id": "hide-worker-check-row",
+      "digest": "e5b5bddbdc7c9c993731416beeeff7039db8d56be72f1c03400bfd4e75194c25",
+      "type": "patch",
+      "summary": "The Orchestrator thread no longer draws a \"Checked an agent\" row above each worker check line. A check that was refused or failed keeps its row, marked failed.",
+      "sourceSha": "f21c4508444b8677a1efa5ec4e22944b9bb59279",
+      "identity": "hide-worker-check-row:e5b5bddbdc7c9c993731416beeeff7039db8d56be72f1c03400bfd4e75194c25"
     }
   ],
   "consumedIntentIds": [
