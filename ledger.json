@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "fb66332b3445b69d984905b3d0aeb837d067cfe2",
+  "cursorSha": "2607050e2f45a2f6d68f3c7064e0e1f3fe7c2529",
   "highWaterVersion": "1.695.6",
   "rows": [
     {
@@ -245895,6 +245895,18 @@
       "sourceSha": "fb66332b3445b69d984905b3d0aeb837d067cfe2",
       "sourcePackageVersion": "1.695.5",
       "intentIds": []
+    },
+    {
+      "sourceSha": "535ad001ec06db545ae7e4b48fa08817531e363c",
+      "sourcePackageVersion": "1.695.5",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "2607050e2f45a2f6d68f3c7064e0e1f3fe7c2529",
+      "sourcePackageVersion": "1.695.5",
+      "intentIds": [
+        "orchestrator-host-publication:3fd90ab063e469b2b35912b6e8943b297a0c014beb143227dc6f7a79edf1ab9d"
+      ]
     }
   ],
   "intents": [
@@ -264593,6 +264605,14 @@
       "summary": "The computer that collects shared GitHub stats now also records Code Wrapped detail for merged pull requests: head branch, who merged it, labels, milestone, file paths, commit headlines and co-authors, plus each repository's visibility, main language and releases. Pull requests synced earlier are filled in gradually, at most 400 GitHub API points per sync, and this work pauses whenever your GitHub API budget runs low. Stats totals do not change. Older backends without Code Wrapped detail see exactly the same collection as before.",
       "sourceSha": "9ab13d90c758fa6673c9172f0adb846be4bb3c76",
       "identity": "github-stats-wrapped-detail:4e963224ceef36561dfa429233005e74589cbf3ad93a60a15cf0fb5562c225e9"
+    },
+    {
+      "id": "orchestrator-host-publication",
+      "digest": "3fd90ab063e469b2b35912b6e8943b297a0c014beb143227dc6f7a79edf1ab9d",
+      "type": "patch",
+      "summary": "Fix a startup race that could close the newly selected Orchestrator host before a window could connect.",
+      "sourceSha": "2607050e2f45a2f6d68f3c7064e0e1f3fe7c2529",
+      "identity": "orchestrator-host-publication:3fd90ab063e469b2b35912b6e8943b297a0c014beb143227dc6f7a79edf1ab9d"
     }
   ],
   "consumedIntentIds": [
