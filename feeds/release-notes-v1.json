@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.694.0",
+    "prerelease": true,
+    "published_at": "2026-12-15T06:55:43Z",
+    "body": "See the assets to download this desktop release.\n\nOrchestrator store: the fresh-schema fingerprint now includes the draft pages table, so a file stamped before it runs the open pass again.\n\nDesigns: a Scratchpad below the published pages shows the drafts an agent is drawing on this machine, each reloading in place when it is saved. With nothing published yet, the Scratchpad is the design; with published pages, it starts folded to one line and remembers your choice for the session.\n\n<!-- terminal-release-run: 49481636777 -->\n<!-- terminal-delivery: {\"key\":\"batch:5c143d25ab7142979a07c3f794fe9b1da17cc681\",\"sourceSha\":\"5c143d25ab7142979a07c3f794fe9b1da17cc681\",\"version\":\"1.694.0\",\"publicationDate\":\"2026-12-15T06:44:18.376Z\",\"releaseId\":\"482788639\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:5c143d25ab7142979a07c3f794fe9b1da17cc681\",\"sourceSha\":\"5c143d25ab7142979a07c3f794fe9b1da17cc681\",\"version\":\"1.694.0\",\"publicationDate\":\"2026-12-15T06:44:18.376Z\",\"releaseId\":\"482788639\",\"releaseCommitSha\":\"9746bb9ddc1d452a00bec39b63dd0b15a957c7ab\"} -->"
+  },
+  {
     "tag_name": "v1.693.1",
     "prerelease": false,
     "published_at": "2026-12-15T06:18:35Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-11T09:24:16Z",
     "body": "See the assets to download this desktop release.\n\nOn a shared machine, a teammate's window now shows the Designs tab for their own projects: the pages their Orchestrator published load from their own Orchestrator on that machine, read from CodePress as the teammate. Someone a teammate shared a project with can view its designs too.\n\n<!-- terminal-release-run: 48752244314 -->\n<!-- terminal-delivery: {\"key\":\"batch:a76cd209fd766947b376fb13c649139839e770de\",\"sourceSha\":\"a76cd209fd766947b376fb13c649139839e770de\",\"version\":\"1.674.12\",\"publicationDate\":\"2026-12-11T09:15:29.457Z\",\"releaseId\":\"477938409\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:a76cd209fd766947b376fb13c649139839e770de\",\"sourceSha\":\"a76cd209fd766947b376fb13c649139839e770de\",\"version\":\"1.674.12\",\"publicationDate\":\"2026-12-11T09:15:29.457Z\",\"releaseId\":\"477938409\",\"releaseCommitSha\":\"049703ea64ef5b1a3137e1ca8cb3c036ea56eaaa\"} -->"
-  },
-  {
-    "tag_name": "v1.674.11",
-    "prerelease": false,
-    "published_at": "2026-12-11T08:52:15Z",
-    "body": "See the assets to download this desktop release.\n\nSigning in again with `codepress-terminal login` on a headless machine keeps the machine's device id: login now enrolls as the device id the data folder already has (with a new key you approve), so Team and Personal accounts activate after a re-login instead of being refused with \"can only mint credentials for its own device\". A backend that does not support this, or a machine whose hardware id can't be read, signs in the older way and says why. A refused account lease now logs its route and the device id it sent.\n\n<!-- terminal-release-run: 48747082474 -->\n<!-- terminal-delivery: {\"key\":\"batch:670578438443261f0883110ad87f7fca291738dd\",\"sourceSha\":\"670578438443261f0883110ad87f7fca291738dd\",\"version\":\"1.674.11\",\"publicationDate\":\"2026-12-11T08:41:55.008Z\",\"releaseId\":\"477898091\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:670578438443261f0883110ad87f7fca291738dd\",\"sourceSha\":\"670578438443261f0883110ad87f7fca291738dd\",\"version\":\"1.674.11\",\"publicationDate\":\"2026-12-11T08:41:55.008Z\",\"releaseId\":\"477898091\",\"releaseCommitSha\":\"16c34d52fccf9938acfa4d8643f4c8c72010ede5\"} -->"
   }
 ]
