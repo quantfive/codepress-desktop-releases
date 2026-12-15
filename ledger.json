@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "6f9a6b8585d26118fa6af4d0a7c7d644952523ee",
+  "cursorSha": "cd2359e5832a19122c39ed6faca66b5de607a7c5",
   "highWaterVersion": "1.694.1",
   "rows": [
     {
@@ -245058,6 +245058,13 @@
       "sourceSha": "6f9a6b8585d26118fa6af4d0a7c7d644952523ee",
       "sourcePackageVersion": "1.694.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "cd2359e5832a19122c39ed6faca66b5de607a7c5",
+      "sourcePackageVersion": "1.694.1",
+      "intentIds": [
+        "phase-usage-rings:0aecc0acf10b5ceba3276c35b5b49f52e88deac53aa657a25a8ee5e3e5ff2ede"
+      ]
     }
   ],
   "intents": [
@@ -263676,6 +263683,14 @@
       "summary": "The Orchestrator now registers each mockup and plan page as a draft before drawing it, so you watch the design form in the Scratchpad before it is published.",
       "sourceSha": "17ddc058ef730e4521a5638559b830283207e19b",
       "identity": "orchestrator-drafts-in-scratchpad:a731b5014ed064063d8b5f0fd5ac9f52f79beec79738b546745765d7f228450a"
+    },
+    {
+      "id": "phase-usage-rings",
+      "digest": "0aecc0acf10b5ceba3276c35b5b49f52e88deac53aa657a25a8ee5e3e5ff2ede",
+      "type": "patch",
+      "summary": "The Orchestrator model chip now shows each phase’s subscription limit in a ring. Hover or focus the chip to see its model, usage, reset time, and confirmed subscription email.",
+      "sourceSha": "cd2359e5832a19122c39ed6faca66b5de607a7c5",
+      "identity": "phase-usage-rings:0aecc0acf10b5ceba3276c35b5b49f52e88deac53aa657a25a8ee5e3e5ff2ede"
     }
   ],
   "consumedIntentIds": [
