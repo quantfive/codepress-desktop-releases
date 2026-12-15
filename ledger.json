@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "ef8bb4f3cd4d2e38384170938d42eda4edab78db",
-  "highWaterVersion": "1.692.1",
+  "highWaterVersion": "1.693.0",
   "rows": [
     {
       "schemaVersion": 1,
@@ -132433,6 +132433,49 @@
           "runId": "49462560169",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:ef8bb4f3cd4d2e38384170938d42eda4edab78db",
+      "kind": "main",
+      "sequence": 3096,
+      "sourceSha": "ef8bb4f3cd4d2e38384170938d42eda4edab78db",
+      "sourcePackageVersion": "1.692.1",
+      "version": "1.693.0",
+      "batch": {
+        "intentIds": [
+          "orchestrator-draft-pages:ee3bc7eeb34ee0351de942397d5837529ee9c37d6a909f6e78ffa966ece62002"
+        ],
+        "notesIntentIds": [
+          "orchestrator-draft-pages:ee3bc7eeb34ee0351de942397d5837529ee9c37d6a909f6e78ffa966ece62002"
+        ],
+        "throughSourceSha": "ef8bb4f3cd4d2e38384170938d42eda4edab78db",
+        "previousThroughSourceSha": "ae220e28504659352cf50175139eaecc3a52aea6",
+        "baselineVersion": "1.692.1",
+        "type": "minor"
+      },
+      "publicationDate": "2026-12-15T05:40:05.355Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "49472686229",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-16T05:39:44.395Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -265568,7 +265611,8 @@
     "simulator-live-pool:ff51bebc0b03902408405e04d7aa52841dec265a8dfe2bac96cffd148367905b",
     "unified-multi-repo-rules-ui:4d3cc6bdc4b481eb4fadf8b73d3efa293eea711ea6931ecd82c3fa278e1b3444",
     "cpu-null-busy-overload:74171aa4e3129abc75e85c1e78f6eee41cbe33d000ec8afc983d59017b98ba86",
-    "terminal-interactions-sdk-1-6-1:4d9520c2426aa046c77c9421c93259b57f663ec5131fcd635cd3369fa6797c35"
+    "terminal-interactions-sdk-1-6-1:4d9520c2426aa046c77c9421c93259b57f663ec5131fcd635cd3369fa6797c35",
+    "orchestrator-draft-pages:ee3bc7eeb34ee0351de942397d5837529ee9c37d6a909f6e78ffa966ece62002"
   ],
-  "consumedThroughSha": "ae220e28504659352cf50175139eaecc3a52aea6"
+  "consumedThroughSha": "ef8bb4f3cd4d2e38384170938d42eda4edab78db"
 }
