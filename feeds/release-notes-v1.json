@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.691.10",
+    "prerelease": true,
+    "published_at": "2026-12-15T02:49:30Z",
+    "body": "See the assets to download this desktop release.\n\nClicking CodePress settings links in Orchestrator posts, live turns, Dock asks, landing summaries, local chats, and subagent views now opens Settings directly on the target section, tab, provider tab, or focus block instead of launching the external browser. External links continue opening in the system browser.\n\n<!-- terminal-release-run: 49448021198 -->\n<!-- terminal-delivery: {\"key\":\"batch:cdf4b922a99f237de95b7899d69edb5fc9ec91ae\",\"sourceSha\":\"cdf4b922a99f237de95b7899d69edb5fc9ec91ae\",\"version\":\"1.691.10\",\"publicationDate\":\"2026-12-15T02:36:48.272Z\",\"releaseId\":\"482595784\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:cdf4b922a99f237de95b7899d69edb5fc9ec91ae\",\"sourceSha\":\"cdf4b922a99f237de95b7899d69edb5fc9ec91ae\",\"version\":\"1.691.10\",\"publicationDate\":\"2026-12-15T02:36:48.272Z\",\"releaseId\":\"482595784\",\"releaseCommitSha\":\"aafb595b79df65132d6ea3698fbd6569184608d4\"} -->"
+  },
+  {
     "tag_name": "v1.691.9",
     "prerelease": true,
     "published_at": "2026-12-15T02:22:24Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-11T06:17:10Z",
     "body": "See the assets to download this desktop release.\n\nTerminal's background service stays responsive while it checks which processes use a folder: it reads the machine's open-file list in short slices instead of one long block, finished-project cleanup removes up to four folders at once and shares those checks between them, connections that arrive together are identified with one `lsof`, and old records of stopped Orchestrator hosts are pruned to the newest 16.\n\n<!-- terminal-release-run: 48725366799 -->\n<!-- terminal-delivery: {\"key\":\"batch:8ff03c10e231bbebc3c0ccdb7f40dbe6c21397b9\",\"sourceSha\":\"8ff03c10e231bbebc3c0ccdb7f40dbe6c21397b9\",\"version\":\"1.674.6\",\"publicationDate\":\"2026-12-11T06:04:43.486Z\",\"releaseId\":\"477743305\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:8ff03c10e231bbebc3c0ccdb7f40dbe6c21397b9\",\"sourceSha\":\"8ff03c10e231bbebc3c0ccdb7f40dbe6c21397b9\",\"version\":\"1.674.6\",\"publicationDate\":\"2026-12-11T06:04:43.486Z\",\"releaseId\":\"477743305\",\"releaseCommitSha\":\"5ae44a6fa2e960892d3c6993d5554c6c176bd4f0\"} -->"
-  },
-  {
-    "tag_name": "v1.674.5",
-    "prerelease": false,
-    "published_at": "2026-12-11T05:26:51Z",
-    "body": "See the assets to download this desktop release.\n\nDownload saves the file again after a window's connection to the app falls back to its backup channel, which used to make every Download in that window fail until a restart. A download that still fails now says why on its error line and is written to Terminal's log.\n\nThe feed loads faster at launch: a desktop window waits for its local server before reading the feed instead of sending reads that fail, tab and card changes no longer cancel the feed read that is still loading (they refresh once after it lands), and opening onto Projects or Chats reuses the read the app already started at launch instead of asking for All a second time.\n\nThe Terminal window appears sooner at launch: it no longer waits hidden while the background service is checked and the updated runtime is linked, which now happen after the window is on screen. The shell's health checks of its own sessions server reuse one connection instead of opening a new one each time, and ignore any system HTTP proxy.\n\nTyping in the Orchestrator composer and clicking anywhere in Terminal no longer re-render the whole thread, and the file editor's language features and the desktop views load only when first opened, so the window starts with less code.\n\n<!-- terminal-release-run: 48718695251 -->\n<!-- terminal-delivery: {\"key\":\"batch:cd3c5e615b9217d552bd2ce48724547e0c29987a\",\"sourceSha\":\"cd3c5e615b9217d552bd2ce48724547e0c29987a\",\"version\":\"1.674.5\",\"publicationDate\":\"2026-12-11T05:11:41.856Z\",\"releaseId\":\"477707928\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:cd3c5e615b9217d552bd2ce48724547e0c29987a\",\"sourceSha\":\"cd3c5e615b9217d552bd2ce48724547e0c29987a\",\"version\":\"1.674.5\",\"publicationDate\":\"2026-12-11T05:11:41.856Z\",\"releaseId\":\"477707928\",\"releaseCommitSha\":\"eefa632ef8b152cb70ce6bcf327fad220a7fef16\"} -->"
   }
 ]
