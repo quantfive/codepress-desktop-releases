@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.694.3",
+    "prerelease": true,
+    "published_at": "2026-12-15T08:30:26Z",
+    "body": "See the assets to download this desktop release.\n\nUpdate the bundled Claude Agent SDK to 0.3.347.\n\nTerminal is now built with Vite 7.3.8, which fixes CVE-2026-140097 in the Vite development server.\n\n<!-- terminal-release-run: 49495465137 -->\n<!-- terminal-delivery: {\"key\":\"batch:01fd7446a1b15ab537731ad398affd40ef6f5170\",\"sourceSha\":\"01fd7446a1b15ab537731ad398affd40ef6f5170\",\"version\":\"1.694.3\",\"publicationDate\":\"2026-12-15T08:15:37.365Z\",\"releaseId\":\"482877102\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:01fd7446a1b15ab537731ad398affd40ef6f5170\",\"sourceSha\":\"01fd7446a1b15ab537731ad398affd40ef6f5170\",\"version\":\"1.694.3\",\"publicationDate\":\"2026-12-15T08:15:37.365Z\",\"releaseId\":\"482877102\",\"releaseCommitSha\":\"fb647a6ca26119d47b74a561adc8724d51ccb272\"} -->"
+  },
+  {
     "tag_name": "v1.694.2",
     "prerelease": true,
     "published_at": "2026-12-15T08:01:34Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-11T11:15:36Z",
     "body": "See the assets to download this desktop release.\n\nNew chat in Chat mode can now run on CodePress Cloud. Runs on lists Cloud right after This machine; with Cloud picked, Send starts a cloud chat and shows \"Starting…\", then opens the chat in place and lists it under Chats. Terminal remembers the Cloud pick like your other Runs on picks. Files are uploaded before the chat starts. Files over the Cloud limit, and @mentions the cloud can't read (Terminal tabs, files on this machine, chats that live only on a machine), are refused before anything is sent, and your draft is kept. A workspace with no paying access shows Cloud · Needs a card, starts nothing, and keeps the draft. The usage ring shows your Cloud subscription for the chat's model.\n\n<!-- terminal-release-run: 48769939853 -->\n<!-- terminal-delivery: {\"key\":\"batch:abe6ce24e6d61858df6103fe2bfdc0dc43949f64\",\"sourceSha\":\"abe6ce24e6d61858df6103fe2bfdc0dc43949f64\",\"version\":\"1.674.15\",\"publicationDate\":\"2026-12-11T11:07:09.649Z\",\"releaseId\":\"478055909\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:abe6ce24e6d61858df6103fe2bfdc0dc43949f64\",\"sourceSha\":\"abe6ce24e6d61858df6103fe2bfdc0dc43949f64\",\"version\":\"1.674.15\",\"publicationDate\":\"2026-12-11T11:07:09.649Z\",\"releaseId\":\"478055909\",\"releaseCommitSha\":\"9174ee5fa7a2db8c5a4ea3be8ec07c0c23ada4cd\"} -->"
-  },
-  {
-    "tag_name": "v1.674.14",
-    "prerelease": true,
-    "published_at": "2026-12-11T10:58:40Z",
-    "body": "See the assets to download this desktop release.\n\nOn a headless machine, `codepress-terminal login` signs in again as the machine its Terminal service already is: an enrolled config dir keeps its machine id and key instead of refusing. Login, logout and status run without `--config-dir` use the service's own config dir and say so. A different `--config-dir` on the same data folder is refused for login and logout, so they can't sign in for another machine or clear the service's tunnel.\n\n<!-- terminal-release-run: 48767367295 -->\n<!-- terminal-delivery: {\"key\":\"batch:8c8a9f33a0a328109cd54908883994fdd94291ce\",\"sourceSha\":\"8c8a9f33a0a328109cd54908883994fdd94291ce\",\"version\":\"1.674.14\",\"publicationDate\":\"2026-12-11T10:50:24.967Z\",\"releaseId\":\"478038637\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:8c8a9f33a0a328109cd54908883994fdd94291ce\",\"sourceSha\":\"8c8a9f33a0a328109cd54908883994fdd94291ce\",\"version\":\"1.674.14\",\"publicationDate\":\"2026-12-11T10:50:24.967Z\",\"releaseId\":\"478038637\",\"releaseCommitSha\":\"d3f1f2e197d24a242874d06dd6d97100695b5136\"} -->"
   }
 ]
