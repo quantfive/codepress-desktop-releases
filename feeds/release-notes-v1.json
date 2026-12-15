@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.695.3",
+    "prerelease": true,
+    "published_at": "2026-12-15T10:39:56Z",
+    "body": "See the assets to download this desktop release.\n\nAgents can write a Code Wrapped stats export for a year with the `export_github_stats_for_wrapped` tool. The code-wrapped skill reads the file with `collect --stats-export`, so it needs no GitHub calls. The file is written only to this machine, with owner-only permissions, and the tool answers with counts and dates only.\n\n<!-- terminal-release-run: 49518570685 -->\n<!-- terminal-delivery: {\"key\":\"batch:6be4a411f283cd025aca51e906845ba733a924e9\",\"sourceSha\":\"6be4a411f283cd025aca51e906845ba733a924e9\",\"version\":\"1.695.3\",\"publicationDate\":\"2026-12-15T10:27:22.869Z\",\"releaseId\":\"483042251\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:6be4a411f283cd025aca51e906845ba733a924e9\",\"sourceSha\":\"6be4a411f283cd025aca51e906845ba733a924e9\",\"version\":\"1.695.3\",\"publicationDate\":\"2026-12-15T10:27:22.869Z\",\"releaseId\":\"483042251\",\"releaseCommitSha\":\"b4bb6e68755d59ac1079161b4737133464d88041\"} -->"
+  },
+  {
     "tag_name": "v1.695.2",
     "prerelease": true,
     "published_at": "2026-12-15T10:19:39Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-11T18:09:53Z",
     "body": "See the assets to download this desktop release.\n\nStarting a new chat or project no longer briefly shows the gray loading bars between your first message and the real thread. This holds on this machine and in Cloud. Your message and \"Starting…\" now stay up until the thread can show it, even when a refresh of the list briefly leaves out the new chat, or a new Cloud chat takes a moment to connect. If a new chat on this machine fails its first read, the thread now says why instead of staying on \"Starting…\".\n\n<!-- terminal-release-run: 48842284411 -->\n<!-- terminal-delivery: {\"key\":\"batch:da6d97197a90963af20667ef967c2cce9e0c9e15\",\"sourceSha\":\"da6d97197a90963af20667ef967c2cce9e0c9e15\",\"version\":\"1.674.19\",\"publicationDate\":\"2026-12-11T17:59:54.508Z\",\"releaseId\":\"478635530\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:da6d97197a90963af20667ef967c2cce9e0c9e15\",\"sourceSha\":\"da6d97197a90963af20667ef967c2cce9e0c9e15\",\"version\":\"1.674.19\",\"publicationDate\":\"2026-12-11T17:59:54.508Z\",\"releaseId\":\"478635530\",\"releaseCommitSha\":\"3cd934389dd94fd0c4579b054efc145a81238454\"} -->"
-  },
-  {
-    "tag_name": "v1.674.18",
-    "prerelease": false,
-    "published_at": "2026-12-11T16:59:37Z",
-    "body": "See the assets to download this desktop release.\n\nA chat start refused while its worktree was being created no longer leaves a half-written worktree behind on Windows: Terminal removes the refused chat's own folder and its git registration even when git was stopped before it finished writing them.\n\n<!-- terminal-release-run: 48829425064 -->\n<!-- terminal-delivery: {\"key\":\"batch:5678f896aa706240ad1bd6c58c4f12820e35e24c\",\"sourceSha\":\"5678f896aa706240ad1bd6c58c4f12820e35e24c\",\"version\":\"1.674.18\",\"publicationDate\":\"2026-12-11T16:50:46.580Z\",\"releaseId\":\"478524619\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:5678f896aa706240ad1bd6c58c4f12820e35e24c\",\"sourceSha\":\"5678f896aa706240ad1bd6c58c4f12820e35e24c\",\"version\":\"1.674.18\",\"publicationDate\":\"2026-12-11T16:50:46.580Z\",\"releaseId\":\"478524619\",\"releaseCommitSha\":\"4d3c023a39572da5ab25575812f6f2a09079092a\"} -->"
   }
 ]
