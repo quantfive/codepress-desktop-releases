@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "fc2c2033cc49a3865cf79e5a93b0cc2936873a46",
-  "highWaterVersion": "1.693.0",
+  "highWaterVersion": "1.693.1",
   "rows": [
     {
       "schemaVersion": 1,
@@ -132472,6 +132472,49 @@
           "runId": "49472686229",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:fc2c2033cc49a3865cf79e5a93b0cc2936873a46",
+      "kind": "main",
+      "sequence": 3097,
+      "sourceSha": "fc2c2033cc49a3865cf79e5a93b0cc2936873a46",
+      "sourcePackageVersion": "1.693.0",
+      "version": "1.693.1",
+      "batch": {
+        "intentIds": [
+          "agent-prompts-clickable-settings-links:dcc9f772843da9bb3d70a63eb34ac88055c9881234c4204c1346ee282831f72e"
+        ],
+        "notesIntentIds": [
+          "agent-prompts-clickable-settings-links:dcc9f772843da9bb3d70a63eb34ac88055c9881234c4204c1346ee282831f72e"
+        ],
+        "throughSourceSha": "fc2c2033cc49a3865cf79e5a93b0cc2936873a46",
+        "previousThroughSourceSha": "ef8bb4f3cd4d2e38384170938d42eda4edab78db",
+        "baselineVersion": "1.693.0",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-15T06:06:11.171Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "49476286734",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-16T06:05:59.384Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -265681,7 +265724,8 @@
     "unified-multi-repo-rules-ui:4d3cc6bdc4b481eb4fadf8b73d3efa293eea711ea6931ecd82c3fa278e1b3444",
     "cpu-null-busy-overload:74171aa4e3129abc75e85c1e78f6eee41cbe33d000ec8afc983d59017b98ba86",
     "terminal-interactions-sdk-1-6-1:4d9520c2426aa046c77c9421c93259b57f663ec5131fcd635cd3369fa6797c35",
-    "orchestrator-draft-pages:ee3bc7eeb34ee0351de942397d5837529ee9c37d6a909f6e78ffa966ece62002"
+    "orchestrator-draft-pages:ee3bc7eeb34ee0351de942397d5837529ee9c37d6a909f6e78ffa966ece62002",
+    "agent-prompts-clickable-settings-links:dcc9f772843da9bb3d70a63eb34ac88055c9881234c4204c1346ee282831f72e"
   ],
-  "consumedThroughSha": "ef8bb4f3cd4d2e38384170938d42eda4edab78db"
+  "consumedThroughSha": "fc2c2033cc49a3865cf79e5a93b0cc2936873a46"
 }
