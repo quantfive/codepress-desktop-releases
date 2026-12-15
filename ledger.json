@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "b9b8635f6716078c9e17c88001728cd773ce2956",
+  "cursorSha": "086187113491018ba3dfa6f99e84d9477564a143",
   "highWaterVersion": "1.694.3",
   "rows": [
     {
@@ -245251,6 +245251,13 @@
       "sourceSha": "b9b8635f6716078c9e17c88001728cd773ce2956",
       "sourcePackageVersion": "1.694.3",
       "intentIds": []
+    },
+    {
+      "sourceSha": "086187113491018ba3dfa6f99e84d9477564a143",
+      "sourcePackageVersion": "1.694.3",
+      "intentIds": [
+        "talk-to-computer-agents-threads:6223a25668b88a7d5f722014effb02df1fe70996c2a8ad51c5e33efb302d6723"
+      ]
     }
   ],
   "intents": [
@@ -263893,6 +263900,14 @@
       "summary": "Terminal is now built with Vite 7.3.8, which fixes CVE-2026-140097 in the Vite development server.",
       "sourceSha": "01fd7446a1b15ab537731ad398affd40ef6f5170",
       "identity": "vite-cve-2026-140097:45f0abab344da740c20116e93dd9533f605ea56fecec0af2e96149cd1f105784"
+    },
+    {
+      "id": "talk-to-computer-agents-threads",
+      "digest": "6223a25668b88a7d5f722014effb02df1fe70996c2a8ad51c5e33efb302d6723",
+      "type": "minor",
+      "summary": "Talk to your computer sessions now show in the Agents tab as threads, on this machine only. Each row reads \"Talk to your computer · This machine\", has a live dot while the session runs, and sorts into Working, Today, Yesterday or Earlier. Opening a row shows what you said, the model's replies, each step it took, \"What it sees now\" at one frame a second, and any held action's review card with \"Send now\" and \"Don’t send\". A bar above the composer shows the session's time, Mute, and Stop (Esc Esc). It also says whether the model is acting, waiting for your review, paused because you took over, or acting in another app. Type into the composer to tell the session what to do, or to start a new session from a stopped thread. The Stop pill's \"Open in Agents\" opens the session's thread, and Archive on a stopped thread deletes its record. These threads never appear on Team, on the web or on the phone. Not available on Linux or Windows, like Talk to your computer itself.",
+      "sourceSha": "086187113491018ba3dfa6f99e84d9477564a143",
+      "identity": "talk-to-computer-agents-threads:6223a25668b88a7d5f722014effb02df1fe70996c2a8ad51c5e33efb302d6723"
     }
   ],
   "consumedIntentIds": [
