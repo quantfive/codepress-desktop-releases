@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "a2035345f1f74fdc9fdf748432924c9cff9509ee",
+  "cursorSha": "cbed4b74a4f34542898376a7b54a3ad57c50d1bf",
   "highWaterVersion": "1.695.2",
   "rows": [
     {
@@ -245534,6 +245534,13 @@
       "sourceSha": "a2035345f1f74fdc9fdf748432924c9cff9509ee",
       "sourcePackageVersion": "1.695.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "cbed4b74a4f34542898376a7b54a3ad57c50d1bf",
+      "sourcePackageVersion": "1.695.1",
+      "intentIds": [
+        "github-stats-wrapped-export:4b246b103027f3079422bda2e27f7996c13bd62149930d8c8ea94970cbf5b3b7"
+      ]
     }
   ],
   "intents": [
@@ -264200,6 +264207,14 @@
       "summary": "Send up to 100 files in one message to a Synced chat on another machine, bounded by size as before. Too many files is said before anything uploads, and a refused send names its real reason; only a project that is really Local only is called Local only.",
       "sourceSha": "2b968066d14f51427ea6e28fcf26ae48c4c1193c",
       "identity": "synced-chat-hundred-files:22a6eebc68af3fdf05a8f38e31bcc9e41647035192578f3d6c02458552a07d36"
+    },
+    {
+      "id": "github-stats-wrapped-export",
+      "digest": "4b246b103027f3079422bda2e27f7996c13bd62149930d8c8ea94970cbf5b3b7",
+      "type": "patch",
+      "summary": "Agents can write a Code Wrapped stats export for a year with the `export_github_stats_for_wrapped` tool. The code-wrapped skill reads the file with `collect --stats-export`, so it needs no GitHub calls. The file is written only to this machine, with owner-only permissions, and the tool answers with counts and dates only.",
+      "sourceSha": "cbed4b74a4f34542898376a7b54a3ad57c50d1bf",
+      "identity": "github-stats-wrapped-export:4b246b103027f3079422bda2e27f7996c13bd62149930d8c8ea94970cbf5b3b7"
     }
   ],
   "consumedIntentIds": [
