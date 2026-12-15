@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "f672eebdfacec47bf86453136c21bbf1001d18ad",
+  "cursorSha": "f804a6eea2694570c57fac204fc945a110c14deb",
   "highWaterVersion": "1.693.0",
   "rows": [
     {
@@ -244734,6 +244734,13 @@
       "sourceSha": "f672eebdfacec47bf86453136c21bbf1001d18ad",
       "sourcePackageVersion": "1.692.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "f804a6eea2694570c57fac204fc945a110c14deb",
+      "sourcePackageVersion": "1.692.1",
+      "intentIds": [
+        "agent-prompts-clickable-settings-links:dcc9f772843da9bb3d70a63eb34ac88055c9881234c4204c1346ee282831f72e"
+      ]
     }
   ],
   "intents": [
@@ -263312,6 +263319,14 @@
       "summary": "Orchestrators can now register an HTML file on this machine as a draft page: Terminal watches the file and serves it to the Designs tab on every save, without uploading it or adding a line to the thread.",
       "sourceSha": "ef8bb4f3cd4d2e38384170938d42eda4edab78db",
       "identity": "orchestrator-draft-pages:ee3bc7eeb34ee0351de942397d5837529ee9c37d6a909f6e78ffa966ece62002"
+    },
+    {
+      "id": "agent-prompts-clickable-settings-links",
+      "digest": "dcc9f772843da9bb3d70a63eb34ac88055c9881234c4204c1346ee282831f72e",
+      "type": "patch",
+      "summary": "Instruct local Orchestrator and local chat prompts to hyperlink CodePress settings screens with canonical `https://codepress.dev/dashboard/settings/...` and `/dashboard/preferences/...` URLs so clicks open the target settings screen in-app.",
+      "sourceSha": "f804a6eea2694570c57fac204fc945a110c14deb",
+      "identity": "agent-prompts-clickable-settings-links:dcc9f772843da9bb3d70a63eb34ac88055c9881234c4204c1346ee282831f72e"
     }
   ],
   "consumedIntentIds": [
