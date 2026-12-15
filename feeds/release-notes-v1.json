@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.695.7",
+    "prerelease": true,
+    "published_at": "2026-12-15T13:04:51Z",
+    "body": "See the assets to download this desktop release.\n\nFix a startup race that could close the newly selected Orchestrator host before a window could connect.\n\n<!-- terminal-release-run: 49544194709 -->\n<!-- terminal-delivery: {\"key\":\"batch:2607050e2f45a2f6d68f3c7064e0e1f3fe7c2529\",\"sourceSha\":\"2607050e2f45a2f6d68f3c7064e0e1f3fe7c2529\",\"version\":\"1.695.7\",\"publicationDate\":\"2026-12-15T12:52:28.673Z\",\"releaseId\":\"483227015\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:2607050e2f45a2f6d68f3c7064e0e1f3fe7c2529\",\"sourceSha\":\"2607050e2f45a2f6d68f3c7064e0e1f3fe7c2529\",\"version\":\"1.695.7\",\"publicationDate\":\"2026-12-15T12:52:28.673Z\",\"releaseId\":\"483227015\",\"releaseCommitSha\":\"fa4236b5f6ae8d75651668494afe22a55fbcbedb\"} -->"
+  },
+  {
     "tag_name": "v1.695.6",
     "prerelease": true,
     "published_at": "2026-12-15T12:21:12Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-11T20:56:25Z",
     "body": "See the assets to download this desktop release.\n\nSettings → Repositories has a Docs folder field on each account rule card. An admin sets it on an organization rule (such as `acme-co/*`), and a person can set their own or leave it on the organization's default. An invalid path is refused before anything is sent, and a card says when a repository's checkout commits its own `.codepress/docs.json`, which wins. Agents, workers and Orchestrators launched in those repositories get the folder as `CODEPRESS_DOCS_FOLDER`, and Orchestrators write decisions under it. The `get_repository_rules` and `update_repository_rules` tools read and set `docs_folder`.\n\n<!-- terminal-release-run: 48871904179 -->\n<!-- terminal-delivery: {\"key\":\"batch:2d30178596a25b576e175a742f619b8a7eefaed5\",\"sourceSha\":\"2d30178596a25b576e175a742f619b8a7eefaed5\",\"version\":\"1.676.0\",\"publicationDate\":\"2026-12-11T20:44:49.068Z\",\"releaseId\":\"478818750\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:2d30178596a25b576e175a742f619b8a7eefaed5\",\"sourceSha\":\"2d30178596a25b576e175a742f619b8a7eefaed5\",\"version\":\"1.676.0\",\"publicationDate\":\"2026-12-11T20:44:49.068Z\",\"releaseId\":\"478818750\",\"releaseCommitSha\":\"1347c3e61c66551cb621fb868e0f548b81e27669\"} -->"
-  },
-  {
-    "tag_name": "v1.675.1",
-    "prerelease": true,
-    "published_at": "2026-12-11T20:37:43Z",
-    "body": "See the assets to download this desktop release.\n\nUpdate the Codex SDK and CLI to 0.177.1.\n\n<!-- terminal-release-run: 48868397453 -->\n<!-- terminal-delivery: {\"key\":\"batch:1638092a1e0abb6581af5d19a3adc1dbd006f9d8\",\"sourceSha\":\"1638092a1e0abb6581af5d19a3adc1dbd006f9d8\",\"version\":\"1.675.1\",\"publicationDate\":\"2026-12-11T20:24:49.963Z\",\"releaseId\":\"478798311\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:1638092a1e0abb6581af5d19a3adc1dbd006f9d8\",\"sourceSha\":\"1638092a1e0abb6581af5d19a3adc1dbd006f9d8\",\"version\":\"1.675.1\",\"publicationDate\":\"2026-12-11T20:24:49.963Z\",\"releaseId\":\"478798311\",\"releaseCommitSha\":\"76c7a1f6eea0cbed3ea76ebd77eba1226f5b8824\"} -->"
   }
 ]
