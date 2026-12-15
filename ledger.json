@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "d97d287f4716709105a263ab7b836eb2dddceacb",
+  "cursorSha": "ef8bb4f3cd4d2e38384170938d42eda4edab78db",
   "highWaterVersion": "1.692.1",
   "rows": [
     {
@@ -244660,6 +244660,13 @@
       "sourceSha": "d97d287f4716709105a263ab7b836eb2dddceacb",
       "sourcePackageVersion": "1.692.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "ef8bb4f3cd4d2e38384170938d42eda4edab78db",
+      "sourcePackageVersion": "1.692.1",
+      "intentIds": [
+        "orchestrator-draft-pages:ee3bc7eeb34ee0351de942397d5837529ee9c37d6a909f6e78ffa966ece62002"
+      ]
     }
   ],
   "intents": [
@@ -263230,6 +263237,14 @@
       "summary": "Interactions no longer reports a click as silently failing when its request comes back \"304 Not Modified\", and no longer reports a loading placeholder as stuck busy after it has gone when the placeholder was added with its container, moved, renamed, or removed during a busy render.",
       "sourceSha": "38119473654ff0be18f40ae4f50a92d61fc701b5",
       "identity": "terminal-interactions-sdk-1-6-1:4d9520c2426aa046c77c9421c93259b57f663ec5131fcd635cd3369fa6797c35"
+    },
+    {
+      "id": "orchestrator-draft-pages",
+      "digest": "ee3bc7eeb34ee0351de942397d5837529ee9c37d6a909f6e78ffa966ece62002",
+      "type": "minor",
+      "summary": "Orchestrators can now register an HTML file on this machine as a draft page: Terminal watches the file and serves it to the Designs tab on every save, without uploading it or adding a line to the thread.",
+      "sourceSha": "ef8bb4f3cd4d2e38384170938d42eda4edab78db",
+      "identity": "orchestrator-draft-pages:ee3bc7eeb34ee0351de942397d5837529ee9c37d6a909f6e78ffa966ece62002"
     }
   ],
   "consumedIntentIds": [
