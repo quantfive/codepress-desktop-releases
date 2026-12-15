@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "a26a82ae141103e2c76c6597f3a33b7b5a7c2f2f",
+  "cursorSha": "29d2f3ab72d4435a11720025449daf197e0f4331",
   "highWaterVersion": "1.695.8",
   "rows": [
     {
@@ -246109,6 +246109,13 @@
       "sourceSha": "a26a82ae141103e2c76c6597f3a33b7b5a7c2f2f",
       "sourcePackageVersion": "1.695.8",
       "intentIds": []
+    },
+    {
+      "sourceSha": "29d2f3ab72d4435a11720025449daf197e0f4331",
+      "sourcePackageVersion": "1.695.8",
+      "intentIds": [
+        "codepress-app-mcp-copy:67b55c79af0c8140717c8e4c8c36085cbe5acabf883e3df5345112775e2d689d"
+      ]
     }
   ],
   "intents": [
@@ -264823,6 +264830,14 @@
       "summary": "Rename desktop product copy across the app UI, server messages, OAuth approval pages, CLI banners, and Orchestrator system prompts from \"CodePress Terminal\" to \"CodePress App\" while keeping \"Terminal\" for the terminal tab. Saved custom Orchestrator prompts with the pre-rename `## CodePress Terminal` heading and existing on-disk hook or Linux autostart markers continue to be recognized and upgraded seamlessly.",
       "sourceSha": "3704da5bf3a0e0c74100185d49d90ff36e3daed2",
       "identity": "codepress-app-rename-copy:3e3548302bdbbf8e254fbafd93045e0448efaf67b58414391d45cfbeb00068fe"
+    },
+    {
+      "id": "codepress-app-mcp-copy",
+      "digest": "67b55c79af0c8140717c8e4c8c36085cbe5acabf883e3df5345112775e2d689d",
+      "type": "patch",
+      "summary": "Align Agent MCPs settings copy, error messages, and MCP sign-in connection source labels with CodePress App naming.",
+      "sourceSha": "29d2f3ab72d4435a11720025449daf197e0f4331",
+      "identity": "codepress-app-mcp-copy:67b55c79af0c8140717c8e4c8c36085cbe5acabf883e3df5345112775e2d689d"
     }
   ],
   "consumedIntentIds": [
