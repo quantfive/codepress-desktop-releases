@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "4e317505afc3d1bbe3602f250037523cf24cef0a",
+  "cursorSha": "fb1918d2706cf12a4030b2ba79e7f38b5e897808",
   "highWaterVersion": "1.692.0",
   "rows": [
     {
@@ -244411,6 +244411,18 @@
       "sourceSha": "4e317505afc3d1bbe3602f250037523cf24cef0a",
       "sourcePackageVersion": "1.691.11",
       "intentIds": []
+    },
+    {
+      "sourceSha": "e90cdbe3d6c88d13fd731f8d41333d7703e32de8",
+      "sourcePackageVersion": "1.691.11",
+      "intentIds": [
+        "cpu-null-busy-overload:74171aa4e3129abc75e85c1e78f6eee41cbe33d000ec8afc983d59017b98ba86"
+      ]
+    },
+    {
+      "sourceSha": "fb1918d2706cf12a4030b2ba79e7f38b5e897808",
+      "sourcePackageVersion": "1.691.11",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -262965,6 +262977,14 @@
       "summary": "Unified Settings → You → Orchestrator → Repositories into a single section across Web and Terminal, with multi-repository chip creation, wrapping chip display with `+N more` collapse, inline Edit repos, Docs folder editing, directly editable Organization defaults for owners/admins and personal merge rules in Terminal, and multi-repository expansion for account reservation checkboxes.",
       "sourceSha": "8d413436aabc14a2fbf8830e89901eed6ccbc250",
       "identity": "unified-multi-repo-rules-ui:4d3cc6bdc4b481eb4fadf8b73d3efa293eea711ea6931ecd82c3fa278e1b3444"
+    },
+    {
+      "id": "cpu-null-busy-overload",
+      "digest": "74171aa4e3129abc75e85c1e78f6eee41cbe33d000ec8afc983d59017b98ba86",
+      "type": "patch",
+      "summary": "The Processes indicator no longer turns red with \"CPU overloaded\", and new workers are no longer held, when the load average is high but the cores are mostly idle and the CPU reading is briefly unavailable, such as when a capacity lease speeds up the Activity Monitor sampler, right after Terminal starts or after the machine wakes. A CPU reading that stays missing for 30 seconds still falls back to judging by load alone, and each CPU pressure change in diagnostics now records the load and busy cores behind it.",
+      "sourceSha": "e90cdbe3d6c88d13fd731f8d41333d7703e32de8",
+      "identity": "cpu-null-busy-overload:74171aa4e3129abc75e85c1e78f6eee41cbe33d000ec8afc983d59017b98ba86"
     }
   ],
   "consumedIntentIds": [
