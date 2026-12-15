@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "ffaa8e682637f2d24bc1e322d02c28feb144022b",
+  "cursorSha": "09dff27b1a8291c253cea365881abd13b2627ed7",
   "highWaterVersion": "1.691.7",
   "rows": [
     {
@@ -243858,6 +243858,18 @@
       "sourceSha": "ffaa8e682637f2d24bc1e322d02c28feb144022b",
       "sourcePackageVersion": "1.691.6",
       "intentIds": []
+    },
+    {
+      "sourceSha": "65a9d1d41a36c204f796fe6358a9fa6e1f7c601b",
+      "sourcePackageVersion": "1.691.6",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "09dff27b1a8291c253cea365881abd13b2627ed7",
+      "sourcePackageVersion": "1.691.6",
+      "intentIds": [
+        "owner-scope-orchestrator-account:4b1edc34b0e1b20ee469426ef26e7228fc9c0f9a3469138c0b281485b5cf6b2d"
+      ]
     }
   ],
   "intents": [
@@ -262356,6 +262368,14 @@
       "summary": "A project or chat that finished moving to another machine no longer shows a \"Moved to\" banner or a read-only note. It opens as that machine's project: its machine chip, its live thread and a working composer. The banner appears only while a move is still under way or has failed, with Retry and Resume here. Opening a moved project from a mention now goes straight to its copy.",
       "sourceSha": "1b9b3e0f2d809f8b037abb1b29df491b02d812a5",
       "identity": "moved-project-no-moved-state:8046bccbfe73cf1279e4b9803a356a3bd48ba376eed4150de22a40a9aaed4453"
+    },
+    {
+      "id": "owner-scope-orchestrator-account",
+      "digest": "4b1edc34b0e1b20ee469426ef26e7228fc9c0f9a3469138c0b281485b5cf6b2d",
+      "type": "patch",
+      "summary": "An Orchestrator whose Project folder is not a git repository, whose project names no repository yet, and whose GitHub checkouts in that folder all share one owner now runs on the account an `owner/*` repository rule names, and an account reserved for `owner/*` may be used for it. Project settings for such a project now name the `owner/*` instructions entry the Orchestrator uses instead of Terminal's default.",
+      "sourceSha": "09dff27b1a8291c253cea365881abd13b2627ed7",
+      "identity": "owner-scope-orchestrator-account:4b1edc34b0e1b20ee469426ef26e7228fc9c0f9a3469138c0b281485b5cf6b2d"
     }
   ],
   "consumedIntentIds": [
