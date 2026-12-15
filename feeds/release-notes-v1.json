@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.693.0",
+    "prerelease": true,
+    "published_at": "2026-12-15T05:55:08Z",
+    "body": "See the assets to download this desktop release.\n\nOrchestrators can now register an HTML file on this machine as a draft page: Terminal watches the file and serves it to the Designs tab on every save, without uploading it or adding a line to the thread.\n\n<!-- terminal-release-run: 49472686229 -->\n<!-- terminal-delivery: {\"key\":\"batch:ef8bb4f3cd4d2e38384170938d42eda4edab78db\",\"sourceSha\":\"ef8bb4f3cd4d2e38384170938d42eda4edab78db\",\"version\":\"1.693.0\",\"publicationDate\":\"2026-12-15T05:40:05.355Z\",\"releaseId\":\"482733242\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:ef8bb4f3cd4d2e38384170938d42eda4edab78db\",\"sourceSha\":\"ef8bb4f3cd4d2e38384170938d42eda4edab78db\",\"version\":\"1.693.0\",\"publicationDate\":\"2026-12-15T05:40:05.355Z\",\"releaseId\":\"482733242\",\"releaseCommitSha\":\"8883e06f53a7779e40705acc016aa8419bc2fe7d\"} -->"
+  },
+  {
     "tag_name": "v1.692.1",
     "prerelease": false,
     "published_at": "2026-12-15T04:09:27Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-11T08:35:51Z",
     "body": "See the assets to download this desktop release.\n\nOrchestrators no longer merge a pull request that needs a person to do something on their own merge authority. Workers now list any step a person must take outside the pull request (run a command, rotate a credential, change a setting, deploy by hand) under `## Human steps` in their description, saying what, who and when. The Orchestrator reads that section with `read_pull_request` and asks the person before it merges such a pull request, or one whose delivery is unverified. A step due after the merge is raised to the person, and the project does not land until it is done or waived. Pull requests with no human step still merge on authority as before.\n\n<!-- terminal-release-run: 48744713234 -->\n<!-- terminal-delivery: {\"key\":\"batch:7d177cf5ee2d5674e3048e0321fb541bd652dc7a\",\"sourceSha\":\"7d177cf5ee2d5674e3048e0321fb541bd652dc7a\",\"version\":\"1.674.10\",\"publicationDate\":\"2026-12-11T08:26:22.202Z\",\"releaseId\":\"477875792\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:7d177cf5ee2d5674e3048e0321fb541bd652dc7a\",\"sourceSha\":\"7d177cf5ee2d5674e3048e0321fb541bd652dc7a\",\"version\":\"1.674.10\",\"publicationDate\":\"2026-12-11T08:26:22.202Z\",\"releaseId\":\"477875792\",\"releaseCommitSha\":\"89ba4d115210a21f6b55eb1c458ba9cd4eb81863\"} -->"
-  },
-  {
-    "tag_name": "v1.674.9",
-    "prerelease": false,
-    "published_at": "2026-12-11T07:29:44Z",
-    "body": "See the assets to download this desktop release.\n\nOn a shared machine, a teammate's Orchestrator can now publish and read its design pages: the page goes up to CodePress as that teammate, its page list and plan issue follow, and reading a page back works. Before, each of these was refused because no Terminal window served a teammate's Orchestrator. When the machine can't publish for them right now, the Orchestrator is told why in one sentence.\n\nA headless Terminal (CLI or service) no longer signs itself out the first time a background connection is refused with a 401. It first asks CodePress with one sign-in refresh and signs out only if that refresh is refused too. A CodePress outage or a network error now keeps the machine signed in, so its Personal accounts and Orchestrators keep working.\n\n<!-- terminal-release-run: 48735307364 -->\n<!-- terminal-delivery: {\"key\":\"batch:b6dc384e19b95674365f7efb93d059bd03b17fb1\",\"sourceSha\":\"b6dc384e19b95674365f7efb93d059bd03b17fb1\",\"version\":\"1.674.9\",\"publicationDate\":\"2026-12-11T07:19:43.289Z\",\"releaseId\":\"477803311\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:b6dc384e19b95674365f7efb93d059bd03b17fb1\",\"sourceSha\":\"b6dc384e19b95674365f7efb93d059bd03b17fb1\",\"version\":\"1.674.9\",\"publicationDate\":\"2026-12-11T07:19:43.289Z\",\"releaseId\":\"477803311\",\"releaseCommitSha\":\"b415299e1c04aaabe8ab32ef56510b6ba696b5b5\"} -->"
   }
 ]
