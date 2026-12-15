@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "8cf363ee4ec6ba4fd476c70be7008b51214523b8",
+  "cursorSha": "5ee7d432d2d68a484cc09418e4176a97aa89e5f1",
   "highWaterVersion": "1.691.8",
   "rows": [
     {
@@ -244057,6 +244057,18 @@
       "sourceSha": "8cf363ee4ec6ba4fd476c70be7008b51214523b8",
       "sourcePackageVersion": "1.691.8",
       "intentIds": []
+    },
+    {
+      "sourceSha": "f58082e809e0c163ae03738b85e257c1e9ce84c9",
+      "sourcePackageVersion": "1.691.8",
+      "intentIds": [
+        "multi-repo-repository-rules-core:38efe4696eb79cd5c5ba60bab7553ebe5c5d355291abf943e0e6078a2b279a72"
+      ]
+    },
+    {
+      "sourceSha": "5ee7d432d2d68a484cc09418e4176a97aa89e5f1",
+      "sourcePackageVersion": "1.691.8",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -262571,6 +262583,14 @@
       "summary": "On macOS, Terminal can now draw annotations over the screen (circles, boxes, arrows, labels and an \"in control\" border) that clicks pass through and screenshots leave out. Nothing uses them yet; Talk to your computer will.",
       "sourceSha": "37a07e7dd0db9bc55c4d3cbb81c764b95a8590e0",
       "identity": "annotation-overlay-bridge:b2a9476ec37c2d33c689f7efa26ec9bed2b7e10a5742fc8d677f4c2f44fafb8b"
+    },
+    {
+      "id": "multi-repo-repository-rules-core",
+      "digest": "38efe4696eb79cd5c5ba60bab7553ebe5c5d355291abf943e0e6078a2b279a72",
+      "type": "patch",
+      "summary": "Repository rules now support multi-repository match patterns (`owner/a, owner/b` and same-owner `owner/{a,b}` shorthand, up to 50 repositories and 4096 characters) across local rule lookup, account sync, local subscription pin matching, Orchestrator project rule resolution, docs folders, and the `get_repository_rules` / `update_repository_rules` MCP tools, using 3-tier specificity (`exact > multi-repo > wildcard`).",
+      "sourceSha": "f58082e809e0c163ae03738b85e257c1e9ce84c9",
+      "identity": "multi-repo-repository-rules-core:38efe4696eb79cd5c5ba60bab7553ebe5c5d355291abf943e0e6078a2b279a72"
     }
   ],
   "consumedIntentIds": [
