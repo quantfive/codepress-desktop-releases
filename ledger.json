@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "ed470426e7e914e2735205544c799d7f57bc371a",
+  "cursorSha": "38119473654ff0be18f40ae4f50a92d61fc701b5",
   "highWaterVersion": "1.692.0",
   "rows": [
     {
@@ -244446,6 +244446,13 @@
       "sourceSha": "ed470426e7e914e2735205544c799d7f57bc371a",
       "sourcePackageVersion": "1.691.11",
       "intentIds": []
+    },
+    {
+      "sourceSha": "38119473654ff0be18f40ae4f50a92d61fc701b5",
+      "sourcePackageVersion": "1.691.11",
+      "intentIds": [
+        "terminal-interactions-sdk-1-6-1:4d9520c2426aa046c77c9421c93259b57f663ec5131fcd635cd3369fa6797c35"
+      ]
     }
   ],
   "intents": [
@@ -263008,6 +263015,14 @@
       "summary": "The Processes indicator no longer turns red with \"CPU overloaded\", and new workers are no longer held, when the load average is high but the cores are mostly idle and the CPU reading is briefly unavailable, such as when a capacity lease speeds up the Activity Monitor sampler, right after Terminal starts or after the machine wakes. A CPU reading that stays missing for 30 seconds still falls back to judging by load alone, and each CPU pressure change in diagnostics now records the load and busy cores behind it.",
       "sourceSha": "e90cdbe3d6c88d13fd731f8d41333d7703e32de8",
       "identity": "cpu-null-busy-overload:74171aa4e3129abc75e85c1e78f6eee41cbe33d000ec8afc983d59017b98ba86"
+    },
+    {
+      "id": "terminal-interactions-sdk-1-6-1",
+      "digest": "4d9520c2426aa046c77c9421c93259b57f663ec5131fcd635cd3369fa6797c35",
+      "type": "patch",
+      "summary": "Interactions no longer reports a click as silently failing when its request comes back \"304 Not Modified\", and no longer reports a loading placeholder as stuck busy after it has gone when the placeholder was added with its container, moved, renamed, or removed during a busy render.",
+      "sourceSha": "38119473654ff0be18f40ae4f50a92d61fc701b5",
+      "identity": "terminal-interactions-sdk-1-6-1:4d9520c2426aa046c77c9421c93259b57f663ec5131fcd635cd3369fa6797c35"
     }
   ],
   "consumedIntentIds": [
