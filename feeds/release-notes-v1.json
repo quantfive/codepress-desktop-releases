@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.691.9",
+    "prerelease": true,
+    "published_at": "2026-12-15T02:22:24Z",
+    "body": "See the assets to download this desktop release.\n\nRepository rules now support multi-repository match patterns (`owner/a, owner/b` and same-owner `owner/{a,b}` shorthand, up to 50 repositories and 4096 characters) across local rule lookup, account sync, local subscription pin matching, Orchestrator project rule resolution, docs folders, and the `get_repository_rules` / `update_repository_rules` MCP tools, using 3-tier specificity (`exact > multi-repo > wildcard`).\n\n<!-- terminal-release-run: 49444026746 -->\n<!-- terminal-delivery: {\"key\":\"batch:5ee7d432d2d68a484cc09418e4176a97aa89e5f1\",\"sourceSha\":\"5ee7d432d2d68a484cc09418e4176a97aa89e5f1\",\"version\":\"1.691.9\",\"publicationDate\":\"2026-12-15T02:09:01.229Z\",\"releaseId\":\"482572782\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:5ee7d432d2d68a484cc09418e4176a97aa89e5f1\",\"sourceSha\":\"5ee7d432d2d68a484cc09418e4176a97aa89e5f1\",\"version\":\"1.691.9\",\"publicationDate\":\"2026-12-15T02:09:01.229Z\",\"releaseId\":\"482572782\",\"releaseCommitSha\":\"61e4fd654e3976606b7c2b5403764ab5fda980e1\"} -->"
+  },
+  {
     "tag_name": "v1.691.8",
     "prerelease": false,
     "published_at": "2026-12-15T01:26:37Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-11T05:26:51Z",
     "body": "See the assets to download this desktop release.\n\nDownload saves the file again after a window's connection to the app falls back to its backup channel, which used to make every Download in that window fail until a restart. A download that still fails now says why on its error line and is written to Terminal's log.\n\nThe feed loads faster at launch: a desktop window waits for its local server before reading the feed instead of sending reads that fail, tab and card changes no longer cancel the feed read that is still loading (they refresh once after it lands), and opening onto Projects or Chats reuses the read the app already started at launch instead of asking for All a second time.\n\nThe Terminal window appears sooner at launch: it no longer waits hidden while the background service is checked and the updated runtime is linked, which now happen after the window is on screen. The shell's health checks of its own sessions server reuse one connection instead of opening a new one each time, and ignore any system HTTP proxy.\n\nTyping in the Orchestrator composer and clicking anywhere in Terminal no longer re-render the whole thread, and the file editor's language features and the desktop views load only when first opened, so the window starts with less code.\n\n<!-- terminal-release-run: 48718695251 -->\n<!-- terminal-delivery: {\"key\":\"batch:cd3c5e615b9217d552bd2ce48724547e0c29987a\",\"sourceSha\":\"cd3c5e615b9217d552bd2ce48724547e0c29987a\",\"version\":\"1.674.5\",\"publicationDate\":\"2026-12-11T05:11:41.856Z\",\"releaseId\":\"477707928\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:cd3c5e615b9217d552bd2ce48724547e0c29987a\",\"sourceSha\":\"cd3c5e615b9217d552bd2ce48724547e0c29987a\",\"version\":\"1.674.5\",\"publicationDate\":\"2026-12-11T05:11:41.856Z\",\"releaseId\":\"477707928\",\"releaseCommitSha\":\"eefa632ef8b152cb70ce6bcf327fad220a7fef16\"} -->"
-  },
-  {
-    "tag_name": "v1.674.1",
-    "prerelease": false,
-    "published_at": "2026-12-11T03:17:47Z",
-    "body": "See the assets to download this desktop release.\n\nDownload on an artifact from another machine's synced project now saves the file even when its cloud copy can't be fetched: the app reads the file from the machine it lives on instead, into the file you already picked, showing \"Downloading…\" as it goes. The app may now read the conversation-archive storage directly, so once that storage admits the app the cloud copy streams straight to the file. When a download still fails, the reason is logged to the console.\n\n<!-- terminal-release-run: 48702779353 -->\n<!-- terminal-delivery: {\"key\":\"batch:4bbe17d9ddee340b8532149a7ff35545b6749f92\",\"sourceSha\":\"4bbe17d9ddee340b8532149a7ff35545b6749f92\",\"version\":\"1.674.1\",\"publicationDate\":\"2026-12-11T03:03:08.125Z\",\"releaseId\":\"477617993\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:4bbe17d9ddee340b8532149a7ff35545b6749f92\",\"sourceSha\":\"4bbe17d9ddee340b8532149a7ff35545b6749f92\",\"version\":\"1.674.1\",\"publicationDate\":\"2026-12-11T03:03:08.125Z\",\"releaseId\":\"477617993\",\"releaseCommitSha\":\"98010094e5e6cf391e1c2045e7cf181d5bed130c\"} -->"
   }
 ]
