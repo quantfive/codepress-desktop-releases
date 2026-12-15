@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.693.1",
+    "prerelease": true,
+    "published_at": "2026-12-15T06:18:35Z",
+    "body": "See the assets to download this desktop release.\n\nInstruct local Orchestrator and local chat prompts to hyperlink CodePress settings screens with canonical `https://codepress.dev/dashboard/settings/...` and `/dashboard/preferences/...` URLs so clicks open the target settings screen in-app.\n\n<!-- terminal-release-run: 49476286734 -->\n<!-- terminal-delivery: {\"key\":\"batch:fc2c2033cc49a3865cf79e5a93b0cc2936873a46\",\"sourceSha\":\"fc2c2033cc49a3865cf79e5a93b0cc2936873a46\",\"version\":\"1.693.1\",\"publicationDate\":\"2026-12-15T06:06:11.171Z\",\"releaseId\":\"482754387\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:fc2c2033cc49a3865cf79e5a93b0cc2936873a46\",\"sourceSha\":\"fc2c2033cc49a3865cf79e5a93b0cc2936873a46\",\"version\":\"1.693.1\",\"publicationDate\":\"2026-12-15T06:06:11.171Z\",\"releaseId\":\"482754387\",\"releaseCommitSha\":\"6582eff40aec822a41b2cf062bcc4714c7e823b5\"} -->"
+  },
+  {
     "tag_name": "v1.693.0",
     "prerelease": true,
     "published_at": "2026-12-15T05:55:08Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-11T08:52:15Z",
     "body": "See the assets to download this desktop release.\n\nSigning in again with `codepress-terminal login` on a headless machine keeps the machine's device id: login now enrolls as the device id the data folder already has (with a new key you approve), so Team and Personal accounts activate after a re-login instead of being refused with \"can only mint credentials for its own device\". A backend that does not support this, or a machine whose hardware id can't be read, signs in the older way and says why. A refused account lease now logs its route and the device id it sent.\n\n<!-- terminal-release-run: 48747082474 -->\n<!-- terminal-delivery: {\"key\":\"batch:670578438443261f0883110ad87f7fca291738dd\",\"sourceSha\":\"670578438443261f0883110ad87f7fca291738dd\",\"version\":\"1.674.11\",\"publicationDate\":\"2026-12-11T08:41:55.008Z\",\"releaseId\":\"477898091\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:670578438443261f0883110ad87f7fca291738dd\",\"sourceSha\":\"670578438443261f0883110ad87f7fca291738dd\",\"version\":\"1.674.11\",\"publicationDate\":\"2026-12-11T08:41:55.008Z\",\"releaseId\":\"477898091\",\"releaseCommitSha\":\"16c34d52fccf9938acfa4d8643f4c8c72010ede5\"} -->"
-  },
-  {
-    "tag_name": "v1.674.10",
-    "prerelease": true,
-    "published_at": "2026-12-11T08:35:51Z",
-    "body": "See the assets to download this desktop release.\n\nOrchestrators no longer merge a pull request that needs a person to do something on their own merge authority. Workers now list any step a person must take outside the pull request (run a command, rotate a credential, change a setting, deploy by hand) under `## Human steps` in their description, saying what, who and when. The Orchestrator reads that section with `read_pull_request` and asks the person before it merges such a pull request, or one whose delivery is unverified. A step due after the merge is raised to the person, and the project does not land until it is done or waived. Pull requests with no human step still merge on authority as before.\n\n<!-- terminal-release-run: 48744713234 -->\n<!-- terminal-delivery: {\"key\":\"batch:7d177cf5ee2d5674e3048e0321fb541bd652dc7a\",\"sourceSha\":\"7d177cf5ee2d5674e3048e0321fb541bd652dc7a\",\"version\":\"1.674.10\",\"publicationDate\":\"2026-12-11T08:26:22.202Z\",\"releaseId\":\"477875792\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:7d177cf5ee2d5674e3048e0321fb541bd652dc7a\",\"sourceSha\":\"7d177cf5ee2d5674e3048e0321fb541bd652dc7a\",\"version\":\"1.674.10\",\"publicationDate\":\"2026-12-11T08:26:22.202Z\",\"releaseId\":\"477875792\",\"releaseCommitSha\":\"89ba4d115210a21f6b55eb1c458ba9cd4eb81863\"} -->"
   }
 ]
