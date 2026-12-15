@@ -132808,7 +132808,7 @@
         "failures": []
       },
       "linux": {
-        "status": "claimed",
+        "status": "dispatching",
         "generation": 2,
         "owner": {
           "ownerId": "terminal-macos-delivery",
@@ -132816,7 +132816,11 @@
           "attempt": 1
         },
         "leaseUntil": "2026-12-16T09:43:14.457Z",
-        "dispatch": null,
+        "dispatch": {
+          "intentId": "same-run:e77359c1d4692ad88d76f8f9050d52f525e532485ca84fa16dae00906a036a05",
+          "runId": null,
+          "terminal": false
+        },
         "failures": [
           {
             "code": "run_failed",
