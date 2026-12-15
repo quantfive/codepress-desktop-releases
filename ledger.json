@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "724d51663f27ead8625b0fd41230e25bcc30615c",
+  "cursorSha": "5c143d25ab7142979a07c3f794fe9b1da17cc681",
   "highWaterVersion": "1.693.1",
   "rows": [
     {
@@ -244859,6 +244859,20 @@
       "sourceSha": "724d51663f27ead8625b0fd41230e25bcc30615c",
       "sourcePackageVersion": "1.693.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "1d92038eed5e3fc4cd6938760e04f48f6b81aa34",
+      "sourcePackageVersion": "1.693.1",
+      "intentIds": [
+        "orchestrator-draft-pages-schema-pin:7fce5d39437ac8329a121314b0f358fa214978a9e6abe21669b2f3a49ddb3aea"
+      ]
+    },
+    {
+      "sourceSha": "5c143d25ab7142979a07c3f794fe9b1da17cc681",
+      "sourcePackageVersion": "1.693.1",
+      "intentIds": [
+        "designs-scratchpad-drafts:b1cc4395dca93a497955d03925cc26d77c067a8f9defe69ffe38c7b459358dbd"
+      ]
     }
   ],
   "intents": [
@@ -263445,6 +263459,22 @@
       "summary": "Instruct local Orchestrator and local chat prompts to hyperlink CodePress settings screens with canonical `https://codepress.dev/dashboard/settings/...` and `/dashboard/preferences/...` URLs so clicks open the target settings screen in-app.",
       "sourceSha": "f804a6eea2694570c57fac204fc945a110c14deb",
       "identity": "agent-prompts-clickable-settings-links:dcc9f772843da9bb3d70a63eb34ac88055c9881234c4204c1346ee282831f72e"
+    },
+    {
+      "id": "orchestrator-draft-pages-schema-pin",
+      "digest": "7fce5d39437ac8329a121314b0f358fa214978a9e6abe21669b2f3a49ddb3aea",
+      "type": "patch",
+      "summary": "Orchestrator store: the fresh-schema fingerprint now includes the draft pages table, so a file stamped before it runs the open pass again.",
+      "sourceSha": "1d92038eed5e3fc4cd6938760e04f48f6b81aa34",
+      "identity": "orchestrator-draft-pages-schema-pin:7fce5d39437ac8329a121314b0f358fa214978a9e6abe21669b2f3a49ddb3aea"
+    },
+    {
+      "id": "designs-scratchpad-drafts",
+      "digest": "b1cc4395dca93a497955d03925cc26d77c067a8f9defe69ffe38c7b459358dbd",
+      "type": "minor",
+      "summary": "Designs: a Scratchpad below the published pages shows the drafts an agent is drawing on this machine, each reloading in place when it is saved. With nothing published yet, the Scratchpad is the design; with published pages, it starts folded to one line and remembers your choice for the session.",
+      "sourceSha": "5c143d25ab7142979a07c3f794fe9b1da17cc681",
+      "identity": "designs-scratchpad-drafts:b1cc4395dca93a497955d03925cc26d77c067a8f9defe69ffe38c7b459358dbd"
     }
   ],
   "consumedIntentIds": [
