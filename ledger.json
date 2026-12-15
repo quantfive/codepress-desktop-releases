@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "09dff27b1a8291c253cea365881abd13b2627ed7",
+  "cursorSha": "37a07e7dd0db9bc55c4d3cbb81c764b95a8590e0",
   "highWaterVersion": "1.691.7",
   "rows": [
     {
@@ -243870,6 +243870,13 @@
       "intentIds": [
         "owner-scope-orchestrator-account:4b1edc34b0e1b20ee469426ef26e7228fc9c0f9a3469138c0b281485b5cf6b2d"
       ]
+    },
+    {
+      "sourceSha": "37a07e7dd0db9bc55c4d3cbb81c764b95a8590e0",
+      "sourcePackageVersion": "1.691.6",
+      "intentIds": [
+        "annotation-overlay-bridge:b2a9476ec37c2d33c689f7efa26ec9bed2b7e10a5742fc8d677f4c2f44fafb8b"
+      ]
     }
   ],
   "intents": [
@@ -262376,6 +262383,14 @@
       "summary": "An Orchestrator whose Project folder is not a git repository, whose project names no repository yet, and whose GitHub checkouts in that folder all share one owner now runs on the account an `owner/*` repository rule names, and an account reserved for `owner/*` may be used for it. Project settings for such a project now name the `owner/*` instructions entry the Orchestrator uses instead of Terminal's default.",
       "sourceSha": "09dff27b1a8291c253cea365881abd13b2627ed7",
       "identity": "owner-scope-orchestrator-account:4b1edc34b0e1b20ee469426ef26e7228fc9c0f9a3469138c0b281485b5cf6b2d"
+    },
+    {
+      "id": "annotation-overlay-bridge",
+      "digest": "b2a9476ec37c2d33c689f7efa26ec9bed2b7e10a5742fc8d677f4c2f44fafb8b",
+      "type": "patch",
+      "summary": "On macOS, Terminal can now draw annotations over the screen (circles, boxes, arrows, labels and an \"in control\" border) that clicks pass through and screenshots leave out. Nothing uses them yet; Talk to your computer will.",
+      "sourceSha": "37a07e7dd0db9bc55c4d3cbb81c764b95a8590e0",
+      "identity": "annotation-overlay-bridge:b2a9476ec37c2d33c689f7efa26ec9bed2b7e10a5742fc8d677f4c2f44fafb8b"
     }
   ],
   "consumedIntentIds": [
