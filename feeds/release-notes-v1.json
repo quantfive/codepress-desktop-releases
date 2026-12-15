@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.691.11",
+    "prerelease": true,
+    "published_at": "2026-12-15T03:20:53Z",
+    "body": "See the assets to download this desktop release.\n\nUpdate the Codex SDK and CLI to 0.177.4.\n\n<!-- terminal-release-run: 49451825748 -->\n<!-- terminal-delivery: {\"key\":\"batch:93df0f4fd225e8306ca0c846e3e1dd7e68390642\",\"sourceSha\":\"93df0f4fd225e8306ca0c846e3e1dd7e68390642\",\"version\":\"1.691.11\",\"publicationDate\":\"2026-12-15T03:05:13.920Z\",\"releaseId\":\"482618041\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:93df0f4fd225e8306ca0c846e3e1dd7e68390642\",\"sourceSha\":\"93df0f4fd225e8306ca0c846e3e1dd7e68390642\",\"version\":\"1.691.11\",\"publicationDate\":\"2026-12-15T03:05:13.920Z\",\"releaseId\":\"482618041\",\"releaseCommitSha\":\"498725ecbbdda9bc19b35f09c7558b234e1fcb96\"} -->"
+  },
+  {
     "tag_name": "v1.691.10",
     "prerelease": true,
     "published_at": "2026-12-15T02:49:30Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-11T06:46:28Z",
     "body": "See the assets to download this desktop release.\n\nTerminal's local MCP server answers agents faster and no longer stalls the app on each request: it builds its tool list once instead of on every call. Keeping agent configs up to date no longer holds their file locks while checking for closed Terminal windows.\n\n<!-- terminal-release-run: 48729637484 -->\n<!-- terminal-delivery: {\"key\":\"batch:da4dda7994ee1d644d7d1e3b6f513f6e334bc7c3\",\"sourceSha\":\"da4dda7994ee1d644d7d1e3b6f513f6e334bc7c3\",\"version\":\"1.674.7\",\"publicationDate\":\"2026-12-11T06:37:10.553Z\",\"releaseId\":\"477767601\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:da4dda7994ee1d644d7d1e3b6f513f6e334bc7c3\",\"sourceSha\":\"da4dda7994ee1d644d7d1e3b6f513f6e334bc7c3\",\"version\":\"1.674.7\",\"publicationDate\":\"2026-12-11T06:37:10.553Z\",\"releaseId\":\"477767601\",\"releaseCommitSha\":\"c936fbad01887baee4336d30b01572e24ed7a922\"} -->"
-  },
-  {
-    "tag_name": "v1.674.6",
-    "prerelease": false,
-    "published_at": "2026-12-11T06:17:10Z",
-    "body": "See the assets to download this desktop release.\n\nTerminal's background service stays responsive while it checks which processes use a folder: it reads the machine's open-file list in short slices instead of one long block, finished-project cleanup removes up to four folders at once and shares those checks between them, connections that arrive together are identified with one `lsof`, and old records of stopped Orchestrator hosts are pruned to the newest 16.\n\n<!-- terminal-release-run: 48725366799 -->\n<!-- terminal-delivery: {\"key\":\"batch:8ff03c10e231bbebc3c0ccdb7f40dbe6c21397b9\",\"sourceSha\":\"8ff03c10e231bbebc3c0ccdb7f40dbe6c21397b9\",\"version\":\"1.674.6\",\"publicationDate\":\"2026-12-11T06:04:43.486Z\",\"releaseId\":\"477743305\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:8ff03c10e231bbebc3c0ccdb7f40dbe6c21397b9\",\"sourceSha\":\"8ff03c10e231bbebc3c0ccdb7f40dbe6c21397b9\",\"version\":\"1.674.6\",\"publicationDate\":\"2026-12-11T06:04:43.486Z\",\"releaseId\":\"477743305\",\"releaseCommitSha\":\"5ae44a6fa2e960892d3c6993d5554c6c176bd4f0\"} -->"
   }
 ]
