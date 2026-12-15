@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "c16844231edaf166c252452310eeaeddf031ad64",
+  "cursorSha": "4e317505afc3d1bbe3602f250037523cf24cef0a",
   "highWaterVersion": "1.692.0",
   "rows": [
     {
@@ -244399,6 +244399,18 @@
       "sourceSha": "c16844231edaf166c252452310eeaeddf031ad64",
       "sourcePackageVersion": "1.691.10",
       "intentIds": []
+    },
+    {
+      "sourceSha": "8d413436aabc14a2fbf8830e89901eed6ccbc250",
+      "sourcePackageVersion": "1.691.10",
+      "intentIds": [
+        "unified-multi-repo-rules-ui:4d3cc6bdc4b481eb4fadf8b73d3efa293eea711ea6931ecd82c3fa278e1b3444"
+      ]
+    },
+    {
+      "sourceSha": "4e317505afc3d1bbe3602f250037523cf24cef0a",
+      "sourcePackageVersion": "1.691.11",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -262945,6 +262957,14 @@
       "summary": "Terminal can now lend a warm iOS simulator to a live tile of the Design Kit canvas, stream its screen and pass taps, swipes, keys and text back to it. Tiles share simulators with agents without ever taking one an agent is using, stay within the \"Devices at once\" setting, and shut down only simulators Terminal started itself.",
       "sourceSha": "ee37bc215041ea4e31694aec1407cbf9fdac57dc",
       "identity": "simulator-live-pool:ff51bebc0b03902408405e04d7aa52841dec265a8dfe2bac96cffd148367905b"
+    },
+    {
+      "id": "unified-multi-repo-rules-ui",
+      "digest": "4d3cc6bdc4b481eb4fadf8b73d3efa293eea711ea6931ecd82c3fa278e1b3444",
+      "type": "patch",
+      "summary": "Unified Settings → You → Orchestrator → Repositories into a single section across Web and Terminal, with multi-repository chip creation, wrapping chip display with `+N more` collapse, inline Edit repos, Docs folder editing, directly editable Organization defaults for owners/admins and personal merge rules in Terminal, and multi-repository expansion for account reservation checkboxes.",
+      "sourceSha": "8d413436aabc14a2fbf8830e89901eed6ccbc250",
+      "identity": "unified-multi-repo-rules-ui:4d3cc6bdc4b481eb4fadf8b73d3efa293eea711ea6931ecd82c3fa278e1b3444"
     }
   ],
   "consumedIntentIds": [
