@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "ad16dfb1ec38d12657cddffde0ec266612bc7782",
+  "cursorSha": "2b968066d14f51427ea6e28fcf26ae48c4c1193c",
   "highWaterVersion": "1.695.1",
   "rows": [
     {
@@ -245447,6 +245447,13 @@
       "sourceSha": "ad16dfb1ec38d12657cddffde0ec266612bc7782",
       "sourcePackageVersion": "1.695.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "2b968066d14f51427ea6e28fcf26ae48c4c1193c",
+      "sourcePackageVersion": "1.695.0",
+      "intentIds": [
+        "synced-chat-hundred-files:22a6eebc68af3fdf05a8f38e31bcc9e41647035192578f3d6c02458552a07d36"
+      ]
     }
   ],
   "intents": [
@@ -264105,6 +264112,14 @@
       "summary": "Designs: a canvas of more than 24 pages reads the pages around the view first and, on a touch screen, keeps at most 20 MiB of their HTML, letting go of the pages viewed least recently, so a large plan no longer runs a phone out of memory. Pages you just looked at stay drawn when you pan back, and a Design Kit screen fills in place when it finishes loading instead of being drawn again.",
       "sourceSha": "5664c0ce02de8f06b848f1036633c7eff16a3de0",
       "identity": "large-canvas-html-window:747167d2c5b33df8d545ee6076836078fc038e87f80f4c4ae4ca3b9282856afb"
+    },
+    {
+      "id": "synced-chat-hundred-files",
+      "digest": "22a6eebc68af3fdf05a8f38e31bcc9e41647035192578f3d6c02458552a07d36",
+      "type": "patch",
+      "summary": "Send up to 100 files in one message to a Synced chat on another machine, bounded by size as before. Too many files is said before anything uploads, and a refused send names its real reason; only a project that is really Local only is called Local only.",
+      "sourceSha": "2b968066d14f51427ea6e28fcf26ae48c4c1193c",
+      "identity": "synced-chat-hundred-files:22a6eebc68af3fdf05a8f38e31bcc9e41647035192578f3d6c02458552a07d36"
     }
   ],
   "consumedIntentIds": [
