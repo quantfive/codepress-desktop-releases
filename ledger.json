@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "5ee7d432d2d68a484cc09418e4176a97aa89e5f1",
-  "highWaterVersion": "1.691.8",
+  "highWaterVersion": "1.691.9",
   "rows": [
     {
       "schemaVersion": 1,
@@ -132154,6 +132154,49 @@
           "runId": "49440359261",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:5ee7d432d2d68a484cc09418e4176a97aa89e5f1",
+      "kind": "main",
+      "sequence": 3091,
+      "sourceSha": "5ee7d432d2d68a484cc09418e4176a97aa89e5f1",
+      "sourcePackageVersion": "1.691.8",
+      "version": "1.691.9",
+      "batch": {
+        "intentIds": [
+          "multi-repo-repository-rules-core:38efe4696eb79cd5c5ba60bab7553ebe5c5d355291abf943e0e6078a2b279a72"
+        ],
+        "notesIntentIds": [
+          "multi-repo-repository-rules-core:38efe4696eb79cd5c5ba60bab7553ebe5c5d355291abf943e0e6078a2b279a72"
+        ],
+        "throughSourceSha": "5ee7d432d2d68a484cc09418e4176a97aa89e5f1",
+        "previousThroughSourceSha": "c535ae597625320f010c1054d88e0436476ba99b",
+        "baselineVersion": "1.691.8",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-15T02:09:01.229Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "49444026746",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-16T02:08:49.687Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -264907,7 +264950,8 @@
     "owner-scope-instructions:33439fb9c157244796cc8607b7c71e35118a09dcd136746c2148bcea62544946",
     "moved-project-no-moved-state:8046bccbfe73cf1279e4b9803a356a3bd48ba376eed4150de22a40a9aaed4453",
     "owner-scope-orchestrator-account:4b1edc34b0e1b20ee469426ef26e7228fc9c0f9a3469138c0b281485b5cf6b2d",
-    "annotation-overlay-bridge:b2a9476ec37c2d33c689f7efa26ec9bed2b7e10a5742fc8d677f4c2f44fafb8b"
+    "annotation-overlay-bridge:b2a9476ec37c2d33c689f7efa26ec9bed2b7e10a5742fc8d677f4c2f44fafb8b",
+    "multi-repo-repository-rules-core:38efe4696eb79cd5c5ba60bab7553ebe5c5d355291abf943e0e6078a2b279a72"
   ],
-  "consumedThroughSha": "c535ae597625320f010c1054d88e0436476ba99b"
+  "consumedThroughSha": "5ee7d432d2d68a484cc09418e4176a97aa89e5f1"
 }
