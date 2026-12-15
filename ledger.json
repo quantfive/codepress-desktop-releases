@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "b7ad957e7d9f284681161c139f41a54e18d7cb0d",
+  "cursorSha": "ee37bc215041ea4e31694aec1407cbf9fdac57dc",
   "highWaterVersion": "1.691.11",
   "rows": [
     {
@@ -244290,6 +244290,18 @@
       "sourceSha": "b7ad957e7d9f284681161c139f41a54e18d7cb0d",
       "sourcePackageVersion": "1.691.10",
       "intentIds": []
+    },
+    {
+      "sourceSha": "b3f478c08c3875b34b8c7ec9c76cc2ad1c204b28",
+      "sourcePackageVersion": "1.691.10",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "ee37bc215041ea4e31694aec1407cbf9fdac57dc",
+      "sourcePackageVersion": "1.691.10",
+      "intentIds": [
+        "simulator-live-pool:ff51bebc0b03902408405e04d7aa52841dec265a8dfe2bac96cffd148367905b"
+      ]
     }
   ],
   "intents": [
@@ -262828,6 +262840,14 @@
       "summary": "Update the Codex SDK and CLI to 0.177.4.",
       "sourceSha": "1e56dc6b37d782550de71ca83fca58d2a940fbc7",
       "identity": "codex-sdk-0-177-4:e9a1b0bd3730a135ef4296b3e092fb5fb66317ac4a5187189a81640d61383ee2"
+    },
+    {
+      "id": "simulator-live-pool",
+      "digest": "ff51bebc0b03902408405e04d7aa52841dec265a8dfe2bac96cffd148367905b",
+      "type": "minor",
+      "summary": "Terminal can now lend a warm iOS simulator to a live tile of the Design Kit canvas, stream its screen and pass taps, swipes, keys and text back to it. Tiles share simulators with agents without ever taking one an agent is using, stay within the \"Devices at once\" setting, and shut down only simulators Terminal started itself.",
+      "sourceSha": "ee37bc215041ea4e31694aec1407cbf9fdac57dc",
+      "identity": "simulator-live-pool:ff51bebc0b03902408405e04d7aa52841dec265a8dfe2bac96cffd148367905b"
     }
   ],
   "consumedIntentIds": [
