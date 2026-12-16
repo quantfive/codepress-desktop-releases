@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "6bb22f1c96ff349549191132f51ce9e66a6efbf3",
-  "highWaterVersion": "1.703.1",
+  "highWaterVersion": "1.703.2",
   "rows": [
     {
       "schemaVersion": 1,
@@ -134820,6 +134820,49 @@
             "at": "2026-12-16T18:10:52.532Z"
           }
         ]
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:6bb22f1c96ff349549191132f51ce9e66a6efbf3",
+      "kind": "main",
+      "sequence": 3139,
+      "sourceSha": "6bb22f1c96ff349549191132f51ce9e66a6efbf3",
+      "sourcePackageVersion": "1.703.1",
+      "version": "1.703.2",
+      "batch": {
+        "intentIds": [
+          "agent-browser-click-covering-frame:6bd8a8cbb4c2101862dd1f874f657fe8861ab4cd3c879505a0df45de393e80bc"
+        ],
+        "notesIntentIds": [
+          "agent-browser-click-covering-frame:6bd8a8cbb4c2101862dd1f874f657fe8861ab4cd3c879505a0df45de393e80bc"
+        ],
+        "throughSourceSha": "6bb22f1c96ff349549191132f51ce9e66a6efbf3",
+        "previousThroughSourceSha": "012403dc7cd0198d51d5125a462a9f93b508391c",
+        "baselineVersion": "1.703.1",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-16T18:59:25.870Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "49878499197",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-17T18:59:13.740Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
       }
     }
   ],
@@ -270488,7 +270531,8 @@
     "cloud-chat-instant-catch-up:32a2c7925f9709ffeb817a776bd8fe18dd45d4976e546cea1978460da822f22c",
     "threads-everywhere:ce84f689f35df89c36cd54493f3a572342b4ff0a05992a168222806f10262979",
     "agent-window-sign-in-handoff:686abdc704a5481223df9038fea54ca8c68deb2713fdb833e7473b6a885830ae",
-    "xwayland-agent-browser:313c9fe774ac5ec6152c9d33039b5efe8618496e4a8526a9b5bdb82273f43007"
+    "xwayland-agent-browser:313c9fe774ac5ec6152c9d33039b5efe8618496e4a8526a9b5bdb82273f43007",
+    "agent-browser-click-covering-frame:6bd8a8cbb4c2101862dd1f874f657fe8861ab4cd3c879505a0df45de393e80bc"
   ],
-  "consumedThroughSha": "012403dc7cd0198d51d5125a462a9f93b508391c"
+  "consumedThroughSha": "6bb22f1c96ff349549191132f51ce9e66a6efbf3"
 }
