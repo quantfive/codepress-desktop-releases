@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "3f2d8348d728340938a5650be589c68e4ac904e7",
+  "cursorSha": "a8a453e32105d59f7f1085d55924010d38e5f81a",
   "highWaterVersion": "1.704.1",
   "rows": [
     {
@@ -249680,6 +249680,13 @@
       "sourceSha": "3f2d8348d728340938a5650be589c68e4ac904e7",
       "sourcePackageVersion": "1.704.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "a8a453e32105d59f7f1085d55924010d38e5f81a",
+      "sourcePackageVersion": "1.704.0",
+      "intentIds": [
+        "startup-setup-failure-dialog:bf8df070683ba7d967e69034cbddcbdd481b2dafdfc00c5903a9097e085e9eed"
+      ]
     }
   ],
   "intents": [
@@ -268690,6 +268697,14 @@
       "summary": "Chats you type in the CodePress App, and the replies you type in them, are now marked as typed in the CodePress App. Your chat list can then keep them apart from chats that came from GitHub, Slack, the command line or automations. Nothing in any list changes yet.",
       "sourceSha": "0500e239c1abf3aa43c461949c4cc74c98a39c9d",
       "identity": "composer-typed-in-app:29252bec2069b73a92ee776343fbe3476dfe20568f4a42f0aded58c2b938275f"
+    },
+    {
+      "id": "startup-setup-failure-dialog",
+      "digest": "bf8df070683ba7d967e69034cbddcbdd481b2dafdfc00c5903a9097e085e9eed",
+      "type": "patch",
+      "summary": "When CodePress App cannot finish starting up, it now shows a \"CodePress could not start\" dialog that names the failing step and the reason, and writes them to `frontend.log`, instead of quitting unexpectedly with no explanation.",
+      "sourceSha": "a8a453e32105d59f7f1085d55924010d38e5f81a",
+      "identity": "startup-setup-failure-dialog:bf8df070683ba7d967e69034cbddcbdd481b2dafdfc00c5903a9097e085e9eed"
     }
   ],
   "consumedIntentIds": [
