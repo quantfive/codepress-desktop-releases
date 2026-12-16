@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "6efead86d9c4154c93a7def5b17505e8293cd2e3",
+  "cursorSha": "18f6748916dad7c83f412a383b33d38648ea8010",
   "highWaterVersion": "1.696.5",
   "rows": [
     {
@@ -246990,6 +246990,13 @@
       "sourceSha": "6efead86d9c4154c93a7def5b17505e8293cd2e3",
       "sourcePackageVersion": "1.696.4",
       "intentIds": []
+    },
+    {
+      "sourceSha": "18f6748916dad7c83f412a383b33d38648ea8010",
+      "sourcePackageVersion": "1.696.4",
+      "intentIds": [
+        "app-page-editable-path:465e391c4424dd57a61e7bc0849c9b88652e4600d9e8378287f8122b94235351"
+      ]
     }
   ],
   "intents": [
@@ -265784,6 +265791,14 @@
       "summary": "A teammate's Orchestrator on a shared machine can put a worker on an open pull request: the worker starts on the pull request's branch and the item starts in review. Pull requests that are closed, from a fork, in another repository, into another base, or already owned by one of the teammate's live workers are refused with the reason, and nothing is started.",
       "sourceSha": "1ebaafa9520b45f4ba882b90383a61f68748a261",
       "identity": "teammate-continue-open-pull-request:52e6f166cc81b3cfd4fa563be76f7f36041a15cdcd19da01914b28b2742983fb"
+    },
+    {
+      "id": "app-page-editable-path",
+      "digest": "465e391c4424dd57a61e7bc0849c9b88652e4600d9e8378287f8122b94235351",
+      "type": "patch",
+      "summary": "The App page's path beside Reload is now an address you can type in: click it, type a page inside the App such as `/play/7?x=1#top`, and press Enter to open it. Back and Forward and the dashboard address follow. A full URL or another site is refused in place. On a phone or a narrow pane, More has **Go to page…**, which opens the same field in a small dialog.",
+      "sourceSha": "18f6748916dad7c83f412a383b33d38648ea8010",
+      "identity": "app-page-editable-path:465e391c4424dd57a61e7bc0849c9b88652e4600d9e8378287f8122b94235351"
     }
   ],
   "consumedIntentIds": [
