@@ -1,7 +1,7 @@
 [
   {
     "tag_name": "v1.703.3",
-    "prerelease": true,
+    "prerelease": false,
     "published_at": "2026-12-16T19:41:43Z",
     "body": "See the assets to download this desktop release.\n\nOn macOS, `fill_saved_login` now works in agent browser profiles whose saved passwords are under the macOS keychain (profiles created before Terminal gave agent profiles their own key), instead of refusing them with `key_unavailable`. Chrome fills its own saved login after one click on the login field, and Terminal never reads the keychain. In the background window Chrome fills only the login it prefers for the site; any other login is refused with the new `autofill_unavailable`, which asks the person to sign in once in the sign-in window.\n\n<!-- terminal-release-run: 49884771781 -->\n<!-- terminal-delivery: {\"key\":\"batch:0c36e6bf986601e893ee47ec8653acda7a70deb6\",\"sourceSha\":\"0c36e6bf986601e893ee47ec8653acda7a70deb6\",\"version\":\"1.703.3\",\"publicationDate\":\"2026-12-16T19:29:10.109Z\",\"releaseId\":\"485350306\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:0c36e6bf986601e893ee47ec8653acda7a70deb6\",\"sourceSha\":\"0c36e6bf986601e893ee47ec8653acda7a70deb6\",\"version\":\"1.703.3\",\"publicationDate\":\"2026-12-16T19:29:10.109Z\",\"releaseId\":\"485350306\",\"releaseCommitSha\":\"8050ca0079011f52f79f19a65b4027a2c536375d\"} -->"
   },
