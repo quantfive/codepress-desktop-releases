@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.696.3",
+    "prerelease": true,
+    "published_at": "2026-12-16T01:52:46Z",
+    "body": "See the assets to download this desktop release.\n\nA teammate's Orchestrator on a shared machine now hears about its workers' pull requests by itself: opened, checks, reviews, judge verdicts, ready to merge and merged reach its inbox and wake it, as on its owner's own machine. They can arrive late while none of the teammate's windows is connected.\n\n<!-- terminal-release-run: 49694986486 -->\n<!-- terminal-delivery: {\"key\":\"batch:eabb6c48bdb30aad97e00a14a382e1cade92d31e\",\"sourceSha\":\"eabb6c48bdb30aad97e00a14a382e1cade92d31e\",\"version\":\"1.696.3\",\"publicationDate\":\"2026-12-16T01:42:27.782Z\",\"releaseId\":\"484139352\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:eabb6c48bdb30aad97e00a14a382e1cade92d31e\",\"sourceSha\":\"eabb6c48bdb30aad97e00a14a382e1cade92d31e\",\"version\":\"1.696.3\",\"publicationDate\":\"2026-12-16T01:42:27.782Z\",\"releaseId\":\"484139352\",\"releaseCommitSha\":\"1d79c9d53c0e254f2cb59d5e0fcce9060f7fb029\"} -->"
+  },
+  {
     "tag_name": "v1.696.2",
     "prerelease": true,
     "published_at": "2026-12-16T01:35:07Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-12T07:16:26Z",
     "body": "See the assets to download this desktop release.\n\nChoose Persistent reasoning beside the effort slider for GPT-6.3 Astra in chat and Orchestrator on supported machines. Longer runs may use more quota.\n\n<!-- terminal-release-run: 48944794568 -->\n<!-- terminal-delivery: {\"key\":\"batch:960eaa4861d990dbacec5b777a91da1ff9fe207b\",\"sourceSha\":\"960eaa4861d990dbacec5b777a91da1ff9fe207b\",\"version\":\"1.676.6\",\"publicationDate\":\"2026-12-12T07:03:41.840Z\",\"releaseId\":\"479243556\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:960eaa4861d990dbacec5b777a91da1ff9fe207b\",\"sourceSha\":\"960eaa4861d990dbacec5b777a91da1ff9fe207b\",\"version\":\"1.676.6\",\"publicationDate\":\"2026-12-12T07:03:41.840Z\",\"releaseId\":\"479243556\",\"releaseCommitSha\":\"bf7f91dfe968671dc45dcfad39fb4aff0d466d21\"} -->"
-  },
-  {
-    "tag_name": "v1.676.5",
-    "prerelease": false,
-    "published_at": "2026-12-12T04:35:58Z",
-    "body": "See the assets to download this desktop release.\n\nA plan canvas with a few large design pages no longer freezes the app when an accessibility client is running (Grammarly, Magnet, Raycast, a password manager, VoiceOver).\n\n- `figure --page` no longer leaves a live `aria-modal` in a figure. A figure is a picture (`role=\"img\"`), so a modal dialog drawn in it had no accessible content, and WebKit then searched for a modal again for every object an accessibility client read: with a few such pages on a canvas, seconds of frozen main thread at a time. The attribute is written `data-kit-aria-modal`, and the figure's style sheet selects that name, so the figure looks exactly as before.\n- The plan bridge does the same in pages made with an earlier kit: inside a kit figure, `aria-modal` is renamed as the page loads.\n- Each page box on a plan canvas is one tab stop named by its title (`role=\"group\"`), and the next Tab enters its frame. A page reached by the keyboard shows a ring around it at the same width on screen at any zoom.\n\n<!-- terminal-release-run: 48930397524 -->\n<!-- terminal-delivery: {\"key\":\"batch:b129c6b93efe4965ef35c22b0fa085b0e77230a7\",\"sourceSha\":\"b129c6b93efe4965ef35c22b0fa085b0e77230a7\",\"version\":\"1.676.5\",\"publicationDate\":\"2026-12-12T04:23:34.898Z\",\"releaseId\":\"479156376\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:b129c6b93efe4965ef35c22b0fa085b0e77230a7\",\"sourceSha\":\"b129c6b93efe4965ef35c22b0fa085b0e77230a7\",\"version\":\"1.676.5\",\"publicationDate\":\"2026-12-12T04:23:34.898Z\",\"releaseId\":\"479156376\",\"releaseCommitSha\":\"0460303fadc60c4395c256e411c6566c01c8c8ee\"} -->"
   }
 ]
