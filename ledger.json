@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "e8cafac9ef5d9231b79f5e704072ab69f1dcd254",
-  "highWaterVersion": "1.703.3",
+  "highWaterVersion": "1.703.4",
   "rows": [
     {
       "schemaVersion": 1,
@@ -134929,6 +134929,49 @@
           "runId": "49889404384",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:e8cafac9ef5d9231b79f5e704072ab69f1dcd254",
+      "kind": "main",
+      "sequence": 3141,
+      "sourceSha": "e8cafac9ef5d9231b79f5e704072ab69f1dcd254",
+      "sourcePackageVersion": "1.703.3",
+      "version": "1.703.4",
+      "batch": {
+        "intentIds": [
+          "plan-canvas-smooth-pan:bf8a1849deefe40d2c5233d4de2165f0339b316bed4960a37a35c4e3469a4faf"
+        ],
+        "notesIntentIds": [
+          "plan-canvas-smooth-pan:bf8a1849deefe40d2c5233d4de2165f0339b316bed4960a37a35c4e3469a4faf"
+        ],
+        "throughSourceSha": "e8cafac9ef5d9231b79f5e704072ab69f1dcd254",
+        "previousThroughSourceSha": "0c36e6bf986601e893ee47ec8653acda7a70deb6",
+        "baselineVersion": "1.703.3",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-16T20:44:40.060Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "49900374814",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-17T20:44:28.440Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -270780,7 +270823,8 @@
     "agent-window-sign-in-handoff:686abdc704a5481223df9038fea54ca8c68deb2713fdb833e7473b6a885830ae",
     "xwayland-agent-browser:313c9fe774ac5ec6152c9d33039b5efe8618496e4a8526a9b5bdb82273f43007",
     "agent-browser-click-covering-frame:6bd8a8cbb4c2101862dd1f874f657fe8861ab4cd3c879505a0df45de393e80bc",
-    "keychain-profile-saved-logins:68c25c3dd4248ff0c78b426359e022da5e7926c6d6900ee45fd1757acba41df0"
+    "keychain-profile-saved-logins:68c25c3dd4248ff0c78b426359e022da5e7926c6d6900ee45fd1757acba41df0",
+    "plan-canvas-smooth-pan:bf8a1849deefe40d2c5233d4de2165f0339b316bed4960a37a35c4e3469a4faf"
   ],
-  "consumedThroughSha": "0c36e6bf986601e893ee47ec8653acda7a70deb6"
+  "consumedThroughSha": "e8cafac9ef5d9231b79f5e704072ab69f1dcd254"
 }
