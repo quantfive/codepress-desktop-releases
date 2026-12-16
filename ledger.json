@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "18f6748916dad7c83f412a383b33d38648ea8010",
+  "cursorSha": "7a99bce1f8a5d685e743a3599a49a5d7b03f637f",
   "highWaterVersion": "1.696.5",
   "rows": [
     {
@@ -246997,6 +246997,13 @@
       "intentIds": [
         "app-page-editable-path:465e391c4424dd57a61e7bc0849c9b88652e4600d9e8378287f8122b94235351"
       ]
+    },
+    {
+      "sourceSha": "7a99bce1f8a5d685e743a3599a49a5d7b03f637f",
+      "sourcePackageVersion": "1.696.4",
+      "intentIds": [
+        "talk-to-computer-turn-on:67fd6cece6e1d43b7e7f122447d6195cbb105188c4a814ee21f38b23e385cba1"
+      ]
     }
   ],
   "intents": [
@@ -265799,6 +265806,14 @@
       "summary": "The App page's path beside Reload is now an address you can type in: click it, type a page inside the App such as `/play/7?x=1#top`, and press Enter to open it. Back and Forward and the dashboard address follow. A full URL or another site is refused in place. On a phone or a narrow pane, More has **Go to page…**, which opens the same field in a small dialog.",
       "sourceSha": "18f6748916dad7c83f412a383b33d38648ea8010",
       "identity": "app-page-editable-path:465e391c4424dd57a61e7bc0849c9b88652e4600d9e8378287f8122b94235351"
+    },
+    {
+      "id": "talk-to-computer-turn-on",
+      "digest": "67fd6cece6e1d43b7e7f122447d6195cbb105188c4a814ee21f38b23e385cba1",
+      "type": "minor",
+      "summary": "Talk to your computer is now available on macOS. Turn on Computer Use and then Talk to your computer in Settings → Agents, where you can also allow Input Monitoring, change the ⌥ Space shortcut or turn it off, and pick the OpenAI Realtime model. Start a session from the Agents tab's Start menu (\"Talk to your computer\": what you typed becomes the first request) or press ⌥ Space in any app; press it again to stop. Long tasks can be handed off to a new Orchestrator project, from the model or with \"Hand off to Orchestrator\" in the session's thread, and the thread links to the project. Agents can turn the feature off but never on. Not available on Linux or Windows.",
+      "sourceSha": "7a99bce1f8a5d685e743a3599a49a5d7b03f637f",
+      "identity": "talk-to-computer-turn-on:67fd6cece6e1d43b7e7f122447d6195cbb105188c4a814ee21f38b23e385cba1"
     }
   ],
   "consumedIntentIds": [
