@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "4d09e1f822d8e08809219b375f44a5f4bfcd3a11",
+  "cursorSha": "240b548caf344ec69540707a669399206db2f7e4",
   "highWaterVersion": "1.700.0",
   "rows": [
     {
@@ -248084,6 +248084,13 @@
       "sourceSha": "4d09e1f822d8e08809219b375f44a5f4bfcd3a11",
       "sourcePackageVersion": "1.700.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "240b548caf344ec69540707a669399206db2f7e4",
+      "sourcePackageVersion": "1.700.0",
+      "intentIds": [
+        "skydive-mode:71ca82f77bf308fcf64c8e2b5e7b38faff10fe3f561b7d849d611ace1fd892c2"
+      ]
     }
   ],
   "intents": [
@@ -266966,6 +266973,14 @@
       "summary": "Synced chats and projects from another machine now show new messages at once when you open them: the saved copy paints first and the home machine is read straight away, instead of after a few seconds, and an update pushed while a chat sits in the background is fetched before you click it.",
       "sourceSha": "c5c0824c26c8b6d39ebd4ccacae7201b6ff46475",
       "identity": "synced-chat-catchup:b2d1fa0f4c49d6ad5333ea22419e194b05cb8ead75a5c802b555ef6e0e4f76cd"
+    },
+    {
+      "id": "skydive-mode",
+      "digest": "71ca82f77bf308fcf64c8e2b5e7b38faff10fe3f561b7d849d611ace1fd892c2",
+      "type": "minor",
+      "summary": "The Agents tab's Chat | Orchestrator switch is back where it was. Talk to your computer is now **Skydive mode** in the composer's + menu, with a parachute icon. Hover it to see what it does, then choose it to start a session with what you typed. It is on by default on macOS, so you no longer have to turn anything on in Settings first. Computer Use is now also on by default for agents in CodePress App. If you turn either off in Settings → Agents, it stays off. Talk to your computer is still not available on Linux or Windows.",
+      "sourceSha": "240b548caf344ec69540707a669399206db2f7e4",
+      "identity": "skydive-mode:71ca82f77bf308fcf64c8e2b5e7b38faff10fe3f561b7d849d611ace1fd892c2"
     }
   ],
   "consumedIntentIds": [
