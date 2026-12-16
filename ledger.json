@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "eabb6c48bdb30aad97e00a14a382e1cade92d31e",
+  "cursorSha": "930f498ed89c3b87b3f9b1cf4e581f8e148aaf8c",
   "highWaterVersion": "1.696.3",
   "rows": [
     {
@@ -246769,6 +246769,13 @@
       "sourceSha": "eabb6c48bdb30aad97e00a14a382e1cade92d31e",
       "sourcePackageVersion": "1.696.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "930f498ed89c3b87b3f9b1cf4e581f8e148aaf8c",
+      "sourcePackageVersion": "1.696.1",
+      "intentIds": [
+        "flow-map-local-checkout-branch:0662797e447ea7a30f83642230392a6b514fab31a8de4fbe79ecdcb65e9b0503"
+      ]
     }
   ],
   "intents": [
@@ -265539,6 +265546,14 @@
       "summary": "A teammate's Orchestrator on a shared machine now hears about its workers' pull requests by itself: opened, checks, reviews, judge verdicts, ready to merge and merged reach its inbox and wake it, as on its owner's own machine. They can arrive late while none of the teammate's windows is connected.",
       "sourceSha": "91df5b69bd2533bfb5da22c542c08103f02a0fa9",
       "identity": "teammate-pull-request-events:981f9da707b4e05cd3799c81e5222dc8e42f8bd55fe86bfcbf19c686c067dd1e"
+    },
+    {
+      "id": "flow-map-local-checkout-branch",
+      "digest": "0662797e447ea7a30f83642230392a6b514fab31a8de4fbe79ecdcb65e9b0503",
+      "type": "patch",
+      "summary": "A Flow Map analysis can run on this machine: CodePress App prepares a fresh worktree of the system's branch and reports the commit it analyzed.",
+      "sourceSha": "930f498ed89c3b87b3f9b1cf4e581f8e148aaf8c",
+      "identity": "flow-map-local-checkout-branch:0662797e447ea7a30f83642230392a6b514fab31a8de4fbe79ecdcb65e9b0503"
     }
   ],
   "consumedIntentIds": [
