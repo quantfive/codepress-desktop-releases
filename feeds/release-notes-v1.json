@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.703.0",
+    "prerelease": true,
+    "published_at": "2026-12-16T17:12:13Z",
+    "body": "See the assets to download this desktop release.\n\nAgents can now hand a sign-in to the person in the agent's own browser window. `browser_human_interaction` takes `window: \"agent\"`: Terminal brings the agent's minimized browser window to the front, the person signs in there, and on complete the window is minimized again, so a login a site keeps only in that window (sessionStorage or an in-memory token) stays with the agent. The plain window stays the default, and agents use the agent window after a plain-window sign-in did not reach their browser.\n\n<!-- terminal-release-run: 49853336717 -->\n<!-- terminal-delivery: {\"key\":\"batch:3f2e90762d8ffaeb58c0a36d075705d012416e82\",\"sourceSha\":\"3f2e90762d8ffaeb58c0a36d075705d012416e82\",\"version\":\"1.703.0\",\"publicationDate\":\"2026-12-16T17:01:07.832Z\",\"releaseId\":\"485160418\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:3f2e90762d8ffaeb58c0a36d075705d012416e82\",\"sourceSha\":\"3f2e90762d8ffaeb58c0a36d075705d012416e82\",\"version\":\"1.703.0\",\"publicationDate\":\"2026-12-16T17:01:07.832Z\",\"releaseId\":\"485160418\",\"releaseCommitSha\":\"78eef97bbb802aba9543302e0c3c9df6aa0ca8c2\"} -->"
+  },
+  {
     "tag_name": "v1.702.4",
     "prerelease": false,
     "published_at": "2026-12-16T14:31:39Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-13T11:15:05Z",
     "body": "See the assets to download this desktop release.\n\nSimulator tools: every input call (tap, swipe, press button, launch, stop, open URL, type) now answers within 45 s. When the screen read-back is slow, the answer says the action was done and asks for a new snapshot. When the action itself does not finish in time, the answer says its outcome is unknown, and the adb or x86sim command it started is stopped. An emulator that the simulator tools cannot prove is their own boot is no longer forgotten: it is left running and listed in `get_simulator_status` with how to stop it.\n\n<!-- terminal-release-run: 49101679722 -->\n<!-- terminal-delivery: {\"key\":\"batch:dc0d68dd9eff33be2b299114bf74fc0a6bbf8633\",\"sourceSha\":\"dc0d68dd9eff33be2b299114bf74fc0a6bbf8633\",\"version\":\"1.681.1\",\"publicationDate\":\"2026-12-13T11:04:58.752Z\",\"releaseId\":\"480326513\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:dc0d68dd9eff33be2b299114bf74fc0a6bbf8633\",\"sourceSha\":\"dc0d68dd9eff33be2b299114bf74fc0a6bbf8633\",\"version\":\"1.681.1\",\"publicationDate\":\"2026-12-13T11:04:58.752Z\",\"releaseId\":\"480326513\",\"releaseCommitSha\":\"db5f70e1fc11fdf49911ed5f3e8429aefec2954c\"} -->"
-  },
-  {
-    "tag_name": "v1.681.0",
-    "prerelease": true,
-    "published_at": "2026-12-13T10:58:29Z",
-    "body": "See the assets to download this desktop release.\n\nAgents can now sign in with a password Chrome saved in the agent's own browser. Sign in to a site once in the sign-in window and choose Save when Chrome offers; from then on an agent's new `fill_saved_login` browser tool fills that login on exactly that site and never sees the password, which shows as `[redacted]` in everything the agent reads. The sign-in window's instructions now ask you to choose Save.\n\nOn x86-64 Linux, and on Windows with WSL 2, the simulator tools can drive an iOS simulator through an x86sim the person installed themselves. It is off by default. An agent that needs an iPhone asks with `request_ios_simulator`, and it turns on only when the person allows it in Terminal; an agent can turn it off again with the agent settings tools. CodePress installs nothing: Apple's license allows its simulators only on Apple-branded computers. No agent is offered the simulator tools yet, and the screen that answers a request comes in a later release.\n\n<!-- terminal-release-run: 49100362028 -->\n<!-- terminal-delivery: {\"key\":\"batch:2e948b27de2addec7fe93048af3672c7e9d50953\",\"sourceSha\":\"2e948b27de2addec7fe93048af3672c7e9d50953\",\"version\":\"1.681.0\",\"publicationDate\":\"2026-12-13T10:50:26.361Z\",\"releaseId\":\"480315869\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:2e948b27de2addec7fe93048af3672c7e9d50953\",\"sourceSha\":\"2e948b27de2addec7fe93048af3672c7e9d50953\",\"version\":\"1.681.0\",\"publicationDate\":\"2026-12-13T10:50:26.361Z\",\"releaseId\":\"480315869\",\"releaseCommitSha\":\"b181eff2c282a8e28b0a52a327786bcbbe04649f\"} -->"
   }
 ]
