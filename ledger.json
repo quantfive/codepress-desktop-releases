@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "e4ba2aa3e2a72645c170c09e33bb72e97adc9314",
-  "highWaterVersion": "1.697.3",
+  "highWaterVersion": "1.698.0",
   "rows": [
     {
       "schemaVersion": 1,
@@ -133971,6 +133971,49 @@
           "runId": "49714880727",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:e4ba2aa3e2a72645c170c09e33bb72e97adc9314",
+      "kind": "main",
+      "sequence": 3124,
+      "sourceSha": "e4ba2aa3e2a72645c170c09e33bb72e97adc9314",
+      "sourcePackageVersion": "1.697.2",
+      "version": "1.698.0",
+      "batch": {
+        "intentIds": [
+          "shared-machine-log:b7741df5f207870ef5d778741d6a9b696065d7eb0c4d5a3429b1094b22ef9380"
+        ],
+        "notesIntentIds": [
+          "shared-machine-log:b7741df5f207870ef5d778741d6a9b696065d7eb0c4d5a3429b1094b22ef9380"
+        ],
+        "throughSourceSha": "e4ba2aa3e2a72645c170c09e33bb72e97adc9314",
+        "previousThroughSourceSha": "29d061ca36508da7d1bd9d89258537486b61b68d",
+        "baselineVersion": "1.697.3",
+        "type": "minor"
+      },
+      "publicationDate": "2026-12-16T04:23:16.728Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "49717718859",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-17T04:23:05.626Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -268562,7 +268605,8 @@
     "talk-to-computer-turn-on:67fd6cece6e1d43b7e7f122447d6195cbb105188c4a814ee21f38b23e385cba1",
     "claude-orchestrator-computer-use:f637322076c2881ba5e916050b8ac42bbc909e34a1d55cf811dc40ad1df1895f",
     "teammate-worker-check-evidence:9322816f1fce23dddfe5e0ae4a9e141fc752da8e4cadf5287f1ba467876422a7",
-    "acp-muse-orchestrator-computer-use:d6fd1ba9f986b5a5d05e487bfab27c5cc2de0bd3d29ca9bdce79cb21eaf990d8"
+    "acp-muse-orchestrator-computer-use:d6fd1ba9f986b5a5d05e487bfab27c5cc2de0bd3d29ca9bdce79cb21eaf990d8",
+    "shared-machine-log:b7741df5f207870ef5d778741d6a9b696065d7eb0c4d5a3429b1094b22ef9380"
   ],
-  "consumedThroughSha": "29d061ca36508da7d1bd9d89258537486b61b68d"
+  "consumedThroughSha": "e4ba2aa3e2a72645c170c09e33bb72e97adc9314"
 }
