@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "5793b00ca609ebcb0a82063dd91e6f940038bc39",
+  "cursorSha": "12dd20241d14b5bdc2eb684d983baee513547757",
   "highWaterVersion": "1.695.11",
   "rows": [
     {
@@ -246442,6 +246442,13 @@
       "sourceSha": "5793b00ca609ebcb0a82063dd91e6f940038bc39",
       "sourcePackageVersion": "1.695.10",
       "intentIds": []
+    },
+    {
+      "sourceSha": "12dd20241d14b5bdc2eb684d983baee513547757",
+      "sourcePackageVersion": "1.695.10",
+      "intentIds": [
+        "teammate-pull-requests:292f5ac4d0729aee27509c883c35ef4bcb81293593834f0e9fd14473ebfaf382"
+      ]
     }
   ],
   "intents": [
@@ -265180,6 +265187,14 @@
       "summary": "An App open in the Apps tab has Back and Forward for the pages you visited inside it, and shows the App's current page beside Reload. On a narrow pane the arrows stay in the toolbar; on a phone they are in More.",
       "sourceSha": "3b9f10c55bab01b1bb609eabad2b928b2c1c0fe4",
       "identity": "app-page-inner-back-forward:a2a94c5a6d8a33a9abb2a2bca8329d39d52ffe5cd42f87882737c9a2748d19e8"
+    },
+    {
+      "id": "teammate-pull-requests",
+      "digest": "292f5ac4d0729aee27509c883c35ef4bcb81293593834f0e9fd14473ebfaf382",
+      "type": "minor",
+      "summary": "On a shared machine, a teammate's Orchestrator can now check, read, mark ready and merge its own workers' pull requests. Each call uses the teammate's repository-scoped GitHub token, never the machine owner's login. Before this, all of these calls were refused.",
+      "sourceSha": "12dd20241d14b5bdc2eb684d983baee513547757",
+      "identity": "teammate-pull-requests:292f5ac4d0729aee27509c883c35ef4bcb81293593834f0e9fd14473ebfaf382"
     }
   ],
   "consumedIntentIds": [
