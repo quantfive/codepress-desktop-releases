@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.702.1",
+    "prerelease": true,
+    "published_at": "2026-12-16T10:40:25Z",
+    "body": "See the assets to download this desktop release.\n\nCompare usage across Agent accounts and expand a row to see reported limits, reset times and when usage was checked. Personal and Team Google sign-ins now show their own saved readings.\n\n<!-- terminal-release-run: 49775131938 -->\n<!-- terminal-delivery: {\"key\":\"batch:d90cc74aae37fec9c8e5757f77c33ba95f34c0dc\",\"sourceSha\":\"d90cc74aae37fec9c8e5757f77c33ba95f34c0dc\",\"version\":\"1.702.1\",\"publicationDate\":\"2026-12-16T10:29:00.576Z\",\"releaseId\":\"484620449\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:d90cc74aae37fec9c8e5757f77c33ba95f34c0dc\",\"sourceSha\":\"d90cc74aae37fec9c8e5757f77c33ba95f34c0dc\",\"version\":\"1.702.1\",\"publicationDate\":\"2026-12-16T10:29:00.576Z\",\"releaseId\":\"484620449\",\"releaseCommitSha\":\"2b50148c95e35fddd516b3acb799e55fe1d68203\"} -->"
+  },
+  {
     "tag_name": "v1.702.0",
     "prerelease": false,
     "published_at": "2026-12-16T10:10:53Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-13T10:09:57Z",
     "body": "See the assets to download this desktop release.\n\nAgents can finish \"Sign in with Google\" in their own browser. The agent browser now follows the sign-in popups and new tabs a page opens, so the agent can read and click inside them and returns to the page when they close, and Chrome's Google account chooser shows up as accounts the agent can pick. Clicks on Google's sign-in button inside another site's page now reach it right after the page loads. When that browser is already signed in to Google, agents pick the account themselves and only ask you when Google refuses or a step needs you.\n\nTerminal now serves simulator tools at `/simulator-mcp`. An agent in a Terminal tab can boot an Android emulator, install and launch an app, read the screen, tap, type and take screenshots. Each device is held by one agent session at a time, and Terminal shuts down only the emulators it started. No agent is offered these tools yet. `get_simulator_status` shows what is installed and what is missing. The `simulatorToolsEnabled` and `simulatorMaxBootedDevices` settings can be read and changed with the agent settings tools.\n\n<!-- terminal-release-run: 49095597961 -->\n<!-- terminal-delivery: {\"key\":\"batch:d8b20b0c61afbf6db9371ccf0dbc008780300443\",\"sourceSha\":\"d8b20b0c61afbf6db9371ccf0dbc008780300443\",\"version\":\"1.680.0\",\"publicationDate\":\"2026-12-13T09:59:18.034Z\",\"releaseId\":\"480281353\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:d8b20b0c61afbf6db9371ccf0dbc008780300443\",\"sourceSha\":\"d8b20b0c61afbf6db9371ccf0dbc008780300443\",\"version\":\"1.680.0\",\"publicationDate\":\"2026-12-13T09:59:18.034Z\",\"releaseId\":\"480281353\",\"releaseCommitSha\":\"16ccbddaafd3292dc0a31fbc149c798b6850b1b6\"} -->"
-  },
-  {
-    "tag_name": "v1.679.5",
-    "prerelease": true,
-    "published_at": "2026-12-13T09:50:50Z",
-    "body": "See the assets to download this desktop release.\n\nAn Orchestrator or worker whose Claude sign-in expired (\"OAuth access token has expired\") now gets a fresh lease of the same account and runs the turn again, as it already did for a revoked sign-in; a Codex Orchestrator on a leased account is renewed the same way. It stops on the sign-in card only when the renewal changes nothing, and the card's reason now says Terminal could not renew the sign-in by itself. An Orchestrator bound to an account by a repository rule or the project's account setting is never moved to another account, and a bound Claude or Codex Orchestrator that reaches its account's usage limit now stays on that account instead of switching.\n\n<!-- terminal-release-run: 49094040083 -->\n<!-- terminal-delivery: {\"key\":\"batch:6a2d7348aa628cd01e99d46f5807e1c3611705ca\",\"sourceSha\":\"6a2d7348aa628cd01e99d46f5807e1c3611705ca\",\"version\":\"1.679.5\",\"publicationDate\":\"2026-12-13T09:42:13.969Z\",\"releaseId\":\"480269778\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:6a2d7348aa628cd01e99d46f5807e1c3611705ca\",\"sourceSha\":\"6a2d7348aa628cd01e99d46f5807e1c3611705ca\",\"version\":\"1.679.5\",\"publicationDate\":\"2026-12-13T09:42:13.969Z\",\"releaseId\":\"480269778\",\"releaseCommitSha\":\"df5efd0e8057e360013abf30ca3f86c07e990e79\"} -->"
   }
 ]
