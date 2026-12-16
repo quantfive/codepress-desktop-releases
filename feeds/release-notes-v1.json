@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.703.3",
+    "prerelease": true,
+    "published_at": "2026-12-16T19:41:43Z",
+    "body": "See the assets to download this desktop release.\n\nOn macOS, `fill_saved_login` now works in agent browser profiles whose saved passwords are under the macOS keychain (profiles created before Terminal gave agent profiles their own key), instead of refusing them with `key_unavailable`. Chrome fills its own saved login after one click on the login field, and Terminal never reads the keychain. In the background window Chrome fills only the login it prefers for the site; any other login is refused with the new `autofill_unavailable`, which asks the person to sign in once in the sign-in window.\n\n<!-- terminal-release-run: 49884771781 -->\n<!-- terminal-delivery: {\"key\":\"batch:0c36e6bf986601e893ee47ec8653acda7a70deb6\",\"sourceSha\":\"0c36e6bf986601e893ee47ec8653acda7a70deb6\",\"version\":\"1.703.3\",\"publicationDate\":\"2026-12-16T19:29:10.109Z\",\"releaseId\":\"485350306\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:0c36e6bf986601e893ee47ec8653acda7a70deb6\",\"sourceSha\":\"0c36e6bf986601e893ee47ec8653acda7a70deb6\",\"version\":\"1.703.3\",\"publicationDate\":\"2026-12-16T19:29:10.109Z\",\"releaseId\":\"485350306\",\"releaseCommitSha\":\"8050ca0079011f52f79f19a65b4027a2c536375d\"} -->"
+  },
+  {
     "tag_name": "v1.703.2",
     "prerelease": true,
     "published_at": "2026-12-16T19:10:27Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-13T19:50:01Z",
     "body": "See the assets to download this desktop release.\n\nWith your own One feed switch on, this machine's projects are filed like the cloud's: one that is building stays in Working, and every other one (in Brief or Plan, paused, or idle) is listed with your chats under Today, Yesterday or Earlier.\n\n<!-- terminal-release-run: 49154600478 -->\n<!-- terminal-delivery: {\"key\":\"batch:29690c3ccd670d561264da6a4b08c8eacd9a2b83\",\"sourceSha\":\"29690c3ccd670d561264da6a4b08c8eacd9a2b83\",\"version\":\"1.682.2\",\"publicationDate\":\"2026-12-13T19:40:19.101Z\",\"releaseId\":\"480746248\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:29690c3ccd670d561264da6a4b08c8eacd9a2b83\",\"sourceSha\":\"29690c3ccd670d561264da6a4b08c8eacd9a2b83\",\"version\":\"1.682.2\",\"publicationDate\":\"2026-12-13T19:40:19.101Z\",\"releaseId\":\"480746248\",\"releaseCommitSha\":\"8eea1496ea06dbb05050483a7370beb76d6d0975\"} -->"
-  },
-  {
-    "tag_name": "v1.682.1",
-    "prerelease": false,
-    "published_at": "2026-12-13T18:41:16Z",
-    "body": "See the assets to download this desktop release.\n\nThe simulator tools can drive Xcode's iOS simulators on macOS: boot, install, launch, screenshots and logs through simctl, and reading the screen and input through idb when it is installed. `get_simulator_status` reports Xcode's version, the device count and whether idb was found, and says iOS through Xcode is not available on Linux and Windows. Agents are not offered the simulator tools yet.\n\n<!-- terminal-release-run: 49147455708 -->\n<!-- terminal-delivery: {\"key\":\"batch:1a5aeab00ee4699b4f3c19fae0471d6eb795f3ed\",\"sourceSha\":\"1a5aeab00ee4699b4f3c19fae0471d6eb795f3ed\",\"version\":\"1.682.1\",\"publicationDate\":\"2026-12-13T18:33:10.654Z\",\"releaseId\":\"480694685\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:1a5aeab00ee4699b4f3c19fae0471d6eb795f3ed\",\"sourceSha\":\"1a5aeab00ee4699b4f3c19fae0471d6eb795f3ed\",\"version\":\"1.682.1\",\"publicationDate\":\"2026-12-13T18:33:10.654Z\",\"releaseId\":\"480694685\",\"releaseCommitSha\":\"aa3ac62459dac620bfb2f651f63f054cc8411cee\"} -->"
   }
 ]
