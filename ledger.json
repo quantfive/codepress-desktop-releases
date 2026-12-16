@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "96ca713c521c5df83e50096716954be385eec999",
+  "cursorSha": "2396525101f4e7252207251fd63c328a2bc355e0",
   "highWaterVersion": "1.697.1",
   "rows": [
     {
@@ -247211,6 +247211,13 @@
       "sourceSha": "96ca713c521c5df83e50096716954be385eec999",
       "sourcePackageVersion": "1.697.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "2396525101f4e7252207251fd63c328a2bc355e0",
+      "sourcePackageVersion": "1.697.1",
+      "intentIds": [
+        "teammate-worker-check-evidence:9322816f1fce23dddfe5e0ae4a9e141fc752da8e4cadf5287f1ba467876422a7"
+      ]
     }
   ],
   "intents": [
@@ -266029,6 +266036,14 @@
       "summary": "A Claude Orchestrator on this machine can now use Computer Use (`computer_execute`, `computer_reset` and `desktop_osascript`) when Computer Use is on and the Orchestrator has agent tools. Before, the Orchestrator kept its conversation open between turns and lost these tools. Each turn, message sent during a turn, and background-task wake gets its own permission, which ends with that turn.",
       "sourceSha": "0a637213fd52bbcd9302027b2faa3c99a578c2ab",
       "identity": "claude-orchestrator-computer-use:f637322076c2881ba5e916050b8ac42bbc909e34a1d55cf811dc40ad1df1895f"
+    },
+    {
+      "id": "teammate-worker-check-evidence",
+      "digest": "9322816f1fce23dddfe5e0ae4a9e141fc752da8e4cadf5287f1ba467876422a7",
+      "type": "patch",
+      "summary": "On a shared computer, an Orchestrator's quiet-worker checks now carry evidence (tab, agent, output, last commit, pull request), and a worker whose agent died with its tab still open is reported as a failure instead of looking busy. When a check's evidence could not be read, the Orchestrator reads the worker before recording it as working.",
+      "sourceSha": "2396525101f4e7252207251fd63c328a2bc355e0",
+      "identity": "teammate-worker-check-evidence:9322816f1fce23dddfe5e0ae4a9e141fc752da8e4cadf5287f1ba467876422a7"
     }
   ],
   "consumedIntentIds": [
