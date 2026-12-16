@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "c1c74dd7cefd949bbfb4950a8afc081df4c367d1",
+  "cursorSha": "82a983403ffae46e439c3e63f4f4944c002d3bb1",
   "highWaterVersion": "1.696.1",
   "rows": [
     {
@@ -246646,6 +246646,13 @@
       "sourceSha": "c1c74dd7cefd949bbfb4950a8afc081df4c367d1",
       "sourcePackageVersion": "1.696.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "82a983403ffae46e439c3e63f4f4944c002d3bb1",
+      "sourcePackageVersion": "1.696.1",
+      "intentIds": [
+        "model-chip-usage-card:1ddeab48d9caaad4e3a74dd38ded252c25620d1f0c3045bf6268570fc889626e"
+      ]
     }
   ],
   "intents": [
@@ -265400,6 +265407,14 @@
       "summary": "Team chats: the note under the \"Message <owner>'s agent\" box is gone, so nothing shows there until there is a refusal, a send answer or a notice.",
       "sourceSha": "7c2fabed435a36df208fbd21c633db46c5c605a6",
       "identity": "remove-teammate-composer-note:d8989bc553c41e1673ca0f29a87c334d8f0de16ecd61f117730352f626ff9a3b"
+    },
+    {
+      "id": "model-chip-usage-card",
+      "digest": "1ddeab48d9caaad4e3a74dd38ded252c25620d1f0c3045bf6268570fc889626e",
+      "type": "patch",
+      "summary": "The Orchestrator composer's model chip now shows a small Weekly usage table on hover: one line per subscription, with the phases using it, its percent and when it resets. The card no longer lists models, emails or machine names (the model menu still shows the models), and it shows an \"Updated\" line only when the reading is old.",
+      "sourceSha": "82a983403ffae46e439c3e63f4f4944c002d3bb1",
+      "identity": "model-chip-usage-card:1ddeab48d9caaad4e3a74dd38ded252c25620d1f0c3045bf6268570fc889626e"
     }
   ],
   "consumedIntentIds": [
