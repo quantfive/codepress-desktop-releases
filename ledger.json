@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "00b8068065a7f0dcc3b9691ff3663298ffda9deb",
+  "cursorSha": "13f3e1055c2e196e0feb0fcd5551a69f5958434e",
   "highWaterVersion": "1.699.1",
   "rows": [
     {
@@ -247806,6 +247806,13 @@
       "sourceSha": "00b8068065a7f0dcc3b9691ff3663298ffda9deb",
       "sourcePackageVersion": "1.699.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "13f3e1055c2e196e0feb0fcd5551a69f5958434e",
+      "sourcePackageVersion": "1.699.1",
+      "intentIds": [
+        "windows-desktop-settle-sizing:a23f7988f86687c278f7f09280228c2ecabcbf6a8ad9a3f7d2f701d5b1e722fb"
+      ]
     }
   ],
   "intents": [
@@ -266664,6 +266671,14 @@
       "summary": "On a shared machine, a teammate's Orchestrator is now told once, with the reason, when Terminal loses its connection to a worker's terminal or when text sent to a worker is thrown away; a message whose text was thrown away is no longer counted as delivered. A worker whose agent is gone is started again on the next message, with its conversation resumed when it can be found.",
       "sourceSha": "7478d2bff49efca33936ed1a7d4d7a4a8fd6df41",
       "identity": "teammate-worker-broker-loss:a1c00ba1c05d9670e32a38b19d3edb6a85ed6c024b6052534946a6bbd4fdb907"
+    },
+    {
+      "id": "windows-desktop-settle-sizing",
+      "digest": "a23f7988f86687c278f7f09280228c2ecabcbf6a8ad9a3f7d2f701d5b1e722fb",
+      "type": "patch",
+      "summary": "Remote Desktop from a Windows machine now streams at the size the viewer asks for when it connects (up to 3840 pixels wide, so 4K and HiDPI displays are no longer capped at 1920), and sends one sharper keyframe 200 ms after scrolling or window motion stops, as macOS hosts already do.",
+      "sourceSha": "13f3e1055c2e196e0feb0fcd5551a69f5958434e",
+      "identity": "windows-desktop-settle-sizing:a23f7988f86687c278f7f09280228c2ecabcbf6a8ad9a3f7d2f701d5b1e722fb"
     }
   ],
   "consumedIntentIds": [
