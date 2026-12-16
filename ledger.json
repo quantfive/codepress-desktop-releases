@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "97836a0b82ee5c318dec0fd1a453640886ae3097",
+  "cursorSha": "62a58bcebb450659688b5f5c3579c3ad933ceaec",
   "highWaterVersion": "1.701.1",
   "rows": [
     {
@@ -248338,6 +248338,13 @@
       "sourceSha": "97836a0b82ee5c318dec0fd1a453640886ae3097",
       "sourcePackageVersion": "1.701.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "62a58bcebb450659688b5f5c3579c3ad933ceaec",
+      "sourcePackageVersion": "1.701.1",
+      "intentIds": [
+        "app-chat-resources:1d860f6529aa7d2f686743d5ac9254658f4a6e3ca2ca85d56916a480f60c851b"
+      ]
     }
   ],
   "intents": [
@@ -267236,6 +267243,14 @@
       "summary": "A chat proposal's question in the answer dock no longer shows the proposer's hidden notes (such as `<!-- interactions-flywheel … -->`) as text, a summary that is only such a note leaves no line under the question, and a note cut off at the end of the summary no longer shows its `<!--`.",
       "sourceSha": "d2d96a616563c20fa48da24e55c3b24e5540323f",
       "identity": "dock-proposal-hidden-markers:cfaa069b689c5af9573f04a858af37dc37040b655d492da398f9dc7231ab3e30"
+    },
+    {
+      "id": "app-chat-resources",
+      "digest": "1d860f6529aa7d2f686743d5ac9254658f4a6e3ca2ca85d56916a480f60c851b",
+      "type": "patch",
+      "summary": "Open designs, artifacts, and files from the selected chat in Apps, then return to the preview with your draft intact.",
+      "sourceSha": "62a58bcebb450659688b5f5c3579c3ad933ceaec",
+      "identity": "app-chat-resources:1d860f6529aa7d2f686743d5ac9254658f4a6e3ca2ca85d56916a480f60c851b"
     }
   ],
   "consumedIntentIds": [
