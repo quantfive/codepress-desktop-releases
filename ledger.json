@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "5f67acf5cca3a11d9b0eefb4699176eb3f195a58",
+  "cursorSha": "012403dc7cd0198d51d5125a462a9f93b508391c",
   "highWaterVersion": "1.703.0",
   "rows": [
     {
@@ -249002,6 +249002,13 @@
       "sourceSha": "5f67acf5cca3a11d9b0eefb4699176eb3f195a58",
       "sourcePackageVersion": "1.703.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "012403dc7cd0198d51d5125a462a9f93b508391c",
+      "sourcePackageVersion": "1.703.0",
+      "intentIds": [
+        "xwayland-agent-browser:313c9fe774ac5ec6152c9d33039b5efe8618496e4a8526a9b5bdb82273f43007"
+      ]
     }
   ],
   "intents": [
@@ -267956,6 +267963,14 @@
       "summary": "Agents can now hand a sign-in to the person in the agent's own browser window. `browser_human_interaction` takes `window: \"agent\"`: Terminal brings the agent's minimized browser window to the front, the person signs in there, and on complete the window is minimized again, so a login a site keeps only in that window (sessionStorage or an in-memory token) stays with the agent. The plain window stays the default, and agents use the agent window after a plain-window sign-in did not reach their browser.",
       "sourceSha": "3f2e90762d8ffaeb58c0a36d075705d012416e82",
       "identity": "agent-window-sign-in-handoff:686abdc704a5481223df9038fea54ca8c68deb2713fdb833e7473b6a885830ae"
+    },
+    {
+      "id": "xwayland-agent-browser",
+      "digest": "313c9fe774ac5ec6152c9d33039b5efe8618496e4a8526a9b5bdb82273f43007",
+      "type": "patch",
+      "summary": "On a Linux Wayland desktop with XWayland, the background agent browser now runs through XWayland, so its tab windows stay minimized instead of appearing on screen, and a sign-in in the agent's own window brings that window to the front.",
+      "sourceSha": "012403dc7cd0198d51d5125a462a9f93b508391c",
+      "identity": "xwayland-agent-browser:313c9fe774ac5ec6152c9d33039b5efe8618496e4a8526a9b5bdb82273f43007"
     }
   ],
   "consumedIntentIds": [
