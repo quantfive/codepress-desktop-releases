@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "eabb6c48bdb30aad97e00a14a382e1cade92d31e",
-  "highWaterVersion": "1.696.2",
+  "highWaterVersion": "1.696.3",
   "rows": [
     {
       "schemaVersion": 1,
@@ -133582,6 +133582,49 @@
           "runId": "49692356504",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:eabb6c48bdb30aad97e00a14a382e1cade92d31e",
+      "kind": "main",
+      "sequence": 3117,
+      "sourceSha": "eabb6c48bdb30aad97e00a14a382e1cade92d31e",
+      "sourcePackageVersion": "1.696.1",
+      "version": "1.696.3",
+      "batch": {
+        "intentIds": [
+          "teammate-pull-request-events:981f9da707b4e05cd3799c81e5222dc8e42f8bd55fe86bfcbf19c686c067dd1e"
+        ],
+        "notesIntentIds": [
+          "teammate-pull-request-events:981f9da707b4e05cd3799c81e5222dc8e42f8bd55fe86bfcbf19c686c067dd1e"
+        ],
+        "throughSourceSha": "eabb6c48bdb30aad97e00a14a382e1cade92d31e",
+        "previousThroughSourceSha": "82a983403ffae46e439c3e63f4f4944c002d3bb1",
+        "baselineVersion": "1.696.2",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-16T01:42:27.782Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "49694986486",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-17T01:42:13.836Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -267839,7 +267882,8 @@
     "app-page-inner-back-forward:a2a94c5a6d8a33a9abb2a2bca8329d39d52ffe5cd42f87882737c9a2748d19e8",
     "teammate-pull-requests:292f5ac4d0729aee27509c883c35ef4bcb81293593834f0e9fd14473ebfaf382",
     "remove-teammate-composer-note:d8989bc553c41e1673ca0f29a87c334d8f0de16ecd61f117730352f626ff9a3b",
-    "model-chip-usage-card:1ddeab48d9caaad4e3a74dd38ded252c25620d1f0c3045bf6268570fc889626e"
+    "model-chip-usage-card:1ddeab48d9caaad4e3a74dd38ded252c25620d1f0c3045bf6268570fc889626e",
+    "teammate-pull-request-events:981f9da707b4e05cd3799c81e5222dc8e42f8bd55fe86bfcbf19c686c067dd1e"
   ],
-  "consumedThroughSha": "82a983403ffae46e439c3e63f4f4944c002d3bb1"
+  "consumedThroughSha": "eabb6c48bdb30aad97e00a14a382e1cade92d31e"
 }
