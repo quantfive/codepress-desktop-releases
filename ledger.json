@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "9bf0b38a02d1f1bff3e88da5d8a1f06182228e08",
+  "cursorSha": "d65a0cc7bb7be8d9e3fb129f9bcf934fb6658650",
   "highWaterVersion": "1.702.1",
   "rows": [
     {
@@ -248626,6 +248626,13 @@
       "sourceSha": "9bf0b38a02d1f1bff3e88da5d8a1f06182228e08",
       "sourcePackageVersion": "1.702.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "d65a0cc7bb7be8d9e3fb129f9bcf934fb6658650",
+      "sourcePackageVersion": "1.702.0",
+      "intentIds": [
+        "apps-page-no-loose-apps:e8d4ea07e7e1004f266936d9f960d90f7123d90030afe765ba4dddaafd790dc4"
+      ]
     }
   ],
   "intents": [
@@ -267548,6 +267555,14 @@
       "summary": "Compare usage across Agent accounts and expand a row to see reported limits, reset times and when usage was checked. Personal and Team Google sign-ins now show their own saved readings.",
       "sourceSha": "d90cc74aae37fec9c8e5757f77c33ba95f34c0dc",
       "identity": "model-account-usage:667fe72ae440d31d6fa1f41d200e04633dab4b8b903768c2276e7c95f68a4c45"
+    },
+    {
+      "id": "apps-page-no-loose-apps",
+      "digest": "e8d4ea07e7e1004f266936d9f960d90f7123d90030afe765ba4dddaafd790dc4",
+      "type": "patch",
+      "summary": "Apps page: every App stays in a collection. Loose apps is gone, and an old Loose apps link opens the first collection. Remove from collection is turned off on an App's last collection, with a pointer to Move to…. Deleting a collection that holds Apps found nowhere else moves them: a sub-collection's go to its parent, and a top-level collection asks where they go (another collection or a new one). The New app chooser's \"No collection\" is now \"New collection\".",
+      "sourceSha": "d65a0cc7bb7be8d9e3fb129f9bcf934fb6658650",
+      "identity": "apps-page-no-loose-apps:e8d4ea07e7e1004f266936d9f960d90f7123d90030afe765ba4dddaafd790dc4"
     }
   ],
   "consumedIntentIds": [
