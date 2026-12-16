@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "8e3197ea9c17471ab49e0119ee9264ccddef36d5",
+  "cursorSha": "a1b7592fa1b1236438e9eb77fff7fb54fd5ca7bc",
   "highWaterVersion": "1.697.2",
   "rows": [
     {
@@ -247270,6 +247270,13 @@
       "sourceSha": "8e3197ea9c17471ab49e0119ee9264ccddef36d5",
       "sourcePackageVersion": "1.697.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "a1b7592fa1b1236438e9eb77fff7fb54fd5ca7bc",
+      "sourcePackageVersion": "1.697.1",
+      "intentIds": [
+        "acp-muse-orchestrator-computer-use:d6fd1ba9f986b5a5d05e487bfab27c5cc2de0bd3d29ca9bdce79cb21eaf990d8"
+      ]
     }
   ],
   "intents": [
@@ -266096,6 +266103,14 @@
       "summary": "On a shared computer, an Orchestrator's quiet-worker checks now carry evidence (tab, agent, output, last commit, pull request), and a worker whose agent died with its tab still open is reported as a failure instead of looking busy. When a check's evidence could not be read, the Orchestrator reads the worker before recording it as working.",
       "sourceSha": "2396525101f4e7252207251fd63c328a2bc355e0",
       "identity": "teammate-worker-check-evidence:9322816f1fce23dddfe5e0ae4a9e141fc752da8e4cadf5287f1ba467876422a7"
+    },
+    {
+      "id": "acp-muse-orchestrator-computer-use",
+      "digest": "d6fd1ba9f986b5a5d05e487bfab27c5cc2de0bd3d29ca9bdce79cb21eaf990d8",
+      "type": "patch",
+      "summary": "Muse, Grok, Gemini, Copilot, Cursor, Kiro, Mistral Vibe and Qwen Code Orchestrators on this machine can now use Computer Use (`computer_execute`, `computer_reset` and `desktop_osascript`) when Computer Use is on and the Orchestrator has agent tools, as Claude and Codex Orchestrators can. Each turn gets its own permission, which ends with that turn; a Gemini Orchestrator finds the tools through its tool search.",
+      "sourceSha": "a1b7592fa1b1236438e9eb77fff7fb54fd5ca7bc",
+      "identity": "acp-muse-orchestrator-computer-use:d6fd1ba9f986b5a5d05e487bfab27c5cc2de0bd3d29ca9bdce79cb21eaf990d8"
     }
   ],
   "consumedIntentIds": [
