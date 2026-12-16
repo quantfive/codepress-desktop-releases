@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "99bfc2af5d9c4ae6fb8e0970bf0e3e3e02ff43c7",
+  "cursorSha": "0c36e6bf986601e893ee47ec8653acda7a70deb6",
   "highWaterVersion": "1.703.2",
   "rows": [
     {
@@ -249261,6 +249261,13 @@
       "sourceSha": "99bfc2af5d9c4ae6fb8e0970bf0e3e3e02ff43c7",
       "sourcePackageVersion": "1.703.2",
       "intentIds": []
+    },
+    {
+      "sourceSha": "0c36e6bf986601e893ee47ec8653acda7a70deb6",
+      "sourcePackageVersion": "1.703.2",
+      "intentIds": [
+        "keychain-profile-saved-logins:68c25c3dd4248ff0c78b426359e022da5e7926c6d6900ee45fd1757acba41df0"
+      ]
     }
   ],
   "intents": [
@@ -268231,6 +268238,14 @@
       "summary": "Agent browser: a click on a site's own \"Continue with Google\" button that Google's sign-in frame covers now lands on Google's frame, the same as a person's click, so the sign-in popup opens. The result says the click landed on the frame. Elements covered by anything else are still clicked as before.",
       "sourceSha": "6bb22f1c96ff349549191132f51ce9e66a6efbf3",
       "identity": "agent-browser-click-covering-frame:6bd8a8cbb4c2101862dd1f874f657fe8861ab4cd3c879505a0df45de393e80bc"
+    },
+    {
+      "id": "keychain-profile-saved-logins",
+      "digest": "68c25c3dd4248ff0c78b426359e022da5e7926c6d6900ee45fd1757acba41df0",
+      "type": "patch",
+      "summary": "On macOS, `fill_saved_login` now works in agent browser profiles whose saved passwords are under the macOS keychain (profiles created before Terminal gave agent profiles their own key), instead of refusing them with `key_unavailable`. Chrome fills its own saved login after one click on the login field, and Terminal never reads the keychain. In the background window Chrome fills only the login it prefers for the site; any other login is refused with the new `autofill_unavailable`, which asks the person to sign in once in the sign-in window.",
+      "sourceSha": "0c36e6bf986601e893ee47ec8653acda7a70deb6",
+      "identity": "keychain-profile-saved-logins:68c25c3dd4248ff0c78b426359e022da5e7926c6d6900ee45fd1757acba41df0"
     }
   ],
   "consumedIntentIds": [
