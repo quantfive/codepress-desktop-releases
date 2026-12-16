@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "df75dcdf6b55c426fa341bbc32b14df3ca419e59",
+  "cursorSha": "e8cafac9ef5d9231b79f5e704072ab69f1dcd254",
   "highWaterVersion": "1.703.3",
   "rows": [
     {
@@ -249413,6 +249413,13 @@
       "sourceSha": "df75dcdf6b55c426fa341bbc32b14df3ca419e59",
       "sourcePackageVersion": "1.703.3",
       "intentIds": []
+    },
+    {
+      "sourceSha": "e8cafac9ef5d9231b79f5e704072ab69f1dcd254",
+      "sourcePackageVersion": "1.703.3",
+      "intentIds": [
+        "plan-canvas-smooth-pan:bf8a1849deefe40d2c5233d4de2165f0339b316bed4960a37a35c4e3469a4faf"
+      ]
     }
   ],
   "intents": [
@@ -268391,6 +268398,14 @@
       "summary": "On macOS, `fill_saved_login` now works in agent browser profiles whose saved passwords are under the macOS keychain (profiles created before Terminal gave agent profiles their own key), instead of refusing them with `key_unavailable`. Chrome fills its own saved login after one click on the login field, and Terminal never reads the keychain. In the background window Chrome fills only the login it prefers for the site; any other login is refused with the new `autofill_unavailable`, which asks the person to sign in once in the sign-in window.",
       "sourceSha": "0c36e6bf986601e893ee47ec8653acda7a70deb6",
       "identity": "keychain-profile-saved-logins:68c25c3dd4248ff0c78b426359e022da5e7926c6d6900ee45fd1757acba41df0"
+    },
+    {
+      "id": "plan-canvas-smooth-pan",
+      "digest": "bf8a1849deefe40d2c5233d4de2165f0339b316bed4960a37a35c4e3469a4faf",
+      "type": "patch",
+      "summary": "Make panning across large interactive plans smoother with a mouse or trackpad. The canvas draws wheel and drag movements once per animation frame, reuses visibility checks for unchanged page snapshots, and keeps state strip listeners attached while the view moves.",
+      "sourceSha": "e8cafac9ef5d9231b79f5e704072ab69f1dcd254",
+      "identity": "plan-canvas-smooth-pan:bf8a1849deefe40d2c5233d4de2165f0339b316bed4960a37a35c4e3469a4faf"
     }
   ],
   "consumedIntentIds": [
