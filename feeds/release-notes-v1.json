@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.702.0",
+    "prerelease": true,
+    "published_at": "2026-12-16T10:10:53Z",
+    "body": "See the assets to download this desktop release.\n\nRemote Desktop between two machines on the same network now sends video and input straight across the local network over UDP once the session is up, instead of out through the cloud relay and back, and moves back to the existing connection at a fresh keyframe if the direct route stops working. Connection info and the latency readout show which route the session is using: Direct LAN · UDP, Direct Tailnet or Cloud relay.\n\n<!-- terminal-release-run: 49769784137 -->\n<!-- terminal-delivery: {\"key\":\"batch:14251077132ea8c04c4586c267dcb8335752ba9e\",\"sourceSha\":\"14251077132ea8c04c4586c267dcb8335752ba9e\",\"version\":\"1.702.0\",\"publicationDate\":\"2026-12-16T09:59:53.123Z\",\"releaseId\":\"484585084\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:14251077132ea8c04c4586c267dcb8335752ba9e\",\"sourceSha\":\"14251077132ea8c04c4586c267dcb8335752ba9e\",\"version\":\"1.702.0\",\"publicationDate\":\"2026-12-16T09:59:53.123Z\",\"releaseId\":\"484585084\",\"releaseCommitSha\":\"3cdcf4b8cbed0527e2b8af7cde5274e265f9f34f\"} -->"
+  },
+  {
     "tag_name": "v1.701.2",
     "prerelease": true,
     "published_at": "2026-12-16T09:50:10Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-13T09:50:50Z",
     "body": "See the assets to download this desktop release.\n\nAn Orchestrator or worker whose Claude sign-in expired (\"OAuth access token has expired\") now gets a fresh lease of the same account and runs the turn again, as it already did for a revoked sign-in; a Codex Orchestrator on a leased account is renewed the same way. It stops on the sign-in card only when the renewal changes nothing, and the card's reason now says Terminal could not renew the sign-in by itself. An Orchestrator bound to an account by a repository rule or the project's account setting is never moved to another account, and a bound Claude or Codex Orchestrator that reaches its account's usage limit now stays on that account instead of switching.\n\n<!-- terminal-release-run: 49094040083 -->\n<!-- terminal-delivery: {\"key\":\"batch:6a2d7348aa628cd01e99d46f5807e1c3611705ca\",\"sourceSha\":\"6a2d7348aa628cd01e99d46f5807e1c3611705ca\",\"version\":\"1.679.5\",\"publicationDate\":\"2026-12-13T09:42:13.969Z\",\"releaseId\":\"480269778\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:6a2d7348aa628cd01e99d46f5807e1c3611705ca\",\"sourceSha\":\"6a2d7348aa628cd01e99d46f5807e1c3611705ca\",\"version\":\"1.679.5\",\"publicationDate\":\"2026-12-13T09:42:13.969Z\",\"releaseId\":\"480269778\",\"releaseCommitSha\":\"df5efd0e8057e360013abf30ca3f86c07e990e79\"} -->"
-  },
-  {
-    "tag_name": "v1.679.4",
-    "prerelease": false,
-    "published_at": "2026-12-13T08:41:49Z",
-    "body": "See the assets to download this desktop release.\n\nThe New tab options arrow beside the plus now has its own 44px touch target on touch screens, an accessible name, and a menu you can work from the keyboard: Up and Down move, Enter or Space chooses, and Escape closes it and returns focus to the arrow.\n\n<!-- terminal-release-run: 49087550141 -->\n<!-- terminal-delivery: {\"key\":\"batch:aac2d08f1dab4058e66efcd38a18f70772f459ab\",\"sourceSha\":\"aac2d08f1dab4058e66efcd38a18f70772f459ab\",\"version\":\"1.679.4\",\"publicationDate\":\"2026-12-13T08:32:31.955Z\",\"releaseId\":\"480225069\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:aac2d08f1dab4058e66efcd38a18f70772f459ab\",\"sourceSha\":\"aac2d08f1dab4058e66efcd38a18f70772f459ab\",\"version\":\"1.679.4\",\"publicationDate\":\"2026-12-13T08:32:31.955Z\",\"releaseId\":\"480225069\",\"releaseCommitSha\":\"40996533fd90a7a9c1a66397675195961ff46663\"} -->"
   }
 ]
