@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "1ebaafa9520b45f4ba882b90383a61f68748a261",
-  "highWaterVersion": "1.696.4",
+  "highWaterVersion": "1.696.5",
   "rows": [
     {
       "schemaVersion": 1,
@@ -133710,6 +133710,49 @@
           "runId": "49699967562",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:1ebaafa9520b45f4ba882b90383a61f68748a261",
+      "kind": "main",
+      "sequence": 3119,
+      "sourceSha": "1ebaafa9520b45f4ba882b90383a61f68748a261",
+      "sourcePackageVersion": "1.696.4",
+      "version": "1.696.5",
+      "batch": {
+        "intentIds": [
+          "teammate-continue-open-pull-request:52e6f166cc81b3cfd4fa563be76f7f36041a15cdcd19da01914b28b2742983fb"
+        ],
+        "notesIntentIds": [
+          "teammate-continue-open-pull-request:52e6f166cc81b3cfd4fa563be76f7f36041a15cdcd19da01914b28b2742983fb"
+        ],
+        "throughSourceSha": "1ebaafa9520b45f4ba882b90383a61f68748a261",
+        "previousThroughSourceSha": "bb5aabe78452928edfa1de7470eccb3b9208e65f",
+        "baselineVersion": "1.696.4",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-16T02:28:58.984Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "49701768920",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-17T02:28:47.654Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -268067,7 +268110,8 @@
     "model-chip-usage-card:1ddeab48d9caaad4e3a74dd38ded252c25620d1f0c3045bf6268570fc889626e",
     "teammate-pull-request-events:981f9da707b4e05cd3799c81e5222dc8e42f8bd55fe86bfcbf19c686c067dd1e",
     "flow-map-local-checkout-branch:0662797e447ea7a30f83642230392a6b514fab31a8de4fbe79ecdcb65e9b0503",
-    "remember-new-chat-preset:982bff61beb65dc3e73b3a23b93bb6bd71da3d1d34f3d0678d7217f12a016c42"
+    "remember-new-chat-preset:982bff61beb65dc3e73b3a23b93bb6bd71da3d1d34f3d0678d7217f12a016c42",
+    "teammate-continue-open-pull-request:52e6f166cc81b3cfd4fa563be76f7f36041a15cdcd19da01914b28b2742983fb"
   ],
-  "consumedThroughSha": "bb5aabe78452928edfa1de7470eccb3b9208e65f"
+  "consumedThroughSha": "1ebaafa9520b45f4ba882b90383a61f68748a261"
 }
