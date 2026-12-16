@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "d2a17f0192fd6fa599429214c0fe6a5cf8332c64",
+  "cursorSha": "1ebaafa9520b45f4ba882b90383a61f68748a261",
   "highWaterVersion": "1.696.4",
   "rows": [
     {
@@ -246911,6 +246911,18 @@
       "sourceSha": "d2a17f0192fd6fa599429214c0fe6a5cf8332c64",
       "sourcePackageVersion": "1.696.4",
       "intentIds": []
+    },
+    {
+      "sourceSha": "b7758a3abd791a6a82eb35b7c1cfb60aae765f62",
+      "sourcePackageVersion": "1.696.4",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "1ebaafa9520b45f4ba882b90383a61f68748a261",
+      "sourcePackageVersion": "1.696.4",
+      "intentIds": [
+        "teammate-continue-open-pull-request:52e6f166cc81b3cfd4fa563be76f7f36041a15cdcd19da01914b28b2742983fb"
+      ]
     }
   ],
   "intents": [
@@ -265697,6 +265709,14 @@
       "summary": "New chat in One feed remembers your last preset on this machine and restores its saved settings. The picker shows a preset logo in place of the stack icon.",
       "sourceSha": "46b950aa424f01c1c21ce977f880eed9fbae94d7",
       "identity": "remember-new-chat-preset:982bff61beb65dc3e73b3a23b93bb6bd71da3d1d34f3d0678d7217f12a016c42"
+    },
+    {
+      "id": "teammate-continue-open-pull-request",
+      "digest": "52e6f166cc81b3cfd4fa563be76f7f36041a15cdcd19da01914b28b2742983fb",
+      "type": "patch",
+      "summary": "A teammate's Orchestrator on a shared machine can put a worker on an open pull request: the worker starts on the pull request's branch and the item starts in review. Pull requests that are closed, from a fork, in another repository, into another base, or already owned by one of the teammate's live workers are refused with the reason, and nothing is started.",
+      "sourceSha": "1ebaafa9520b45f4ba882b90383a61f68748a261",
+      "identity": "teammate-continue-open-pull-request:52e6f166cc81b3cfd4fa563be76f7f36041a15cdcd19da01914b28b2742983fb"
     }
   ],
   "consumedIntentIds": [
