@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "a1aa3b0e4ee745fc799a1768bae0bcc988bb6c89",
+  "cursorSha": "0a637213fd52bbcd9302027b2faa3c99a578c2ab",
   "highWaterVersion": "1.697.0",
   "rows": [
     {
@@ -247068,6 +247068,18 @@
       "sourceSha": "a1aa3b0e4ee745fc799a1768bae0bcc988bb6c89",
       "sourcePackageVersion": "1.696.4",
       "intentIds": []
+    },
+    {
+      "sourceSha": "d2496f444f6f75a09f15c751fba4e3348dc1ecc1",
+      "sourcePackageVersion": "1.696.5",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "0a637213fd52bbcd9302027b2faa3c99a578c2ab",
+      "sourcePackageVersion": "1.696.5",
+      "intentIds": [
+        "claude-orchestrator-computer-use:f637322076c2881ba5e916050b8ac42bbc909e34a1d55cf811dc40ad1df1895f"
+      ]
     }
   ],
   "intents": [
@@ -265878,6 +265890,14 @@
       "summary": "Talk to your computer is now available on macOS. Turn on Computer Use and then Talk to your computer in Settings → Agents, where you can also allow Input Monitoring, change the ⌥ Space shortcut or turn it off, and pick the OpenAI Realtime model. Start a session from the Agents tab's Start menu (\"Talk to your computer\": what you typed becomes the first request) or press ⌥ Space in any app; press it again to stop. Long tasks can be handed off to a new Orchestrator project, from the model or with \"Hand off to Orchestrator\" in the session's thread, and the thread links to the project. Agents can turn the feature off but never on. Not available on Linux or Windows.",
       "sourceSha": "7a99bce1f8a5d685e743a3599a49a5d7b03f637f",
       "identity": "talk-to-computer-turn-on:67fd6cece6e1d43b7e7f122447d6195cbb105188c4a814ee21f38b23e385cba1"
+    },
+    {
+      "id": "claude-orchestrator-computer-use",
+      "digest": "f637322076c2881ba5e916050b8ac42bbc909e34a1d55cf811dc40ad1df1895f",
+      "type": "patch",
+      "summary": "A Claude Orchestrator on this machine can now use Computer Use (`computer_execute`, `computer_reset` and `desktop_osascript`) when Computer Use is on and the Orchestrator has agent tools. Before, the Orchestrator kept its conversation open between turns and lost these tools. Each turn, message sent during a turn, and background-task wake gets its own permission, which ends with that turn.",
+      "sourceSha": "0a637213fd52bbcd9302027b2faa3c99a578c2ab",
+      "identity": "claude-orchestrator-computer-use:f637322076c2881ba5e916050b8ac42bbc909e34a1d55cf811dc40ad1df1895f"
     }
   ],
   "consumedIntentIds": [
