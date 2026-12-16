@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "3afc67a1d0f4513f36635702b034bff61e7dbb05",
+  "cursorSha": "735c81ddecbad79d4e73c1a2cd1e34c60d862210",
   "highWaterVersion": "1.703.4",
   "rows": [
     {
@@ -249482,6 +249482,13 @@
       "sourceSha": "3afc67a1d0f4513f36635702b034bff61e7dbb05",
       "sourcePackageVersion": "1.703.3",
       "intentIds": []
+    },
+    {
+      "sourceSha": "735c81ddecbad79d4e73c1a2cd1e34c60d862210",
+      "sourcePackageVersion": "1.703.3",
+      "intentIds": [
+        "app-bridge-host-machine:075e85d8d1b6d0988aca69109d4bfe6ae70103470f1429f5e4a838ba714f8358"
+      ]
     }
   ],
   "intents": [
@@ -268468,6 +268475,14 @@
       "summary": "Make panning across large interactive plans smoother with a mouse or trackpad. The canvas draws wheel and drag movements once per animation frame, reuses visibility checks for unchanged page snapshots, and keeps state strip listeners attached while the view moves.",
       "sourceSha": "e8cafac9ef5d9231b79f5e704072ab69f1dcd254",
       "identity": "plan-canvas-smooth-pan:bf8a1849deefe40d2c5233d4de2165f0339b316bed4960a37a35c4e3469a4faf"
+    },
+    {
+      "id": "app-bridge-host-machine",
+      "digest": "075e85d8d1b6d0988aca69109d4bfe6ae70103470f1429f5e4a838ba714f8358",
+      "type": "patch",
+      "summary": "Apps opened in CodePress App can now ask which machine they run on: `CodePress.getConfig()` answers `hostMachine` with this machine's device id and name, so an App can label that run target \"This machine\".",
+      "sourceSha": "735c81ddecbad79d4e73c1a2cd1e34c60d862210",
+      "identity": "app-bridge-host-machine:075e85d8d1b6d0988aca69109d4bfe6ae70103470f1429f5e4a838ba714f8358"
     }
   ],
   "consumedIntentIds": [
