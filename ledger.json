@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "3bc54a2fcb650702250db593246eefe1fb303b76",
+  "cursorSha": "83488849dc45bbba88d240f1d9839f76bff8aa79",
   "highWaterVersion": "1.702.2",
   "rows": [
     {
@@ -248698,6 +248698,13 @@
       "sourceSha": "3bc54a2fcb650702250db593246eefe1fb303b76",
       "sourcePackageVersion": "1.702.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "83488849dc45bbba88d240f1d9839f76bff8aa79",
+      "sourcePackageVersion": "1.702.1",
+      "intentIds": [
+        "cloud-chat-instant-catch-up:32a2c7925f9709ffeb817a776bd8fe18dd45d4976e546cea1978460da822f22c"
+      ]
     }
   ],
   "intents": [
@@ -267628,6 +267635,14 @@
       "summary": "Apps page: every App stays in a collection. Loose apps is gone, and an old Loose apps link opens the first collection. Remove from collection is turned off on an App's last collection, with a pointer to Move to…. Deleting a collection that holds Apps found nowhere else moves them: a sub-collection's go to its parent, and a top-level collection asks where they go (another collection or a new one). The New app chooser's \"No collection\" is now \"New collection\".",
       "sourceSha": "d65a0cc7bb7be8d9e3fb129f9bcf934fb6658650",
       "identity": "apps-page-no-loose-apps:e8d4ea07e7e1004f266936d9f960d90f7123d90030afe765ba4dddaafd790dc4"
+    },
+    {
+      "id": "cloud-chat-instant-catch-up",
+      "digest": "32a2c7925f9709ffeb817a776bd8fe18dd45d4976e546cea1978460da822f22c",
+      "type": "patch",
+      "summary": "Switching back to a Cloud chat or a cloud Orchestrator thread shows its saved messages at once and brings in what arrived while you were away within a moment, instead of waiting several seconds or staying out of date on an idle chat. A finished turn re-enables the composer straight away, and the chat no longer reads its details twice on each switch.",
+      "sourceSha": "83488849dc45bbba88d240f1d9839f76bff8aa79",
+      "identity": "cloud-chat-instant-catch-up:32a2c7925f9709ffeb817a776bd8fe18dd45d4976e546cea1978460da822f22c"
     }
   ],
   "consumedIntentIds": [
