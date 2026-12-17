@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "f0f112228de69e03037149d61b59b5626ebd7495",
+  "cursorSha": "4977135bc98d8348fd0858aea8d869ae279582be",
   "highWaterVersion": "1.704.3",
   "rows": [
     {
@@ -250072,6 +250072,13 @@
       "sourceSha": "f0f112228de69e03037149d61b59b5626ebd7495",
       "sourcePackageVersion": "1.704.3",
       "intentIds": []
+    },
+    {
+      "sourceSha": "4977135bc98d8348fd0858aea8d869ae279582be",
+      "sourcePackageVersion": "1.704.3",
+      "intentIds": [
+        "running-orchestrator-instructions-changed:8ba63d879d214f30d6298647410b69f05c68624c4a4fb8a12394cdd9ee7f72e1"
+      ]
     }
   ],
   "intents": [
@@ -269098,6 +269105,14 @@
       "summary": "Flow Map is now an App: CodePress App no longer has a built-in Flow Map page or rail entry, and an old Flow Map link opens your organization's Flow Map App, or the Flow Map template in Templates when it isn't installed yet.",
       "sourceSha": "13bd94e06b1d5b009668deb88d51a5bfaaedf9cf",
       "identity": "flow-map-page-retired:1c1777bfcff9181e1501d74fada5a0170ba764f7cc4a88507d4fd8a86abbfe4e"
+    },
+    {
+      "id": "running-orchestrator-instructions-changed",
+      "digest": "8ba63d879d214f30d6298647410b69f05c68624c4a4fb8a12394cdd9ee7f72e1",
+      "type": "patch",
+      "summary": "A running Orchestrator now picks up repository instructions that change while it works. When a work item names a repository with its own saved instructions, or the saved instructions are edited, the Orchestrator receives the changed sections once instead of waiting for its next start.",
+      "sourceSha": "4977135bc98d8348fd0858aea8d869ae279582be",
+      "identity": "running-orchestrator-instructions-changed:8ba63d879d214f30d6298647410b69f05c68624c4a4fb8a12394cdd9ee7f72e1"
     }
   ],
   "consumedIntentIds": [
