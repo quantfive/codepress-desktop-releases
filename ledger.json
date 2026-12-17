@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "55e12133e0a59fd12af1a5612c1418151ac614cc",
+  "cursorSha": "3347b97bc3316d88030d15f5ac6b9a5163a4f103",
   "highWaterVersion": "1.706.1",
   "rows": [
     {
@@ -250700,6 +250700,13 @@
       "sourceSha": "55e12133e0a59fd12af1a5612c1418151ac614cc",
       "sourcePackageVersion": "1.706.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "3347b97bc3316d88030d15f5ac6b9a5163a4f103",
+      "sourcePackageVersion": "1.706.1",
+      "intentIds": [
+        "pick-instruction-set-in-new-project:afccc85870c7b58a15c5fbe2434610b6b0c3b390151a5c5e1f5a65b1b54c914c"
+      ]
     }
   ],
   "intents": [
@@ -269782,6 +269789,14 @@
       "summary": "New chat in the Orchestrator tab paints your last-used repository, Folder, visibility, Runs on, models, Initiative, Auto-merge and Instructions on its first frame, and changes a control only when what you used last is no longer available.",
       "sourceSha": "c8bec2acf5244ce6a63fd7582484af90c66dcb5d",
       "identity": "new-chat-last-settings-first-paint:def637956e87dddd81e1fa3044eb2149d4ead90997e26353b72d55ad037f8461"
+    },
+    {
+      "id": "pick-instruction-set-in-new-project",
+      "digest": "afccc85870c7b58a15c5fbe2434610b6b0c3b390151a5c5e1f5a65b1b54c914c",
+      "type": "minor",
+      "summary": "New project's Instructions chip now opens a menu of your organization's instruction sets, with a search and each set's author. Pick one to start the project on it, on this machine, on another of your machines or in the Cloud; a machine whose CodePress App is too old shows the sets with \"Update CodePress App on <machine>\". Orchestrator presets remember the set, and a preset whose set was deleted warns on the chip, starts on the repository's instructions and offers Choose a set or Update preset. On the Instruction sets page, scrolling to the end while a new search is still typing now loads the rest of the search already shown.",
+      "sourceSha": "3347b97bc3316d88030d15f5ac6b9a5163a4f103",
+      "identity": "pick-instruction-set-in-new-project:afccc85870c7b58a15c5fbe2434610b6b0c3b390151a5c5e1f5a65b1b54c914c"
     }
   ],
   "consumedIntentIds": [
