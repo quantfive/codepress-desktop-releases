@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "4977135bc98d8348fd0858aea8d869ae279582be",
-  "highWaterVersion": "1.704.3",
+  "highWaterVersion": "1.704.4",
   "rows": [
     {
       "schemaVersion": 1,
@@ -135206,6 +135206,49 @@
           "runId": "49948007096",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:4977135bc98d8348fd0858aea8d869ae279582be",
+      "kind": "main",
+      "sequence": 3146,
+      "sourceSha": "4977135bc98d8348fd0858aea8d869ae279582be",
+      "sourcePackageVersion": "1.704.3",
+      "version": "1.704.4",
+      "batch": {
+        "intentIds": [
+          "running-orchestrator-instructions-changed:8ba63d879d214f30d6298647410b69f05c68624c4a4fb8a12394cdd9ee7f72e1"
+        ],
+        "notesIntentIds": [
+          "running-orchestrator-instructions-changed:8ba63d879d214f30d6298647410b69f05c68624c4a4fb8a12394cdd9ee7f72e1"
+        ],
+        "throughSourceSha": "4977135bc98d8348fd0858aea8d869ae279582be",
+        "previousThroughSourceSha": "13bd94e06b1d5b009668deb88d51a5bfaaedf9cf",
+        "baselineVersion": "1.704.3",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-17T02:26:34.917Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "49959126434",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-18T02:26:23.321Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -271493,7 +271536,8 @@
     "apps-chat-one-conversation:cf5ba9c9eba5af916b08c4bf1a2ef394e12e148eaae2c8eff6d923765b278b64",
     "composer-typed-in-app:29252bec2069b73a92ee776343fbe3476dfe20568f4a42f0aded58c2b938275f",
     "startup-setup-failure-dialog:bf8df070683ba7d967e69034cbddcbdd481b2dafdfc00c5903a9097e085e9eed",
-    "flow-map-page-retired:1c1777bfcff9181e1501d74fada5a0170ba764f7cc4a88507d4fd8a86abbfe4e"
+    "flow-map-page-retired:1c1777bfcff9181e1501d74fada5a0170ba764f7cc4a88507d4fd8a86abbfe4e",
+    "running-orchestrator-instructions-changed:8ba63d879d214f30d6298647410b69f05c68624c4a4fb8a12394cdd9ee7f72e1"
   ],
-  "consumedThroughSha": "13bd94e06b1d5b009668deb88d51a5bfaaedf9cf"
+  "consumedThroughSha": "4977135bc98d8348fd0858aea8d869ae279582be"
 }
