@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "f51f8395bc9e51bf29ba4b58eaab4fef2309c90f",
+  "cursorSha": "9e1a2688efcba8cb0042319716295f345e726a46",
   "highWaterVersion": "1.708.0",
   "rows": [
     {
@@ -251632,6 +251632,13 @@
       "sourceSha": "f51f8395bc9e51bf29ba4b58eaab4fef2309c90f",
       "sourcePackageVersion": "1.708.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "9e1a2688efcba8cb0042319716295f345e726a46",
+      "sourcePackageVersion": "1.708.0",
+      "intentIds": [
+        "wrapped-export-skip-refused:b949384ae23854d87ee5a123f2b20449b991ca17b2c31cc151f60cd81390e6ea"
+      ]
     }
   ],
   "intents": [
@@ -270762,6 +270769,14 @@
       "summary": "Agents on this machine can export your year of agent history for Code Wrapped with the `export_agent_history_for_wrapped` tool. It writes the messages you typed in your Orchestrator projects (on this machine and in CodePress cloud) and in web chats you started, which model ran each session, and your monthly token mix by provider. The file goes to the path you name, with owner-only permissions, and nothing is uploaded. A long export that stops at a rate limit or its time budget picks up where it left off with `resume: true`.",
       "sourceSha": "18e587a9affa56189718d98c8e79406560cd2619",
       "identity": "code-wrapped-agent-history-export:e5ea5cacae09414eae282e8a8223f9964e43cdc3e7bf1777b1c2fbbc42161712"
+    },
+    {
+      "id": "wrapped-export-skip-refused",
+      "digest": "b949384ae23854d87ee5a123f2b20449b991ca17b2c31cc151f60cd81390e6ea",
+      "type": "patch",
+      "summary": "Code Wrapped's agent-history export now skips an organization, project or web chat that refuses a read and finishes the rest, instead of failing the whole cloud source and asking you to sign in again.",
+      "sourceSha": "9e1a2688efcba8cb0042319716295f345e726a46",
+      "identity": "wrapped-export-skip-refused:b949384ae23854d87ee5a123f2b20449b991ca17b2c31cc151f60cd81390e6ea"
     }
   ],
   "consumedIntentIds": [
