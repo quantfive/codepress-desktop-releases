@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "6ca0cd6ab508ccff27941cb8b3bfab79b467c1c0",
+  "cursorSha": "44e1ee41c014250c5bcd88f4c8504155429daae2",
   "highWaterVersion": "1.707.0",
   "rows": [
     {
@@ -250792,6 +250792,13 @@
       "sourceSha": "6ca0cd6ab508ccff27941cb8b3bfab79b467c1c0",
       "sourcePackageVersion": "1.707.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "44e1ee41c014250c5bcd88f4c8504155429daae2",
+      "sourcePackageVersion": "1.707.0",
+      "intentIds": [
+        "browser-app-builds-previews:0a162872893d34c0985c606e8b2129b3704624e70c7b15d23d56556e1bf280d4"
+      ]
     }
   ],
   "intents": [
@@ -269882,6 +269889,14 @@
       "summary": "New project's Instructions chip now opens a menu of your organization's instruction sets, with a search and each set's author. Pick one to start the project on it, on this machine, on another of your machines or in the Cloud; a machine whose CodePress App is too old shows the sets with \"Update CodePress App on <machine>\". Orchestrator presets remember the set, and a preset whose set was deleted warns on the chip, starts on the repository's instructions and offers Choose a set or Update preset. On the Instruction sets page, scrolling to the end while a new search is still typing now loads the rest of the search already shown.",
       "sourceSha": "3347b97bc3316d88030d15f5ac6b9a5163a4f103",
       "identity": "pick-instruction-set-in-new-project:afccc85870c7b58a15c5fbe2434610b6b0c3b390151a5c5e1f5a65b1b54c914c"
+    },
+    {
+      "id": "browser-app-builds-previews",
+      "digest": "0a162872893d34c0985c606e8b2129b3704624e70c7b15d23d56556e1bf280d4",
+      "type": "patch",
+      "summary": "Apps: for organizations with browser compute turned on, a repo App's preview can run in \"This browser\", built and served inside the open tab and updated live as the chat edits files, and a managed App's Build & publish first builds in the tab and uploads the result straight to storage. Inside CodePress App previews still run on this machine; an App a browser can't build is built on the server as before.",
+      "sourceSha": "44e1ee41c014250c5bcd88f4c8504155429daae2",
+      "identity": "browser-app-builds-previews:0a162872893d34c0985c606e8b2129b3704624e70c7b15d23d56556e1bf280d4"
     }
   ],
   "consumedIntentIds": [
