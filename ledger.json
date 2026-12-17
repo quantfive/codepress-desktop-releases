@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "4284246d017969e921a5aba0c521e0a00c1bca6c",
+  "cursorSha": "9515039c0fa2a6a93f3c6e5810a1374ab83e11a8",
   "highWaterVersion": "1.704.4",
   "rows": [
     {
@@ -250168,6 +250168,23 @@
       "sourceSha": "4284246d017969e921a5aba0c521e0a00c1bca6c",
       "sourcePackageVersion": "1.704.3",
       "intentIds": []
+    },
+    {
+      "sourceSha": "21e04c4b7111e33402487b0fea440681806969cd",
+      "sourcePackageVersion": "1.704.3",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "475924230fcd74f0b05d68e842900c8adc8c4bbf",
+      "sourcePackageVersion": "1.704.3",
+      "intentIds": [
+        "instruction-sets-page:5e35f2a8975156d900625e6eb313683e75816266b2daf1ac29af400fb55fb4d0"
+      ]
+    },
+    {
+      "sourceSha": "9515039c0fa2a6a93f3c6e5810a1374ab83e11a8",
+      "sourcePackageVersion": "1.704.3",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -269210,6 +269227,14 @@
       "summary": "A local Orchestrator with no repository of its own now opens on the saved instructions of the GitHub repository its first message links, such as a pull request, so that repository's rules apply from the first turn.",
       "sourceSha": "2d7cbe0def3f05fde33eb6a591316af7fb7c052c",
       "identity": "kickoff-brief-instructions-repository:e1ed89388871838f17c4c9a1475479c53e29c3f6d67da6e3669032f8b21e3900"
+    },
+    {
+      "id": "instruction-sets-page",
+      "digest": "5e35f2a8975156d900625e6eb313683e75816266b2daf1ac29af400fb55fb4d0",
+      "type": "minor",
+      "summary": "Add an Instruction sets page, opened from Settings → Orchestrator: browse and search every Orchestrator instruction set in your organization, create one, edit or delete your own, duplicate anyone's, and save a repository's instructions as a new set.",
+      "sourceSha": "475924230fcd74f0b05d68e842900c8adc8c4bbf",
+      "identity": "instruction-sets-page:5e35f2a8975156d900625e6eb313683e75816266b2daf1ac29af400fb55fb4d0"
     }
   ],
   "consumedIntentIds": [
