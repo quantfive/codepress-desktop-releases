@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.707.0",
+    "prerelease": true,
+    "published_at": "2026-12-17T07:32:48Z",
+    "body": "See the assets to download this desktop release.\n\nNew project's Instructions chip now opens a menu of your organization's instruction sets, with a search and each set's author. Pick one to start the project on it, on this machine, on another of your machines or in the Cloud; a machine whose CodePress App is too old shows the sets with \"Update CodePress App on <machine>\". Orchestrator presets remember the set, and a preset whose set was deleted warns on the chip, starts on the repository's instructions and offers Choose a set or Update preset. On the Instruction sets page, scrolling to the end while a new search is still typing now loads the rest of the search already shown.\n\n<!-- terminal-release-run: 49999829955 -->\n<!-- terminal-delivery: {\"key\":\"batch:3347b97bc3316d88030d15f5ac6b9a5163a4f103\",\"sourceSha\":\"3347b97bc3316d88030d15f5ac6b9a5163a4f103\",\"version\":\"1.707.0\",\"publicationDate\":\"2026-12-17T07:21:17.988Z\",\"releaseId\":\"485980403\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:3347b97bc3316d88030d15f5ac6b9a5163a4f103\",\"sourceSha\":\"3347b97bc3316d88030d15f5ac6b9a5163a4f103\",\"version\":\"1.707.0\",\"publicationDate\":\"2026-12-17T07:21:17.988Z\",\"releaseId\":\"485980403\",\"releaseCommitSha\":\"f3701625c1643a4283400e2698a0bc0a1c2f1449\"} -->"
+  },
+  {
     "tag_name": "v1.706.1",
     "prerelease": false,
     "published_at": "2026-12-17T04:41:39Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-14T01:36:15Z",
     "body": "See the assets to download this desktop release.\n\nLong Terminal sessions no longer grow the app's memory by gigabytes. A streaming Orchestrator reply now folds only its new rows and redraws about ten times a second instead of rebuilding the whole turn every frame. Terminal tab limits apply from launch, and new worker tabs count toward them. Closed terminals release their buffers. Projects you switch away from keep only their recent tail and read the rest again when you return. Card, feed and host caches have size limits. A thread keeps at most six HTML post frames live, so scrolling no longer piles up hidden frames.\n\n<!-- terminal-release-run: 49191555419 -->\n<!-- terminal-delivery: {\"key\":\"batch:5dfae39f00fa8bc6d4e68bf433e390bfef20457d\",\"sourceSha\":\"5dfae39f00fa8bc6d4e68bf433e390bfef20457d\",\"version\":\"1.684.9\",\"publicationDate\":\"2026-12-14T01:25:55.219Z\",\"releaseId\":\"480986326\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:5dfae39f00fa8bc6d4e68bf433e390bfef20457d\",\"sourceSha\":\"5dfae39f00fa8bc6d4e68bf433e390bfef20457d\",\"version\":\"1.684.9\",\"publicationDate\":\"2026-12-14T01:25:55.219Z\",\"releaseId\":\"480986326\",\"releaseCommitSha\":\"cd1818b9034a5ba3ba40241e457f20ae422741aa\"} -->"
-  },
-  {
-    "tag_name": "v1.684.8",
-    "prerelease": false,
-    "published_at": "2026-12-14T00:52:58Z",
-    "body": "See the assets to download this desktop release.\n\nTerminal's background service uses less CPU while it sits idle. A project view that has not changed no longer lists skills from disk on every check, the feed reuses its rows until something changes, SQLite keeps its scratch work in memory instead of writing it to disk, and the saved tab list is written in a smaller compact format.\n\nFollow-up messages in cloud chats now reach the chat's agent through the backend for every model, not just Astra. If a message can't be delivered, its text and attachments come back to the composer so it can be sent again.\n\n<!-- terminal-release-run: 49186873238 -->\n<!-- terminal-delivery: {\"key\":\"batch:70add8add6d7f6d270245884d06cc7094ba6a55a\",\"sourceSha\":\"70add8add6d7f6d270245884d06cc7094ba6a55a\",\"version\":\"1.684.8\",\"publicationDate\":\"2026-12-14T00:43:52.940Z\",\"releaseId\":\"480958911\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:70add8add6d7f6d270245884d06cc7094ba6a55a\",\"sourceSha\":\"70add8add6d7f6d270245884d06cc7094ba6a55a\",\"version\":\"1.684.8\",\"publicationDate\":\"2026-12-14T00:43:52.940Z\",\"releaseId\":\"480958911\",\"releaseCommitSha\":\"a94b972158991f30437b68d17fa6581e492b7aa3\"} -->"
   }
 ]
