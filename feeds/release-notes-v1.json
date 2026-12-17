@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.707.2",
+    "prerelease": true,
+    "published_at": "2026-12-17T11:39:57Z",
+    "body": "See the assets to download this desktop release.\n\nCodePress App now reads the default panel width and manages cached pages for Automations and sign-out without loading unrelated screen modules through those imports.\n\n<!-- terminal-release-run: 50040996956 -->\n<!-- terminal-delivery: {\"key\":\"batch:d38ef484f13bb052c3cf6056e74305e6602e453b\",\"sourceSha\":\"d38ef484f13bb052c3cf6056e74305e6602e453b\",\"version\":\"1.707.2\",\"publicationDate\":\"2026-12-17T11:21:40.975Z\",\"releaseId\":\"486259590\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:d38ef484f13bb052c3cf6056e74305e6602e453b\",\"sourceSha\":\"d38ef484f13bb052c3cf6056e74305e6602e453b\",\"version\":\"1.707.2\",\"publicationDate\":\"2026-12-17T11:21:40.975Z\",\"releaseId\":\"486259590\",\"releaseCommitSha\":\"214716fd1a67f41dea52ce5fe3d83be1d16b09a9\"} -->"
+  },
+  {
     "tag_name": "v1.707.1",
     "prerelease": false,
     "published_at": "2026-12-17T08:45:27Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-14T02:18:12Z",
     "body": "See the assets to download this desktop release.\n\nInactive design-kit pages and embedded kit figures on a plan canvas are styled again. A page's stylesheet was dropped whenever its CSS held text that looks like a tag, which every Tailwind v4 stylesheet does (`@property … { syntax: \"<length>\" }`), as do `data:` SVG images and comments such as `/* <div> */`, so inactive pages showed raw blue links and unstyled icons. A page's own `<style>` now keeps its full CSS in its Static Twin, in a kit figure, and when the design kit composes a page; a `<style>` inside an SVG or MathML element that holds markup is still dropped.\n\n<!-- terminal-release-run: 49195899175 -->\n<!-- terminal-delivery: {\"key\":\"batch:7ff85b39094abf4c39154cfd7bfdbc58a5b2c2d9\",\"sourceSha\":\"7ff85b39094abf4c39154cfd7bfdbc58a5b2c2d9\",\"version\":\"1.684.11\",\"publicationDate\":\"2026-12-14T02:05:22.117Z\",\"releaseId\":\"481011445\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:7ff85b39094abf4c39154cfd7bfdbc58a5b2c2d9\",\"sourceSha\":\"7ff85b39094abf4c39154cfd7bfdbc58a5b2c2d9\",\"version\":\"1.684.11\",\"publicationDate\":\"2026-12-14T02:05:22.117Z\",\"releaseId\":\"481011445\",\"releaseCommitSha\":\"10405b6db86c3b28044fe776b87e54e146881748\"} -->"
-  },
-  {
-    "tag_name": "v1.684.10",
-    "prerelease": true,
-    "published_at": "2026-12-14T01:57:24Z",
-    "body": "See the assets to download this desktop release.\n\nSwitching the Orchestrator or local Chat model mid-conversation now updates the working indicator's running model badge and clears the composer's pending state immediately as soon as the new turn claims the selection, instead of staying pinned to the previous model. Local, cloud, and live synced project settings also refresh automatically on model, effort, speed (Standard/Fast), build-start, and session-restart changes.\n\n<!-- terminal-release-run: 49193969623 -->\n<!-- terminal-delivery: {\"key\":\"batch:0b5fa63cade8492631cb874c3b62e49b2af0d156\",\"sourceSha\":\"0b5fa63cade8492631cb874c3b62e49b2af0d156\",\"version\":\"1.684.10\",\"publicationDate\":\"2026-12-14T01:47:44.090Z\",\"releaseId\":\"481000139\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:0b5fa63cade8492631cb874c3b62e49b2af0d156\",\"sourceSha\":\"0b5fa63cade8492631cb874c3b62e49b2af0d156\",\"version\":\"1.684.10\",\"publicationDate\":\"2026-12-14T01:47:44.090Z\",\"releaseId\":\"481000139\",\"releaseCommitSha\":\"c7bcd8a78f8d551d8a167f8d7c639cb20a61b025\"} -->"
   }
 ]
