@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.707.4",
+    "prerelease": true,
+    "published_at": "2026-12-17T17:02:04Z",
+    "body": "See the assets to download this desktop release.\n\nNew chat presets: the picker has a permanent **No preset** slot, first after Search, that starts the composer from your last-used settings and keeps remembering your changes. A remembered preset now paints from the first frame, and edits you make while a preset is selected stay in that draft instead of changing your own saved settings.\n\n<!-- terminal-release-run: 50105538096 -->\n<!-- terminal-delivery: {\"key\":\"batch:ef4379638e43552b468779ca6efbe2a1e63d8c3a\",\"sourceSha\":\"ef4379638e43552b468779ca6efbe2a1e63d8c3a\",\"version\":\"1.707.4\",\"publicationDate\":\"2026-12-17T16:49:03.588Z\",\"releaseId\":\"486712705\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:ef4379638e43552b468779ca6efbe2a1e63d8c3a\",\"sourceSha\":\"ef4379638e43552b468779ca6efbe2a1e63d8c3a\",\"version\":\"1.707.4\",\"publicationDate\":\"2026-12-17T16:49:03.588Z\",\"releaseId\":\"486712705\",\"releaseCommitSha\":\"c25b1d25b0ba453683cd700ee8edd90d9df00cfd\"} -->"
+  },
+  {
     "tag_name": "v1.707.3",
     "prerelease": true,
     "published_at": "2026-12-17T16:40:06Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-14T03:19:16Z",
     "body": "See the assets to download this desktop release.\n\nLocal Gemini Orchestrators now automatically compact between turns via ACP `/compact` when a completed turn reaches the configured compaction threshold (400,000 tokens by default or the saved window/exception), and the Orchestrator Status context meter now displays Gemini's 1M context window. Settings → Agents → Compaction windows now accurately reports between-turn `/compact` compaction for Gemini Orchestrators beside the verified TUI worker line.\n\n<!-- terminal-release-run: 49203031219 -->\n<!-- terminal-delivery: {\"key\":\"batch:b1c59eeadbdc03c7eff464a1157278b0931803f1\",\"sourceSha\":\"b1c59eeadbdc03c7eff464a1157278b0931803f1\",\"version\":\"1.684.13\",\"publicationDate\":\"2026-12-14T03:07:48.817Z\",\"releaseId\":\"481054873\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:b1c59eeadbdc03c7eff464a1157278b0931803f1\",\"sourceSha\":\"b1c59eeadbdc03c7eff464a1157278b0931803f1\",\"version\":\"1.684.13\",\"publicationDate\":\"2026-12-14T03:07:48.817Z\",\"releaseId\":\"481054873\",\"releaseCommitSha\":\"5801f50fd13dd03e1b3b11dc58af9febc90c6381\"} -->"
-  },
-  {
-    "tag_name": "v1.684.12",
-    "prerelease": false,
-    "published_at": "2026-12-14T02:40:53Z",
-    "body": "See the assets to download this desktop release.\n\nReplace the expanded Pages in this app card in Page scores with a compact searchable Page switcher dropdown so the four score gauges and speed diagnosis sit immediately above the fold on desktop and phone.\n\nKeep desktop Static Twins painted across CSS transform pans and zooms (moving `content-visibility: auto` to touch screens only), retain already-mounted desktop twins in a bounded LRU cache (`PLAN_DESKTOP_TWIN_CAP = 16`) while keeping 4-per-frame mount pacing (`PLAN_TWINS_PER_FRAME = 4`), add an additive `loading?: boolean` prop on `PlanCanvasPage` so queued pages render `PendingPage` inside the twin engine, and eliminate twin-to-live and live-to-twin flashes with a 120 ms hover-intent debounce (`PLAN_HOVER_PROMOTE_MS`), load-gated reveal with a safety fallback timer, a 2-rAF twin cover overlap, and zero Shadow DOM teardown when evicting un-interacted live frames.\n\n<!-- terminal-release-run: 49198651363 -->\n<!-- terminal-delivery: {\"key\":\"batch:91bda0887025a5d6ccee9b037875b45f7c7f12c3\",\"sourceSha\":\"91bda0887025a5d6ccee9b037875b45f7c7f12c3\",\"version\":\"1.684.12\",\"publicationDate\":\"2026-12-14T02:29:09.942Z\",\"releaseId\":\"481027787\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:91bda0887025a5d6ccee9b037875b45f7c7f12c3\",\"sourceSha\":\"91bda0887025a5d6ccee9b037875b45f7c7f12c3\",\"version\":\"1.684.12\",\"publicationDate\":\"2026-12-14T02:29:09.942Z\",\"releaseId\":\"481027787\",\"releaseCommitSha\":\"1de4e40b70ad4a3d4ef187c31c22b5cc2b292c9f\"} -->"
   }
 ]
