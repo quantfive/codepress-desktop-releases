@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "81577cba57cf9258e104868c53e7ca29091e7bff",
+  "cursorSha": "c8bec2acf5244ce6a63fd7582484af90c66dcb5d",
   "highWaterVersion": "1.706.0",
   "rows": [
     {
@@ -250483,6 +250483,13 @@
       "sourceSha": "81577cba57cf9258e104868c53e7ca29091e7bff",
       "sourcePackageVersion": "1.706.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "c8bec2acf5244ce6a63fd7582484af90c66dcb5d",
+      "sourcePackageVersion": "1.706.0",
+      "intentIds": [
+        "new-chat-last-settings-first-paint:def637956e87dddd81e1fa3044eb2149d4ead90997e26353b72d55ad037f8461"
+      ]
     }
   ],
   "intents": [
@@ -269557,6 +269564,14 @@
       "summary": "Feed rail: with the organization's External chats section turned on, chats that didn't start from your typing in CodePress (GitHub, Slack, agents and scripts) gather in an External fold at the foot of the rail, with a chip naming where each one started. Any cloud chat's menu can move it to External or back to the main list, with Undo.",
       "sourceSha": "846633c708c0b0799b90a8fb59b108524f1ebf42",
       "identity": "external-fold-feed-rail:0611ed597612ac9bd7de4f17f7c61ca31b843ff31135a4a371f205f355692501"
+    },
+    {
+      "id": "new-chat-last-settings-first-paint",
+      "digest": "def637956e87dddd81e1fa3044eb2149d4ead90997e26353b72d55ad037f8461",
+      "type": "patch",
+      "summary": "New chat in the Orchestrator tab paints your last-used repository, Folder, visibility, Runs on, models, Initiative, Auto-merge and Instructions on its first frame, and changes a control only when what you used last is no longer available.",
+      "sourceSha": "c8bec2acf5244ce6a63fd7582484af90c66dcb5d",
+      "identity": "new-chat-last-settings-first-paint:def637956e87dddd81e1fa3044eb2149d4ead90997e26353b72d55ad037f8461"
     }
   ],
   "consumedIntentIds": [
