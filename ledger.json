@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "6d9c51c7bc188c1689094511edb3f4bda19718d7",
+  "cursorSha": "87912db17bd3d4a9f397e436919a00547865233c",
   "highWaterVersion": "1.705.0",
   "rows": [
     {
@@ -250294,6 +250294,18 @@
       "sourceSha": "6d9c51c7bc188c1689094511edb3f4bda19718d7",
       "sourcePackageVersion": "1.705.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "6b95ed9657fc51dc4d4ff66841d30307dabdd97d",
+      "sourcePackageVersion": "1.705.0",
+      "intentIds": [
+        "start-project-on-instruction-set:c7cc99134d747b90523d0792997e553c041a2dfdbdc77abe83b4cae3d2207852"
+      ]
+    },
+    {
+      "sourceSha": "87912db17bd3d4a9f397e436919a00547865233c",
+      "sourcePackageVersion": "1.705.0",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -269352,6 +269364,14 @@
       "summary": "App template installs: for organizations with browser compute turned on, the App page now works out the new packages' lockfile in the open window, showing \"Resolving dependencies in this browser…\" on the lock step, so no server build job is needed for it. If the window can't finish, or closes, the server makes the lockfile as before.",
       "sourceSha": "9c7776d74470b6bbe15936d10cb20309214bc33e",
       "identity": "app-template-browser-lockfile:d73f761821da5f5987b5f2031b0f890a91c62139075b66756ecda169c8209f80"
+    },
+    {
+      "id": "start-project-on-instruction-set",
+      "digest": "c7cc99134d747b90523d0792997e553c041a2dfdbdc77abe83b4cae3d2207852",
+      "type": "patch",
+      "summary": "A project can now start on a team instruction set, on this machine, on another of your machines or from the web. The project keeps the copy of the set it started with, Project settings show \"Instructions: <set name>\", and a machine whose CodePress App can't read the set refuses the start with the reason. Nothing offers a set yet; the picker comes in a later release.",
+      "sourceSha": "6b95ed9657fc51dc4d4ff66841d30307dabdd97d",
+      "identity": "start-project-on-instruction-set:c7cc99134d747b90523d0792997e553c041a2dfdbdc77abe83b4cae3d2207852"
     }
   ],
   "consumedIntentIds": [
