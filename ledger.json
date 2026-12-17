@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "846633c708c0b0799b90a8fb59b108524f1ebf42",
-  "highWaterVersion": "1.705.1",
+  "highWaterVersion": "1.706.0",
   "rows": [
     {
       "schemaVersion": 1,
@@ -135375,6 +135375,49 @@
           "runId": "49969769866",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:846633c708c0b0799b90a8fb59b108524f1ebf42",
+      "kind": "main",
+      "sequence": 3149,
+      "sourceSha": "846633c708c0b0799b90a8fb59b108524f1ebf42",
+      "sourcePackageVersion": "1.705.1",
+      "version": "1.706.0",
+      "batch": {
+        "intentIds": [
+          "external-fold-feed-rail:0611ed597612ac9bd7de4f17f7c61ca31b843ff31135a4a371f205f355692501"
+        ],
+        "notesIntentIds": [
+          "external-fold-feed-rail:0611ed597612ac9bd7de4f17f7c61ca31b843ff31135a4a371f205f355692501"
+        ],
+        "throughSourceSha": "846633c708c0b0799b90a8fb59b108524f1ebf42",
+        "previousThroughSourceSha": "87912db17bd3d4a9f397e436919a00547865233c",
+        "baselineVersion": "1.705.1",
+        "type": "minor"
+      },
+      "publicationDate": "2026-12-17T03:55:02.880Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "49971371085",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-18T03:54:51.919Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -271847,7 +271890,8 @@
     "kickoff-brief-instructions-repository:e1ed89388871838f17c4c9a1475479c53e29c3f6d67da6e3669032f8b21e3900",
     "instruction-sets-page:5e35f2a8975156d900625e6eb313683e75816266b2daf1ac29af400fb55fb4d0",
     "app-template-browser-lockfile:d73f761821da5f5987b5f2031b0f890a91c62139075b66756ecda169c8209f80",
-    "start-project-on-instruction-set:c7cc99134d747b90523d0792997e553c041a2dfdbdc77abe83b4cae3d2207852"
+    "start-project-on-instruction-set:c7cc99134d747b90523d0792997e553c041a2dfdbdc77abe83b4cae3d2207852",
+    "external-fold-feed-rail:0611ed597612ac9bd7de4f17f7c61ca31b843ff31135a4a371f205f355692501"
   ],
-  "consumedThroughSha": "87912db17bd3d4a9f397e436919a00547865233c"
+  "consumedThroughSha": "846633c708c0b0799b90a8fb59b108524f1ebf42"
 }
