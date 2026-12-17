@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "7425d0d09193e3d991d16b4a40e5376b06d957f8",
+  "cursorSha": "9fbc22ea07093bbef6ed0b8218571a4698ab5a6c",
   "highWaterVersion": "1.709.0",
   "rows": [
     {
@@ -252055,6 +252055,18 @@
       "sourceSha": "7425d0d09193e3d991d16b4a40e5376b06d957f8",
       "sourcePackageVersion": "1.708.2",
       "intentIds": []
+    },
+    {
+      "sourceSha": "f6c42b6402bc3aac42915555396a3cd1cbdaeb55",
+      "sourcePackageVersion": "1.708.2",
+      "intentIds": [
+        "replica-list-apply-pushes:bb8e48a476430764d55a24ccb6960f1015e8fa3985e28e6219997ad983d97737"
+      ]
+    },
+    {
+      "sourceSha": "9fbc22ea07093bbef6ed0b8218571a4698ab5a6c",
+      "sourcePackageVersion": "1.708.2",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -271209,6 +271221,14 @@
       "summary": "New chat presets in Orchestrator are now saved to your account and shared with web Orchestrator, so every machine shows the same presets. Presets saved on this machine are added to your account once, and changes made elsewhere or by an agent appear when the window is focused.",
       "sourceSha": "4dea3ffc605d9f0e32489e0c79d842b541f422c8",
       "identity": "new-chat-presets-cloud:18cc5db9a5b82cdacea5c36323e4369e60065d0dde0c4dd0f93321887161f161"
+    },
+    {
+      "id": "replica-list-apply-pushes",
+      "digest": "bb8e48a476430764d55a24ccb6960f1015e8fa3985e28e6219997ad983d97737",
+      "type": "patch",
+      "summary": "Synced projects from your other machines now update in place from each pushed change instead of re-reading the whole list every few seconds, which kept the CodePress App window's memory growing until it was closed. The full list is read on first load, after a reconnect, when a change cannot be applied, and every 5 minutes as a safety net.",
+      "sourceSha": "f6c42b6402bc3aac42915555396a3cd1cbdaeb55",
+      "identity": "replica-list-apply-pushes:bb8e48a476430764d55a24ccb6960f1015e8fa3985e28e6219997ad983d97737"
     }
   ],
   "consumedIntentIds": [
