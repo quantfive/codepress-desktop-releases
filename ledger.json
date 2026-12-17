@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "1a0ff64abb56bed16b7b0bd22cee8efc122d0f18",
+  "cursorSha": "18e587a9affa56189718d98c8e79406560cd2619",
   "highWaterVersion": "1.707.4",
   "rows": [
     {
@@ -251500,6 +251500,13 @@
       "sourceSha": "1a0ff64abb56bed16b7b0bd22cee8efc122d0f18",
       "sourcePackageVersion": "1.707.4",
       "intentIds": []
+    },
+    {
+      "sourceSha": "18e587a9affa56189718d98c8e79406560cd2619",
+      "sourcePackageVersion": "1.707.4",
+      "intentIds": [
+        "code-wrapped-agent-history-export:e5ea5cacae09414eae282e8a8223f9964e43cdc3e7bf1777b1c2fbbc42161712"
+      ]
     }
   ],
   "intents": [
@@ -270622,6 +270629,14 @@
       "summary": "New chat presets: the picker has a permanent **No preset** slot, first after Search, that starts the composer from your last-used settings and keeps remembering your changes. A remembered preset now paints from the first frame, and edits you make while a preset is selected stay in that draft instead of changing your own saved settings.",
       "sourceSha": "2897874ee3dfadc1b04dee37b79d4f2e129cb19b",
       "identity": "new-chat-no-preset:777058150461d289f08d0ec69708496363868f8f100dfb909449048c5cb0b957"
+    },
+    {
+      "id": "code-wrapped-agent-history-export",
+      "digest": "e5ea5cacae09414eae282e8a8223f9964e43cdc3e7bf1777b1c2fbbc42161712",
+      "type": "minor",
+      "summary": "Agents on this machine can export your year of agent history for Code Wrapped with the `export_agent_history_for_wrapped` tool. It writes the messages you typed in your Orchestrator projects (on this machine and in CodePress cloud) and in web chats you started, which model ran each session, and your monthly token mix by provider. The file goes to the path you name, with owner-only permissions, and nothing is uploaded. A long export that stops at a rate limit or its time budget picks up where it left off with `resume: true`.",
+      "sourceSha": "18e587a9affa56189718d98c8e79406560cd2619",
+      "identity": "code-wrapped-agent-history-export:e5ea5cacae09414eae282e8a8223f9964e43cdc3e7bf1777b1c2fbbc42161712"
     }
   ],
   "consumedIntentIds": [
