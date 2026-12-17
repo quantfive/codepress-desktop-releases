@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "45d8a82b2a7f5d342d4346be035ed34d9c3f3381",
+  "cursorSha": "cccdf40ec8987c908f7d99004715d484e986d996",
   "highWaterVersion": "1.707.3",
   "rows": [
     {
@@ -251320,6 +251320,18 @@
       "intentIds": [
         "codex-pm-resume-wait:4ecd7a6db9237febe58d6438bc5f50989362cd4b72acbc18234df961be282ed1"
       ]
+    },
+    {
+      "sourceSha": "2897874ee3dfadc1b04dee37b79d4f2e129cb19b",
+      "sourcePackageVersion": "1.707.2",
+      "intentIds": [
+        "new-chat-no-preset:777058150461d289f08d0ec69708496363868f8f100dfb909449048c5cb0b957"
+      ]
+    },
+    {
+      "sourceSha": "cccdf40ec8987c908f7d99004715d484e986d996",
+      "sourcePackageVersion": "1.707.2",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -270434,6 +270446,14 @@
       "summary": "An Orchestrator on a Codex model no longer stops with \"already has an active writer\" when its Codex process is replaced mid-project: the new process waits for the old one to exit (killing it after 10 seconds) and retries resuming the thread for up to 75 seconds.",
       "sourceSha": "45d8a82b2a7f5d342d4346be035ed34d9c3f3381",
       "identity": "codex-pm-resume-wait:4ecd7a6db9237febe58d6438bc5f50989362cd4b72acbc18234df961be282ed1"
+    },
+    {
+      "id": "new-chat-no-preset",
+      "digest": "777058150461d289f08d0ec69708496363868f8f100dfb909449048c5cb0b957",
+      "type": "patch",
+      "summary": "New chat presets: the picker has a permanent **No preset** slot, first after Search, that starts the composer from your last-used settings and keeps remembering your changes. A remembered preset now paints from the first frame, and edits you make while a preset is selected stay in that draft instead of changing your own saved settings.",
+      "sourceSha": "2897874ee3dfadc1b04dee37b79d4f2e129cb19b",
+      "identity": "new-chat-no-preset:777058150461d289f08d0ec69708496363868f8f100dfb909449048c5cb0b957"
     }
   ],
   "consumedIntentIds": [
