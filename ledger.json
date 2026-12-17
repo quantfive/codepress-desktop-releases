@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "0fa275b2d375550bd2f1de641ddd2ae1b67690da",
+  "cursorSha": "846633c708c0b0799b90a8fb59b108524f1ebf42",
   "highWaterVersion": "1.705.1",
   "rows": [
     {
@@ -250381,6 +250381,13 @@
       "sourceSha": "0fa275b2d375550bd2f1de641ddd2ae1b67690da",
       "sourcePackageVersion": "1.705.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "846633c708c0b0799b90a8fb59b108524f1ebf42",
+      "sourcePackageVersion": "1.705.1",
+      "intentIds": [
+        "external-fold-feed-rail:0611ed597612ac9bd7de4f17f7c61ca31b843ff31135a4a371f205f355692501"
+      ]
     }
   ],
   "intents": [
@@ -269447,6 +269454,14 @@
       "summary": "A project can now start on a team instruction set, on this machine, on another of your machines or from the web. The project keeps the copy of the set it started with, Project settings show \"Instructions: <set name>\", and a machine whose CodePress App can't read the set refuses the start with the reason. Nothing offers a set yet; the picker comes in a later release.",
       "sourceSha": "6b95ed9657fc51dc4d4ff66841d30307dabdd97d",
       "identity": "start-project-on-instruction-set:c7cc99134d747b90523d0792997e553c041a2dfdbdc77abe83b4cae3d2207852"
+    },
+    {
+      "id": "external-fold-feed-rail",
+      "digest": "0611ed597612ac9bd7de4f17f7c61ca31b843ff31135a4a371f205f355692501",
+      "type": "minor",
+      "summary": "Feed rail: with the organization's External chats section turned on, chats that didn't start from your typing in CodePress (GitHub, Slack, agents and scripts) gather in an External fold at the foot of the rail, with a chip naming where each one started. Any cloud chat's menu can move it to External or back to the main list, with Undo.",
+      "sourceSha": "846633c708c0b0799b90a8fb59b108524f1ebf42",
+      "identity": "external-fold-feed-rail:0611ed597612ac9bd7de4f17f7c61ca31b843ff31135a4a371f205f355692501"
     }
   ],
   "consumedIntentIds": [
