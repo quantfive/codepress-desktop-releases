@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.708.0",
+    "prerelease": true,
+    "published_at": "2026-12-17T17:48:02Z",
+    "body": "See the assets to download this desktop release.\n\nAgents on this machine can export your year of agent history for Code Wrapped with the `export_agent_history_for_wrapped` tool. It writes the messages you typed in your Orchestrator projects (on this machine and in CodePress cloud) and in web chats you started, which model ran each session, and your monthly token mix by provider. The file goes to the path you name, with owner-only permissions, and nothing is uploaded. A long export that stops at a rate limit or its time budget picks up where it left off with `resume: true`.\n\n<!-- terminal-release-run: 50115677230 -->\n<!-- terminal-delivery: {\"key\":\"batch:18e587a9affa56189718d98c8e79406560cd2619\",\"sourceSha\":\"18e587a9affa56189718d98c8e79406560cd2619\",\"version\":\"1.708.0\",\"publicationDate\":\"2026-12-17T17:36:37.013Z\",\"releaseId\":\"486777085\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:18e587a9affa56189718d98c8e79406560cd2619\",\"sourceSha\":\"18e587a9affa56189718d98c8e79406560cd2619\",\"version\":\"1.708.0\",\"publicationDate\":\"2026-12-17T17:36:37.013Z\",\"releaseId\":\"486777085\",\"releaseCommitSha\":\"6e1bb8beba9b609835292f507b82ab300b719fef\"} -->"
+  },
+  {
     "tag_name": "v1.707.4",
     "prerelease": false,
     "published_at": "2026-12-17T17:02:04Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-14T03:39:50Z",
     "body": "See the assets to download this desktop release.\n\nThe Terminal uses far less CPU while it sits idle with Orchestrator open: an unchanged session update no longer redraws the Orchestrator, the feed stops measuring its rows when nothing moved, and the running-now shimmer and pulsing dots pause while the app is in the background.\n\n<!-- terminal-release-run: 49205452613 -->\n<!-- terminal-delivery: {\"key\":\"batch:38539f5d674b495efef9385475b77006dcc3003a\",\"sourceSha\":\"38539f5d674b495efef9385475b77006dcc3003a\",\"version\":\"1.684.14\",\"publicationDate\":\"2026-12-14T03:28:20.486Z\",\"releaseId\":\"481069528\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:38539f5d674b495efef9385475b77006dcc3003a\",\"sourceSha\":\"38539f5d674b495efef9385475b77006dcc3003a\",\"version\":\"1.684.14\",\"publicationDate\":\"2026-12-14T03:28:20.486Z\",\"releaseId\":\"481069528\",\"releaseCommitSha\":\"14ac337e51a86832b7ce47c84289d06ac87f6d1b\"} -->"
-  },
-  {
-    "tag_name": "v1.684.13",
-    "prerelease": true,
-    "published_at": "2026-12-14T03:19:16Z",
-    "body": "See the assets to download this desktop release.\n\nLocal Gemini Orchestrators now automatically compact between turns via ACP `/compact` when a completed turn reaches the configured compaction threshold (400,000 tokens by default or the saved window/exception), and the Orchestrator Status context meter now displays Gemini's 1M context window. Settings → Agents → Compaction windows now accurately reports between-turn `/compact` compaction for Gemini Orchestrators beside the verified TUI worker line.\n\n<!-- terminal-release-run: 49203031219 -->\n<!-- terminal-delivery: {\"key\":\"batch:b1c59eeadbdc03c7eff464a1157278b0931803f1\",\"sourceSha\":\"b1c59eeadbdc03c7eff464a1157278b0931803f1\",\"version\":\"1.684.13\",\"publicationDate\":\"2026-12-14T03:07:48.817Z\",\"releaseId\":\"481054873\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:b1c59eeadbdc03c7eff464a1157278b0931803f1\",\"sourceSha\":\"b1c59eeadbdc03c7eff464a1157278b0931803f1\",\"version\":\"1.684.13\",\"publicationDate\":\"2026-12-14T03:07:48.817Z\",\"releaseId\":\"481054873\",\"releaseCommitSha\":\"5801f50fd13dd03e1b3b11dc58af9febc90c6381\"} -->"
   }
 ]
