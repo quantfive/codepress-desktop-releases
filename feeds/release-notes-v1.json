@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.707.3",
+    "prerelease": true,
+    "published_at": "2026-12-17T16:40:06Z",
+    "body": "See the assets to download this desktop release.\n\nAn Orchestrator on a Codex model no longer stops with \"already has an active writer\" when its Codex process is replaced mid-project: the new process waits for the old one to exit (killing it after 10 seconds) and retries resuming the thread for up to 75 seconds.\n\n<!-- terminal-release-run: 50100894447 -->\n<!-- terminal-delivery: {\"key\":\"batch:45d8a82b2a7f5d342d4346be035ed34d9c3f3381\",\"sourceSha\":\"45d8a82b2a7f5d342d4346be035ed34d9c3f3381\",\"version\":\"1.707.3\",\"publicationDate\":\"2026-12-17T16:27:21.927Z\",\"releaseId\":\"486677458\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:45d8a82b2a7f5d342d4346be035ed34d9c3f3381\",\"sourceSha\":\"45d8a82b2a7f5d342d4346be035ed34d9c3f3381\",\"version\":\"1.707.3\",\"publicationDate\":\"2026-12-17T16:27:21.927Z\",\"releaseId\":\"486677458\",\"releaseCommitSha\":\"037f5cdcd3d89efea939b0dcaf9979d6891bf312\"} -->"
+  },
+  {
     "tag_name": "v1.707.2",
     "prerelease": false,
     "published_at": "2026-12-17T11:39:57Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-14T02:40:53Z",
     "body": "See the assets to download this desktop release.\n\nReplace the expanded Pages in this app card in Page scores with a compact searchable Page switcher dropdown so the four score gauges and speed diagnosis sit immediately above the fold on desktop and phone.\n\nKeep desktop Static Twins painted across CSS transform pans and zooms (moving `content-visibility: auto` to touch screens only), retain already-mounted desktop twins in a bounded LRU cache (`PLAN_DESKTOP_TWIN_CAP = 16`) while keeping 4-per-frame mount pacing (`PLAN_TWINS_PER_FRAME = 4`), add an additive `loading?: boolean` prop on `PlanCanvasPage` so queued pages render `PendingPage` inside the twin engine, and eliminate twin-to-live and live-to-twin flashes with a 120 ms hover-intent debounce (`PLAN_HOVER_PROMOTE_MS`), load-gated reveal with a safety fallback timer, a 2-rAF twin cover overlap, and zero Shadow DOM teardown when evicting un-interacted live frames.\n\n<!-- terminal-release-run: 49198651363 -->\n<!-- terminal-delivery: {\"key\":\"batch:91bda0887025a5d6ccee9b037875b45f7c7f12c3\",\"sourceSha\":\"91bda0887025a5d6ccee9b037875b45f7c7f12c3\",\"version\":\"1.684.12\",\"publicationDate\":\"2026-12-14T02:29:09.942Z\",\"releaseId\":\"481027787\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:91bda0887025a5d6ccee9b037875b45f7c7f12c3\",\"sourceSha\":\"91bda0887025a5d6ccee9b037875b45f7c7f12c3\",\"version\":\"1.684.12\",\"publicationDate\":\"2026-12-14T02:29:09.942Z\",\"releaseId\":\"481027787\",\"releaseCommitSha\":\"1de4e40b70ad4a3d4ef187c31c22b5cc2b292c9f\"} -->"
-  },
-  {
-    "tag_name": "v1.684.11",
-    "prerelease": true,
-    "published_at": "2026-12-14T02:18:12Z",
-    "body": "See the assets to download this desktop release.\n\nInactive design-kit pages and embedded kit figures on a plan canvas are styled again. A page's stylesheet was dropped whenever its CSS held text that looks like a tag, which every Tailwind v4 stylesheet does (`@property … { syntax: \"<length>\" }`), as do `data:` SVG images and comments such as `/* <div> */`, so inactive pages showed raw blue links and unstyled icons. A page's own `<style>` now keeps its full CSS in its Static Twin, in a kit figure, and when the design kit composes a page; a `<style>` inside an SVG or MathML element that holds markup is still dropped.\n\n<!-- terminal-release-run: 49195899175 -->\n<!-- terminal-delivery: {\"key\":\"batch:7ff85b39094abf4c39154cfd7bfdbc58a5b2c2d9\",\"sourceSha\":\"7ff85b39094abf4c39154cfd7bfdbc58a5b2c2d9\",\"version\":\"1.684.11\",\"publicationDate\":\"2026-12-14T02:05:22.117Z\",\"releaseId\":\"481011445\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:7ff85b39094abf4c39154cfd7bfdbc58a5b2c2d9\",\"sourceSha\":\"7ff85b39094abf4c39154cfd7bfdbc58a5b2c2d9\",\"version\":\"1.684.11\",\"publicationDate\":\"2026-12-14T02:05:22.117Z\",\"releaseId\":\"481011445\",\"releaseCommitSha\":\"10405b6db86c3b28044fe776b87e54e146881748\"} -->"
   }
 ]
