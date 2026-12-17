@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "e7e5a22b98b4b13b91f12cc208bfeeb5356a84ef",
+  "cursorSha": "8988e4de5c70ab8397783dbecab13e3287bf105a",
   "highWaterVersion": "1.708.1",
   "rows": [
     {
@@ -251779,6 +251779,18 @@
       "sourceSha": "e7e5a22b98b4b13b91f12cc208bfeeb5356a84ef",
       "sourcePackageVersion": "1.708.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "731e762fb2cca98de145d70c857acf1df7ce5acf",
+      "sourcePackageVersion": "1.708.1",
+      "intentIds": [
+        "apps-card-preview-app-palette:5a891f84c2eaf4acbb08e85b5477fbd85a2df8712a942e4a68884c3b4570a6a8"
+      ]
+    },
+    {
+      "sourceSha": "8988e4de5c70ab8397783dbecab13e3287bf105a",
+      "sourcePackageVersion": "1.708.1",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -270917,6 +270929,14 @@
       "summary": "Code Wrapped's agent-history export now skips an organization, project or web chat that refuses a read and finishes the rest, instead of failing the whole cloud source and asking you to sign in again.",
       "sourceSha": "9e1a2688efcba8cb0042319716295f345e726a46",
       "identity": "wrapped-export-skip-refused:b949384ae23854d87ee5a123f2b20449b991ca17b2c31cc151f60cd81390e6ea"
+    },
+    {
+      "id": "apps-card-preview-app-palette",
+      "digest": "5a891f84c2eaf4acbb08e85b5477fbd85a2df8712a942e4a68884c3b4570a6a8",
+      "type": "patch",
+      "summary": "Apps list: a card's live App preview now sits in the same neutral palette as an App page, so an App drawn there no longer picks up CodePress App's brand blue for its hover and outline surfaces, in light and dark.",
+      "sourceSha": "731e762fb2cca98de145d70c857acf1df7ce5acf",
+      "identity": "apps-card-preview-app-palette:5a891f84c2eaf4acbb08e85b5477fbd85a2df8712a942e4a68884c3b4570a6a8"
     }
   ],
   "consumedIntentIds": [
