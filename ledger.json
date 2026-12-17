@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "51f33dbd5288b3cb17b5657f069f616c4b8386ba",
+  "cursorSha": "9c7776d74470b6bbe15936d10cb20309214bc33e",
   "highWaterVersion": "1.704.4",
   "rows": [
     {
@@ -250195,6 +250195,13 @@
       "sourceSha": "51f33dbd5288b3cb17b5657f069f616c4b8386ba",
       "sourcePackageVersion": "1.704.3",
       "intentIds": []
+    },
+    {
+      "sourceSha": "9c7776d74470b6bbe15936d10cb20309214bc33e",
+      "sourcePackageVersion": "1.704.3",
+      "intentIds": [
+        "app-template-browser-lockfile:d73f761821da5f5987b5f2031b0f890a91c62139075b66756ecda169c8209f80"
+      ]
     }
   ],
   "intents": [
@@ -269245,6 +269252,14 @@
       "summary": "Add an Instruction sets page, opened from Settings → Orchestrator: browse and search every Orchestrator instruction set in your organization, create one, edit or delete your own, duplicate anyone's, and save a repository's instructions as a new set.",
       "sourceSha": "475924230fcd74f0b05d68e842900c8adc8c4bbf",
       "identity": "instruction-sets-page:5e35f2a8975156d900625e6eb313683e75816266b2daf1ac29af400fb55fb4d0"
+    },
+    {
+      "id": "app-template-browser-lockfile",
+      "digest": "d73f761821da5f5987b5f2031b0f890a91c62139075b66756ecda169c8209f80",
+      "type": "patch",
+      "summary": "App template installs: for organizations with browser compute turned on, the App page now works out the new packages' lockfile in the open window, showing \"Resolving dependencies in this browser…\" on the lock step, so no server build job is needed for it. If the window can't finish, or closes, the server makes the lockfile as before.",
+      "sourceSha": "9c7776d74470b6bbe15936d10cb20309214bc33e",
+      "identity": "app-template-browser-lockfile:d73f761821da5f5987b5f2031b0f890a91c62139075b66756ecda169c8209f80"
     }
   ],
   "consumedIntentIds": [
