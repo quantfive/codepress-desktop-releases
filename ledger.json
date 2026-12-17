@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "44e1ee41c014250c5bcd88f4c8504155429daae2",
-  "highWaterVersion": "1.707.0",
+  "highWaterVersion": "1.707.1",
   "rows": [
     {
       "schemaVersion": 1,
@@ -135540,6 +135540,49 @@
           "runId": "50003084117",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:44e1ee41c014250c5bcd88f4c8504155429daae2",
+      "kind": "main",
+      "sequence": 3152,
+      "sourceSha": "44e1ee41c014250c5bcd88f4c8504155429daae2",
+      "sourcePackageVersion": "1.707.0",
+      "version": "1.707.1",
+      "batch": {
+        "intentIds": [
+          "browser-app-builds-previews:0a162872893d34c0985c606e8b2129b3704624e70c7b15d23d56556e1bf280d4"
+        ],
+        "notesIntentIds": [
+          "browser-app-builds-previews:0a162872893d34c0985c606e8b2129b3704624e70c7b15d23d56556e1bf280d4"
+        ],
+        "throughSourceSha": "44e1ee41c014250c5bcd88f4c8504155429daae2",
+        "previousThroughSourceSha": "3347b97bc3316d88030d15f5ac6b9a5163a4f103",
+        "baselineVersion": "1.707.0",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-17T08:35:01.835Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "50011386054",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-18T08:34:50.546Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -272285,7 +272328,8 @@
     "start-project-on-instruction-set:c7cc99134d747b90523d0792997e553c041a2dfdbdc77abe83b4cae3d2207852",
     "external-fold-feed-rail:0611ed597612ac9bd7de4f17f7c61ca31b843ff31135a4a371f205f355692501",
     "new-chat-last-settings-first-paint:def637956e87dddd81e1fa3044eb2149d4ead90997e26353b72d55ad037f8461",
-    "pick-instruction-set-in-new-project:afccc85870c7b58a15c5fbe2434610b6b0c3b390151a5c5e1f5a65b1b54c914c"
+    "pick-instruction-set-in-new-project:afccc85870c7b58a15c5fbe2434610b6b0c3b390151a5c5e1f5a65b1b54c914c",
+    "browser-app-builds-previews:0a162872893d34c0985c606e8b2129b3704624e70c7b15d23d56556e1bf280d4"
   ],
-  "consumedThroughSha": "3347b97bc3316d88030d15f5ac6b9a5163a4f103"
+  "consumedThroughSha": "44e1ee41c014250c5bcd88f4c8504155429daae2"
 }
