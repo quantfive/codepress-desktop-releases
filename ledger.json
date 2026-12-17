@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "5f37ef02931258fc8281ab1537df8b8549892c28",
+  "cursorSha": "01d14693dc531b46c5c850c432d76173cf664077",
   "highWaterVersion": "1.709.1",
   "rows": [
     {
@@ -252142,6 +252142,13 @@
       "sourceSha": "5f37ef02931258fc8281ab1537df8b8549892c28",
       "sourcePackageVersion": "1.709.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "01d14693dc531b46c5c850c432d76173cf664077",
+      "sourcePackageVersion": "1.709.0",
+      "intentIds": [
+        "machine-orchestrator-app-publish:559f17e5799f48a200013a052a166c5a92ae4f6ff88c00d468ed573fd14c4a34"
+      ]
     }
   ],
   "intents": [
@@ -271304,6 +271311,14 @@
       "summary": "Synced projects from your other machines now update in place from each pushed change instead of re-reading the whole list every few seconds, which kept the CodePress App window's memory growing until it was closed. The full list is read on first load, after a reconnect, when a change cannot be applied, and every 5 minutes as a safety net.",
       "sourceSha": "f6c42b6402bc3aac42915555396a3cd1cbdaeb55",
       "identity": "replica-list-apply-pushes:bb8e48a476430764d55a24ccb6960f1015e8fa3985e28e6219997ad983d97737"
+    },
+    {
+      "id": "machine-orchestrator-app-publish",
+      "digest": "559f17e5799f48a200013a052a166c5a92ae4f6ff88c00d468ed573fd14c4a34",
+      "type": "minor",
+      "summary": "Orchestrator for Apps on this machine: an Orchestrator can now bind the App change its steps go into and publish it when you ask in the thread. It needs merge authority, the App repository's rule satisfied and every App step merged into that change. It publishes through CodePress's own Publish, says the App is live only once the release finishes, and reports a failed release with its error. Without merge authority you still press Publish on the App.",
+      "sourceSha": "01d14693dc531b46c5c850c432d76173cf664077",
+      "identity": "machine-orchestrator-app-publish:559f17e5799f48a200013a052a166c5a92ae4f6ff88c00d468ed573fd14c4a34"
     }
   ],
   "consumedIntentIds": [
