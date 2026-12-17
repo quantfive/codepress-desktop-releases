@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "ef4379638e43552b468779ca6efbe2a1e63d8c3a",
-  "highWaterVersion": "1.707.3",
+  "highWaterVersion": "1.707.4",
   "rows": [
     {
       "schemaVersion": 1,
@@ -135689,6 +135689,49 @@
           "runId": "50100894447",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:ef4379638e43552b468779ca6efbe2a1e63d8c3a",
+      "kind": "main",
+      "sequence": 3155,
+      "sourceSha": "ef4379638e43552b468779ca6efbe2a1e63d8c3a",
+      "sourcePackageVersion": "1.707.3",
+      "version": "1.707.4",
+      "batch": {
+        "intentIds": [
+          "new-chat-no-preset:777058150461d289f08d0ec69708496363868f8f100dfb909449048c5cb0b957"
+        ],
+        "notesIntentIds": [
+          "new-chat-no-preset:777058150461d289f08d0ec69708496363868f8f100dfb909449048c5cb0b957"
+        ],
+        "throughSourceSha": "ef4379638e43552b468779ca6efbe2a1e63d8c3a",
+        "previousThroughSourceSha": "45d8a82b2a7f5d342d4346be035ed34d9c3f3381",
+        "baselineVersion": "1.707.3",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-17T16:49:03.588Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "50105538096",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-18T16:48:50.434Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -272875,7 +272918,8 @@
     "pick-instruction-set-in-new-project:afccc85870c7b58a15c5fbe2434610b6b0c3b390151a5c5e1f5a65b1b54c914c",
     "browser-app-builds-previews:0a162872893d34c0985c606e8b2129b3704624e70c7b15d23d56556e1bf280d4",
     "direct-page-cache-imports:deadd9e02f0c08580183fe914cb42bc065673c3749f14a801dc89ec496e5948d",
-    "codex-pm-resume-wait:4ecd7a6db9237febe58d6438bc5f50989362cd4b72acbc18234df961be282ed1"
+    "codex-pm-resume-wait:4ecd7a6db9237febe58d6438bc5f50989362cd4b72acbc18234df961be282ed1",
+    "new-chat-no-preset:777058150461d289f08d0ec69708496363868f8f100dfb909449048c5cb0b957"
   ],
-  "consumedThroughSha": "45d8a82b2a7f5d342d4346be035ed34d9c3f3381"
+  "consumedThroughSha": "ef4379638e43552b468779ca6efbe2a1e63d8c3a"
 }
