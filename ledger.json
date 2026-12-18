@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "62e8da8f9935968a5abc78d1420fa063aabe303b",
+  "cursorSha": "361d180b4eceec4c48121e44f100934295e25ddf",
   "highWaterVersion": "1.713.16",
   "rows": [
     {
@@ -255213,6 +255213,18 @@
       "sourceSha": "62e8da8f9935968a5abc78d1420fa063aabe303b",
       "sourcePackageVersion": "1.713.15",
       "intentIds": []
+    },
+    {
+      "sourceSha": "4ce1fb9639457650f70a9d07a81229854e8847c1",
+      "sourcePackageVersion": "1.713.15",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "361d180b4eceec4c48121e44f100934295e25ddf",
+      "sourcePackageVersion": "1.713.15",
+      "intentIds": [
+        "thread-map-shows-on-open:b5541c4085080e96eae60894c7356a913a0190fee653b8e9dc42f639f9691489"
+      ]
     }
   ],
   "intents": [
@@ -274663,6 +274675,14 @@
       "summary": "When a feature needs a system tool that is missing, CodePress App now tells you once with a notice at the top of the window: the agent browser without Xvfb on a Linux desktop, the agent browser with no Chrome, an agent's audio or video request without FFmpeg, a local preview with no Podman or Docker, or an agent asking for a tool. The notice shows the install command with Copy, and offers Install…, Not now and Don't show again. Several missing tools share one notice with \"Install all\". It never takes focus from what you are typing. On Linux and Windows a local preview with no container runtime now says so in plain words instead of \"managed_runtime_requires_macos_13\".",
       "sourceSha": "91b90fbffa04ceb574821fb7fdb24920c3308605",
       "identity": "missing-tool-notice:44ded526dbef692146884962058ac25b2fe27bcd537ca74ccd6b9e8a67da5b48"
+    },
+    {
+      "id": "thread-map-shows-on-open",
+      "digest": "b5541c4085080e96eae60894c7356a913a0190fee653b8e9dc42f639f9691489",
+      "type": "patch",
+      "summary": "The conversation map in an Orchestrator thread now shows as soon as the thread opens, even when its newest posts hold none of your messages.",
+      "sourceSha": "361d180b4eceec4c48121e44f100934295e25ddf",
+      "identity": "thread-map-shows-on-open:b5541c4085080e96eae60894c7356a913a0190fee653b8e9dc42f639f9691489"
     }
   ],
   "consumedIntentIds": [
