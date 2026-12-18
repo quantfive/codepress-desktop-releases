@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "79bd2f139965f0399a6b9a95fc52efa00efaf63f",
+  "cursorSha": "88bd3821ba275fc8e912ca32ce458c41aae462cd",
   "highWaterVersion": "1.713.14",
   "rows": [
     {
@@ -255052,6 +255052,13 @@
       "sourceSha": "79bd2f139965f0399a6b9a95fc52efa00efaf63f",
       "sourcePackageVersion": "1.713.14",
       "intentIds": []
+    },
+    {
+      "sourceSha": "88bd3821ba275fc8e912ca32ce458c41aae462cd",
+      "sourcePackageVersion": "1.713.14",
+      "intentIds": [
+        "automation-machine-grants-section:576dac56d910e8ec145516336909aa42aefbd62c720d615e0fa1ad9036342ab4"
+      ]
     }
   ],
   "intents": [
@@ -274486,6 +274493,14 @@
       "summary": "Sign in with Google for Gemini works again on agy 1.6.0 (it showed a black page). Accounts → Google now opens Google's own sign-in page and asks you to paste the code Google shows, for this machine, Personal and Team. A Copy Google's sign-in link action covers a browser that didn't open or another device.",
       "sourceSha": "a96c5059bcc4217723119058123ab268590edf05",
       "identity": "gemini-google-code-sign-in:e6147e979ca8cb1c8797d802e9075234b3c8c817a1e927ba13d826669040e449"
+    },
+    {
+      "id": "automation-machine-grants-section",
+      "digest": "576dac56d910e8ec145516336909aa42aefbd62c720d615e0fa1ad9036342ab4",
+      "type": "patch",
+      "summary": "Automation settings: when your organization has the machine bridge on and you are the automation's credential user, a new \"Your machines its agent may use\" section lists your machines and whether each is allowed. You allow or remove them in the web app, signed in as yourself; in CodePress App the list is read-only, with a button that opens it in the web app.",
+      "sourceSha": "88bd3821ba275fc8e912ca32ce458c41aae462cd",
+      "identity": "automation-machine-grants-section:576dac56d910e8ec145516336909aa42aefbd62c720d615e0fa1ad9036342ab4"
     }
   ],
   "consumedIntentIds": [
