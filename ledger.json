@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "6ae6ceea1e6aa6bd92e904f1adff551f6b5addd4",
+  "cursorSha": "b7eea729234a53c4aad664963cb89f33762f310e",
   "highWaterVersion": "1.711.2",
   "rows": [
     {
@@ -252567,6 +252567,23 @@
       "intentIds": [
         "merge-outcome-unknown-recovery:38230e11f85c0f6ce97f8ea095201c123a9d30c5c884de5f3db512a3b51149ed"
       ]
+    },
+    {
+      "sourceSha": "e4ed0bb7bca78609d7e3910744327be46ce54eb7",
+      "sourcePackageVersion": "1.711.1",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "bff840801fbc481497323683cfc894c9a75178d1",
+      "sourcePackageVersion": "1.711.1",
+      "intentIds": [
+        "machine-app-release-live-reasons:4d96a8d543c8284a823b8495c135069b773deb0acb8d9d63332b81ddf75db1a8"
+      ]
+    },
+    {
+      "sourceSha": "b7eea729234a53c4aad664963cb89f33762f310e",
+      "sourcePackageVersion": "1.711.1",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -271769,6 +271786,14 @@
       "summary": "Orchestrator merges whose outcome was unknown no longer stay stuck: when the pull request is seen merged, the waiting merge settles by itself, repeating the original merge after the PM restarts finds it again, and a refused merge now says which operation is in the way and since when.",
       "sourceSha": "6ae6ceea1e6aa6bd92e904f1adff551f6b5addd4",
       "identity": "merge-outcome-unknown-recovery:38230e11f85c0f6ce97f8ea095201c123a9d30c5c884de5f3db512a3b51149ed"
+    },
+    {
+      "id": "machine-app-release-live-reasons",
+      "digest": "4d96a8d543c8284a823b8495c135069b773deb0acb8d9d63332b81ddf75db1a8",
+      "type": "patch",
+      "summary": "A machine Orchestrator now says an App is live only when its audience actually gets the release. When a release reads released but the App is still a preview, serves another release, or its shared backend is not linked, project_app_status and project_app_publish say so and say why.",
+      "sourceSha": "bff840801fbc481497323683cfc894c9a75178d1",
+      "identity": "machine-app-release-live-reasons:4d96a8d543c8284a823b8495c135069b773deb0acb8d9d63332b81ddf75db1a8"
     }
   ],
   "consumedIntentIds": [
