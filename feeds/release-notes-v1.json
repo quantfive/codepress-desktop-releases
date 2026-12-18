@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.713.7",
+    "prerelease": true,
+    "published_at": "2026-12-18T17:43:24Z",
+    "body": "See the assets to download this desktop release.\n\nSidebar: active and hovered icons in the labelled navigation rail now highlight as a balanced rounded square instead of a pill, and icons-only tiles and bottom rail buttons match the organization switcher's corner radius.\n\n<!-- terminal-release-run: 50350579894 -->\n<!-- terminal-delivery: {\"key\":\"batch:b953042910add769ef741eac63b39c7f7eabee75\",\"sourceSha\":\"b953042910add769ef741eac63b39c7f7eabee75\",\"version\":\"1.713.7\",\"publicationDate\":\"2026-12-18T17:33:59.085Z\",\"releaseId\":\"488252960\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:b953042910add769ef741eac63b39c7f7eabee75\",\"sourceSha\":\"b953042910add769ef741eac63b39c7f7eabee75\",\"version\":\"1.713.7\",\"publicationDate\":\"2026-12-18T17:33:59.085Z\",\"releaseId\":\"488252960\",\"releaseCommitSha\":\"d0465721601dd89315643daae16366211f3a9a9f\"} -->"
+  },
+  {
     "tag_name": "v1.713.6",
     "prerelease": false,
     "published_at": "2026-12-18T16:14:57Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-14T11:44:24Z",
     "body": "See the assets to download this desktop release.\n\nTerminal updates now keep one PTY broker and the usual 6783 port instead of adding a broker and a port with each update. Idle Gemini Orchestrators let go of their processes and no longer start five extra Node helpers. Orchestrators with nothing owed or watched step out of memory until their next message. Closed tabs' leftover background processes are now cleaned up by default, even across an update.\n\nTerminal's window uses less CPU while agents stream, terminals print and automations run. Terminal output and heartbeats no longer wake every window listener, the Orchestrator view no longer redraws whole for the automations clock, an agent tab flipping between working and waiting re-reads the feed at most every 1.5 seconds, and the interaction recorder skips streaming transcripts, the plan canvas and hidden layers. While Orchestrator or Cloud is on screen, the hidden Terminal mode's tabs can be released like any other hidden terminal and are rebuilt when you come back.\n\n<!-- terminal-release-run: 49276795089 -->\n<!-- terminal-delivery: {\"key\":\"batch:f4084830853054d4c4d803f800bb468105dbcc6e\",\"sourceSha\":\"f4084830853054d4c4d803f800bb468105dbcc6e\",\"version\":\"1.687.2\",\"publicationDate\":\"2026-12-14T11:34:48.583Z\",\"releaseId\":\"481547290\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:f4084830853054d4c4d803f800bb468105dbcc6e\",\"sourceSha\":\"f4084830853054d4c4d803f800bb468105dbcc6e\",\"version\":\"1.687.2\",\"publicationDate\":\"2026-12-14T11:34:48.583Z\",\"releaseId\":\"481547290\",\"releaseCommitSha\":\"e2975d99668c19ffed9cff250174115bbd8dcbc9\"} -->"
-  },
-  {
-    "tag_name": "v1.687.1",
-    "prerelease": true,
-    "published_at": "2026-12-14T11:26:12Z",
-    "body": "See the assets to download this desktop release.\n\nShow Design Kit component previews and a stateful JS repo component picker modal inside Visual Edit's Insert panel.\n\n<!-- terminal-release-run: 49272944097 -->\n<!-- terminal-delivery: {\"key\":\"batch:7bfa66afb38956d4c6c83e31b1686652c553df78\",\"sourceSha\":\"7bfa66afb38956d4c6c83e31b1686652c553df78\",\"version\":\"1.687.1\",\"publicationDate\":\"2026-12-14T11:12:49.905Z\",\"releaseId\":\"481520465\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:7bfa66afb38956d4c6c83e31b1686652c553df78\",\"sourceSha\":\"7bfa66afb38956d4c6c83e31b1686652c553df78\",\"version\":\"1.687.1\",\"publicationDate\":\"2026-12-14T11:12:49.905Z\",\"releaseId\":\"481520465\",\"releaseCommitSha\":\"d3357688cfeed20f39a5793580567165c8edf732\"} -->"
   }
 ]
