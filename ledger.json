@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "7febb4faa20fc83177b1d13d91caffffc3dbe902",
+  "cursorSha": "a96c5059bcc4217723119058123ab268590edf05",
   "highWaterVersion": "1.713.13",
   "rows": [
     {
@@ -254927,6 +254927,13 @@
       "sourceSha": "7febb4faa20fc83177b1d13d91caffffc3dbe902",
       "sourcePackageVersion": "1.713.12",
       "intentIds": []
+    },
+    {
+      "sourceSha": "a96c5059bcc4217723119058123ab268590edf05",
+      "sourcePackageVersion": "1.713.12",
+      "intentIds": [
+        "gemini-google-code-sign-in:e6147e979ca8cb1c8797d802e9075234b3c8c817a1e927ba13d826669040e449"
+      ]
     }
   ],
   "intents": [
@@ -274353,6 +274360,14 @@
       "summary": "Apps: a collection can hold a link. Add link in a collection's ⋯ menu adds a card with a title, a one-line description and an address, a CodePress dashboard page or an https:// site, shown beside the collection's apps. Its ⋯ menu edits or removes it.",
       "sourceSha": "8de1d788131c84109314eb435a9f92308edd2c68",
       "identity": "collection-links-terminal:30b5789a0972e6c8eae278965f295c02864c3b1724aa99f29afd19a92e620bce"
+    },
+    {
+      "id": "gemini-google-code-sign-in",
+      "digest": "e6147e979ca8cb1c8797d802e9075234b3c8c817a1e927ba13d826669040e449",
+      "type": "patch",
+      "summary": "Sign in with Google for Gemini works again on agy 1.6.0 (it showed a black page). Accounts → Google now opens Google's own sign-in page and asks you to paste the code Google shows, for this machine, Personal and Team. A Copy Google's sign-in link action covers a browser that didn't open or another device.",
+      "sourceSha": "a96c5059bcc4217723119058123ab268590edf05",
+      "identity": "gemini-google-code-sign-in:e6147e979ca8cb1c8797d802e9075234b3c8c817a1e927ba13d826669040e449"
     }
   ],
   "consumedIntentIds": [
