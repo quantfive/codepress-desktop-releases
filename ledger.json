@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "8773ee959cbfb8fef16f4383a1710a85d60cdb58",
+  "cursorSha": "91b90fbffa04ceb574821fb7fdb24920c3308605",
   "highWaterVersion": "1.713.15",
   "rows": [
     {
@@ -255116,6 +255116,13 @@
       "sourceSha": "8773ee959cbfb8fef16f4383a1710a85d60cdb58",
       "sourcePackageVersion": "1.713.14",
       "intentIds": []
+    },
+    {
+      "sourceSha": "91b90fbffa04ceb574821fb7fdb24920c3308605",
+      "sourcePackageVersion": "1.713.14",
+      "intentIds": [
+        "missing-tool-notice:44ded526dbef692146884962058ac25b2fe27bcd537ca74ccd6b9e8a67da5b48"
+      ]
     }
   ],
   "intents": [
@@ -274558,6 +274565,14 @@
       "summary": "Automation settings: when your organization has the machine bridge on and you are the automation's credential user, a new \"Your machines its agent may use\" section lists your machines and whether each is allowed. You allow or remove them in the web app, signed in as yourself; in CodePress App the list is read-only, with a button that opens it in the web app.",
       "sourceSha": "88bd3821ba275fc8e912ca32ce458c41aae462cd",
       "identity": "automation-machine-grants-section:576dac56d910e8ec145516336909aa42aefbd62c720d615e0fa1ad9036342ab4"
+    },
+    {
+      "id": "missing-tool-notice",
+      "digest": "44ded526dbef692146884962058ac25b2fe27bcd537ca74ccd6b9e8a67da5b48",
+      "type": "patch",
+      "summary": "When a feature needs a system tool that is missing, CodePress App now tells you once with a notice at the top of the window: the agent browser without Xvfb on a Linux desktop, the agent browser with no Chrome, an agent's audio or video request without FFmpeg, a local preview with no Podman or Docker, or an agent asking for a tool. The notice shows the install command with Copy, and offers Install…, Not now and Don't show again. Several missing tools share one notice with \"Install all\". It never takes focus from what you are typing. On Linux and Windows a local preview with no container runtime now says so in plain words instead of \"managed_runtime_requires_macos_13\".",
+      "sourceSha": "91b90fbffa04ceb574821fb7fdb24920c3308605",
+      "identity": "missing-tool-notice:44ded526dbef692146884962058ac25b2fe27bcd537ca74ccd6b9e8a67da5b48"
     }
   ],
   "consumedIntentIds": [
