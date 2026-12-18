@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "963e7e189f9b66a02d5a0002b65915c4dd8b5c85",
+  "cursorSha": "557b08c9e65264870098259a72f9f7984475c3d1",
   "highWaterVersion": "1.713.1",
   "rows": [
     {
@@ -253385,6 +253385,18 @@
       "sourceSha": "963e7e189f9b66a02d5a0002b65915c4dd8b5c85",
       "sourcePackageVersion": "1.712.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "8b0e49daf1ef1c1bb36965281123684272a13111",
+      "sourcePackageVersion": "1.712.0",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "557b08c9e65264870098259a72f9f7984475c3d1",
+      "sourcePackageVersion": "1.712.0",
+      "intentIds": [
+        "node-26-15-1-runtime:c1ae9bac167c54c96038a8f23929d1f7acbce3cfca10948752d98dcada123b20"
+      ]
     }
   ],
   "intents": [
@@ -272691,6 +272703,14 @@
       "summary": "Deleting artifacts keeps HTML page links working: with the organization's HTML page links flag on, deleting an older version of a shared HTML file leaves its page link open, and deleting the last version closes the page, so its link says the shared page is unavailable.",
       "sourceSha": "697f366cc6ff755b3bb463952519ae2b1bfecf36",
       "identity": "html-page-links-delete-terminal:9b2389467fb1d52707cc8358334955b2a9d1ae006558f9af069017bf156c583d"
+    },
+    {
+      "id": "node-26-15-1-runtime",
+      "digest": "c1ae9bac167c54c96038a8f23929d1f7acbce3cfca10948752d98dcada123b20",
+      "type": "patch",
+      "summary": "CodePress App's server now runs on Node.js 26.15.1, which fixes a critical `JSON.parse()` security issue (CVE-2026-143945). The app replaces an older managed Node.js runtime with 26.15.1 on its next start, and a system Node.js older than 26.15.1 is no longer used for the app's server.",
+      "sourceSha": "557b08c9e65264870098259a72f9f7984475c3d1",
+      "identity": "node-26-15-1-runtime:c1ae9bac167c54c96038a8f23929d1f7acbce3cfca10948752d98dcada123b20"
     }
   ],
   "consumedIntentIds": [
