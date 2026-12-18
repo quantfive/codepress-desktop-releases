@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "9ea550d8f79b890bdd1c3f56dfbc1a5483dbbd4e",
+  "cursorSha": "6ae6ceea1e6aa6bd92e904f1adff551f6b5addd4",
   "highWaterVersion": "1.711.2",
   "rows": [
     {
@@ -252560,6 +252560,13 @@
       "sourceSha": "9ea550d8f79b890bdd1c3f56dfbc1a5483dbbd4e",
       "sourcePackageVersion": "1.711.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "6ae6ceea1e6aa6bd92e904f1adff551f6b5addd4",
+      "sourcePackageVersion": "1.711.1",
+      "intentIds": [
+        "merge-outcome-unknown-recovery:38230e11f85c0f6ce97f8ea095201c123a9d30c5c884de5f3db512a3b51149ed"
+      ]
     }
   ],
   "intents": [
@@ -271754,6 +271761,14 @@
       "summary": "Code Wrapped history export: the chats source now reads only what the person typed in chats they drive. Automation, review and sub-chats are skipped, this machine's own synced Terminal tabs are no longer counted twice, and agent-driven chats (Orchestrator workers and spawned chats) record only which model ran them. The export also gets faster, since prompts are read only for those chats.",
       "sourceSha": "4e2e2dec723717cae2715e7ba620f858ddadfd75",
       "identity": "wrapped-export-human-chats:1e1ecf29e04cfb2433dbfe31db90ed411178e8a4079960886c0ef44fa40a955d"
+    },
+    {
+      "id": "merge-outcome-unknown-recovery",
+      "digest": "38230e11f85c0f6ce97f8ea095201c123a9d30c5c884de5f3db512a3b51149ed",
+      "type": "patch",
+      "summary": "Orchestrator merges whose outcome was unknown no longer stay stuck: when the pull request is seen merged, the waiting merge settles by itself, repeating the original merge after the PM restarts finds it again, and a refused merge now says which operation is in the way and since when.",
+      "sourceSha": "6ae6ceea1e6aa6bd92e904f1adff551f6b5addd4",
+      "identity": "merge-outcome-unknown-recovery:38230e11f85c0f6ce97f8ea095201c123a9d30c5c884de5f3db512a3b51149ed"
     }
   ],
   "consumedIntentIds": [
