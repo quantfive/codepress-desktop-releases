@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.713.11",
+    "prerelease": true,
+    "published_at": "2026-12-18T19:56:51Z",
+    "body": "See the assets to download this desktop release.\n\nSettings → This machine is shorter. Switches that only brought back a fixed bug are gone, and their fixes are always on: Claude Code Scroll Fix, Codex TUI Compatibility, Direct TUI Redraw, Screen Model Repair, Keep Only Recent Terminals Loaded and Keep Codex running between turns. An old saved off is ignored. The Terminal compatibility group is gone. Reclaim Idle Agents, Stop Leftover Processes on Tab Close, Reload Unresponsive Windows Quietly, Use native Wayland, Terminal Render Metrics, Capacity coordination, Keep Orchestrators running, Host-owned subscription proxy and Native backend leave the menu and stay available for troubleshooting.\n\n<!-- terminal-release-run: 50374313991 -->\n<!-- terminal-delivery: {\"key\":\"batch:aa95340259c78183de2b82226b70b0e3ad2f86ad\",\"sourceSha\":\"aa95340259c78183de2b82226b70b0e3ad2f86ad\",\"version\":\"1.713.11\",\"publicationDate\":\"2026-12-18T19:44:35.058Z\",\"releaseId\":\"488399188\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:aa95340259c78183de2b82226b70b0e3ad2f86ad\",\"sourceSha\":\"aa95340259c78183de2b82226b70b0e3ad2f86ad\",\"version\":\"1.713.11\",\"publicationDate\":\"2026-12-18T19:44:35.058Z\",\"releaseId\":\"488399188\",\"releaseCommitSha\":\"d844b70128bd9142475aea04f84877b4088d8d46\"} -->"
+  },
+  {
     "tag_name": "v1.713.10",
     "prerelease": false,
     "published_at": "2026-12-18T19:07:20Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-14T17:24:37Z",
     "body": "See the assets to download this desktop release.\n\nAgents can now get a local Orchestrator project's share link, the one its ⋯ menu Share… shows and Copy link copies (`get_orchestrator_project_share_link`), and read and set the project's feed tags as the Tags picker does (`list_orchestrator_feed_tags`, `set_orchestrator_project_tags`). The link is never a public one. Tags are set as an exact list, so repeating a call changes nothing. They are written as the person Terminal is signed in as, in the organization the feed reads.\n\n<!-- terminal-release-run: 49344083262 -->\n<!-- terminal-delivery: {\"key\":\"batch:965f8f19c959d3d6b266e4e5142341b3b44545e9\",\"sourceSha\":\"965f8f19c959d3d6b266e4e5142341b3b44545e9\",\"version\":\"1.689.0\",\"publicationDate\":\"2026-12-14T17:10:26.459Z\",\"releaseId\":\"482011910\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:965f8f19c959d3d6b266e4e5142341b3b44545e9\",\"sourceSha\":\"965f8f19c959d3d6b266e4e5142341b3b44545e9\",\"version\":\"1.689.0\",\"publicationDate\":\"2026-12-14T17:10:26.459Z\",\"releaseId\":\"482011910\",\"releaseCommitSha\":\"07be96f3a94b1b65fc4d0e36fc13bd000a116350\"} -->"
-  },
-  {
-    "tag_name": "v1.688.2",
-    "prerelease": false,
-    "published_at": "2026-12-14T16:29:52Z",
-    "body": "See the assets to download this desktop release.\n\nSwitching chats and projects in the Orchestrator now has one loading state. The rail, the chat's title and a disabled composer stay on screen, and only the delayed loading rows show, after 150 ms. This covers a chat moved to the cloud, a chat whose screen is still loading, and another project on a teammate's shared computer. New projects started from an Initiative, Talk or Build from chat open as this machine's from their first frame. A proposal page is no longer read while a project is starting, or for chats, this machine's projects, synced copies, or projects with no proposal. Two Cloud chats starting at the same time no longer clear each other's \"Starting…\".\n\n<!-- terminal-release-run: 49332812982 -->\n<!-- terminal-delivery: {\"key\":\"batch:4c4ad10ef321e5ff1e5eddfd6664c639faff65f9\",\"sourceSha\":\"4c4ad10ef321e5ff1e5eddfd6664c639faff65f9\",\"version\":\"1.688.2\",\"publicationDate\":\"2026-12-14T16:18:21.146Z\",\"releaseId\":\"481939794\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:4c4ad10ef321e5ff1e5eddfd6664c639faff65f9\",\"sourceSha\":\"4c4ad10ef321e5ff1e5eddfd6664c639faff65f9\",\"version\":\"1.688.2\",\"publicationDate\":\"2026-12-14T16:18:21.146Z\",\"releaseId\":\"481939794\",\"releaseCommitSha\":\"9e1efe0701788b164b232e1e05a44551aa288945\"} -->"
   }
 ]
