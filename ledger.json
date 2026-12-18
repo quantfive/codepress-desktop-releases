@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "de021bf8bfd5d3b81eec027bdafe6081bc13b22a",
-  "highWaterVersion": "1.711.3",
+  "highWaterVersion": "1.711.4",
   "rows": [
     {
       "schemaVersion": 1,
@@ -136293,6 +136293,53 @@
           "runId": "50200274203",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:de021bf8bfd5d3b81eec027bdafe6081bc13b22a",
+      "kind": "main",
+      "sequence": 3166,
+      "sourceSha": "de021bf8bfd5d3b81eec027bdafe6081bc13b22a",
+      "sourcePackageVersion": "1.711.1",
+      "version": "1.711.4",
+      "batch": {
+        "intentIds": [
+          "app-chat-four-tabs:577b0170d6d4ad189b5736a721af61f5c1ebaa6570e7e1c392d70657963c3a59",
+          "resumed-app-orchestrator-current-apps:03c1109fa3e35294cbcea40b3bc6f48422330de1951ed1da08de9a129655865b",
+          "codepress-mcp-settings-entry:7be9f870c8ac78e8215cc2b4ea1203f14c7da8f6d0393b99be511a41aafcaf3a"
+        ],
+        "notesIntentIds": [
+          "app-chat-four-tabs:577b0170d6d4ad189b5736a721af61f5c1ebaa6570e7e1c392d70657963c3a59",
+          "resumed-app-orchestrator-current-apps:03c1109fa3e35294cbcea40b3bc6f48422330de1951ed1da08de9a129655865b",
+          "codepress-mcp-settings-entry:7be9f870c8ac78e8215cc2b4ea1203f14c7da8f6d0393b99be511a41aafcaf3a"
+        ],
+        "throughSourceSha": "de021bf8bfd5d3b81eec027bdafe6081bc13b22a",
+        "previousThroughSourceSha": "c6f9eac8b7296e2cb83fbf1177e17890255512cb",
+        "baselineVersion": "1.711.3",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-18T01:44:00.125Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "50203229834",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-19T01:43:46.719Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -274406,7 +274453,10 @@
     "synced-copy-model-switch-speed:8dffe75aba57c98e63623701d1dbb4fdc24a2317143f767cdbc0139525e2270d",
     "wrapped-export-human-chats:1e1ecf29e04cfb2433dbfe31db90ed411178e8a4079960886c0ef44fa40a955d",
     "merge-outcome-unknown-recovery:38230e11f85c0f6ce97f8ea095201c123a9d30c5c884de5f3db512a3b51149ed",
-    "machine-app-release-live-reasons:4d96a8d543c8284a823b8495c135069b773deb0acb8d9d63332b81ddf75db1a8"
+    "machine-app-release-live-reasons:4d96a8d543c8284a823b8495c135069b773deb0acb8d9d63332b81ddf75db1a8",
+    "app-chat-four-tabs:577b0170d6d4ad189b5736a721af61f5c1ebaa6570e7e1c392d70657963c3a59",
+    "resumed-app-orchestrator-current-apps:03c1109fa3e35294cbcea40b3bc6f48422330de1951ed1da08de9a129655865b",
+    "codepress-mcp-settings-entry:7be9f870c8ac78e8215cc2b4ea1203f14c7da8f6d0393b99be511a41aafcaf3a"
   ],
-  "consumedThroughSha": "c6f9eac8b7296e2cb83fbf1177e17890255512cb"
+  "consumedThroughSha": "de021bf8bfd5d3b81eec027bdafe6081bc13b22a"
 }
