@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "82f53048c3f443a60fac947a1d01470253717c48",
+  "cursorSha": "b2afb0342de097ba8b66c7424efb6766fb40c6f1",
   "highWaterVersion": "1.712.1",
   "rows": [
     {
@@ -253055,6 +253055,13 @@
       "sourceSha": "82f53048c3f443a60fac947a1d01470253717c48",
       "sourcePackageVersion": "1.712.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "b2afb0342de097ba8b66c7424efb6766fb40c6f1",
+      "sourcePackageVersion": "1.712.0",
+      "intentIds": [
+        "workspace-basics-integrations-groups:bca104fe23cb8167514343dfe0e2e42dd00e011a6d5ac74d610d890b78b444bd"
+      ]
     }
   ],
   "intents": [
@@ -272321,6 +272328,14 @@
       "summary": "When an Orchestrator merge gets no clear answer from GitHub and repeating it doesn't settle it, the Orchestrator now asks the project's owner. The question shows the pull request, the head and merge method it was pinned to, when it was sent, GitHub's error and what GitHub shows now. The owner can press Merge again, which sends exactly one merge at that same head, or Stop waiting, which sends nothing and frees the project. Only the owner's own answer acts; the Orchestrator and teammates cannot.",
       "sourceSha": "df294d54e3f466b089509fba7fa367ff406fe12a",
       "identity": "merge-recovery-owner-ask:82f89ffb71cd9efd023d38611b7e1e0384855b82f9ca1fb8ec976dd3165b6af3"
+    },
+    {
+      "id": "workspace-basics-integrations-groups",
+      "digest": "bca104fe23cb8167514343dfe0e2e42dd00e011a6d5ac74d610d890b78b444bd",
+      "type": "patch",
+      "summary": "Settings: Workspace basics shows the name and logo in one card, with Access & privacy, Agent defaults and Alerts & handoff as folding groups that say what they hold. Integrations lists connected entries first, folds the rest into Apps & messaging, Agent tools and Keys & data, and a search opens the matching groups. Settings search finds cloud copies, remote actions, auto-merge, Slack alerts and ignored GitHub users.",
+      "sourceSha": "b2afb0342de097ba8b66c7424efb6766fb40c6f1",
+      "identity": "workspace-basics-integrations-groups:bca104fe23cb8167514343dfe0e2e42dd00e011a6d5ac74d610d890b78b444bd"
     }
   ],
   "consumedIntentIds": [
