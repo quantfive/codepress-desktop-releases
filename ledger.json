@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "64245ed14c3a553692efa44923933553f6ebb804",
+  "cursorSha": "788a8365589e11089baa9fd65c72ec982b4a3a2d",
   "highWaterVersion": "1.713.18",
   "rows": [
     {
@@ -255444,6 +255444,13 @@
       "sourceSha": "64245ed14c3a553692efa44923933553f6ebb804",
       "sourcePackageVersion": "1.713.17",
       "intentIds": []
+    },
+    {
+      "sourceSha": "788a8365589e11089baa9fd65c72ec982b4a3a2d",
+      "sourcePackageVersion": "1.713.17",
+      "intentIds": [
+        "daemon-stall-and-spawn-fix:5be91584bbb9a9911e46948d9ce0ec20413da419385198091666b2dd7f1ad725"
+      ]
     }
   ],
   "intents": [
@@ -274918,6 +274925,14 @@
       "summary": "Stop the macOS CPU load-hold flap loop by requiring sustained saturation before load-driven pressure triggers and adding a post-release cooldown before re-holding background workers, bound concurrent `taskpolicy` moves, and show actual CPU busy percentage alongside load average in the Processes pressure tooltip.",
       "sourceSha": "454a9dda45d1fb6bc8bc7ece996b5401b42684b9",
       "identity": "cpu-load-flap-fix:ba1120d02b512e884f0762ce7fbfd63313ae4a3f0f605dc15df41b22cf5ce6f1"
+    },
+    {
+      "id": "daemon-stall-and-spawn-fix",
+      "digest": "5be91584bbb9a9911e46948d9ce0ec20413da419385198091666b2dd7f1ad725",
+      "type": "patch",
+      "summary": "CodePress App background daemon: reduce event-loop stalls and redundant background `ps`/`vm_stat`/`sysctl` subprocess spawns under busy agent fleets by caching UTF-8 serialized project-sync state across unchanged sync cycles, coalescing overlapping process-table scans, and keeping background macOS host-memory sampling on a 10 s cadence during 2 s CPU-lease ticks.",
+      "sourceSha": "788a8365589e11089baa9fd65c72ec982b4a3a2d",
+      "identity": "daemon-stall-and-spawn-fix:5be91584bbb9a9911e46948d9ce0ec20413da419385198091666b2dd7f1ad725"
     }
   ],
   "consumedIntentIds": [
