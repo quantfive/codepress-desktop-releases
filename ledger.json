@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "d1cc6c1bd2025c80e5bbc8b392195a36fdca5ce9",
+  "cursorSha": "c25838798afa2893550dbb8346fa353496465a4b",
   "highWaterVersion": "1.713.11",
   "rows": [
     {
@@ -254743,6 +254743,20 @@
       "sourceSha": "d1cc6c1bd2025c80e5bbc8b392195a36fdca5ce9",
       "sourcePackageVersion": "1.713.11",
       "intentIds": []
+    },
+    {
+      "sourceSha": "873d82c20ff146eeb8163a03ebe100229df8545c",
+      "sourcePackageVersion": "1.713.11",
+      "intentIds": [
+        "app-chat-mentions:9e518ddde159e10a38a865ac2e2a3156747ae2e38a8e2b1bf20b136262434156"
+      ]
+    },
+    {
+      "sourceSha": "c25838798afa2893550dbb8346fa353496465a4b",
+      "sourcePackageVersion": "1.713.11",
+      "intentIds": [
+        "models-and-automation-page:e94e7eae6b410dd5c9284cf5bb783acb7547e77dd5888d0ab881937316643f75"
+      ]
     }
   ],
   "intents": [
@@ -274137,6 +274151,22 @@
       "summary": "Settings → This machine is shorter. Switches that only brought back a fixed bug are gone, and their fixes are always on: Claude Code Scroll Fix, Codex TUI Compatibility, Direct TUI Redraw, Screen Model Repair, Keep Only Recent Terminals Loaded and Keep Codex running between turns. An old saved off is ignored. The Terminal compatibility group is gone. Reclaim Idle Agents, Stop Leftover Processes on Tab Close, Reload Unresponsive Windows Quietly, Use native Wayland, Terminal Render Metrics, Capacity coordination, Keep Orchestrators running, Host-owned subscription proxy and Native backend leave the menu and stay available for troubleshooting.",
       "sourceSha": "aa95340259c78183de2b82226b70b0e3ad2f86ad",
       "identity": "this-machine-fix-switches:2dcd3df6b218f67c86b77a485a1f52ec19a12ac3a90faa6ce70c8ed3de7641e7"
+    },
+    {
+      "id": "app-chat-mentions",
+      "digest": "9e518ddde159e10a38a865ac2e2a3156747ae2e38a8e2b1bf20b136262434156",
+      "type": "patch",
+      "summary": "In an App's chat, typing @ now lists your chats so you can mention one, and a chat started in an App's chat shows the App's name beside it in every @ list.",
+      "sourceSha": "873d82c20ff146eeb8163a03ebe100229df8545c",
+      "identity": "app-chat-mentions:9e518ddde159e10a38a865ac2e2a3156747ae2e38a8e2b1bf20b136262434156"
+    },
+    {
+      "id": "models-and-automation-page",
+      "digest": "e94e7eae6b410dd5c9284cf5bb783acb7547e77dd5888d0ab881937316643f75",
+      "type": "patch",
+      "summary": "Settings: Personal → Agents & models is now Models & automation. Pull request automation holds Auto-verify, Auto-resume on review and Use Factory: Previous; the unused Auto-delegation and Auto-post verification switches are gone. Keep my machines up to date moved to Machines → Machine updates. Agent accounts and Models & automation each say what they are for and link the other.",
+      "sourceSha": "c25838798afa2893550dbb8346fa353496465a4b",
+      "identity": "models-and-automation-page:e94e7eae6b410dd5c9284cf5bb783acb7547e77dd5888d0ab881937316643f75"
     }
   ],
   "consumedIntentIds": [
