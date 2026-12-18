@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.713.19",
+    "prerelease": true,
+    "published_at": "2026-12-18T23:35:08Z",
+    "body": "See the assets to download this desktop release.\n\nStop the macOS CPU load-hold flap loop by requiring sustained saturation before load-driven pressure triggers and adding a post-release cooldown before re-holding background workers, bound concurrent `taskpolicy` moves, and show actual CPU busy percentage alongside load average in the Processes pressure tooltip.\n\nCodePress App background daemon: reduce event-loop stalls and redundant background `ps`/`vm_stat`/`sysctl` subprocess spawns under busy agent fleets by caching UTF-8 serialized project-sync state across unchanged sync cycles, coalescing overlapping process-table scans, and keeping background macOS host-memory sampling on a 10 s cadence during 2 s CPU-lease ticks.\n\n<!-- terminal-release-run: 50409973511 -->\n<!-- terminal-delivery: {\"key\":\"batch:788a8365589e11089baa9fd65c72ec982b4a3a2d\",\"sourceSha\":\"788a8365589e11089baa9fd65c72ec982b4a3a2d\",\"version\":\"1.713.19\",\"publicationDate\":\"2026-12-18T23:25:22.372Z\",\"releaseId\":\"488595210\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:788a8365589e11089baa9fd65c72ec982b4a3a2d\",\"sourceSha\":\"788a8365589e11089baa9fd65c72ec982b4a3a2d\",\"version\":\"1.713.19\",\"publicationDate\":\"2026-12-18T23:25:22.372Z\",\"releaseId\":\"488595210\",\"releaseCommitSha\":\"35ae21b5967bf5e1adbd4571d657fa6bd6e4edb4\"} -->"
+  },
+  {
     "tag_name": "v1.713.18",
     "prerelease": true,
     "published_at": "2026-12-18T23:18:23Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-14T21:51:48Z",
     "body": "See the assets to download this desktop release.\n\nWith your One feed switch on, New chat no longer shows the Chat | Orchestrator pill on the desktop composer or the phone header, and every message sent from it starts an Orchestrator project. Under a teammate's chat, Send offers Message their agent or Start my own Orchestrator project. Turning the switch off brings the pill back on the pick you had.\n\n<!-- terminal-release-run: 49399840773 -->\n<!-- terminal-delivery: {\"key\":\"batch:50cbeaea246413b491380114ff7ac49a2684a3e3\",\"sourceSha\":\"50cbeaea246413b491380114ff7ac49a2684a3e3\",\"version\":\"1.691.1\",\"publicationDate\":\"2026-12-14T21:42:02.162Z\",\"releaseId\":\"482341412\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:50cbeaea246413b491380114ff7ac49a2684a3e3\",\"sourceSha\":\"50cbeaea246413b491380114ff7ac49a2684a3e3\",\"version\":\"1.691.1\",\"publicationDate\":\"2026-12-14T21:42:02.162Z\",\"releaseId\":\"482341412\",\"releaseCommitSha\":\"05749383e29150c176653fb14d14dfbc943ceb08\"} -->"
-  },
-  {
-    "tag_name": "v1.691.0",
-    "prerelease": true,
-    "published_at": "2026-12-14T21:32:25Z",
-    "body": "See the assets to download this desktop release.\n\nArchive and Unarchive now work on another machine's synced project from any of your machines. The rail's menu sends the archive to the project's home machine, which applies it right away when it is online or when it next wakes, and the row leaves Designing at once. A machine whose CodePress is too old to apply it says so, and the row stays. Agents can archive projects on any of your machines in one `set_orchestrator_projects_archived` call (each row says archived or queued), and `list_orchestrators` with `all_machines` lists every machine's projects in one call.\n\n<!-- terminal-release-run: 49396080147 -->\n<!-- terminal-delivery: {\"key\":\"batch:a2aba2b67a1f48c619d7b3c3ede488f881ff9977\",\"sourceSha\":\"a2aba2b67a1f48c619d7b3c3ede488f881ff9977\",\"version\":\"1.691.0\",\"publicationDate\":\"2026-12-14T21:23:22.988Z\",\"releaseId\":\"482320326\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:a2aba2b67a1f48c619d7b3c3ede488f881ff9977\",\"sourceSha\":\"a2aba2b67a1f48c619d7b3c3ede488f881ff9977\",\"version\":\"1.691.0\",\"publicationDate\":\"2026-12-14T21:23:22.988Z\",\"releaseId\":\"482320326\",\"releaseCommitSha\":\"346904169f8b3671e27ec1352dfa0992f08b4ed0\"} -->"
   }
 ]
