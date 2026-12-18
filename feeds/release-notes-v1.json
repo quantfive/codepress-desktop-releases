@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.713.13",
+    "prerelease": true,
+    "published_at": "2026-12-18T20:49:58Z",
+    "body": "See the assets to download this desktop release.\n\nSettings → This machine → App & device has a new System tools section. It lists the programs CodePress App uses from this machine but does not bundle: Chrome or Chromium, Xvfb, git, gh, xdg-utils, secret-tool, FFmpeg, wmctrl, pkexec, Podman or Docker, and QEMU. Each row shows whether the tool is installed and offers Install…, a command to copy, or a download page. \"Install all missing\" installs everything missing behind one password dialog. The .deb now recommends the browser, Xvfb, xdg-utils, secret-tool, FFmpeg, wmctrl and pkexec, so apt installs them unless you opt out. Agents can list these tools and ask you to install one, but can never start an install themselves.\n\nApps: a collection can hold a link. Add link in a collection's ⋯ menu adds a card with a title, a one-line description and an address, a CodePress dashboard page or an https:// site, shown beside the collection's apps. Its ⋯ menu edits or removes it.\n\n<!-- terminal-release-run: 50383049507 -->\n<!-- terminal-delivery: {\"key\":\"batch:c945835b5cc5ca66fa6f7ad5d738310d1735e7de\",\"sourceSha\":\"c945835b5cc5ca66fa6f7ad5d738310d1735e7de\",\"version\":\"1.713.13\",\"publicationDate\":\"2026-12-18T20:35:35.009Z\",\"releaseId\":\"488449974\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:c945835b5cc5ca66fa6f7ad5d738310d1735e7de\",\"sourceSha\":\"c945835b5cc5ca66fa6f7ad5d738310d1735e7de\",\"version\":\"1.713.13\",\"publicationDate\":\"2026-12-18T20:35:35.009Z\",\"releaseId\":\"488449974\",\"releaseCommitSha\":\"b9e3ea69e0f685dceed88376f274e7ea06204381\"} -->"
+  },
+  {
     "tag_name": "v1.713.12",
     "prerelease": true,
     "published_at": "2026-12-18T20:28:16Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-14T18:57:26Z",
     "body": "See the assets to download this desktop release.\n\nAgents can now archive, pin, rename, pause, land and delete your cloud Orchestrator projects, as each project's menu does. They name the project by its `cloud:orchestrator:<id>` address, and Terminal acts as your signed-in account with the same safety checks the menu tools use.\n\n<!-- terminal-release-run: 49364528245 -->\n<!-- terminal-delivery: {\"key\":\"batch:26b0d975f4885ea13c9454ff506379949bb0bfcf\",\"sourceSha\":\"26b0d975f4885ea13c9454ff506379949bb0bfcf\",\"version\":\"1.690.0\",\"publicationDate\":\"2026-12-14T18:48:19.911Z\",\"releaseId\":\"482136693\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:26b0d975f4885ea13c9454ff506379949bb0bfcf\",\"sourceSha\":\"26b0d975f4885ea13c9454ff506379949bb0bfcf\",\"version\":\"1.690.0\",\"publicationDate\":\"2026-12-14T18:48:19.911Z\",\"releaseId\":\"482136693\",\"releaseCommitSha\":\"3c58763808a01b99fde4b9e81a935922565f5b9d\"} -->"
-  },
-  {
-    "tag_name": "v1.689.1",
-    "prerelease": false,
-    "published_at": "2026-12-14T18:18:36Z",
-    "body": "See the assets to download this desktop release.\n\nTerminal's background service uses much less CPU when idle and stalls less often. It checks which app opened a local connection far less often. It reuses recent process and memory checks instead of repeating them. Disk-usage scans run more slowly and are remembered across updates. It skips re-sending project state when nothing changed.\n\n<!-- terminal-release-run: 49356112027 -->\n<!-- terminal-delivery: {\"key\":\"batch:09f095152fdd53e4e1722c10bba27c5ad5a44ed7\",\"sourceSha\":\"09f095152fdd53e4e1722c10bba27c5ad5a44ed7\",\"version\":\"1.689.1\",\"publicationDate\":\"2026-12-14T18:07:34.533Z\",\"releaseId\":\"482086422\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:09f095152fdd53e4e1722c10bba27c5ad5a44ed7\",\"sourceSha\":\"09f095152fdd53e4e1722c10bba27c5ad5a44ed7\",\"version\":\"1.689.1\",\"publicationDate\":\"2026-12-14T18:07:34.533Z\",\"releaseId\":\"482086422\",\"releaseCommitSha\":\"15879f9dbbb9ab538d8e8bfd83088ceb71498ac5\"} -->"
   }
 ]
