@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "b05e9599db83df99506da894bd30737d52654ee9",
+  "cursorSha": "01f7c5244c48292d1f806b56301871ad9eacf536",
   "highWaterVersion": "1.711.3",
   "rows": [
     {
@@ -252742,6 +252742,13 @@
       "sourceSha": "b05e9599db83df99506da894bd30737d52654ee9",
       "sourcePackageVersion": "1.711.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "01f7c5244c48292d1f806b56301871ad9eacf536",
+      "sourcePackageVersion": "1.711.1",
+      "intentIds": [
+        "codepress-mcp-settings-entry:7be9f870c8ac78e8215cc2b4ea1203f14c7da8f6d0393b99be511a41aafcaf3a"
+      ]
     }
   ],
   "intents": [
@@ -271968,6 +271975,14 @@
       "summary": "A resumed App project's Orchestrator on Claude now runs on the current Apps instructions, including publishing from this machine, instead of the copy its conversation started with.",
       "sourceSha": "7a9049f2cf61529a587b341dd7e1f72a7b20aa12",
       "identity": "resumed-app-orchestrator-current-apps:03c1109fa3e35294cbcea40b3bc6f48422330de1951ed1da08de9a129655865b"
+    },
+    {
+      "id": "codepress-mcp-settings-entry",
+      "digest": "7be9f870c8ac78e8215cc2b4ea1203f14c7da8f6d0393b99be511a41aafcaf3a",
+      "type": "patch",
+      "summary": "Settings lists CodePress MCP under Personal: it opens the page that connects Claude, ChatGPT, Claude Code, Codex, Cursor and other agents to CodePress, with Setup, Server keys and (for admins) Team connections tabs. Settings search finds it by \"MCP\" and by those agents' names.",
+      "sourceSha": "01f7c5244c48292d1f806b56301871ad9eacf536",
+      "identity": "codepress-mcp-settings-entry:7be9f870c8ac78e8215cc2b4ea1203f14c7da8f6d0393b99be511a41aafcaf3a"
     }
   ],
   "consumedIntentIds": [
