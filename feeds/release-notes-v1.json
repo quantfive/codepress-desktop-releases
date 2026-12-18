@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.711.3",
+    "prerelease": true,
+    "published_at": "2026-12-18T01:36:00Z",
+    "body": "See the assets to download this desktop release.\n\nOrchestrator merges whose outcome was unknown no longer stay stuck: when the pull request is seen merged, the waiting merge settles by itself, repeating the original merge after the PM restarts finds it again, and a refused merge now says which operation is in the way and since when.\n\nA machine Orchestrator now says an App is live only when its audience actually gets the release. When a release reads released but the App is still a preview, serves another release, or its shared backend is not linked, project_app_status and project_app_publish say so and say why.\n\n<!-- terminal-release-run: 50200274203 -->\n<!-- terminal-delivery: {\"key\":\"batch:c6f9eac8b7296e2cb83fbf1177e17890255512cb\",\"sourceSha\":\"c6f9eac8b7296e2cb83fbf1177e17890255512cb\",\"version\":\"1.711.3\",\"publicationDate\":\"2026-12-18T01:21:13.984Z\",\"releaseId\":\"487260143\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:c6f9eac8b7296e2cb83fbf1177e17890255512cb\",\"sourceSha\":\"c6f9eac8b7296e2cb83fbf1177e17890255512cb\",\"version\":\"1.711.3\",\"publicationDate\":\"2026-12-18T01:21:13.984Z\",\"releaseId\":\"487260143\",\"releaseCommitSha\":\"32f189fafe7c32d277bc8d889d4efed629f4973f\"} -->"
+  },
+  {
     "tag_name": "v1.711.2",
     "prerelease": true,
     "published_at": "2026-12-18T01:09:54Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-14T07:15:55Z",
     "body": "See the assets to download this desktop release.\n\nAllow owner-created Automations to pin notice cards (with run links and optional \"Build with Orchestrator\" kickoff composer launch), send dialog-safe messages to running local agent tabs, and start an idempotent local Orchestrator project from a tab when `local_repo_automations_enabled` is enabled.\n\nInteraction recording in the desktop app now reads the machine's telemetry setting from the local server, so it starts when telemetry is on, and it marks an update restart so the relaunched window can be compared with the one before it.\n\nA local Orchestrator or chat can attach files from this machine when it messages a teammate's Team chat, a project on a teammate's machine or a cloud Team project. Secret-looking files, files in CodePress's own data folder and missing files are refused before anything is sent. Messaging a teammate's cloud project with message_orchestrator now says to use message_team_chat at its team:orchestrator: address.\n\n<!-- terminal-release-run: 49231636934 -->\n<!-- terminal-delivery: {\"key\":\"batch:3377a2ff4a9ebbb0f93d052a630a57fdeb7eb268\",\"sourceSha\":\"3377a2ff4a9ebbb0f93d052a630a57fdeb7eb268\",\"version\":\"1.684.23\",\"publicationDate\":\"2026-12-14T07:01:59.002Z\",\"releaseId\":\"481226845\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:3377a2ff4a9ebbb0f93d052a630a57fdeb7eb268\",\"sourceSha\":\"3377a2ff4a9ebbb0f93d052a630a57fdeb7eb268\",\"version\":\"1.684.23\",\"publicationDate\":\"2026-12-14T07:01:59.002Z\",\"releaseId\":\"481226845\",\"releaseCommitSha\":\"d454b9b801e6d6d7328700c506be013306a824c2\"} -->"
-  },
-  {
-    "tag_name": "v1.684.22",
-    "prerelease": true,
-    "published_at": "2026-12-14T06:49:24Z",
-    "body": "See the assets to download this desktop release.\n\nWorking labels shimmer with the sharper sweep they had before, instead of the slightly blurry band. The shimmer still stops while the app is in the background.\n\n<!-- terminal-release-run: 49228259876 -->\n<!-- terminal-delivery: {\"key\":\"batch:aff5ec31e556791fd8807c42ec8e70fbc9b8e09b\",\"sourceSha\":\"aff5ec31e556791fd8807c42ec8e70fbc9b8e09b\",\"version\":\"1.684.22\",\"publicationDate\":\"2026-12-14T06:36:40.707Z\",\"releaseId\":\"481205594\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:aff5ec31e556791fd8807c42ec8e70fbc9b8e09b\",\"sourceSha\":\"aff5ec31e556791fd8807c42ec8e70fbc9b8e09b\",\"version\":\"1.684.22\",\"publicationDate\":\"2026-12-14T06:36:40.707Z\",\"releaseId\":\"481205594\",\"releaseCommitSha\":\"1cb4b2d6afb39212893dce12cca3a49ea15d7df9\"} -->"
   }
 ]
