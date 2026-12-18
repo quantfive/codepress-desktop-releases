@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "b2afb0342de097ba8b66c7424efb6766fb40c6f1",
-  "highWaterVersion": "1.712.1",
+  "highWaterVersion": "1.712.2",
   "rows": [
     {
       "schemaVersion": 1,
@@ -136472,6 +136472,51 @@
             "at": "2026-12-18T02:37:57.829Z"
           }
         ]
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:b2afb0342de097ba8b66c7424efb6766fb40c6f1",
+      "kind": "main",
+      "sequence": 3169,
+      "sourceSha": "b2afb0342de097ba8b66c7424efb6766fb40c6f1",
+      "sourcePackageVersion": "1.712.0",
+      "version": "1.712.2",
+      "batch": {
+        "intentIds": [
+          "workspace-basics-integrations-groups:bca104fe23cb8167514343dfe0e2e42dd00e011a6d5ac74d610d890b78b444bd"
+        ],
+        "notesIntentIds": [
+          "land-ask-only-when-orchestrator-asks:a6a1229595a09d8c16a61b60b99a048f078eab5789d7ff14063794d23f13a5b6",
+          "merge-recovery-owner-ask:82f89ffb71cd9efd023d38611b7e1e0384855b82f9ca1fb8ec976dd3165b6af3",
+          "workspace-basics-integrations-groups:bca104fe23cb8167514343dfe0e2e42dd00e011a6d5ac74d610d890b78b444bd"
+        ],
+        "throughSourceSha": "b2afb0342de097ba8b66c7424efb6766fb40c6f1",
+        "previousThroughSourceSha": "219b4a51c405dc5c6cddbdf994db843cbdbc2897",
+        "baselineVersion": "1.712.1",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-18T02:47:05.118Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "50211886837",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-19T02:46:54.130Z",
+        "dispatch": null,
+        "failures": []
       },
       "linux": {
         "status": "pending",
@@ -274746,7 +274791,8 @@
     "app-chat-work-panel:e7736be7af6dbd85ca0295d464a606763f314902e178e0f92f09f27b68ef3b90",
     "html-page-links-terminal:54b0e88064bb54095d204d4ad82928585557c7058e84b71e8ca0ccdcbb361bfe",
     "land-ask-only-when-orchestrator-asks:a6a1229595a09d8c16a61b60b99a048f078eab5789d7ff14063794d23f13a5b6",
-    "merge-recovery-owner-ask:82f89ffb71cd9efd023d38611b7e1e0384855b82f9ca1fb8ec976dd3165b6af3"
+    "merge-recovery-owner-ask:82f89ffb71cd9efd023d38611b7e1e0384855b82f9ca1fb8ec976dd3165b6af3",
+    "workspace-basics-integrations-groups:bca104fe23cb8167514343dfe0e2e42dd00e011a6d5ac74d610d890b78b444bd"
   ],
-  "consumedThroughSha": "219b4a51c405dc5c6cddbdf994db843cbdbc2897"
+  "consumedThroughSha": "b2afb0342de097ba8b66c7424efb6766fb40c6f1"
 }
