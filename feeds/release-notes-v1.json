@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.713.10",
+    "prerelease": true,
+    "published_at": "2026-12-18T19:07:20Z",
+    "body": "See the assets to download this desktop release.\n\nAgent browser on Linux desktops: with Xvfb installed, the agents' background Chrome now runs on a private display, so nothing it opens (tabs, sign-in popups, new windows) can appear on your screen or take your focus. When an agent asks you to sign in in its own tab, you get a live view of that tab in CodePress App instead of a window popping up. Without Xvfb the browser keeps using minimized windows, and the agent is told once how to install it (`sudo dnf install xorg-x11-server-Xvfb` on Fedora, `sudo apt install xvfb` on Debian/Ubuntu). macOS and Windows are unchanged.\n\n<!-- terminal-release-run: 50365464105 -->\n<!-- terminal-delivery: {\"key\":\"batch:dde6b2767962e3339a31cc3686a5b52179edf855\",\"sourceSha\":\"dde6b2767962e3339a31cc3686a5b52179edf855\",\"version\":\"1.713.10\",\"publicationDate\":\"2026-12-18T18:55:53.073Z\",\"releaseId\":\"488346955\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:dde6b2767962e3339a31cc3686a5b52179edf855\",\"sourceSha\":\"dde6b2767962e3339a31cc3686a5b52179edf855\",\"version\":\"1.713.10\",\"publicationDate\":\"2026-12-18T18:55:53.073Z\",\"releaseId\":\"488346955\",\"releaseCommitSha\":\"be768e823c38d1b5d2018ccc88189fd4015bb384\"} -->"
+  },
+  {
     "tag_name": "v1.713.9",
     "prerelease": false,
     "published_at": "2026-12-18T18:28:16Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-14T16:29:52Z",
     "body": "See the assets to download this desktop release.\n\nSwitching chats and projects in the Orchestrator now has one loading state. The rail, the chat's title and a disabled composer stay on screen, and only the delayed loading rows show, after 150 ms. This covers a chat moved to the cloud, a chat whose screen is still loading, and another project on a teammate's shared computer. New projects started from an Initiative, Talk or Build from chat open as this machine's from their first frame. A proposal page is no longer read while a project is starting, or for chats, this machine's projects, synced copies, or projects with no proposal. Two Cloud chats starting at the same time no longer clear each other's \"Starting…\".\n\n<!-- terminal-release-run: 49332812982 -->\n<!-- terminal-delivery: {\"key\":\"batch:4c4ad10ef321e5ff1e5eddfd6664c639faff65f9\",\"sourceSha\":\"4c4ad10ef321e5ff1e5eddfd6664c639faff65f9\",\"version\":\"1.688.2\",\"publicationDate\":\"2026-12-14T16:18:21.146Z\",\"releaseId\":\"481939794\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:4c4ad10ef321e5ff1e5eddfd6664c639faff65f9\",\"sourceSha\":\"4c4ad10ef321e5ff1e5eddfd6664c639faff65f9\",\"version\":\"1.688.2\",\"publicationDate\":\"2026-12-14T16:18:21.146Z\",\"releaseId\":\"481939794\",\"releaseCommitSha\":\"9e1efe0701788b164b232e1e05a44551aa288945\"} -->"
-  },
-  {
-    "tag_name": "v1.688.1",
-    "prerelease": false,
-    "published_at": "2026-12-14T12:42:50Z",
-    "body": "See the assets to download this desktop release.\n\nThe shared shell now has a Connected devices row for Settings → This device. CodePress Mobile draws it only in internal Connected Devices builds, and Terminal draws nothing new.\n\n<!-- terminal-release-run: 49286896241 -->\n<!-- terminal-delivery: {\"key\":\"batch:4762991a9df99d8e6afe69ad5bd5107f003128a4\",\"sourceSha\":\"4762991a9df99d8e6afe69ad5bd5107f003128a4\",\"version\":\"1.688.1\",\"publicationDate\":\"2026-12-14T12:32:43.337Z\",\"releaseId\":\"481618181\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:4762991a9df99d8e6afe69ad5bd5107f003128a4\",\"sourceSha\":\"4762991a9df99d8e6afe69ad5bd5107f003128a4\",\"version\":\"1.688.1\",\"publicationDate\":\"2026-12-14T12:32:43.337Z\",\"releaseId\":\"481618181\",\"releaseCommitSha\":\"1ce1080c95f23caa9f7f3569a7b67ab93780db2f\"} -->"
   }
 ]
