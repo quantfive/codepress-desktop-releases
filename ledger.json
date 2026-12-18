@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "d0fe41701917022204fd41d74765f3fd77338f46",
+  "cursorSha": "df294d54e3f466b089509fba7fa367ff406fe12a",
   "highWaterVersion": "1.712.0",
   "rows": [
     {
@@ -252961,6 +252961,13 @@
       "sourceSha": "d0fe41701917022204fd41d74765f3fd77338f46",
       "sourcePackageVersion": "1.711.4",
       "intentIds": []
+    },
+    {
+      "sourceSha": "df294d54e3f466b089509fba7fa367ff406fe12a",
+      "sourcePackageVersion": "1.711.4",
+      "intentIds": [
+        "merge-recovery-owner-ask:82f89ffb71cd9efd023d38611b7e1e0384855b82f9ca1fb8ec976dd3165b6af3"
+      ]
     }
   ],
   "intents": [
@@ -272219,6 +272226,14 @@
       "summary": "Orchestrator: the \"Land the project?\" ask now opens only when the Orchestrator asks for it, by drafting the landing, with or without merge authority. CodePress App no longer opens it, marks the project Needs you or notifies you on its own when every item is done. When a turn ends with every item done and nothing landed, drafted, asked or scheduled, the Orchestrator itself is nudged once to land, draft, ask you or schedule a wake. With merge authority it can still land the project itself, and you can still land any project from \"Land project…\" in the ⋯ menu.",
       "sourceSha": "ae4092965d8e8287d683e406b771195d5e8522ed",
       "identity": "land-ask-only-when-orchestrator-asks:a6a1229595a09d8c16a61b60b99a048f078eab5789d7ff14063794d23f13a5b6"
+    },
+    {
+      "id": "merge-recovery-owner-ask",
+      "digest": "82f89ffb71cd9efd023d38611b7e1e0384855b82f9ca1fb8ec976dd3165b6af3",
+      "type": "patch",
+      "summary": "When an Orchestrator merge gets no clear answer from GitHub and repeating it doesn't settle it, the Orchestrator now asks the project's owner. The question shows the pull request, the head and merge method it was pinned to, when it was sent, GitHub's error and what GitHub shows now. The owner can press Merge again, which sends exactly one merge at that same head, or Stop waiting, which sends nothing and frees the project. Only the owner's own answer acts; the Orchestrator and teammates cannot.",
+      "sourceSha": "df294d54e3f466b089509fba7fa367ff406fe12a",
+      "identity": "merge-recovery-owner-ask:82f89ffb71cd9efd023d38611b7e1e0384855b82f9ca1fb8ec976dd3165b6af3"
     }
   ],
   "consumedIntentIds": [
