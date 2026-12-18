@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "c945835b5cc5ca66fa6f7ad5d738310d1735e7de",
-  "highWaterVersion": "1.713.12",
+  "highWaterVersion": "1.713.13",
   "rows": [
     {
       "schemaVersion": 1,
@@ -137291,6 +137291,51 @@
           "runId": "50379265974",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:c945835b5cc5ca66fa6f7ad5d738310d1735e7de",
+      "kind": "main",
+      "sequence": 3184,
+      "sourceSha": "c945835b5cc5ca66fa6f7ad5d738310d1735e7de",
+      "sourcePackageVersion": "1.713.11",
+      "version": "1.713.13",
+      "batch": {
+        "intentIds": [
+          "terminal-system-tools:a3d13bb2e75ce8a92ede1187cafd784458b63b18db5f713cfd5309bc0fb21fc7",
+          "collection-links-terminal:30b5789a0972e6c8eae278965f295c02864c3b1724aa99f29afd19a92e620bce"
+        ],
+        "notesIntentIds": [
+          "terminal-system-tools:a3d13bb2e75ce8a92ede1187cafd784458b63b18db5f713cfd5309bc0fb21fc7",
+          "collection-links-terminal:30b5789a0972e6c8eae278965f295c02864c3b1724aa99f29afd19a92e620bce"
+        ],
+        "throughSourceSha": "c945835b5cc5ca66fa6f7ad5d738310d1735e7de",
+        "previousThroughSourceSha": "c25838798afa2893550dbb8346fa353496465a4b",
+        "baselineVersion": "1.713.12",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-18T20:35:35.009Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "50383049507",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-19T20:35:22.545Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -276709,7 +276754,9 @@
     "agent-browser-private-display:566587bd8c53aab1a62166b95698f0ea04273ac9d3e9453c962f1dff3efbc161",
     "this-machine-fix-switches:2dcd3df6b218f67c86b77a485a1f52ec19a12ac3a90faa6ce70c8ed3de7641e7",
     "app-chat-mentions:9e518ddde159e10a38a865ac2e2a3156747ae2e38a8e2b1bf20b136262434156",
-    "models-and-automation-page:e94e7eae6b410dd5c9284cf5bb783acb7547e77dd5888d0ab881937316643f75"
+    "models-and-automation-page:e94e7eae6b410dd5c9284cf5bb783acb7547e77dd5888d0ab881937316643f75",
+    "terminal-system-tools:a3d13bb2e75ce8a92ede1187cafd784458b63b18db5f713cfd5309bc0fb21fc7",
+    "collection-links-terminal:30b5789a0972e6c8eae278965f295c02864c3b1724aa99f29afd19a92e620bce"
   ],
-  "consumedThroughSha": "c25838798afa2893550dbb8346fa353496465a4b"
+  "consumedThroughSha": "c945835b5cc5ca66fa6f7ad5d738310d1735e7de"
 }
