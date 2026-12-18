@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "8f1e3cf48f090926709b3fea0106e7ea3de80591",
+  "cursorSha": "697f366cc6ff755b3bb463952519ae2b1bfecf36",
   "highWaterVersion": "1.713.0",
   "rows": [
     {
@@ -253310,6 +253310,13 @@
       "sourceSha": "8f1e3cf48f090926709b3fea0106e7ea3de80591",
       "sourcePackageVersion": "1.712.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "697f366cc6ff755b3bb463952519ae2b1bfecf36",
+      "sourcePackageVersion": "1.712.0",
+      "intentIds": [
+        "html-page-links-delete-terminal:9b2389467fb1d52707cc8358334955b2a9d1ae006558f9af069017bf156c583d"
+      ]
     }
   ],
   "intents": [
@@ -272608,6 +272615,14 @@
       "summary": "An App chat's Designs tab is now the same design canvas as a project's: the chat's published designs are its pages, and its newest proposal (title, steps and brief) reads under Technical. A project's Designs shows its canvas with no extra \"Designs · title\" bar; the Thread tab goes back. Approve & build and Ask for changes stay on the plan card in the thread, whose Open design opens the Designs tab.",
       "sourceSha": "17772c9b24d4df46491ead927dceccbc4828d8e8",
       "identity": "app-chat-designs-canvas:7cfde9312653ea22de21298115c58ff1c2abf0687ce101ac28828f0e6139f34e"
+    },
+    {
+      "id": "html-page-links-delete-terminal",
+      "digest": "9b2389467fb1d52707cc8358334955b2a9d1ae006558f9af069017bf156c583d",
+      "type": "patch",
+      "summary": "Deleting artifacts keeps HTML page links working: with the organization's HTML page links flag on, deleting an older version of a shared HTML file leaves its page link open, and deleting the last version closes the page, so its link says the shared page is unavailable.",
+      "sourceSha": "697f366cc6ff755b3bb463952519ae2b1bfecf36",
+      "identity": "html-page-links-delete-terminal:9b2389467fb1d52707cc8358334955b2a9d1ae006558f9af069017bf156c583d"
     }
   ],
   "consumedIntentIds": [
