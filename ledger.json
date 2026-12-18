@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "4ca65b31c61d495b2ecc98f08276516ffc859cf0",
+  "cursorSha": "454a9dda45d1fb6bc8bc7ece996b5401b42684b9",
   "highWaterVersion": "1.713.18",
   "rows": [
     {
@@ -255422,6 +255422,13 @@
       "sourceSha": "4ca65b31c61d495b2ecc98f08276516ffc859cf0",
       "sourcePackageVersion": "1.713.17",
       "intentIds": []
+    },
+    {
+      "sourceSha": "454a9dda45d1fb6bc8bc7ece996b5401b42684b9",
+      "sourcePackageVersion": "1.713.17",
+      "intentIds": [
+        "cpu-load-flap-fix:ba1120d02b512e884f0762ce7fbfd63313ae4a3f0f605dc15df41b22cf5ce6f1"
+      ]
     }
   ],
   "intents": [
@@ -274888,6 +274895,14 @@
       "summary": "Keep CodePress App typing and background Orchestrator views responsive by keeping shared component stylesheets permanently attached in the document head and skipping redundant re-renders on unchanged background polls and stream frames.",
       "sourceSha": "86db4360accb663fceb6aca473d87862664c26b1",
       "identity": "webkit-restyle-and-churn-fix:7b9391d4483c3c5f3c33b18ebf80de4dc27e80620028360aebc85a5cdcf19c70"
+    },
+    {
+      "id": "cpu-load-flap-fix",
+      "digest": "ba1120d02b512e884f0762ce7fbfd63313ae4a3f0f605dc15df41b22cf5ce6f1",
+      "type": "patch",
+      "summary": "Stop the macOS CPU load-hold flap loop by requiring sustained saturation before load-driven pressure triggers and adding a post-release cooldown before re-holding background workers, bound concurrent `taskpolicy` moves, and show actual CPU busy percentage alongside load average in the Processes pressure tooltip.",
+      "sourceSha": "454a9dda45d1fb6bc8bc7ece996b5401b42684b9",
+      "identity": "cpu-load-flap-fix:ba1120d02b512e884f0762ce7fbfd63313ae4a3f0f605dc15df41b22cf5ce6f1"
     }
   ],
   "consumedIntentIds": [
