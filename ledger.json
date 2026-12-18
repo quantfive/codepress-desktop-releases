@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "72647bcb77220aa60b8635c9a71a37944d9a13e8",
-  "highWaterVersion": "1.711.0",
+  "highWaterVersion": "1.711.1",
   "rows": [
     {
       "schemaVersion": 1,
@@ -136145,6 +136145,49 @@
           "runId": "50178840166",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:72647bcb77220aa60b8635c9a71a37944d9a13e8",
+      "kind": "main",
+      "sequence": 3163,
+      "sourceSha": "72647bcb77220aa60b8635c9a71a37944d9a13e8",
+      "sourcePackageVersion": "1.711.0",
+      "version": "1.711.1",
+      "batch": {
+        "intentIds": [
+          "synced-copy-model-switch-speed:8dffe75aba57c98e63623701d1dbb4fdc24a2317143f767cdbc0139525e2270d"
+        ],
+        "notesIntentIds": [
+          "synced-copy-model-switch-speed:8dffe75aba57c98e63623701d1dbb4fdc24a2317143f767cdbc0139525e2270d"
+        ],
+        "throughSourceSha": "72647bcb77220aa60b8635c9a71a37944d9a13e8",
+        "previousThroughSourceSha": "f1c0760938546d7f2db70592c9c7bc5cdd76b60e",
+        "baselineVersion": "1.711.0",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-18T00:28:56.519Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "50192546110",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-19T00:28:45.994Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -273966,7 +274009,8 @@
     "new-chat-presets-cloud:18cc5db9a5b82cdacea5c36323e4369e60065d0dde0c4dd0f93321887161f161",
     "replica-list-apply-pushes:bb8e48a476430764d55a24ccb6960f1015e8fa3985e28e6219997ad983d97737",
     "machine-orchestrator-app-publish:559f17e5799f48a200013a052a166c5a92ae4f6ff88c00d468ed573fd14c4a34",
-    "settings-search-navigation:1bd00206440ff13f9e25db77a81045e2ecfacd67bef87c4328108f4b2a2cdccd"
+    "settings-search-navigation:1bd00206440ff13f9e25db77a81045e2ecfacd67bef87c4328108f4b2a2cdccd",
+    "synced-copy-model-switch-speed:8dffe75aba57c98e63623701d1dbb4fdc24a2317143f767cdbc0139525e2270d"
   ],
-  "consumedThroughSha": "f1c0760938546d7f2db70592c9c7bc5cdd76b60e"
+  "consumedThroughSha": "72647bcb77220aa60b8635c9a71a37944d9a13e8"
 }
