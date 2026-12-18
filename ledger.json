@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "8361b2d7b0888e2400d27897add0e187e6967fdd",
+  "cursorSha": "347b653b60867f2ad4525249ccdc53b2da863081",
   "highWaterVersion": "1.713.7",
   "rows": [
     {
@@ -254323,6 +254323,18 @@
       "sourceSha": "8361b2d7b0888e2400d27897add0e187e6967fdd",
       "sourcePackageVersion": "1.713.6",
       "intentIds": []
+    },
+    {
+      "sourceSha": "d571714779b773a67144b63e3ba924ef45d3e103",
+      "sourcePackageVersion": "1.713.6",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "347b653b60867f2ad4525249ccdc53b2da863081",
+      "sourcePackageVersion": "1.713.6",
+      "intentIds": [
+        "quiet-agent-browser-close-windows:bce773505e89ae863a1ecee6dd08709594d1bb6e29a862f1c61d7f30d3fb13a0"
+      ]
     }
   ],
   "intents": [
@@ -273685,6 +273697,14 @@
       "summary": "The App tab now groups Thread, Designs, Files and Artifacts under the chat title and underlines the current view. The machine name sits below the title, leaving room for Share, New chat and Collapse.",
       "sourceSha": "f19216921f7db7e076e2ac573d66c54054e4d766",
       "identity": "app-chat-header-navigation:bd340c71c0ac20f38bc5a3dbc417d1c3ef69715586d9c673d88d3cf549facb56"
+    },
+    {
+      "id": "quiet-agent-browser-close-windows",
+      "digest": "bce773505e89ae863a1ecee6dd08709594d1bb6e29a862f1c61d7f30d3fb13a0",
+      "type": "patch",
+      "summary": "The agent browser closes the windows it opens. An agent's browser tabs and popups now close as soon as its Terminal tab closes or its agent exits, not 30 minutes later. Popups no longer outlive their tab when the browser reconnects. After Terminal restarts, tabs left by the earlier run are closed after a minute. A restarted Terminal keeps the background browser's windows minimized even when its mode record is missing. On a desktop, a popup's window is minimized the moment it opens. A sign-in window that will not quit is closed by its own process only.",
+      "sourceSha": "347b653b60867f2ad4525249ccdc53b2da863081",
+      "identity": "quiet-agent-browser-close-windows:bce773505e89ae863a1ecee6dd08709594d1bb6e29a862f1c61d7f30d3fb13a0"
     }
   ],
   "consumedIntentIds": [
