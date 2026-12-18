@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "c3ccfc5f0cc9aef992c966df75f42de394b389a6",
+  "cursorSha": "91e35cc3266c516771601e3a527be5fca75f7a93",
   "highWaterVersion": "1.713.19",
   "rows": [
     {
@@ -255551,6 +255551,13 @@
       "sourceSha": "c3ccfc5f0cc9aef992c966df75f42de394b389a6",
       "sourcePackageVersion": "1.713.19",
       "intentIds": []
+    },
+    {
+      "sourceSha": "91e35cc3266c516771601e3a527be5fca75f7a93",
+      "sourcePackageVersion": "1.713.19",
+      "intentIds": [
+        "webkit-daemon-perf-observability:865f33b08e89bdb0179bdcc1d83a0885bb06314054d83dfcdb6b59bfea400307"
+      ]
     }
   ],
   "intents": [
@@ -275033,6 +275040,14 @@
       "summary": "CodePress App background daemon: reduce event-loop stalls and redundant background `ps`/`vm_stat`/`sysctl` subprocess spawns under busy agent fleets by caching UTF-8 serialized project-sync state across unchanged sync cycles, coalescing overlapping process-table scans, and keeping background macOS host-memory sampling on a 10 s cadence during 2 s CPU-lease ticks.",
       "sourceSha": "788a8365589e11089baa9fd65c72ec982b4a3a2d",
       "identity": "daemon-stall-and-spawn-fix:5be91584bbb9a9911e46948d9ce0ec20413da419385198091666b2dd7f1ad725"
+    },
+    {
+      "id": "webkit-daemon-perf-observability",
+      "digest": "865f33b08e89bdb0179bdcc1d83a0885bb06314054d83dfcdb6b59bfea400307",
+      "type": "patch",
+      "summary": "CodePress App diagnostics now expose on-demand WebView process metrics, event-driven composer typing latency and stylesheet churn counters, daemon stall sample summaries, enriched CPU cap/pressure telemetry, and a local-only `capture_webview_sample` MCP tool for macOS sampling.",
+      "sourceSha": "91e35cc3266c516771601e3a527be5fca75f7a93",
+      "identity": "webkit-daemon-perf-observability:865f33b08e89bdb0179bdcc1d83a0885bb06314054d83dfcdb6b59bfea400307"
     }
   ],
   "consumedIntentIds": [
