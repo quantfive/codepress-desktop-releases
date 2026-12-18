@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "3b9864472dcecf450755f6db91c96d5aa8c100d7",
+  "cursorSha": "e9c5eb002b50355c12c66f4a37f90a9553d8ae56",
   "highWaterVersion": "1.713.5",
   "rows": [
     {
@@ -254115,6 +254115,33 @@
       "sourceSha": "3b9864472dcecf450755f6db91c96d5aa8c100d7",
       "sourcePackageVersion": "1.713.5",
       "intentIds": []
+    },
+    {
+      "sourceSha": "bf0c6990707a7293a039827411cf9df03b02ed33",
+      "sourcePackageVersion": "1.713.5",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "0a9975549a8a15e66249865b00368115a934bcec",
+      "sourcePackageVersion": "1.713.5",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "08f96927cb66c181e554ae4ac9d04083b0410e65",
+      "sourcePackageVersion": "1.713.5",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "63094db8a535c9c06f4011e806ab1bc94babe982",
+      "sourcePackageVersion": "1.713.5",
+      "intentIds": [
+        "update-menu-notes-reopen-terminal:eb2cefd3a55f533bf57c674047021efc4a6dece34ac42ba9acda5d841a7fd841"
+      ]
+    },
+    {
+      "sourceSha": "e9c5eb002b50355c12c66f4a37f90a9553d8ae56",
+      "sourcePackageVersion": "1.713.5",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -273453,6 +273480,14 @@
       "summary": "Settings → Integrations, an MCP panel's Tools tab: admins choose who can use each tool — Everyone, Specific people and teams, or Off. Specific opens the people and teams picker, and the tool then lists who was picked, with Change. If a save is refused, the choice goes back and the reason shows under the tool. Members see \"Off\" or \"Not available to you\" on the tools they can't use.",
       "sourceSha": "89172fdb5021dffe335325a3794e2c8abdc31d2c",
       "identity": "mcp-tools-per-tool-access:8b10def81787bafdb883ce276b2c0dcf4bf9ede1eb9c0ade468f33a50dd20b1b"
+    },
+    {
+      "id": "update-menu-notes-reopen-terminal",
+      "digest": "eb2cefd3a55f533bf57c674047021efc4a6dece34ac42ba9acda5d841a7fd841",
+      "type": "patch",
+      "summary": "Opening the update menu again shows the release notes it already read at once, instead of a loading placeholder for a moment.",
+      "sourceSha": "63094db8a535c9c06f4011e806ab1bc94babe982",
+      "identity": "update-menu-notes-reopen-terminal:eb2cefd3a55f533bf57c674047021efc4a6dece34ac42ba9acda5d841a7fd841"
     }
   ],
   "consumedIntentIds": [
