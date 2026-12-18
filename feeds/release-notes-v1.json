@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.711.1",
+    "prerelease": true,
+    "published_at": "2026-12-18T00:44:17Z",
+    "body": "See the assets to download this desktop release.\n\nChanging a project's Orchestrate, Build, Planning or Workers model from a synced copy no longer fails with \"orchestrator.fast_mode: Extra inputs are not permitted\". Switching to another model no longer sends a speed, and the new model starts on Standard as before. A home on an older CodePress App that has no Fast setting is never sent one.\n\n<!-- terminal-release-run: 50192546110 -->\n<!-- terminal-delivery: {\"key\":\"batch:72647bcb77220aa60b8635c9a71a37944d9a13e8\",\"sourceSha\":\"72647bcb77220aa60b8635c9a71a37944d9a13e8\",\"version\":\"1.711.1\",\"publicationDate\":\"2026-12-18T00:28:56.519Z\",\"releaseId\":\"487220645\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:72647bcb77220aa60b8635c9a71a37944d9a13e8\",\"sourceSha\":\"72647bcb77220aa60b8635c9a71a37944d9a13e8\",\"version\":\"1.711.1\",\"publicationDate\":\"2026-12-18T00:28:56.519Z\",\"releaseId\":\"487220645\",\"releaseCommitSha\":\"83e97b41353b8bc4f98ff28345deba2b13227de9\"} -->"
+  },
+  {
     "tag_name": "v1.711.0",
     "prerelease": false,
     "published_at": "2026-12-17T22:52:02Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-14T06:17:27Z",
     "body": "See the assets to download this desktop release.\n\nWorker briefs now say that checking behavior in production (a real device, a signed-in account, production logs or Sentry, other machines) is not a human step and goes under `## Could not verify`, so a pull request whose only open checks need production is not held for your yes. Running a command, creating or rotating a credential, changing a setting and deploying by hand are still human steps.\n\n<!-- terminal-release-run: 49224272569 -->\n<!-- terminal-delivery: {\"key\":\"batch:6b10b71649962f96790510e8b74e3dae2f85538b\",\"sourceSha\":\"6b10b71649962f96790510e8b74e3dae2f85538b\",\"version\":\"1.684.21\",\"publicationDate\":\"2026-12-14T06:06:07.917Z\",\"releaseId\":\"481180190\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:6b10b71649962f96790510e8b74e3dae2f85538b\",\"sourceSha\":\"6b10b71649962f96790510e8b74e3dae2f85538b\",\"version\":\"1.684.21\",\"publicationDate\":\"2026-12-14T06:06:07.917Z\",\"releaseId\":\"481180190\",\"releaseCommitSha\":\"99f00ee5dfce2f92f72de61a7c3cae1d453530e5\"} -->"
-  },
-  {
-    "tag_name": "v1.684.20",
-    "prerelease": true,
-    "published_at": "2026-12-14T05:56:11Z",
-    "body": "See the assets to download this desktop release.\n\nWith merge authority on, the Orchestrator now merges a pull request whose only unverified checks need production (a real phone build, a signed-in account, production Sentry, two paired machines) instead of asking you first. It checks those itself after the merge where it can, and lists what it could not check in the landing. Pull requests that need you to do something under `## Human steps` are still held for your yes.\n\n<!-- terminal-release-run: 49221603133 -->\n<!-- terminal-delivery: {\"key\":\"batch:36cb037935d1db223e8d65088c9f93b78e94efc4\",\"sourceSha\":\"36cb037935d1db223e8d65088c9f93b78e94efc4\",\"version\":\"1.684.20\",\"publicationDate\":\"2026-12-14T05:44:52.521Z\",\"releaseId\":\"481163702\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:36cb037935d1db223e8d65088c9f93b78e94efc4\",\"sourceSha\":\"36cb037935d1db223e8d65088c9f93b78e94efc4\",\"version\":\"1.684.20\",\"publicationDate\":\"2026-12-14T05:44:52.521Z\",\"releaseId\":\"481163702\",\"releaseCommitSha\":\"be9a469ded3180bd1deb7fa83e021e3560a9c546\"} -->"
   }
 ]
