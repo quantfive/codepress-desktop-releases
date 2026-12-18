@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "7dfe72d276eec4b5c72fc4533333bd009d987841",
+  "cursorSha": "797bb67571fb953a25e29e0818135c01de7b4d9b",
   "highWaterVersion": "1.711.3",
   "rows": [
     {
@@ -252698,6 +252698,13 @@
       "sourceSha": "7dfe72d276eec4b5c72fc4533333bd009d987841",
       "sourcePackageVersion": "1.711.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "797bb67571fb953a25e29e0818135c01de7b4d9b",
+      "sourcePackageVersion": "1.711.1",
+      "intentIds": [
+        "app-chat-four-tabs:577b0170d6d4ad189b5736a721af61f5c1ebaa6570e7e1c392d70657963c3a59"
+      ]
     }
   ],
   "intents": [
@@ -271908,6 +271915,14 @@
       "summary": "A machine Orchestrator now says an App is live only when its audience actually gets the release. When a release reads released but the App is still a preview, serves another release, or its shared backend is not linked, project_app_status and project_app_publish say so and say why.",
       "sourceSha": "bff840801fbc481497323683cfc894c9a75178d1",
       "identity": "machine-app-release-live-reasons:4d96a8d543c8284a823b8495c135069b773deb0acb8d9d63332b81ddf75db1a8"
+    },
+    {
+      "id": "app-chat-four-tabs",
+      "digest": "577b0170d6d4ad189b5736a721af61f5c1ebaa6570e7e1c392d70657963c3a59",
+      "type": "patch",
+      "summary": "App chats and projects on an App's page now show the same four tabs, Thread · Designs · Files · Artifacts, as outside Apps. Files opens the main Files view for work on a machine, and says there is no machine to browse for a cloud chat or project; Artifacts opens the main gallery with its filters. The row scrolls sideways in a narrow column instead of wrapping.",
+      "sourceSha": "797bb67571fb953a25e29e0818135c01de7b4d9b",
+      "identity": "app-chat-four-tabs:577b0170d6d4ad189b5736a721af61f5c1ebaa6570e7e1c392d70657963c3a59"
     }
   ],
   "consumedIntentIds": [
