@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "51c245105b7c5e9f3fefe5ca2203d3aef95ff604",
+  "cursorSha": "72647bcb77220aa60b8635c9a71a37944d9a13e8",
   "highWaterVersion": "1.711.0",
   "rows": [
     {
@@ -252369,6 +252369,18 @@
       "sourceSha": "51c245105b7c5e9f3fefe5ca2203d3aef95ff604",
       "sourcePackageVersion": "1.711.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "f2d358d430c0536bf7fab384941dcf99e59ba932",
+      "sourcePackageVersion": "1.711.0",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "72647bcb77220aa60b8635c9a71a37944d9a13e8",
+      "sourcePackageVersion": "1.711.0",
+      "intentIds": [
+        "synced-copy-model-switch-speed:8dffe75aba57c98e63623701d1dbb4fdc24a2317143f767cdbc0139525e2270d"
+      ]
     }
   ],
   "intents": [
@@ -271547,6 +271559,14 @@
       "summary": "Settings: search above the list finds pages, their tabs and a few blocks (Orchestrator → Repositories and Model profiles) by their names, former names and common words such as shortcuts, alerts or sidebar, and opens the right tab. Groups now fold under Personal, Organization and This machine headings, and entries have clearer names: Machines, Workspace basics, Members & teams, App email, Audit log, App & device, Local agents, File editor, Remote access & network and Local activity. Links, addresses and agent tools are unchanged.",
       "sourceSha": "72b6f5447e3e756ed09bfd2b7aea4b0c86b4341b",
       "identity": "settings-search-navigation:1bd00206440ff13f9e25db77a81045e2ecfacd67bef87c4328108f4b2a2cdccd"
+    },
+    {
+      "id": "synced-copy-model-switch-speed",
+      "digest": "8dffe75aba57c98e63623701d1dbb4fdc24a2317143f767cdbc0139525e2270d",
+      "type": "patch",
+      "summary": "Changing a project's Orchestrate, Build, Planning or Workers model from a synced copy no longer fails with \"orchestrator.fast_mode: Extra inputs are not permitted\". Switching to another model no longer sends a speed, and the new model starts on Standard as before. A home on an older CodePress App that has no Fast setting is never sent one.",
+      "sourceSha": "72647bcb77220aa60b8635c9a71a37944d9a13e8",
+      "identity": "synced-copy-model-switch-speed:8dffe75aba57c98e63623701d1dbb4fdc24a2317143f767cdbc0139525e2270d"
     }
   ],
   "consumedIntentIds": [
