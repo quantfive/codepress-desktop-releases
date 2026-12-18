@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "1bafb00dfc88c9e06be827c31aa71a40e4520874",
+  "cursorSha": "036ae4084e989034e5b668113fdbbf594c23ed54",
   "highWaterVersion": "1.711.4",
   "rows": [
     {
@@ -252833,6 +252833,13 @@
       "sourceSha": "1bafb00dfc88c9e06be827c31aa71a40e4520874",
       "sourcePackageVersion": "1.711.3",
       "intentIds": []
+    },
+    {
+      "sourceSha": "036ae4084e989034e5b668113fdbbf594c23ed54",
+      "sourcePackageVersion": "1.711.3",
+      "intentIds": [
+        "app-chat-work-panel:e7736be7af6dbd85ca0295d464a606763f314902e178e0f92f09f27b68ef3b90"
+      ]
     }
   ],
   "intents": [
@@ -272067,6 +272074,14 @@
       "summary": "Settings lists CodePress MCP under Personal: it opens the page that connects Claude, ChatGPT, Claude Code, Codex, Cursor and other agents to CodePress, with Setup, Server keys and (for admins) Team connections tabs. Settings search finds it by \"MCP\" and by those agents' names.",
       "sourceSha": "01f7c5244c48292d1f806b56301871ad9eacf536",
       "identity": "codepress-mcp-settings-entry:7be9f870c8ac78e8215cc2b4ea1203f14c7da8f6d0393b99be511a41aafcaf3a"
+    },
+    {
+      "id": "app-chat-work-panel",
+      "digest": "e7736be7af6dbd85ca0295d464a606763f314902e178e0f92f09f27b68ef3b90",
+      "type": "patch",
+      "summary": "On an App page, a project's chat no longer lists one row per work item above its thread. Press the status chip (such as \"Build 2/3\") in the chat's header to open the project's Work panel on the right, the same panel the Agents tab shows. It starts closed every time an App opens.",
+      "sourceSha": "036ae4084e989034e5b668113fdbbf594c23ed54",
+      "identity": "app-chat-work-panel:e7736be7af6dbd85ca0295d464a606763f314902e178e0f92f09f27b68ef3b90"
     }
   ],
   "consumedIntentIds": [
