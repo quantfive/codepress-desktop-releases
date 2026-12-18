@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "56dba33c51ca6d1a324016b70d909ce3976ca7b8",
+  "cursorSha": "2d744a659a88ca3b4a86bc5cf0d496b15b2c3d72",
   "highWaterVersion": "1.711.3",
   "rows": [
     {
@@ -252725,6 +252725,18 @@
       "sourceSha": "56dba33c51ca6d1a324016b70d909ce3976ca7b8",
       "sourcePackageVersion": "1.711.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "7a9049f2cf61529a587b341dd7e1f72a7b20aa12",
+      "sourcePackageVersion": "1.711.1",
+      "intentIds": [
+        "resumed-app-orchestrator-current-apps:03c1109fa3e35294cbcea40b3bc6f48422330de1951ed1da08de9a129655865b"
+      ]
+    },
+    {
+      "sourceSha": "2d744a659a88ca3b4a86bc5cf0d496b15b2c3d72",
+      "sourcePackageVersion": "1.711.1",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -271943,6 +271955,14 @@
       "summary": "App chats and projects on an App's page now show the same four tabs, Thread · Designs · Files · Artifacts, as outside Apps. Files opens the main Files view for work on a machine, and says there is no machine to browse for a cloud chat or project; Artifacts opens the main gallery with its filters. The row scrolls sideways in a narrow column instead of wrapping.",
       "sourceSha": "797bb67571fb953a25e29e0818135c01de7b4d9b",
       "identity": "app-chat-four-tabs:577b0170d6d4ad189b5736a721af61f5c1ebaa6570e7e1c392d70657963c3a59"
+    },
+    {
+      "id": "resumed-app-orchestrator-current-apps",
+      "digest": "03c1109fa3e35294cbcea40b3bc6f48422330de1951ed1da08de9a129655865b",
+      "type": "patch",
+      "summary": "A resumed App project's Orchestrator on Claude now runs on the current Apps instructions, including publishing from this machine, instead of the copy its conversation started with.",
+      "sourceSha": "7a9049f2cf61529a587b341dd7e1f72a7b20aa12",
+      "identity": "resumed-app-orchestrator-current-apps:03c1109fa3e35294cbcea40b3bc6f48422330de1951ed1da08de9a129655865b"
     }
   ],
   "consumedIntentIds": [
