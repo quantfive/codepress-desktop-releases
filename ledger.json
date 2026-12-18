@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "3ef7e428c3d6036195acd799a890c2b69343e0a8",
+  "cursorSha": "61c6311267da0ef1f6d2812a2a78838d30c326d0",
   "highWaterVersion": "1.713.12",
   "rows": [
     {
@@ -254821,6 +254821,13 @@
       "sourceSha": "3ef7e428c3d6036195acd799a890c2b69343e0a8",
       "sourcePackageVersion": "1.713.11",
       "intentIds": []
+    },
+    {
+      "sourceSha": "61c6311267da0ef1f6d2812a2a78838d30c326d0",
+      "sourcePackageVersion": "1.713.11",
+      "intentIds": [
+        "terminal-system-tools:a3d13bb2e75ce8a92ede1187cafd784458b63b18db5f713cfd5309bc0fb21fc7"
+      ]
     }
   ],
   "intents": [
@@ -274231,6 +274238,14 @@
       "summary": "Settings: Personal → Agents & models is now Models & automation. Pull request automation holds Auto-verify, Auto-resume on review and Use Factory: Previous; the unused Auto-delegation and Auto-post verification switches are gone. Keep my machines up to date moved to Machines → Machine updates. Agent accounts and Models & automation each say what they are for and link the other.",
       "sourceSha": "c25838798afa2893550dbb8346fa353496465a4b",
       "identity": "models-and-automation-page:e94e7eae6b410dd5c9284cf5bb783acb7547e77dd5888d0ab881937316643f75"
+    },
+    {
+      "id": "terminal-system-tools",
+      "digest": "a3d13bb2e75ce8a92ede1187cafd784458b63b18db5f713cfd5309bc0fb21fc7",
+      "type": "patch",
+      "summary": "Settings → This machine → App & device has a new System tools section. It lists the programs CodePress App uses from this machine but does not bundle: Chrome or Chromium, Xvfb, git, gh, xdg-utils, secret-tool, FFmpeg, wmctrl, pkexec, Podman or Docker, and QEMU. Each row shows whether the tool is installed and offers Install…, a command to copy, or a download page. \"Install all missing\" installs everything missing behind one password dialog. The .deb now recommends the browser, Xvfb, xdg-utils, secret-tool, FFmpeg, wmctrl and pkexec, so apt installs them unless you opt out. Agents can list these tools and ask you to install one, but can never start an install themselves.",
+      "sourceSha": "61c6311267da0ef1f6d2812a2a78838d30c326d0",
+      "identity": "terminal-system-tools:a3d13bb2e75ce8a92ede1187cafd784458b63b18db5f713cfd5309bc0fb21fc7"
     }
   ],
   "consumedIntentIds": [
