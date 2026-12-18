@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "219b4a51c405dc5c6cddbdf994db843cbdbc2897",
-  "highWaterVersion": "1.712.0",
+  "highWaterVersion": "1.712.1",
   "rows": [
     {
       "schemaVersion": 1,
@@ -136409,6 +136409,51 @@
           "runId": "50206454199",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:219b4a51c405dc5c6cddbdf994db843cbdbc2897",
+      "kind": "main",
+      "sequence": 3168,
+      "sourceSha": "219b4a51c405dc5c6cddbdf994db843cbdbc2897",
+      "sourcePackageVersion": "1.712.0",
+      "version": "1.712.1",
+      "batch": {
+        "intentIds": [
+          "land-ask-only-when-orchestrator-asks:a6a1229595a09d8c16a61b60b99a048f078eab5789d7ff14063794d23f13a5b6",
+          "merge-recovery-owner-ask:82f89ffb71cd9efd023d38611b7e1e0384855b82f9ca1fb8ec976dd3165b6af3"
+        ],
+        "notesIntentIds": [
+          "land-ask-only-when-orchestrator-asks:a6a1229595a09d8c16a61b60b99a048f078eab5789d7ff14063794d23f13a5b6",
+          "merge-recovery-owner-ask:82f89ffb71cd9efd023d38611b7e1e0384855b82f9ca1fb8ec976dd3165b6af3"
+        ],
+        "throughSourceSha": "219b4a51c405dc5c6cddbdf994db843cbdbc2897",
+        "previousThroughSourceSha": "070cf95f48a10c144daf87b677d77a7b0386127b",
+        "baselineVersion": "1.712.0",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-18T02:31:54.628Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "50210024328",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-19T02:31:42.288Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -274652,7 +274697,9 @@
     "resumed-app-orchestrator-current-apps:03c1109fa3e35294cbcea40b3bc6f48422330de1951ed1da08de9a129655865b",
     "codepress-mcp-settings-entry:7be9f870c8ac78e8215cc2b4ea1203f14c7da8f6d0393b99be511a41aafcaf3a",
     "app-chat-work-panel:e7736be7af6dbd85ca0295d464a606763f314902e178e0f92f09f27b68ef3b90",
-    "html-page-links-terminal:54b0e88064bb54095d204d4ad82928585557c7058e84b71e8ca0ccdcbb361bfe"
+    "html-page-links-terminal:54b0e88064bb54095d204d4ad82928585557c7058e84b71e8ca0ccdcbb361bfe",
+    "land-ask-only-when-orchestrator-asks:a6a1229595a09d8c16a61b60b99a048f078eab5789d7ff14063794d23f13a5b6",
+    "merge-recovery-owner-ask:82f89ffb71cd9efd023d38611b7e1e0384855b82f9ca1fb8ec976dd3165b6af3"
   ],
-  "consumedThroughSha": "070cf95f48a10c144daf87b677d77a7b0386127b"
+  "consumedThroughSha": "219b4a51c405dc5c6cddbdf994db843cbdbc2897"
 }
