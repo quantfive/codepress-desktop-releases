@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.713.4",
+    "prerelease": true,
+    "published_at": "2026-12-18T08:17:04Z",
+    "body": "See the assets to download this desktop release.\n\nCodePress App's server now runs on Node.js 26.15.1, which fixes a critical `JSON.parse()` security issue (CVE-2026-143945). The app replaces an older managed Node.js runtime with 26.15.1 on its next start, and a system Node.js older than 26.15.1 is no longer used for the app's server.\n\nSettings → This machine: App & device leads with Sign in and Startup & updates and folds the rest into named groups, Automations shows waiting requests and running jobs before its controls with Memory & CPU summarized last, and settings search can open these groups directly.\n\nAn Orchestrator thread shows one line per recorded action. When a call writes its own line in the thread (answering a worker's dialog, approving a prompt, linking an issue, publishing a plan page, raising a question, opening a file, deleting artifacts, changing an MCP connection, publishing an App, retiring a launch recovery, starting or pausing a project), its tool row is no longer drawn beside that line. A call that failed or was refused keeps its row, marked failed.\n\n<!-- terminal-release-run: 50253379793 -->\n<!-- terminal-delivery: {\"key\":\"batch:c104a243a71879ccfe3ee96cff3b8369f859a034\",\"sourceSha\":\"c104a243a71879ccfe3ee96cff3b8369f859a034\",\"version\":\"1.713.4\",\"publicationDate\":\"2026-12-18T08:05:04.786Z\",\"releaseId\":\"487570974\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:c104a243a71879ccfe3ee96cff3b8369f859a034\",\"sourceSha\":\"c104a243a71879ccfe3ee96cff3b8369f859a034\",\"version\":\"1.713.4\",\"publicationDate\":\"2026-12-18T08:05:04.786Z\",\"releaseId\":\"487570974\",\"releaseCommitSha\":\"0ea129b28ce0be559bc14df72db461e1ff3fef25\"} -->"
+  },
+  {
     "tag_name": "v1.713.1",
     "prerelease": true,
     "published_at": "2026-12-18T03:55:56Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-14T09:07:30Z",
     "body": "See the assets to download this desktop release.\n\nApps has a built-in Design Kit App: every screen of a repository's app from its newest CI build, on one canvas, with a Global State switch (Default, Loading, Empty, Error) that flips every screen at once, a Components list and a New CI build button that swaps in only the screens that changed. An App whose repository has a design kit also gets a Design Kit view. Design change copies a brief for a new Orchestrator project.\n\nSwitching to or opening a project no longer flashes extra loading bars: the proposal banner reads quietly with no skeleton, it never shows above a chat or project that is starting, and the header's plan line and the details panel stay blank while the project loads, so the thread is the only place that shows loading.\n\n<!-- terminal-release-run: 49248510310 -->\n<!-- terminal-delivery: {\"key\":\"batch:e8c67c6673f76c027f092cb4b78296d60de47274\",\"sourceSha\":\"e8c67c6673f76c027f092cb4b78296d60de47274\",\"version\":\"1.685.0\",\"publicationDate\":\"2026-12-14T08:54:09.082Z\",\"releaseId\":\"481337488\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:e8c67c6673f76c027f092cb4b78296d60de47274\",\"sourceSha\":\"e8c67c6673f76c027f092cb4b78296d60de47274\",\"version\":\"1.685.0\",\"publicationDate\":\"2026-12-14T08:54:09.082Z\",\"releaseId\":\"481337488\",\"releaseCommitSha\":\"5b5efc78d81dd1d2766d96a8ce885c1e9d13f589\"} -->"
-  },
-  {
-    "tag_name": "v1.684.26",
-    "prerelease": true,
-    "published_at": "2026-12-14T08:41:45Z",
-    "body": "See the assets to download this desktop release.\n\nAdd the \"Watch a repository\" brief setup dialog and \"By repository\" grouping on Automations → Map when `local_repo_automations_enabled` is enabled.\n\n<!-- terminal-release-run: 49244565256 -->\n<!-- terminal-delivery: {\"key\":\"batch:7aaa6f04bdf66ab18b95afb6eddbea2c557c51e0\",\"sourceSha\":\"7aaa6f04bdf66ab18b95afb6eddbea2c557c51e0\",\"version\":\"1.684.26\",\"publicationDate\":\"2026-12-14T08:30:08.345Z\",\"releaseId\":\"481311735\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:7aaa6f04bdf66ab18b95afb6eddbea2c557c51e0\",\"sourceSha\":\"7aaa6f04bdf66ab18b95afb6eddbea2c557c51e0\",\"version\":\"1.684.26\",\"publicationDate\":\"2026-12-14T08:30:08.345Z\",\"releaseId\":\"481311735\",\"releaseCommitSha\":\"2f7a3c7d8e5aeb075f0d96438f8e25e4781158ed\"} -->"
   }
 ]
