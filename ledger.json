@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "cdd6d1e08eba47d33d1d1562c26b39e0dc9ca0c0",
+  "cursorSha": "17772c9b24d4df46491ead927dceccbc4828d8e8",
   "highWaterVersion": "1.712.3",
   "rows": [
     {
@@ -253213,6 +253213,20 @@
       "sourceSha": "cdd6d1e08eba47d33d1d1562c26b39e0dc9ca0c0",
       "sourcePackageVersion": "1.712.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "31cab280763eb0e1c9772fcebd5be4081c00cb98",
+      "sourcePackageVersion": "1.712.0",
+      "intentIds": [
+        "shorter-personal-settings:792047bf67c95fbf1b5f1a0afc4d6b2d10d1c3c7b70fc55c6780d4c4288d0c20"
+      ]
+    },
+    {
+      "sourceSha": "17772c9b24d4df46491ead927dceccbc4828d8e8",
+      "sourcePackageVersion": "1.712.0",
+      "intentIds": [
+        "app-chat-designs-canvas:7cfde9312653ea22de21298115c58ff1c2abf0687ce101ac28828f0e6139f34e"
+      ]
     }
   ],
   "intents": [
@@ -272495,6 +272509,22 @@
       "summary": "Settings → Integrations: each MCP card opens a panel. Its Tools tab lists the tools agents can call, with a Read, Write or Admin label and a filter, and offers Refresh when none are loaded yet. Admins also get a People tab, opened with Manage on the card, listing everyone who connected their own account, with Disconnect, and for the team connection Manage who can use it and Stop sharing with the team. Admins see \"N people connected\" on each card.",
       "sourceSha": "3834281ae9bd47e766f23e021dcdb05f6c97741b",
       "identity": "mcp-integration-people-tools-panel:b50599d20627086ecaa7c40674b0abdc701f22773a21fe686bb962ad39b05642"
+    },
+    {
+      "id": "shorter-personal-settings",
+      "digest": "792047bf67c95fbf1b5f1a0afc4d6b2d10d1c3c7b70fc55c6780d4c4288d0c20",
+      "type": "minor",
+      "summary": "Settings: the Personal pages are shorter. Agent accounts shows the providers you use, plus any with a warning, a sign-in under way or a link to it, and All providers opens the full list in its usual order. Usage limits and Repository restrictions fold under one line that says their current choice. Agents & models leads with your model, and folds Pull request automation, Context & compaction, Machine updates and Software Factory, each with its current value. Orchestrator folds Model profiles, When to ask, Repositories, Pull requests and Tools & display. Notifications keeps push and the five event switches in view, with examples under Alert examples and your devices under Push devices. Search opens and reveals each group, and a group with a failed save opens by itself.",
+      "sourceSha": "31cab280763eb0e1c9772fcebd5be4081c00cb98",
+      "identity": "shorter-personal-settings:792047bf67c95fbf1b5f1a0afc4d6b2d10d1c3c7b70fc55c6780d4c4288d0c20"
+    },
+    {
+      "id": "app-chat-designs-canvas",
+      "digest": "7cfde9312653ea22de21298115c58ff1c2abf0687ce101ac28828f0e6139f34e",
+      "type": "patch",
+      "summary": "An App chat's Designs tab is now the same design canvas as a project's: the chat's published designs are its pages, and its newest proposal (title, steps and brief) reads under Technical. A project's Designs shows its canvas with no extra \"Designs · title\" bar; the Thread tab goes back. Approve & build and Ask for changes stay on the plan card in the thread, whose Open design opens the Designs tab.",
+      "sourceSha": "17772c9b24d4df46491ead927dceccbc4828d8e8",
+      "identity": "app-chat-designs-canvas:7cfde9312653ea22de21298115c58ff1c2abf0687ce101ac28828f0e6139f34e"
     }
   ],
   "consumedIntentIds": [
