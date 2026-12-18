@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "5a4406cf004f176b4c27e423e6fa31ddd508f7ff",
+  "cursorSha": "3834281ae9bd47e766f23e021dcdb05f6c97741b",
   "highWaterVersion": "1.712.2",
   "rows": [
     {
@@ -253121,6 +253121,13 @@
       "sourceSha": "5a4406cf004f176b4c27e423e6fa31ddd508f7ff",
       "sourcePackageVersion": "1.712.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "3834281ae9bd47e766f23e021dcdb05f6c97741b",
+      "sourcePackageVersion": "1.712.0",
+      "intentIds": [
+        "mcp-integration-people-tools-panel:b50599d20627086ecaa7c40674b0abdc701f22773a21fe686bb962ad39b05642"
+      ]
     }
   ],
   "intents": [
@@ -272395,6 +272402,14 @@
       "summary": "Settings: Workspace basics shows the name and logo in one card, with Access & privacy, Agent defaults and Alerts & handoff as folding groups that say what they hold. Integrations lists connected entries first, folds the rest into Apps & messaging, Agent tools and Keys & data, and a search opens the matching groups. Settings search finds cloud copies, remote actions, auto-merge, Slack alerts and ignored GitHub users.",
       "sourceSha": "b2afb0342de097ba8b66c7424efb6766fb40c6f1",
       "identity": "workspace-basics-integrations-groups:bca104fe23cb8167514343dfe0e2e42dd00e011a6d5ac74d610d890b78b444bd"
+    },
+    {
+      "id": "mcp-integration-people-tools-panel",
+      "digest": "b50599d20627086ecaa7c40674b0abdc701f22773a21fe686bb962ad39b05642",
+      "type": "patch",
+      "summary": "Settings → Integrations: each MCP card opens a panel. Its Tools tab lists the tools agents can call, with a Read, Write or Admin label and a filter, and offers Refresh when none are loaded yet. Admins also get a People tab, opened with Manage on the card, listing everyone who connected their own account, with Disconnect, and for the team connection Manage who can use it and Stop sharing with the team. Admins see \"N people connected\" on each card.",
+      "sourceSha": "3834281ae9bd47e766f23e021dcdb05f6c97741b",
+      "identity": "mcp-integration-people-tools-panel:b50599d20627086ecaa7c40674b0abdc701f22773a21fe686bb962ad39b05642"
     }
   ],
   "consumedIntentIds": [
