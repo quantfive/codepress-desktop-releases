@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "72f561c1ff43b25d3c415d5e1213d6384e7f5813",
+  "cursorSha": "d274f5b977043d09fde176aaf69cb6d47280e2a3",
   "highWaterVersion": "1.711.4",
   "rows": [
     {
@@ -252850,6 +252850,18 @@
       "sourceSha": "72f561c1ff43b25d3c415d5e1213d6384e7f5813",
       "sourcePackageVersion": "1.711.3",
       "intentIds": []
+    },
+    {
+      "sourceSha": "dd822c1dbe0e3c57954b04a682318a3e437a6f48",
+      "sourcePackageVersion": "1.711.3",
+      "intentIds": [
+        "html-page-links-terminal:54b0e88064bb54095d204d4ad82928585557c7058e84b71e8ca0ccdcbb361bfe"
+      ]
+    },
+    {
+      "sourceSha": "d274f5b977043d09fde176aaf69cb6d47280e2a3",
+      "sourcePackageVersion": "1.711.3",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -272092,6 +272104,14 @@
       "summary": "On an App page, a project's chat no longer lists one row per work item above its thread. Press the status chip (such as \"Build 2/3\") in the chat's header to open the project's Work panel on the right, the same panel the Agents tab shows. It starts closed every time an App opens.",
       "sourceSha": "036ae4084e989034e5b668113fdbbf594c23ed54",
       "identity": "app-chat-work-panel:e7736be7af6dbd85ca0295d464a606763f314902e178e0f92f09f27b68ef3b90"
+    },
+    {
+      "id": "html-page-links-terminal",
+      "digest": "54b0e88064bb54095d204d4ad82928585557c7058e84b71e8ca0ccdcbb361bfe",
+      "type": "minor",
+      "summary": "Shared HTML gets a page link that keeps working: with the organization's HTML page links flag on, `publish_artifact` and `artifact_share_link` give an HTML file a page link, and publishing the same file (or the same `share_key`) again updates that page instead of making a new link. Other files, and everything with the flag off, keep file links.",
+      "sourceSha": "dd822c1dbe0e3c57954b04a682318a3e437a6f48",
+      "identity": "html-page-links-terminal:54b0e88064bb54095d204d4ad82928585557c7058e84b71e8ca0ccdcbb361bfe"
     }
   ],
   "consumedIntentIds": [
