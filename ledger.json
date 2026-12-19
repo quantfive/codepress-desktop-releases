@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "d7da3606ca7a9b1687fd43af333f7814d2b82762",
-  "highWaterVersion": "1.713.20",
+  "highWaterVersion": "1.713.21",
   "rows": [
     {
       "schemaVersion": 1,
@@ -137756,6 +137756,49 @@
           "runId": "50416028484",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:d7da3606ca7a9b1687fd43af333f7814d2b82762",
+      "kind": "main",
+      "sequence": 3192,
+      "sourceSha": "d7da3606ca7a9b1687fd43af333f7814d2b82762",
+      "sourcePackageVersion": "1.713.20",
+      "version": "1.713.21",
+      "batch": {
+        "intentIds": [
+          "spawned-agent-work-folder:6b35b6e866b85d5a5b8f144534347fa97c0daf172b6b6bf4c107122e3726f720"
+        ],
+        "notesIntentIds": [
+          "spawned-agent-work-folder:6b35b6e866b85d5a5b8f144534347fa97c0daf172b6b6bf4c107122e3726f720"
+        ],
+        "throughSourceSha": "d7da3606ca7a9b1687fd43af333f7814d2b82762",
+        "previousThroughSourceSha": "91e35cc3266c516771601e3a527be5fca75f7a93",
+        "baselineVersion": "1.713.20",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-19T02:45:13.527Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "50433392650",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-20T02:45:02.164Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -277716,7 +277759,8 @@
     "webkit-restyle-and-churn-fix:7b9391d4483c3c5f3c33b18ebf80de4dc27e80620028360aebc85a5cdcf19c70",
     "cpu-load-flap-fix:ba1120d02b512e884f0762ce7fbfd63313ae4a3f0f605dc15df41b22cf5ce6f1",
     "daemon-stall-and-spawn-fix:5be91584bbb9a9911e46948d9ce0ec20413da419385198091666b2dd7f1ad725",
-    "webkit-daemon-perf-observability:865f33b08e89bdb0179bdcc1d83a0885bb06314054d83dfcdb6b59bfea400307"
+    "webkit-daemon-perf-observability:865f33b08e89bdb0179bdcc1d83a0885bb06314054d83dfcdb6b59bfea400307",
+    "spawned-agent-work-folder:6b35b6e866b85d5a5b8f144534347fa97c0daf172b6b6bf4c107122e3726f720"
   ],
-  "consumedThroughSha": "91e35cc3266c516771601e3a527be5fca75f7a93"
+  "consumedThroughSha": "d7da3606ca7a9b1687fd43af333f7814d2b82762"
 }
