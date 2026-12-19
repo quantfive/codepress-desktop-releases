@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.713.21",
+    "prerelease": true,
+    "published_at": "2026-12-19T02:56:28Z",
+    "body": "See the assets to download this desktop release.\n\nAn agent started on this machine with machine_spawn_agent now opens in a work folder of its own under CodePress App's data folder, which it trusts for that run, instead of the home folder, so Claude Code no longer stops at \"Do you trust this folder?\" and Codex no longer stops at \"Trust this folder?\". When the person lets an automation's agents run without asking on this machine, Claude Code starts with --dangerously-skip-permissions and Codex with --dangerously-bypass-approvals-and-sandbox; any other agent command is refused before a tab opens. Otherwise the agent keeps this machine's own permission settings.\n\n<!-- terminal-release-run: 50433392650 -->\n<!-- terminal-delivery: {\"key\":\"batch:d7da3606ca7a9b1687fd43af333f7814d2b82762\",\"sourceSha\":\"d7da3606ca7a9b1687fd43af333f7814d2b82762\",\"version\":\"1.713.21\",\"publicationDate\":\"2026-12-19T02:45:13.527Z\",\"releaseId\":\"488717789\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:d7da3606ca7a9b1687fd43af333f7814d2b82762\",\"sourceSha\":\"d7da3606ca7a9b1687fd43af333f7814d2b82762\",\"version\":\"1.713.21\",\"publicationDate\":\"2026-12-19T02:45:13.527Z\",\"releaseId\":\"488717789\",\"releaseCommitSha\":\"bbbc8cada213f2521ef339744a0386f495970a61\"} -->"
+  },
+  {
     "tag_name": "v1.713.20",
     "prerelease": false,
     "published_at": "2026-12-19T00:02:07Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-14T23:21:53Z",
     "body": "See the assets to download this desktop release.\n\nAsking for changes to a finished design now always puts the project back to Designing. Before, only a press of Ask for changes did; a change typed in the thread or in the card's box left the project reading Design ready while the Orchestrator revised. Now the plan approval steps aside while the Orchestrator answers your message (or a teammate's) and comes back when it is done: the revised plan if it changed, otherwise the same card.\n\n<!-- terminal-release-run: 49416292085 -->\n<!-- terminal-delivery: {\"key\":\"batch:d379cf8bbef0f5f269c4db36d2122112db8efece\",\"sourceSha\":\"d379cf8bbef0f5f269c4db36d2122112db8efece\",\"version\":\"1.691.3\",\"publicationDate\":\"2026-12-14T23:09:43.730Z\",\"releaseId\":\"482431748\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:d379cf8bbef0f5f269c4db36d2122112db8efece\",\"sourceSha\":\"d379cf8bbef0f5f269c4db36d2122112db8efece\",\"version\":\"1.691.3\",\"publicationDate\":\"2026-12-14T23:09:43.730Z\",\"releaseId\":\"482431748\",\"releaseCommitSha\":\"65322bd82177e4022f1abede2296975fcbe19ee5\"} -->"
-  },
-  {
-    "tag_name": "v1.691.2",
-    "prerelease": true,
-    "published_at": "2026-12-14T23:00:04Z",
-    "body": "See the assets to download this desktop release.\n\nShared GitHub stats: the elected Terminal publishes in-progress collection at most once every 5 minutes instead of after every search window and repository read, so other machines see progress up to 5 minutes later.\n\n<!-- terminal-release-run: 49412644151 -->\n<!-- terminal-delivery: {\"key\":\"batch:a7c059303404d690e199fd40c1e70baaabf497f7\",\"sourceSha\":\"a7c059303404d690e199fd40c1e70baaabf497f7\",\"version\":\"1.691.2\",\"publicationDate\":\"2026-12-14T22:49:16.695Z\",\"releaseId\":\"482411049\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:a7c059303404d690e199fd40c1e70baaabf497f7\",\"sourceSha\":\"a7c059303404d690e199fd40c1e70baaabf497f7\",\"version\":\"1.691.2\",\"publicationDate\":\"2026-12-14T22:49:16.695Z\",\"releaseId\":\"482411049\",\"releaseCommitSha\":\"dbf0205ad4d70c50b4e683219e94ca482ec88fad\"} -->"
   }
 ]
