@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "7de5834fe90645ef957fa7d0791a5e8717eaff6f",
+  "cursorSha": "7ddd7b40b946a0ae8889b7a7fc9d8b1eb14f52dd",
   "highWaterVersion": "1.714.8",
   "rows": [
     {
@@ -257002,6 +257002,13 @@
       "sourceSha": "7de5834fe90645ef957fa7d0791a5e8717eaff6f",
       "sourcePackageVersion": "1.714.8",
       "intentIds": []
+    },
+    {
+      "sourceSha": "7ddd7b40b946a0ae8889b7a7fc9d8b1eb14f52dd",
+      "sourcePackageVersion": "1.714.8",
+      "intentIds": [
+        "kept-pages-keep-typed-text:8daf652417de90c39324e053deca1600195f79eae5408cef20fbec212096f9d3"
+      ]
     }
   ],
   "intents": [
@@ -276580,6 +276587,14 @@
       "summary": "CodePress App stays responsive when opening a large project list and syncing long conversations. Background checks also spend less time holding the project database write lock.",
       "sourceSha": "62d130fa0b2c8a8166646ab9a4115f73a7ee9224",
       "identity": "daemon-project-polling:9f015abc3ff17bc0c4405ae779d7db65fce13f16434fbfefe8f59f0e33f452e0"
+    },
+    {
+      "id": "kept-pages-keep-typed-text",
+      "digest": "8daf652417de90c39324e053deca1600195f79eae5408cef20fbec212096f9d3",
+      "type": "patch",
+      "summary": "CodePress App keeps what you typed when you leave a page and come back: the Apps sidebar's collection search, a Media file's unsaved title and alt text, the CI Runners App's name boxes, a website's variables access edits and the component browser's search are no longer emptied when their page is shown again (Back, or the rail).",
+      "sourceSha": "7ddd7b40b946a0ae8889b7a7fc9d8b1eb14f52dd",
+      "identity": "kept-pages-keep-typed-text:8daf652417de90c39324e053deca1600195f79eae5408cef20fbec212096f9d3"
     }
   ],
   "consumedIntentIds": [
