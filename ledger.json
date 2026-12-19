@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "04c888526523f2eddb4e96ceb72fd378a0486673",
-  "highWaterVersion": "1.714.3",
+  "highWaterVersion": "1.714.4",
   "rows": [
     {
       "schemaVersion": 1,
@@ -138031,6 +138031,49 @@
           "runId": "50447496646",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:04c888526523f2eddb4e96ceb72fd378a0486673",
+      "kind": "main",
+      "sequence": 3197,
+      "sourceSha": "04c888526523f2eddb4e96ceb72fd378a0486673",
+      "sourcePackageVersion": "1.714.3",
+      "version": "1.714.4",
+      "batch": {
+        "intentIds": [
+          "saved-login-fill-waits:b33582c94fa98eeae7942b788d9be6f91b2e04b054a9aaf350b0966b5d8ba654"
+        ],
+        "notesIntentIds": [
+          "saved-login-fill-waits:b33582c94fa98eeae7942b788d9be6f91b2e04b054a9aaf350b0966b5d8ba654"
+        ],
+        "throughSourceSha": "04c888526523f2eddb4e96ceb72fd378a0486673",
+        "previousThroughSourceSha": "e390c2707ff899cc098e4778f965e83d0eb53bf5",
+        "baselineVersion": "1.714.3",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-19T05:24:44.694Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "50448600331",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-20T05:24:32.811Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -278251,7 +278294,8 @@
     "teammate-host-project-sync:17ec79e432801ca2bb626e09a132c5935d157675c1c9a75e448f9f1dc60ac680",
     "shared-machine-visibility:6fe1cceee931fb9f6a922a0748712f0ba15fa0ec29e0121eafc0af1ce3465f81",
     "preset-keeps-model-swap:584f99c469a8961daf9c0232531cbad96c6ed74194fdef184c9aea877c6404ea",
-    "preset-folder-machine:22750f2aa7a49d5035dd70dbcbc78bbd5a275d6d88b649fb6615bd7f9b14f214"
+    "preset-folder-machine:22750f2aa7a49d5035dd70dbcbc78bbd5a275d6d88b649fb6615bd7f9b14f214",
+    "saved-login-fill-waits:b33582c94fa98eeae7942b788d9be6f91b2e04b054a9aaf350b0966b5d8ba654"
   ],
-  "consumedThroughSha": "e390c2707ff899cc098e4778f965e83d0eb53bf5"
+  "consumedThroughSha": "04c888526523f2eddb4e96ceb72fd378a0486673"
 }
