@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.714.4",
+    "prerelease": true,
+    "published_at": "2026-12-19T05:33:52Z",
+    "body": "See the assets to download this desktop release.\n\nThe agent's browser `navigate` now returns once the requested page has loaded, not on a late load of the blank page a new tab starts on. `fill_saved_login` waits up to 5 seconds for Chrome to fill a saved login as the page loads before it clicks. On Windows it also reuses the profile's unlocked password key instead of asking Windows for it on every fill.\n\n<!-- terminal-release-run: 50448600331 -->\n<!-- terminal-delivery: {\"key\":\"batch:04c888526523f2eddb4e96ceb72fd378a0486673\",\"sourceSha\":\"04c888526523f2eddb4e96ceb72fd378a0486673\",\"version\":\"1.714.4\",\"publicationDate\":\"2026-12-19T05:24:44.694Z\",\"releaseId\":\"488806039\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:04c888526523f2eddb4e96ceb72fd378a0486673\",\"sourceSha\":\"04c888526523f2eddb4e96ceb72fd378a0486673\",\"version\":\"1.714.4\",\"publicationDate\":\"2026-12-19T05:24:44.694Z\",\"releaseId\":\"488806039\",\"releaseCommitSha\":\"9a4ea010f3751864eb59209a6e6662658ca7ff3c\"} -->"
+  },
+  {
     "tag_name": "v1.714.3",
     "prerelease": false,
     "published_at": "2026-12-19T05:04:19Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-15T01:26:37Z",
     "body": "See the assets to download this desktop release.\n\nAn Orchestrator whose Project folder is not a git repository, whose project names no repository yet, and whose GitHub checkouts in that folder all share one owner now runs on the account an `owner/*` repository rule names, and an account reserved for `owner/*` may be used for it. Project settings for such a project now name the `owner/*` instructions entry the Orchestrator uses instead of Terminal's default.\n\nOn macOS, Terminal can now draw annotations over the screen (circles, boxes, arrows, labels and an \"in control\" border) that clicks pass through and screenshots leave out. Nothing uses them yet; Talk to your computer will.\n\n<!-- terminal-release-run: 49436225952 -->\n<!-- terminal-delivery: {\"key\":\"batch:c535ae597625320f010c1054d88e0436476ba99b\",\"sourceSha\":\"c535ae597625320f010c1054d88e0436476ba99b\",\"version\":\"1.691.8\",\"publicationDate\":\"2026-12-15T01:15:26.879Z\",\"releaseId\":\"482530321\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:c535ae597625320f010c1054d88e0436476ba99b\",\"sourceSha\":\"c535ae597625320f010c1054d88e0436476ba99b\",\"version\":\"1.691.8\",\"publicationDate\":\"2026-12-15T01:15:26.879Z\",\"releaseId\":\"482530321\",\"releaseCommitSha\":\"4a35df8386205a98bf44e669a0623b2529df8070\"} -->"
-  },
-  {
-    "tag_name": "v1.691.7",
-    "prerelease": true,
-    "published_at": "2026-12-15T01:07:49Z",
-    "body": "See the assets to download this desktop release.\n\nA project or chat that finished moving to another machine no longer shows a \"Moved to\" banner or a read-only note. It opens as that machine's project: its machine chip, its live thread and a working composer. The banner appears only while a move is still under way or has failed, with Retry and Resume here. Opening a moved project from a mention now goes straight to its copy.\n\n<!-- terminal-release-run: 49433691786 -->\n<!-- terminal-delivery: {\"key\":\"batch:bfbb0605f8faf106616ebb43a246f31779071c83\",\"sourceSha\":\"bfbb0605f8faf106616ebb43a246f31779071c83\",\"version\":\"1.691.7\",\"publicationDate\":\"2026-12-15T00:57:06.593Z\",\"releaseId\":\"482516809\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:bfbb0605f8faf106616ebb43a246f31779071c83\",\"sourceSha\":\"bfbb0605f8faf106616ebb43a246f31779071c83\",\"version\":\"1.691.7\",\"publicationDate\":\"2026-12-15T00:57:06.593Z\",\"releaseId\":\"482516809\",\"releaseCommitSha\":\"2119702026dcdca20668e3beb8ecd15459b01790\"} -->"
   }
 ]
