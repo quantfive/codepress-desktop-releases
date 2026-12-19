@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "62d130fa0b2c8a8166646ab9a4115f73a7ee9224",
-  "highWaterVersion": "1.714.7",
+  "highWaterVersion": "1.714.8",
   "rows": [
     {
       "schemaVersion": 1,
@@ -138258,6 +138258,49 @@
           "runId": "50481792435",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:62d130fa0b2c8a8166646ab9a4115f73a7ee9224",
+      "kind": "main",
+      "sequence": 3201,
+      "sourceSha": "62d130fa0b2c8a8166646ab9a4115f73a7ee9224",
+      "sourcePackageVersion": "1.714.7",
+      "version": "1.714.8",
+      "batch": {
+        "intentIds": [
+          "daemon-project-polling:9f015abc3ff17bc0c4405ae779d7db65fce13f16434fbfefe8f59f0e33f452e0"
+        ],
+        "notesIntentIds": [
+          "daemon-project-polling:9f015abc3ff17bc0c4405ae779d7db65fce13f16434fbfefe8f59f0e33f452e0"
+        ],
+        "throughSourceSha": "62d130fa0b2c8a8166646ab9a4115f73a7ee9224",
+        "previousThroughSourceSha": "d8062d0b3e902fd85fda8d13c4e152435a891bf2",
+        "baselineVersion": "1.714.7",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-19T14:08:21.896Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "50496873144",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-20T14:08:10.359Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -278883,7 +278926,8 @@
     "verified-webkit-helpers:335531fc057bffbf6469ece9c68ce263e132fa17d10eb35411d50b84025ea297",
     "orchestrator-card-sweeps:27282fc90170d36415247067b37816a7a20bafada175e8389819f1df67f53aa6",
     "quiet-process-scans:69381f2df3ca437386c6845e30356f678a617cfd8087019514620ed8a447dc43",
-    "local-menu-reads:d10fb1ede6f138fa75e77edbdec378c9738ce400ad79b42d02c979a70e978c85"
+    "local-menu-reads:d10fb1ede6f138fa75e77edbdec378c9738ce400ad79b42d02c979a70e978c85",
+    "daemon-project-polling:9f015abc3ff17bc0c4405ae779d7db65fce13f16434fbfefe8f59f0e33f452e0"
   ],
-  "consumedThroughSha": "d8062d0b3e902fd85fda8d13c4e152435a891bf2"
+  "consumedThroughSha": "62d130fa0b2c8a8166646ab9a4115f73a7ee9224"
 }
