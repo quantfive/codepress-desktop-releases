@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "a2c766f93f8d2adf6dc7b47cda86c30f99ba35d3",
+  "cursorSha": "04c888526523f2eddb4e96ceb72fd378a0486673",
   "highWaterVersion": "1.714.3",
   "rows": [
     {
@@ -256263,6 +256263,13 @@
       "sourceSha": "a2c766f93f8d2adf6dc7b47cda86c30f99ba35d3",
       "sourcePackageVersion": "1.714.3",
       "intentIds": []
+    },
+    {
+      "sourceSha": "04c888526523f2eddb4e96ceb72fd378a0486673",
+      "sourcePackageVersion": "1.714.3",
+      "intentIds": [
+        "saved-login-fill-waits:b33582c94fa98eeae7942b788d9be6f91b2e04b054a9aaf350b0966b5d8ba654"
+      ]
     }
   ],
   "intents": [
@@ -275793,6 +275800,14 @@
       "summary": "A New Orchestrator preset saved on Auto with a folder now runs on the folder's machine instead of failing when Auto picks a different machine. When that machine can't take the work, the message names it.",
       "sourceSha": "e390c2707ff899cc098e4778f965e83d0eb53bf5",
       "identity": "preset-folder-machine:22750f2aa7a49d5035dd70dbcbc78bbd5a275d6d88b649fb6615bd7f9b14f214"
+    },
+    {
+      "id": "saved-login-fill-waits",
+      "digest": "b33582c94fa98eeae7942b788d9be6f91b2e04b054a9aaf350b0966b5d8ba654",
+      "type": "patch",
+      "summary": "The agent's browser `navigate` now returns once the requested page has loaded, not on a late load of the blank page a new tab starts on. `fill_saved_login` waits up to 5 seconds for Chrome to fill a saved login as the page loads before it clicks. On Windows it also reuses the profile's unlocked password key instead of asking Windows for it on every fill.",
+      "sourceSha": "04c888526523f2eddb4e96ceb72fd378a0486673",
+      "identity": "saved-login-fill-waits:b33582c94fa98eeae7942b788d9be6f91b2e04b054a9aaf350b0966b5d8ba654"
     }
   ],
   "consumedIntentIds": [
