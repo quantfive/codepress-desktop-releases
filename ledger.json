@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "f94465c8f7aa32202404bac71eb6d34c64cb968f",
+  "cursorSha": "d8062d0b3e902fd85fda8d13c4e152435a891bf2",
   "highWaterVersion": "1.714.6",
   "rows": [
     {
@@ -256748,6 +256748,13 @@
       "sourceSha": "f94465c8f7aa32202404bac71eb6d34c64cb968f",
       "sourcePackageVersion": "1.714.6",
       "intentIds": []
+    },
+    {
+      "sourceSha": "d8062d0b3e902fd85fda8d13c4e152435a891bf2",
+      "sourcePackageVersion": "1.714.6",
+      "intentIds": [
+        "local-menu-reads:d10fb1ede6f138fa75e77edbdec378c9738ce400ad79b42d02c979a70e978c85"
+      ]
     }
   ],
   "intents": [
@@ -276310,6 +276317,14 @@
       "summary": "CodePress App runs fewer background process checks when several callers ask at once. Cleanup and process signals still require fresh evidence.",
       "sourceSha": "384ff474a05774eb53db6711be02fd1969f1b894",
       "identity": "quiet-process-scans:69381f2df3ca437386c6845e30356f678a617cfd8087019514620ed8a447dc43"
+    },
+    {
+      "id": "local-menu-reads",
+      "digest": "d10fb1ede6f138fa75e77edbdec378c9738ce400ad79b42d02c979a70e978c85",
+      "type": "patch",
+      "summary": "CodePress App uses fewer background processes on macOS when the menu bar refreshes or several local agents connect at once.",
+      "sourceSha": "d8062d0b3e902fd85fda8d13c4e152435a891bf2",
+      "identity": "local-menu-reads:d10fb1ede6f138fa75e77edbdec378c9738ce400ad79b42d02c979a70e978c85"
     }
   ],
   "consumedIntentIds": [
