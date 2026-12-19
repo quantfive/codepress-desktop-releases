@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "ff40099bb86e2836dfb7217ba10979880797f863",
+  "cursorSha": "e390c2707ff899cc098e4778f965e83d0eb53bf5",
   "highWaterVersion": "1.714.2",
   "rows": [
     {
@@ -256171,6 +256171,18 @@
       "sourceSha": "ff40099bb86e2836dfb7217ba10979880797f863",
       "sourcePackageVersion": "1.713.20",
       "intentIds": []
+    },
+    {
+      "sourceSha": "0d8d7699868df3047c195ca417ece11e9fe9b385",
+      "sourcePackageVersion": "1.713.20",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "e390c2707ff899cc098e4778f965e83d0eb53bf5",
+      "sourcePackageVersion": "1.713.20",
+      "intentIds": [
+        "preset-folder-machine:22750f2aa7a49d5035dd70dbcbc78bbd5a275d6d88b649fb6615bd7f9b14f214"
+      ]
     }
   ],
   "intents": [
@@ -275693,6 +275705,14 @@
       "summary": "New chat presets: a model profile or other model-menu pick made under a selected preset is kept for that preset on this machine, so the next New chat starts with it. Choosing the preset again (including its already-selected logo) applies it as saved.",
       "sourceSha": "5d834e533f4f2f07d164369c7a11788cd6c3fdc2",
       "identity": "preset-keeps-model-swap:584f99c469a8961daf9c0232531cbad96c6ed74194fdef184c9aea877c6404ea"
+    },
+    {
+      "id": "preset-folder-machine",
+      "digest": "22750f2aa7a49d5035dd70dbcbc78bbd5a275d6d88b649fb6615bd7f9b14f214",
+      "type": "patch",
+      "summary": "A New Orchestrator preset saved on Auto with a folder now runs on the folder's machine instead of failing when Auto picks a different machine. When that machine can't take the work, the message names it.",
+      "sourceSha": "e390c2707ff899cc098e4778f965e83d0eb53bf5",
+      "identity": "preset-folder-machine:22750f2aa7a49d5035dd70dbcbc78bbd5a275d6d88b649fb6615bd7f9b14f214"
     }
   ],
   "consumedIntentIds": [
