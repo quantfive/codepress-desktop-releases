@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "5c1df0c54c185e4cd330c15bbead88d29d17a8d2",
+  "cursorSha": "b30c82810a0c43e2b47a6f3c72237d84c8bcb8d2",
   "highWaterVersion": "1.714.0",
   "rows": [
     {
@@ -255934,6 +255934,18 @@
       "sourceSha": "5c1df0c54c185e4cd330c15bbead88d29d17a8d2",
       "sourcePackageVersion": "1.713.20",
       "intentIds": []
+    },
+    {
+      "sourceSha": "c9e7dbe644e05ac2bdd4fc6cce674083fdb9809e",
+      "sourcePackageVersion": "1.713.20",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "b30c82810a0c43e2b47a6f3c72237d84c8bcb8d2",
+      "sourcePackageVersion": "1.713.20",
+      "intentIds": [
+        "shared-machine-visibility:6fe1cceee931fb9f6a922a0748712f0ba15fa0ec29e0121eafc0af1ce3465f81"
+      ]
     }
   ],
   "intents": [
@@ -275440,6 +275452,14 @@
       "summary": "Shared machines: a teammate's Orchestrator projects on a shared machine now sync their card, saved state and thread pages like projects on their own machine, so their Team projects list in teammates' feeds and their threads open there. Each request is signed with that teammate's own access and reaches only their own copies. Against an older backend the machine keeps working as before. A teammate's message to a Team project on a shared machine now reaches that project too.",
       "sourceSha": "d667c519172e38e813915f86b10d090dc263f731",
       "identity": "teammate-host-project-sync:17ec79e432801ca2bb626e09a132c5935d157675c1c9a75e448f9f1dc60ac680"
+    },
+    {
+      "id": "shared-machine-visibility",
+      "digest": "6fe1cceee931fb9f6a922a0748712f0ba15fa0ec29e0121eafc0af1ce3465f81",
+      "type": "patch",
+      "summary": "Team or Personal on a shared machine, as on your own: the kickoff composer shows the Team/Personal chip for a teammate's shared machine once that machine keeps the pick (it advertises `actor_visibility`), and sends the pick with the start. CodePress App shows the owner's Visibility control for their own project or chat wherever it runs, another of their machines or a shared machine included, and switching it saves under their own sign-in.",
+      "sourceSha": "b30c82810a0c43e2b47a6f3c72237d84c8bcb8d2",
+      "identity": "shared-machine-visibility:6fe1cceee931fb9f6a922a0748712f0ba15fa0ec29e0121eafc0af1ce3465f81"
     }
   ],
   "consumedIntentIds": [
