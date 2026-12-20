@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "68f154499fa37a29f95771f0fbdd66308133fa27",
+  "cursorSha": "0832fa58eea0010b7c19edbbe58f5655a618fea1",
   "highWaterVersion": "1.714.13",
   "rows": [
     {
@@ -257812,6 +257812,13 @@
       "sourceSha": "68f154499fa37a29f95771f0fbdd66308133fa27",
       "sourcePackageVersion": "1.714.13",
       "intentIds": []
+    },
+    {
+      "sourceSha": "0832fa58eea0010b7c19edbbe58f5655a618fea1",
+      "sourcePackageVersion": "1.714.13",
+      "intentIds": [
+        "this-machine-four-entries:d06120d357d782810426cb3f0c554677cf7d01e3e991f9980d619f78d9010a21"
+      ]
     }
   ],
   "intents": [
@@ -277430,6 +277437,14 @@
       "summary": "Storage cleanup now removes the app copies Chrome on macOS leaves in a temp folder when it is stopped abruptly (\"Chrome code-sign clones\", off until you turn it on, macOS only). It never touches a copy a running Chrome may use, the person's own included. The run reports the space the disk really got back, which is far less than the copies' folder size. Chrome started by CodePress now runs outside project folders, so it no longer keeps a finished project's temp folder in use, and CodePress stops it gently first so it can remove its own copy.",
       "sourceSha": "5c58bd57cb211448b925c0cbceaa7946858a0780",
       "identity": "chrome-code-sign-clones-terminal:866a4b145940ae8812397206847aa5fa99760159dd261efe75144becbe9ee755"
+    },
+    {
+      "id": "this-machine-four-entries",
+      "digest": "d06120d357d782810426cb3f0c554677cf7d01e3e991f9980d619f78d9010a21",
+      "type": "patch",
+      "summary": "Settings → This machine has four entries instead of seven: App & device now holds File editor as a tab, Local agents holds Automations as a tab (where this machine may run automations, with the waiting count and running dot on Local agents), and Storage & activity holds Storage, Local usage and GitHub Stats. Old links and searches for the retired pages open the right tab.",
+      "sourceSha": "0832fa58eea0010b7c19edbbe58f5655a618fea1",
+      "identity": "this-machine-four-entries:d06120d357d782810426cb3f0c554677cf7d01e3e991f9980d619f78d9010a21"
     }
   ],
   "consumedIntentIds": [
