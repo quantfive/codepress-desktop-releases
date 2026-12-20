@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.714.13",
+    "prerelease": true,
+    "published_at": "2026-12-20T21:26:12Z",
+    "body": "See the assets to download this desktop release.\n\nStorage cleanup now removes the app copies Chrome on macOS leaves in a temp folder when it is stopped abruptly (\"Chrome code-sign clones\", off until you turn it on, macOS only). It never touches a copy a running Chrome may use, the person's own included. The run reports the space the disk really got back, which is far less than the copies' folder size. Chrome started by CodePress now runs outside project folders, so it no longer keeps a finished project's temp folder in use, and CodePress stops it gently first so it can remove its own copy.\n\n<!-- terminal-release-run: 50680825471 -->\n<!-- terminal-delivery: {\"key\":\"batch:69f99fdf0df5fe68a1168e6b4fc4041a357a9517\",\"sourceSha\":\"69f99fdf0df5fe68a1168e6b4fc4041a357a9517\",\"version\":\"1.714.13\",\"publicationDate\":\"2026-12-20T21:15:28.187Z\",\"releaseId\":\"490416065\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:69f99fdf0df5fe68a1168e6b4fc4041a357a9517\",\"sourceSha\":\"69f99fdf0df5fe68a1168e6b4fc4041a357a9517\",\"version\":\"1.714.13\",\"publicationDate\":\"2026-12-20T21:15:28.187Z\",\"releaseId\":\"490416065\",\"releaseCommitSha\":\"56f2367ed47e06257e692dfbcceda0b2248ec238\"} -->"
+  },
+  {
     "tag_name": "v1.714.12",
     "prerelease": true,
     "published_at": "2026-12-20T21:04:04Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-15T07:21:16Z",
     "body": "See the assets to download this desktop release.\n\nThe Orchestrator thread no longer draws a \"Checked an agent\" row above each worker check line. A check that was refused or failed keeps its row, marked failed.\n\nThe Orchestrator now registers each mockup and plan page as a draft before drawing it, so you watch the design form in the Scratchpad before it is published.\n\n<!-- terminal-release-run: 49485504342 -->\n<!-- terminal-delivery: {\"key\":\"batch:17ddc058ef730e4521a5638559b830283207e19b\",\"sourceSha\":\"17ddc058ef730e4521a5638559b830283207e19b\",\"version\":\"1.694.1\",\"publicationDate\":\"2026-12-15T07:10:31.197Z\",\"releaseId\":\"482812407\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:17ddc058ef730e4521a5638559b830283207e19b\",\"sourceSha\":\"17ddc058ef730e4521a5638559b830283207e19b\",\"version\":\"1.694.1\",\"publicationDate\":\"2026-12-15T07:10:31.197Z\",\"releaseId\":\"482812407\",\"releaseCommitSha\":\"ad36d01731a504ff48c1574692f3050a25d09341\"} -->"
-  },
-  {
-    "tag_name": "v1.694.0",
-    "prerelease": true,
-    "published_at": "2026-12-15T06:55:43Z",
-    "body": "See the assets to download this desktop release.\n\nOrchestrator store: the fresh-schema fingerprint now includes the draft pages table, so a file stamped before it runs the open pass again.\n\nDesigns: a Scratchpad below the published pages shows the drafts an agent is drawing on this machine, each reloading in place when it is saved. With nothing published yet, the Scratchpad is the design; with published pages, it starts folded to one line and remembers your choice for the session.\n\n<!-- terminal-release-run: 49481636777 -->\n<!-- terminal-delivery: {\"key\":\"batch:5c143d25ab7142979a07c3f794fe9b1da17cc681\",\"sourceSha\":\"5c143d25ab7142979a07c3f794fe9b1da17cc681\",\"version\":\"1.694.0\",\"publicationDate\":\"2026-12-15T06:44:18.376Z\",\"releaseId\":\"482788639\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:5c143d25ab7142979a07c3f794fe9b1da17cc681\",\"sourceSha\":\"5c143d25ab7142979a07c3f794fe9b1da17cc681\",\"version\":\"1.694.0\",\"publicationDate\":\"2026-12-15T06:44:18.376Z\",\"releaseId\":\"482788639\",\"releaseCommitSha\":\"9746bb9ddc1d452a00bec39b63dd0b15a957c7ab\"} -->"
   }
 ]
