@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "7f8ee80ce3a57ceee67182a00ad3680a2263c4ee",
-  "highWaterVersion": "1.714.9",
+  "highWaterVersion": "1.714.10",
   "rows": [
     {
       "schemaVersion": 1,
@@ -138368,6 +138368,49 @@
           "runId": "50519641376",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:7f8ee80ce3a57ceee67182a00ad3680a2263c4ee",
+      "kind": "main",
+      "sequence": 3203,
+      "sourceSha": "7f8ee80ce3a57ceee67182a00ad3680a2263c4ee",
+      "sourcePackageVersion": "1.714.9",
+      "version": "1.714.10",
+      "batch": {
+        "intentIds": [
+          "dock-secret-placement:3c4b5bdedeb7588ae9098b2f15e3b49eae625497116a041db06cdd463dbd06e2"
+        ],
+        "notesIntentIds": [
+          "dock-secret-placement:3c4b5bdedeb7588ae9098b2f15e3b49eae625497116a041db06cdd463dbd06e2"
+        ],
+        "throughSourceSha": "7f8ee80ce3a57ceee67182a00ad3680a2263c4ee",
+        "previousThroughSourceSha": "7ddd7b40b946a0ae8889b7a7fc9d8b1eb14f52dd",
+        "baselineVersion": "1.714.9",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-20T11:14:02.105Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "50617740011",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-21T11:13:49.021Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -279305,7 +279348,8 @@
     "quiet-process-scans:69381f2df3ca437386c6845e30356f678a617cfd8087019514620ed8a447dc43",
     "local-menu-reads:d10fb1ede6f138fa75e77edbdec378c9738ce400ad79b42d02c979a70e978c85",
     "daemon-project-polling:9f015abc3ff17bc0c4405ae779d7db65fce13f16434fbfefe8f59f0e33f452e0",
-    "kept-pages-keep-typed-text:8daf652417de90c39324e053deca1600195f79eae5408cef20fbec212096f9d3"
+    "kept-pages-keep-typed-text:8daf652417de90c39324e053deca1600195f79eae5408cef20fbec212096f9d3",
+    "dock-secret-placement:3c4b5bdedeb7588ae9098b2f15e3b49eae625497116a041db06cdd463dbd06e2"
   ],
-  "consumedThroughSha": "7ddd7b40b946a0ae8889b7a7fc9d8b1eb14f52dd"
+  "consumedThroughSha": "7f8ee80ce3a57ceee67182a00ad3680a2263c4ee"
 }
