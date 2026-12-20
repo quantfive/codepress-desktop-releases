@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "b3acfba183777192eafddea4a1e3ce066cb99ad0",
+  "cursorSha": "5c58bd57cb211448b925c0cbceaa7946858a0780",
   "highWaterVersion": "1.714.12",
   "rows": [
     {
@@ -257627,6 +257627,18 @@
       "sourceSha": "b3acfba183777192eafddea4a1e3ce066cb99ad0",
       "sourcePackageVersion": "1.714.11",
       "intentIds": []
+    },
+    {
+      "sourceSha": "505bb595e19895a3dc593ef3cd2678a58f3b1800",
+      "sourcePackageVersion": "1.714.11",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "5c58bd57cb211448b925c0cbceaa7946858a0780",
+      "sourcePackageVersion": "1.714.11",
+      "intentIds": [
+        "chrome-code-sign-clones-terminal:866a4b145940ae8812397206847aa5fa99760159dd261efe75144becbe9ee755"
+      ]
     }
   ],
   "intents": [
@@ -277237,6 +277249,14 @@
       "summary": "Landing or archiving a project now also stops processes its workers left running in the project's own temp folder or worktrees, such as an orphaned headless Chrome, so they stop holding disk. Storage cleanup does the same for projects that already finished, removing the folder on its next run. A folder that is in use by the person's own shell or editor, or by another project, is still kept, and the Kept list names that process.",
       "sourceSha": "be6f5bf0179eb459ee2b29f8f29f4946c862bed5",
       "identity": "finished-project-processes-reaped:b1b77f3473966cba1b761b4f8cc0664deca097c736943f4600bd35d975a05814"
+    },
+    {
+      "id": "chrome-code-sign-clones-terminal",
+      "digest": "866a4b145940ae8812397206847aa5fa99760159dd261efe75144becbe9ee755",
+      "type": "patch",
+      "summary": "Storage cleanup now removes the app copies Chrome on macOS leaves in a temp folder when it is stopped abruptly (\"Chrome code-sign clones\", off until you turn it on, macOS only). It never touches a copy a running Chrome may use, the person's own included. The run reports the space the disk really got back, which is far less than the copies' folder size. Chrome started by CodePress now runs outside project folders, so it no longer keeps a finished project's temp folder in use, and CodePress stops it gently first so it can remove its own copy.",
+      "sourceSha": "5c58bd57cb211448b925c0cbceaa7946858a0780",
+      "identity": "chrome-code-sign-clones-terminal:866a4b145940ae8812397206847aa5fa99760159dd261efe75144becbe9ee755"
     }
   ],
   "consumedIntentIds": [
