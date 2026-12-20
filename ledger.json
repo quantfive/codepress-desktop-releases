@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "60012c5693e83b01e7956f84c503ea43ab79a97c",
+  "cursorSha": "7f8ee80ce3a57ceee67182a00ad3680a2263c4ee",
   "highWaterVersion": "1.714.9",
   "rows": [
     {
@@ -257254,6 +257254,13 @@
       "sourceSha": "60012c5693e83b01e7956f84c503ea43ab79a97c",
       "sourcePackageVersion": "1.714.9",
       "intentIds": []
+    },
+    {
+      "sourceSha": "7f8ee80ce3a57ceee67182a00ad3680a2263c4ee",
+      "sourcePackageVersion": "1.714.9",
+      "intentIds": [
+        "dock-secret-placement:3c4b5bdedeb7588ae9098b2f15e3b49eae625497116a041db06cdd463dbd06e2"
+      ]
     }
   ],
   "intents": [
@@ -276840,6 +276847,14 @@
       "summary": "CodePress App keeps what you typed when you leave a page and come back: the Apps sidebar's collection search, a Media file's unsaved title and alt text, the CI Runners App's name boxes, a website's variables access edits and the component browser's search are no longer emptied when their page is shown again (Back, or the rail).",
       "sourceSha": "7ddd7b40b946a0ae8889b7a7fc9d8b1eb14f52dd",
       "identity": "kept-pages-keep-typed-text:8daf652417de90c39324e053deca1600195f79eae5408cef20fbec212096f9d3"
+    },
+    {
+      "id": "dock-secret-placement",
+      "digest": "3c4b5bdedeb7588ae9098b2f15e3b49eae625497116a041db06cdd463dbd06e2",
+      "type": "patch",
+      "summary": "The Orchestrator now asks before allowing a saved secret in a request body, query or header. Review the affected hosts and methods in the Dock and use Edit access in Settings to revoke permission later.",
+      "sourceSha": "7f8ee80ce3a57ceee67182a00ad3680a2263c4ee",
+      "identity": "dock-secret-placement:3c4b5bdedeb7588ae9098b2f15e3b49eae625497116a041db06cdd463dbd06e2"
     }
   ],
   "consumedIntentIds": [
