@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "85f047290d01a4ce3e6fad52159ddffd5fbee35b",
+  "cursorSha": "1f693e18577b196480ec98e74fbba8ee75b44e77",
   "highWaterVersion": "1.714.14",
   "rows": [
     {
@@ -257889,6 +257889,13 @@
       "sourceSha": "85f047290d01a4ce3e6fad52159ddffd5fbee35b",
       "sourcePackageVersion": "1.714.14",
       "intentIds": []
+    },
+    {
+      "sourceSha": "1f693e18577b196480ec98e74fbba8ee75b44e77",
+      "sourcePackageVersion": "1.714.14",
+      "intentIds": [
+        "settings-agents-tabs-groups-open:d05f47160db379eaf44e15e6bda9d69ce03e5ea483e964d5454663f3445e4015"
+      ]
     }
   ],
   "intents": [
@@ -277515,6 +277522,14 @@
       "summary": "Settings → This machine has four entries instead of seven: App & device now holds File editor as a tab, Local agents holds Automations as a tab (where this machine may run automations, with the waiting count and running dot on Local agents), and Storage & activity holds Storage, Local usage and GitHub Stats. Old links and searches for the retired pages open the right tab.",
       "sourceSha": "0832fa58eea0010b7c19edbbe58f5655a618fea1",
       "identity": "this-machine-four-entries:d06120d357d782810426cb3f0c554677cf7d01e3e991f9980d619f78d9010a21"
+    },
+    {
+      "id": "settings-agents-tabs-groups-open",
+      "digest": "d05f47160db379eaf44e15e6bda9d69ce03e5ea483e964d5454663f3445e4015",
+      "type": "minor",
+      "summary": "Settings: Personal now lists Agents, with Agent accounts, Models & automation and Orchestrator as its tabs. Audit log is a tab of Members & teams, and App email a tab of Integrations. Old links and searches for those pages open the matching tab. Settings groups no longer fold: every group is listed open under a plain heading, and Automations keeps its waiting count and running dot.",
+      "sourceSha": "1f693e18577b196480ec98e74fbba8ee75b44e77",
+      "identity": "settings-agents-tabs-groups-open:d05f47160db379eaf44e15e6bda9d69ce03e5ea483e964d5454663f3445e4015"
     }
   ],
   "consumedIntentIds": [
