@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "be6f5bf0179eb459ee2b29f8f29f4946c862bed5",
-  "highWaterVersion": "1.714.11",
+  "highWaterVersion": "1.714.12",
   "rows": [
     {
       "schemaVersion": 1,
@@ -138483,6 +138483,49 @@
           "runId": "50672277777",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:be6f5bf0179eb459ee2b29f8f29f4946c862bed5",
+      "kind": "main",
+      "sequence": 3205,
+      "sourceSha": "be6f5bf0179eb459ee2b29f8f29f4946c862bed5",
+      "sourcePackageVersion": "1.714.11",
+      "version": "1.714.12",
+      "batch": {
+        "intentIds": [
+          "finished-project-processes-reaped:b1b77f3473966cba1b761b4f8cc0664deca097c736943f4600bd35d975a05814"
+        ],
+        "notesIntentIds": [
+          "finished-project-processes-reaped:b1b77f3473966cba1b761b4f8cc0664deca097c736943f4600bd35d975a05814"
+        ],
+        "throughSourceSha": "be6f5bf0179eb459ee2b29f8f29f4946c862bed5",
+        "previousThroughSourceSha": "98c98fb1ee3609947cd701407240b7981934602e",
+        "baselineVersion": "1.714.11",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-20T20:52:00.490Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "50678318640",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-21T20:51:48.472Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -279637,7 +279680,8 @@
     "daemon-project-polling:9f015abc3ff17bc0c4405ae779d7db65fce13f16434fbfefe8f59f0e33f452e0",
     "kept-pages-keep-typed-text:8daf652417de90c39324e053deca1600195f79eae5408cef20fbec212096f9d3",
     "dock-secret-placement:3c4b5bdedeb7588ae9098b2f15e3b49eae625497116a041db06cdd463dbd06e2",
-    "uv-cache-budget:3ac65603f706a52ec88a8fcd1f6c36e5fceb91aface03eabda5611641128e9c5"
+    "uv-cache-budget:3ac65603f706a52ec88a8fcd1f6c36e5fceb91aface03eabda5611641128e9c5",
+    "finished-project-processes-reaped:b1b77f3473966cba1b761b4f8cc0664deca097c736943f4600bd35d975a05814"
   ],
-  "consumedThroughSha": "98c98fb1ee3609947cd701407240b7981934602e"
+  "consumedThroughSha": "be6f5bf0179eb459ee2b29f8f29f4946c862bed5"
 }
