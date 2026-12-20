@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.714.11",
+    "prerelease": true,
+    "published_at": "2026-12-20T19:45:33Z",
+    "body": "See the assets to download this desktop release.\n\nStorage cleanup now prunes the uv cache only once it is over a budget (15 GB by default, set under Settings → Storage → Shared cache pruning or with `targets.uvCache.budgetGb`), like the pnpm store. A long-running uv or uvx, such as an MCP server, no longer makes every run skip the cache silently: cleanup waits up to 60 seconds for uv's cache lock and, if the process still holds it, keeps the cache with a reason that names the process to quit. It never forces the prune, so a running tool's environment is never removed.\n\n<!-- terminal-release-run: 50670253150 -->\n<!-- terminal-delivery: {\"key\":\"batch:98c98fb1ee3609947cd701407240b7981934602e\",\"sourceSha\":\"98c98fb1ee3609947cd701407240b7981934602e\",\"version\":\"1.714.11\",\"publicationDate\":\"2026-12-20T19:34:31.131Z\",\"releaseId\":\"490341105\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:98c98fb1ee3609947cd701407240b7981934602e\",\"sourceSha\":\"98c98fb1ee3609947cd701407240b7981934602e\",\"version\":\"1.714.11\",\"publicationDate\":\"2026-12-20T19:34:31.131Z\",\"releaseId\":\"490341105\",\"releaseCommitSha\":\"39f54ea152cccc970c6866770c20d54648b2c21e\"} -->"
+  },
+  {
     "tag_name": "v1.714.10",
     "prerelease": true,
     "published_at": "2026-12-20T11:26:01Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-15T06:18:35Z",
     "body": "See the assets to download this desktop release.\n\nInstruct local Orchestrator and local chat prompts to hyperlink CodePress settings screens with canonical `https://codepress.dev/dashboard/settings/...` and `/dashboard/preferences/...` URLs so clicks open the target settings screen in-app.\n\n<!-- terminal-release-run: 49476286734 -->\n<!-- terminal-delivery: {\"key\":\"batch:fc2c2033cc49a3865cf79e5a93b0cc2936873a46\",\"sourceSha\":\"fc2c2033cc49a3865cf79e5a93b0cc2936873a46\",\"version\":\"1.693.1\",\"publicationDate\":\"2026-12-15T06:06:11.171Z\",\"releaseId\":\"482754387\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:fc2c2033cc49a3865cf79e5a93b0cc2936873a46\",\"sourceSha\":\"fc2c2033cc49a3865cf79e5a93b0cc2936873a46\",\"version\":\"1.693.1\",\"publicationDate\":\"2026-12-15T06:06:11.171Z\",\"releaseId\":\"482754387\",\"releaseCommitSha\":\"6582eff40aec822a41b2cf062bcc4714c7e823b5\"} -->"
-  },
-  {
-    "tag_name": "v1.693.0",
-    "prerelease": true,
-    "published_at": "2026-12-15T05:55:08Z",
-    "body": "See the assets to download this desktop release.\n\nOrchestrators can now register an HTML file on this machine as a draft page: Terminal watches the file and serves it to the Designs tab on every save, without uploading it or adding a line to the thread.\n\n<!-- terminal-release-run: 49472686229 -->\n<!-- terminal-delivery: {\"key\":\"batch:ef8bb4f3cd4d2e38384170938d42eda4edab78db\",\"sourceSha\":\"ef8bb4f3cd4d2e38384170938d42eda4edab78db\",\"version\":\"1.693.0\",\"publicationDate\":\"2026-12-15T05:40:05.355Z\",\"releaseId\":\"482733242\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:ef8bb4f3cd4d2e38384170938d42eda4edab78db\",\"sourceSha\":\"ef8bb4f3cd4d2e38384170938d42eda4edab78db\",\"version\":\"1.693.0\",\"publicationDate\":\"2026-12-15T05:40:05.355Z\",\"releaseId\":\"482733242\",\"releaseCommitSha\":\"8883e06f53a7779e40705acc016aa8419bc2fe7d\"} -->"
   }
 ]
