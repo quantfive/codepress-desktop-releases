@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "98c98fb1ee3609947cd701407240b7981934602e",
-  "highWaterVersion": "1.714.10",
+  "highWaterVersion": "1.714.11",
   "rows": [
     {
       "schemaVersion": 1,
@@ -138429,6 +138429,49 @@
             "at": "2026-12-20T11:49:10.009Z"
           }
         ]
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:98c98fb1ee3609947cd701407240b7981934602e",
+      "kind": "main",
+      "sequence": 3204,
+      "sourceSha": "98c98fb1ee3609947cd701407240b7981934602e",
+      "sourcePackageVersion": "1.714.10",
+      "version": "1.714.11",
+      "batch": {
+        "intentIds": [
+          "uv-cache-budget:3ac65603f706a52ec88a8fcd1f6c36e5fceb91aface03eabda5611641128e9c5"
+        ],
+        "notesIntentIds": [
+          "uv-cache-budget:3ac65603f706a52ec88a8fcd1f6c36e5fceb91aface03eabda5611641128e9c5"
+        ],
+        "throughSourceSha": "98c98fb1ee3609947cd701407240b7981934602e",
+        "previousThroughSourceSha": "7f8ee80ce3a57ceee67182a00ad3680a2263c4ee",
+        "baselineVersion": "1.714.10",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-20T19:34:31.131Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "50670253150",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-21T19:34:19.269Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
       }
     }
   ],
@@ -279511,7 +279554,8 @@
     "local-menu-reads:d10fb1ede6f138fa75e77edbdec378c9738ce400ad79b42d02c979a70e978c85",
     "daemon-project-polling:9f015abc3ff17bc0c4405ae779d7db65fce13f16434fbfefe8f59f0e33f452e0",
     "kept-pages-keep-typed-text:8daf652417de90c39324e053deca1600195f79eae5408cef20fbec212096f9d3",
-    "dock-secret-placement:3c4b5bdedeb7588ae9098b2f15e3b49eae625497116a041db06cdd463dbd06e2"
+    "dock-secret-placement:3c4b5bdedeb7588ae9098b2f15e3b49eae625497116a041db06cdd463dbd06e2",
+    "uv-cache-budget:3ac65603f706a52ec88a8fcd1f6c36e5fceb91aface03eabda5611641128e9c5"
   ],
-  "consumedThroughSha": "7f8ee80ce3a57ceee67182a00ad3680a2263c4ee"
+  "consumedThroughSha": "98c98fb1ee3609947cd701407240b7981934602e"
 }
