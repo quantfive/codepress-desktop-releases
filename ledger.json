@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "6731490f7262c8281bab24020e6e08c9d922b58a",
+  "cursorSha": "e3f438259d3d2131f4b31dc10f9429e0f155aa6d",
   "highWaterVersion": "1.715.2",
   "rows": [
     {
@@ -258525,6 +258525,13 @@
       "sourceSha": "6731490f7262c8281bab24020e6e08c9d922b58a",
       "sourcePackageVersion": "1.715.2",
       "intentIds": []
+    },
+    {
+      "sourceSha": "e3f438259d3d2131f4b31dc10f9429e0f155aa6d",
+      "sourcePackageVersion": "1.715.2",
+      "intentIds": [
+        "codex-recorded-call-envelope:82ff638542f0a11f40c4b6f1f69733aabade131f6762acf60d0b5b9b38061e4d"
+      ]
     }
   ],
   "intents": [
@@ -278175,6 +278182,14 @@
       "summary": "A chat, Orchestrator or worker started on an OpenRouter model (DeepSeek, Qwen and the others) is now refused before anything launches, with a note saying CodePress App can't reach OpenRouter from this machine yet. Before, it started and its first turn failed with a misleading Codex sign-in error.",
       "sourceSha": "af68d7b522fe8d0954fd5e3b04583ab3aff013bc",
       "identity": "openrouter-start-refusal:0d4ec4d6524950d0799ae16faff9339a8b838ad5c2175a34a9291e4ffd052ab3"
+    },
+    {
+      "id": "codex-recorded-call-envelope",
+      "digest": "82ff638542f0a11f40c4b6f1f69733aabade131f6762acf60d0b5b9b38061e4d",
+      "type": "patch",
+      "summary": "Orchestrator threads on a Codex model no longer show a red \"failed\" row beside the dot line for a call that went through, such as \"Linked issue #N · failed\" next to \"design: #N\" or \"Answered a dialog · failed\" next to the dialog line. The thread now reads the Codex tool result the same way as a Claude one: the row is hidden when the line was written and kept, marked failed, only when the call was refused or errored.",
+      "sourceSha": "e3f438259d3d2131f4b31dc10f9429e0f155aa6d",
+      "identity": "codex-recorded-call-envelope:82ff638542f0a11f40c4b6f1f69733aabade131f6762acf60d0b5b9b38061e4d"
     }
   ],
   "consumedIntentIds": [
