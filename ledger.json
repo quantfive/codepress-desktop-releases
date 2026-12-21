@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "c9cacd2827fa091a90fc66b6b89e5ba3aa735337",
+  "cursorSha": "336f4dbc931572466869f853503fe8bf331c94b2",
   "highWaterVersion": "1.716.2",
   "rows": [
     {
@@ -258887,6 +258887,13 @@
       "sourceSha": "c9cacd2827fa091a90fc66b6b89e5ba3aa735337",
       "sourcePackageVersion": "1.715.2",
       "intentIds": []
+    },
+    {
+      "sourceSha": "336f4dbc931572466869f853503fe8bf331c94b2",
+      "sourcePackageVersion": "1.715.2",
+      "intentIds": [
+        "handoff-cancel-resumed-workers:63ea7b903aa9916ceab473ee3cc4b2bef2890af37ff2993c807613d075ce1ba7"
+      ]
     }
   ],
   "intents": [
@@ -278569,6 +278576,14 @@
       "summary": "An OpenRouter worker on macOS or Linux now runs its own Codex app server instead of the shared Codex daemon, so its requests reach the OpenRouter relay instead of failing with a 401, and its folder trust is no longer written into the shared daemon's settings. A failed OpenRouter Orchestrator turn no longer names a Codex account to reconnect.",
       "sourceSha": "c48948bced7c7c39b38fcd677b918769ec479c39",
       "identity": "openrouter-worker-no-daemon:cd5631319ff431573e2d4d07c0a38eeb450dc77dcafe330c50d767fbe5f2b3c6"
+    },
+    {
+      "id": "handoff-cancel-resumed-workers",
+      "digest": "63ea7b903aa9916ceab473ee3cc4b2bef2890af37ff2993c807613d075ce1ba7",
+      "type": "patch",
+      "summary": "Project moves: cancelling a failed move, or pressing Resume here, now finishes when a worker already resumed on this machine has moved on to a new agent session or its agent has exited. Such a move used to retry every 10 seconds and keep the project locked, so it could neither move again nor resume. A worker whose tab now belongs to another project or has left its checkout is left stopped here with its worktree kept once the recovery window passes. A worker claim that a cancelled move left behind is now cleared, so the next move no longer refuses that worker with \"Project worker already has an active handoff\".",
+      "sourceSha": "336f4dbc931572466869f853503fe8bf331c94b2",
+      "identity": "handoff-cancel-resumed-workers:63ea7b903aa9916ceab473ee3cc4b2bef2890af37ff2993c807613d075ce1ba7"
     }
   ],
   "consumedIntentIds": [
