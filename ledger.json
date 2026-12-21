@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "d329754c12d48cc16b33bd0e34ab71f8d6153be4",
+  "cursorSha": "827e961c0239a0a44dc20888f2b2998569247da6",
   "highWaterVersion": "1.717.9",
   "rows": [
     {
@@ -260232,6 +260232,18 @@
       "sourceSha": "d329754c12d48cc16b33bd0e34ab71f8d6153be4",
       "sourcePackageVersion": "1.717.8",
       "intentIds": []
+    },
+    {
+      "sourceSha": "aa965a929e87538f165b77ff1bb8945ddc9f16b9",
+      "sourcePackageVersion": "1.717.9",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "827e961c0239a0a44dc20888f2b2998569247da6",
+      "sourcePackageVersion": "1.717.9",
+      "intentIds": [
+        "claude-opus-sonnet-5-6:0df70093df9cba27c6039a06145b7ee0a3b550030f0e63fa590f0b2e1a89ab4d"
+      ]
     }
   ],
   "intents": [
@@ -280010,6 +280022,14 @@
       "summary": "Remote Access: a new data folder on a machine you already have (a reinstall, a reset, a dev build) now takes over that machine's URL and name instead of making a new one. While another CodePress App on the machine is serving the URL, this one gets none and says so in Settings, then takes the URL over once the other one closes. A CodePress App that reopens after another one on the same machine took its URL stops its tunnel and waits for the URL, instead of serving it alongside the other one.",
       "sourceSha": "d36c0ea3aae6ca74124f218af0a4c65fb1d687d6",
       "identity": "reinstall-keeps-machine-url:2dc9d09dbadd3bf3224716640fe95bcaf9b09271ee27ef6b521cb6c2f9535f9e"
+    },
+    {
+      "id": "claude-opus-sonnet-5-6",
+      "digest": "0df70093df9cba27c6039a06145b7ee0a3b550030f0e63fa590f0b2e1a89ab4d",
+      "type": "patch",
+      "summary": "The model picker offers Claude Opus 5.6 and Sonnet 5.6, with efforts low to max. Opus 5.6 has no Fast mode; Opus 5.5 is now described as the Opus with Fast mode.",
+      "sourceSha": "827e961c0239a0a44dc20888f2b2998569247da6",
+      "identity": "claude-opus-sonnet-5-6:0df70093df9cba27c6039a06145b7ee0a3b550030f0e63fa590f0b2e1a89ab4d"
     }
   ],
   "consumedIntentIds": [
