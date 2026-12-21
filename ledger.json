@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "7c46fc789d6fa6777f4698a405298794102954cc",
+  "cursorSha": "50fcc68e0f7f8b386927a554f3507938e8fc5e62",
   "highWaterVersion": "1.717.10",
   "rows": [
     {
@@ -260336,6 +260336,13 @@
       "sourceSha": "7c46fc789d6fa6777f4698a405298794102954cc",
       "sourcePackageVersion": "1.717.9",
       "intentIds": []
+    },
+    {
+      "sourceSha": "50fcc68e0f7f8b386927a554f3507938e8fc5e62",
+      "sourcePackageVersion": "1.717.9",
+      "intentIds": [
+        "claude-5-6-defaults:df74557651766cd10129393c533a4130415b6f3d8212c28c97a607289b5c746d"
+      ]
     }
   ],
   "intents": [
@@ -280122,6 +280129,14 @@
       "summary": "The model picker offers Claude Opus 5.6 and Sonnet 5.6, with efforts low to max. Opus 5.6 has no Fast mode; Opus 5.5 is now described as the Opus with Fast mode.",
       "sourceSha": "827e961c0239a0a44dc20888f2b2998569247da6",
       "identity": "claude-opus-sonnet-5-6:0df70093df9cba27c6039a06145b7ee0a3b550030f0e63fa590f0b2e1a89ab4d"
+    },
+    {
+      "id": "claude-5-6-defaults",
+      "digest": "df74557651766cd10129393c533a4130415b6f3d8212c28c97a607289b5c746d",
+      "type": "patch",
+      "summary": "New chats default to Claude Sonnet 5.6 and new Orchestrators to Opus 5.6 when nothing is saved. Opus 5.5 (with Fast mode) and Sonnet 5.5 stay selectable, and saved 5.5 choices stay on 5.5.",
+      "sourceSha": "50fcc68e0f7f8b386927a554f3507938e8fc5e62",
+      "identity": "claude-5-6-defaults:df74557651766cd10129393c533a4130415b6f3d8212c28c97a607289b5c746d"
     }
   ],
   "consumedIntentIds": [
