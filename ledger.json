@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "07fbc71cfae87803e6aece98e2680d4b3d7a19bf",
+  "cursorSha": "af68d7b522fe8d0954fd5e3b04583ab3aff013bc",
   "highWaterVersion": "1.715.1",
   "rows": [
     {
@@ -258373,6 +258373,13 @@
       "sourceSha": "07fbc71cfae87803e6aece98e2680d4b3d7a19bf",
       "sourcePackageVersion": "1.715.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "af68d7b522fe8d0954fd5e3b04583ab3aff013bc",
+      "sourcePackageVersion": "1.715.1",
+      "intentIds": [
+        "openrouter-start-refusal:0d4ec4d6524950d0799ae16faff9339a8b838ad5c2175a34a9291e4ffd052ab3"
+      ]
     }
   ],
   "intents": [
@@ -278015,6 +278022,14 @@
       "summary": "New chat keeps an Auto preset after CodePress App restarts for an update. The window waits until its server has accepted it before asking where Auto would run, a check that could not be made no longer reads as \"Auto is unavailable.\", and the remembered preset waits up to 15 seconds for Auto's answer.",
       "sourceSha": "725503dd46f97f75792cccf7b07df3d40837a6f3",
       "identity": "auto-preset-survives-restart:9ae75a92696216688df092a1aa9ef1bc3ceface11f66b2b118be03ecd2c32315"
+    },
+    {
+      "id": "openrouter-start-refusal",
+      "digest": "0d4ec4d6524950d0799ae16faff9339a8b838ad5c2175a34a9291e4ffd052ab3",
+      "type": "patch",
+      "summary": "A chat, Orchestrator or worker started on an OpenRouter model (DeepSeek, Qwen and the others) is now refused before anything launches, with a note saying CodePress App can't reach OpenRouter from this machine yet. Before, it started and its first turn failed with a misleading Codex sign-in error.",
+      "sourceSha": "af68d7b522fe8d0954fd5e3b04583ab3aff013bc",
+      "identity": "openrouter-start-refusal:0d4ec4d6524950d0799ae16faff9339a8b838ad5c2175a34a9291e4ffd052ab3"
     }
   ],
   "consumedIntentIds": [
