@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "ea64c1a599cc0aae00f520e3488b6f43df8ca0c8",
-  "highWaterVersion": "1.717.2",
+  "highWaterVersion": "1.717.3",
   "rows": [
     {
       "schemaVersion": 1,
@@ -139256,6 +139256,49 @@
           "runId": "50807732655",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:ea64c1a599cc0aae00f520e3488b6f43df8ca0c8",
+      "kind": "main",
+      "sequence": 3219,
+      "sourceSha": "ea64c1a599cc0aae00f520e3488b6f43df8ca0c8",
+      "sourcePackageVersion": "1.717.2",
+      "version": "1.717.3",
+      "batch": {
+        "intentIds": [
+          "retire-flow-map:596562ed11b0ccc80d16a56cf02640760a3c0b701ce23357a083f42aac44fb73"
+        ],
+        "notesIntentIds": [
+          "retire-flow-map:596562ed11b0ccc80d16a56cf02640760a3c0b701ce23357a083f42aac44fb73"
+        ],
+        "throughSourceSha": "ea64c1a599cc0aae00f520e3488b6f43df8ca0c8",
+        "previousThroughSourceSha": "244260871e5994d3500b589e1eecb26977a446aa",
+        "baselineVersion": "1.717.2",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-21T13:56:00.006Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "50815952086",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-22T13:55:47.459Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -281584,7 +281627,8 @@
     "handoff-cancel-resumed-workers:63ea7b903aa9916ceab473ee3cc4b2bef2890af37ff2993c807613d075ce1ba7",
     "handoff-per-worker-resilience:66adcbe16f82ee98632248a62f1ba0daec3e557562a6d39c5b3b183f9c252983",
     "faster-new-chat-folder-hints:6c4e2fd1233f8981217e361c1c475d03f951b65338e3127f46130089b4eb316e",
-    "orchestrator-upload-progress:6bad93b1ef94f6e3812bfe26261f533f64163c1d247ea3f78561e5ffea700fb9"
+    "orchestrator-upload-progress:6bad93b1ef94f6e3812bfe26261f533f64163c1d247ea3f78561e5ffea700fb9",
+    "retire-flow-map:596562ed11b0ccc80d16a56cf02640760a3c0b701ce23357a083f42aac44fb73"
   ],
-  "consumedThroughSha": "244260871e5994d3500b589e1eecb26977a446aa"
+  "consumedThroughSha": "ea64c1a599cc0aae00f520e3488b6f43df8ca0c8"
 }
