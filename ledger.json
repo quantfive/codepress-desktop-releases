@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "af68d7b522fe8d0954fd5e3b04583ab3aff013bc",
-  "highWaterVersion": "1.715.1",
+  "highWaterVersion": "1.715.2",
   "rows": [
     {
       "schemaVersion": 1,
@@ -138758,6 +138758,49 @@
           "runId": "50719953988",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:af68d7b522fe8d0954fd5e3b04583ab3aff013bc",
+      "kind": "main",
+      "sequence": 3210,
+      "sourceSha": "af68d7b522fe8d0954fd5e3b04583ab3aff013bc",
+      "sourcePackageVersion": "1.715.1",
+      "version": "1.715.2",
+      "batch": {
+        "intentIds": [
+          "openrouter-start-refusal:0d4ec4d6524950d0799ae16faff9339a8b838ad5c2175a34a9291e4ffd052ab3"
+        ],
+        "notesIntentIds": [
+          "openrouter-start-refusal:0d4ec4d6524950d0799ae16faff9339a8b838ad5c2175a34a9291e4ffd052ab3"
+        ],
+        "throughSourceSha": "af68d7b522fe8d0954fd5e3b04583ab3aff013bc",
+        "previousThroughSourceSha": "41ecf40defc00abd137378529a3384fceba4e582",
+        "baselineVersion": "1.715.1",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-21T03:44:33.634Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "50723117978",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-22T03:44:21.363Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -280487,7 +280530,8 @@
     "chrome-code-sign-clones-terminal:866a4b145940ae8812397206847aa5fa99760159dd261efe75144becbe9ee755",
     "this-machine-four-entries:d06120d357d782810426cb3f0c554677cf7d01e3e991f9980d619f78d9010a21",
     "settings-agents-tabs-groups-open:d05f47160db379eaf44e15e6bda9d69ce03e5ea483e964d5454663f3445e4015",
-    "auto-preset-survives-restart:9ae75a92696216688df092a1aa9ef1bc3ceface11f66b2b118be03ecd2c32315"
+    "auto-preset-survives-restart:9ae75a92696216688df092a1aa9ef1bc3ceface11f66b2b118be03ecd2c32315",
+    "openrouter-start-refusal:0d4ec4d6524950d0799ae16faff9339a8b838ad5c2175a34a9291e4ffd052ab3"
   ],
-  "consumedThroughSha": "41ecf40defc00abd137378529a3384fceba4e582"
+  "consumedThroughSha": "af68d7b522fe8d0954fd5e3b04583ab3aff013bc"
 }
