@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "4823fbd7cd584418c850f4560e4be11f2ddc2f44",
-  "highWaterVersion": "1.716.0",
+  "highWaterVersion": "1.716.1",
   "rows": [
     {
       "schemaVersion": 1,
@@ -138911,6 +138911,51 @@
             "at": "2026-12-21T06:44:24.899Z"
           }
         ]
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:4823fbd7cd584418c850f4560e4be11f2ddc2f44",
+      "kind": "main",
+      "sequence": 3213,
+      "sourceSha": "4823fbd7cd584418c850f4560e4be11f2ddc2f44",
+      "sourcePackageVersion": "1.715.2",
+      "version": "1.716.1",
+      "batch": {
+        "intentIds": [
+          "phone-thread-tab-message-jump:e4a38c450652ef7cd60b89e0e128babd0ad6b39538a07a721c13cdf3ca4634f7"
+        ],
+        "notesIntentIds": [
+          "codex-recorded-call-envelope:82ff638542f0a11f40c4b6f1f69733aabade131f6762acf60d0b5b9b38061e4d",
+          "openrouter-terminal-lane:ba3e92895fa3f03c65584505d4a8d684a282fce0d7ba59bd57d4f340e68e51d0",
+          "phone-thread-tab-message-jump:e4a38c450652ef7cd60b89e0e128babd0ad6b39538a07a721c13cdf3ca4634f7"
+        ],
+        "throughSourceSha": "4823fbd7cd584418c850f4560e4be11f2ddc2f44",
+        "previousThroughSourceSha": "bdc5c463cdcc35617cfafb303feddbe4c43ef77f",
+        "baselineVersion": "1.716.0",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-21T07:11:58.709Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "50749002938",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-22T07:11:45.947Z",
+        "dispatch": null,
+        "failures": []
       },
       "linux": {
         "status": "pending",
@@ -280820,7 +280865,8 @@
     "auto-preset-survives-restart:9ae75a92696216688df092a1aa9ef1bc3ceface11f66b2b118be03ecd2c32315",
     "openrouter-start-refusal:0d4ec4d6524950d0799ae16faff9339a8b838ad5c2175a34a9291e4ffd052ab3",
     "codex-recorded-call-envelope:82ff638542f0a11f40c4b6f1f69733aabade131f6762acf60d0b5b9b38061e4d",
-    "openrouter-terminal-lane:ba3e92895fa3f03c65584505d4a8d684a282fce0d7ba59bd57d4f340e68e51d0"
+    "openrouter-terminal-lane:ba3e92895fa3f03c65584505d4a8d684a282fce0d7ba59bd57d4f340e68e51d0",
+    "phone-thread-tab-message-jump:e4a38c450652ef7cd60b89e0e128babd0ad6b39538a07a721c13cdf3ca4634f7"
   ],
-  "consumedThroughSha": "bdc5c463cdcc35617cfafb303feddbe4c43ef77f"
+  "consumedThroughSha": "4823fbd7cd584418c850f4560e4be11f2ddc2f44"
 }
