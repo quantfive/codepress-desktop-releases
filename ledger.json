@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "09fa8618600e72885ea0bd25afeb9a329bce1b8b",
-  "highWaterVersion": "1.717.0",
+  "highWaterVersion": "1.717.1",
   "rows": [
     {
       "schemaVersion": 1,
@@ -139147,6 +139147,49 @@
             "at": "2026-12-21T10:37:10.306Z"
           }
         ]
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:09fa8618600e72885ea0bd25afeb9a329bce1b8b",
+      "kind": "main",
+      "sequence": 3217,
+      "sourceSha": "09fa8618600e72885ea0bd25afeb9a329bce1b8b",
+      "sourcePackageVersion": "1.717.0",
+      "version": "1.717.1",
+      "batch": {
+        "intentIds": [
+          "faster-new-chat-folder-hints:6c4e2fd1233f8981217e361c1c475d03f951b65338e3127f46130089b4eb316e"
+        ],
+        "notesIntentIds": [
+          "faster-new-chat-folder-hints:6c4e2fd1233f8981217e361c1c475d03f951b65338e3127f46130089b4eb316e"
+        ],
+        "throughSourceSha": "09fa8618600e72885ea0bd25afeb9a329bce1b8b",
+        "previousThroughSourceSha": "9807ee9dfb3ab896e2a7ee2177ca5feb38526659",
+        "baselineVersion": "1.717.0",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-21T11:42:30.554Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "50792603846",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-22T11:42:16.096Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
       }
     }
   ],
@@ -281322,7 +281365,8 @@
     "phone-thread-tab-message-jump:e4a38c450652ef7cd60b89e0e128babd0ad6b39538a07a721c13cdf3ca4634f7",
     "openrouter-worker-no-daemon:cd5631319ff431573e2d4d07c0a38eeb450dc77dcafe330c50d767fbe5f2b3c6",
     "handoff-cancel-resumed-workers:63ea7b903aa9916ceab473ee3cc4b2bef2890af37ff2993c807613d075ce1ba7",
-    "handoff-per-worker-resilience:66adcbe16f82ee98632248a62f1ba0daec3e557562a6d39c5b3b183f9c252983"
+    "handoff-per-worker-resilience:66adcbe16f82ee98632248a62f1ba0daec3e557562a6d39c5b3b183f9c252983",
+    "faster-new-chat-folder-hints:6c4e2fd1233f8981217e361c1c475d03f951b65338e3127f46130089b4eb316e"
   ],
-  "consumedThroughSha": "9807ee9dfb3ab896e2a7ee2177ca5feb38526659"
+  "consumedThroughSha": "09fa8618600e72885ea0bd25afeb9a329bce1b8b"
 }
