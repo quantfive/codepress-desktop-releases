@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "15b627eaf01ce774ad9034a09df0032b6bdf37e6",
+  "cursorSha": "9807ee9dfb3ab896e2a7ee2177ca5feb38526659",
   "highWaterVersion": "1.716.3",
   "rows": [
     {
@@ -258998,6 +258998,18 @@
       "sourceSha": "15b627eaf01ce774ad9034a09df0032b6bdf37e6",
       "sourcePackageVersion": "1.716.3",
       "intentIds": []
+    },
+    {
+      "sourceSha": "cce71158804b4ea2a4def2ccba2838c5751adb41",
+      "sourcePackageVersion": "1.716.3",
+      "intentIds": [
+        "handoff-per-worker-resilience:66adcbe16f82ee98632248a62f1ba0daec3e557562a6d39c5b3b183f9c252983"
+      ]
+    },
+    {
+      "sourceSha": "9807ee9dfb3ab896e2a7ee2177ca5feb38526659",
+      "sourcePackageVersion": "1.716.3",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -278688,6 +278700,14 @@
       "summary": "Project moves: cancelling a failed move, or pressing Resume here, now finishes when a worker already resumed on this machine has moved on to a new agent session or its agent has exited. Such a move used to retry every 10 seconds and keep the project locked, so it could neither move again nor resume. A worker whose tab now belongs to another project or has left its checkout is left stopped here with its worktree kept once the recovery window passes. A worker claim that a cancelled move left behind is now cleared, so the next move no longer refuses that worker with \"Project worker already has an active handoff\".",
       "sourceSha": "336f4dbc931572466869f853503fe8bf331c94b2",
       "identity": "handoff-cancel-resumed-workers:63ea7b903aa9916ceab473ee3cc4b2bef2890af37ff2993c807613d075ce1ba7"
+    },
+    {
+      "id": "handoff-per-worker-resilience",
+      "digest": "66adcbe16f82ee98632248a62f1ba0daec3e557562a6d39c5b3b183f9c252983",
+      "type": "minor",
+      "summary": "Moving an Orchestrator project to another machine no longer fails because one worker can't move. A worker whose agent wandered into a scratch checkout or a detached HEAD moves as stopped from its own worktree, and a handoff claim left by an earlier move is released. A worker that still can't move is set aside: it stays on this machine, stopped, with its worktree, branch and uncommitted files. The Move dialog and the handoff status name each repaired or set-aside worker, with why and its next step. A Claude worker that changed into a subfolder is no longer refused because its transcript is filed under the folder it started in.",
+      "sourceSha": "cce71158804b4ea2a4def2ccba2838c5751adb41",
+      "identity": "handoff-per-worker-resilience:66adcbe16f82ee98632248a62f1ba0daec3e557562a6d39c5b3b183f9c252983"
     }
   ],
   "consumedIntentIds": [
