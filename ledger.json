@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "d3388838764fbf545df36cc40a1c73bb66fde7b9",
+  "cursorSha": "579ff6306b220ec16fa47cdbf982f4cc881d68c2",
   "highWaterVersion": "1.717.6",
   "rows": [
     {
@@ -259919,6 +259919,13 @@
       "sourceSha": "d3388838764fbf545df36cc40a1c73bb66fde7b9",
       "sourcePackageVersion": "1.717.5",
       "intentIds": []
+    },
+    {
+      "sourceSha": "579ff6306b220ec16fa47cdbf982f4cc881d68c2",
+      "sourcePackageVersion": "1.717.5",
+      "intentIds": [
+        "viewer-newest-window:970620c1b5bde1a3f4b080688607dd3bcbf8bc53cd48cdcd1ff878f48f036931"
+      ]
     }
   ],
   "intents": [
@@ -279665,6 +279672,14 @@
       "summary": "The Machines menu no longer lists leftover Remote Access URLs of old registrations as ordinary rows: an offline one folds under Older machines with \"Offline since <date>\" or \"Not seen recently\", and every URL of a computer the list groups shows as that computer's one row.",
       "sourceSha": "db9028778808d366a302963fd43ace59e34db602",
       "identity": "machines-fold-leftover-urls:bb80047af5adaf41fc5f1b2e876d236bef77178aea86bcb0c98d15076ec54991"
+    },
+    {
+      "id": "viewer-newest-window",
+      "digest": "970620c1b5bde1a3f4b080688607dd3bcbf8bc53cd48cdcd1ff878f48f036931",
+      "type": "patch",
+      "summary": "Opening a project homed on another machine whose saved copy is far behind now reads the home's newest posts at once, instead of paging through hours of older ones first. Scrolling up loads the rest.",
+      "sourceSha": "579ff6306b220ec16fa47cdbf982f4cc881d68c2",
+      "identity": "viewer-newest-window:970620c1b5bde1a3f4b080688607dd3bcbf8bc53cd48cdcd1ff878f48f036931"
     }
   ],
   "consumedIntentIds": [
