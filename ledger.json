@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "827e961c0239a0a44dc20888f2b2998569247da6",
-  "highWaterVersion": "1.717.9",
+  "highWaterVersion": "1.717.10",
   "rows": [
     {
       "schemaVersion": 1,
@@ -139635,6 +139635,51 @@
           "runId": "50895819710",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:827e961c0239a0a44dc20888f2b2998569247da6",
+      "kind": "main",
+      "sequence": 3226,
+      "sourceSha": "827e961c0239a0a44dc20888f2b2998569247da6",
+      "sourcePackageVersion": "1.717.9",
+      "version": "1.717.10",
+      "batch": {
+        "intentIds": [
+          "reinstall-keeps-machine-url:2dc9d09dbadd3bf3224716640fe95bcaf9b09271ee27ef6b521cb6c2f9535f9e",
+          "claude-opus-sonnet-5-6:0df70093df9cba27c6039a06145b7ee0a3b550030f0e63fa590f0b2e1a89ab4d"
+        ],
+        "notesIntentIds": [
+          "reinstall-keeps-machine-url:2dc9d09dbadd3bf3224716640fe95bcaf9b09271ee27ef6b521cb6c2f9535f9e",
+          "claude-opus-sonnet-5-6:0df70093df9cba27c6039a06145b7ee0a3b550030f0e63fa590f0b2e1a89ab4d"
+        ],
+        "throughSourceSha": "827e961c0239a0a44dc20888f2b2998569247da6",
+        "previousThroughSourceSha": "745ec31e0595b797d721898876d41c4fcd6f4b69",
+        "baselineVersion": "1.717.9",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-21T21:44:47.623Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "50906044879",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-22T21:44:34.839Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -282503,7 +282548,9 @@
     "machines-fold-leftover-urls:bb80047af5adaf41fc5f1b2e876d236bef77178aea86bcb0c98d15076ec54991",
     "viewer-newest-window:970620c1b5bde1a3f4b080688607dd3bcbf8bc53cd48cdcd1ff878f48f036931",
     "home-thread-copy-current:fb18e6ebabea98b616622e59c58d73a563c213e694fa8e8fd0590cb1c2a4d39d",
-    "anthropic-sdk-0-3-354:7a679ee31c12be6853bb899d6524bdafd6b2cbb08d3b99cdde633ae96cf8616c"
+    "anthropic-sdk-0-3-354:7a679ee31c12be6853bb899d6524bdafd6b2cbb08d3b99cdde633ae96cf8616c",
+    "reinstall-keeps-machine-url:2dc9d09dbadd3bf3224716640fe95bcaf9b09271ee27ef6b521cb6c2f9535f9e",
+    "claude-opus-sonnet-5-6:0df70093df9cba27c6039a06145b7ee0a3b550030f0e63fa590f0b2e1a89ab4d"
   ],
-  "consumedThroughSha": "745ec31e0595b797d721898876d41c4fcd6f4b69"
+  "consumedThroughSha": "827e961c0239a0a44dc20888f2b2998569247da6"
 }
