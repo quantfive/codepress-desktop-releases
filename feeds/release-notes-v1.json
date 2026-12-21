@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.717.0",
+    "prerelease": true,
+    "published_at": "2026-12-21T10:08:59Z",
+    "body": "See the assets to download this desktop release.\n\nMoving an Orchestrator project to another machine no longer fails because one worker can't move. A worker whose agent wandered into a scratch checkout or a detached HEAD moves as stopped from its own worktree, and a handoff claim left by an earlier move is released. A worker that still can't move is set aside: it stays on this machine, stopped, with its worktree, branch and uncommitted files. The Move dialog and the handoff status name each repaired or set-aside worker, with why and its next step. A Claude worker that changed into a subfolder is no longer refused because its transcript is filed under the folder it started in.\n\n<!-- terminal-release-run: 50773220067 -->\n<!-- terminal-delivery: {\"key\":\"batch:9807ee9dfb3ab896e2a7ee2177ca5feb38526659\",\"sourceSha\":\"9807ee9dfb3ab896e2a7ee2177ca5feb38526659\",\"version\":\"1.717.0\",\"publicationDate\":\"2026-12-21T09:48:09.496Z\",\"releaseId\":\"490994167\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:9807ee9dfb3ab896e2a7ee2177ca5feb38526659\",\"sourceSha\":\"9807ee9dfb3ab896e2a7ee2177ca5feb38526659\",\"version\":\"1.717.0\",\"publicationDate\":\"2026-12-21T09:48:09.496Z\",\"releaseId\":\"490994167\",\"releaseCommitSha\":\"aa899f500aea826b8824c2e9521ab49eb92610e5\"} -->"
+  },
+  {
     "tag_name": "v1.716.3",
     "prerelease": false,
     "published_at": "2026-12-21T09:12:32Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-15T10:39:56Z",
     "body": "See the assets to download this desktop release.\n\nAgents can write a Code Wrapped stats export for a year with the `export_github_stats_for_wrapped` tool. The code-wrapped skill reads the file with `collect --stats-export`, so it needs no GitHub calls. The file is written only to this machine, with owner-only permissions, and the tool answers with counts and dates only.\n\n<!-- terminal-release-run: 49518570685 -->\n<!-- terminal-delivery: {\"key\":\"batch:6be4a411f283cd025aca51e906845ba733a924e9\",\"sourceSha\":\"6be4a411f283cd025aca51e906845ba733a924e9\",\"version\":\"1.695.3\",\"publicationDate\":\"2026-12-15T10:27:22.869Z\",\"releaseId\":\"483042251\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:6be4a411f283cd025aca51e906845ba733a924e9\",\"sourceSha\":\"6be4a411f283cd025aca51e906845ba733a924e9\",\"version\":\"1.695.3\",\"publicationDate\":\"2026-12-15T10:27:22.869Z\",\"releaseId\":\"483042251\",\"releaseCommitSha\":\"b4bb6e68755d59ac1079161b4737133464d88041\"} -->"
-  },
-  {
-    "tag_name": "v1.695.2",
-    "prerelease": true,
-    "published_at": "2026-12-15T10:19:39Z",
-    "body": "See the assets to download this desktop release.\n\nSend up to 100 files in one message to a Synced chat on another machine, bounded by size as before. Too many files is said before anything uploads, and a refused send names its real reason; only a project that is really Local only is called Local only.\n\n<!-- terminal-release-run: 49514318992 -->\n<!-- terminal-delivery: {\"key\":\"batch:4b97140fa4a44e492b1a4b3b37dfacbc21954109\",\"sourceSha\":\"4b97140fa4a44e492b1a4b3b37dfacbc21954109\",\"version\":\"1.695.2\",\"publicationDate\":\"2026-12-15T10:04:07.239Z\",\"releaseId\":\"483011336\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:4b97140fa4a44e492b1a4b3b37dfacbc21954109\",\"sourceSha\":\"4b97140fa4a44e492b1a4b3b37dfacbc21954109\",\"version\":\"1.695.2\",\"publicationDate\":\"2026-12-15T10:04:07.239Z\",\"releaseId\":\"483011336\",\"releaseCommitSha\":\"1c4df6657c07cac049fa07c2b240d154242b7a75\"} -->"
   }
 ]
