@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.717.11",
+    "prerelease": true,
+    "published_at": "2026-12-21T22:28:14Z",
+    "body": "See the assets to download this desktop release.\n\nRemote Access: a new data folder on a machine you already have (a reinstall, a reset, a dev build) now takes over that machine's URL and name instead of making a new one. While another CodePress App on the machine is serving the URL, this one gets none and says so in Settings, then takes the URL over once the other one closes. A CodePress App that reopens after another one on the same machine took its URL stops its tunnel and waits for the URL, instead of serving it alongside the other one.\n\nThe model picker offers Claude Opus 5.6 and Sonnet 5.6, with efforts low to max. Opus 5.6 has no Fast mode; Opus 5.5 is now described as the Opus with Fast mode.\n\nNew chats default to Claude Sonnet 5.6 and new Orchestrators to Opus 5.6 when nothing is saved. Opus 5.5 (with Fast mode) and Sonnet 5.5 stay selectable, and saved 5.5 choices stay on 5.5.\n\n<!-- terminal-release-run: 50911231897 -->\n<!-- terminal-delivery: {\"key\":\"batch:50fcc68e0f7f8b386927a554f3507938e8fc5e62\",\"sourceSha\":\"50fcc68e0f7f8b386927a554f3507938e8fc5e62\",\"version\":\"1.717.11\",\"publicationDate\":\"2026-12-21T22:11:57.741Z\",\"releaseId\":\"491940282\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:50fcc68e0f7f8b386927a554f3507938e8fc5e62\",\"sourceSha\":\"50fcc68e0f7f8b386927a554f3507938e8fc5e62\",\"version\":\"1.717.11\",\"publicationDate\":\"2026-12-21T22:11:57.741Z\",\"releaseId\":\"491940282\",\"releaseCommitSha\":\"c808ed64ebcf4fb553b5e7fb3ea29fce1c00686f\"} -->"
+  },
+  {
     "tag_name": "v1.717.9",
     "prerelease": true,
     "published_at": "2026-12-21T21:29:50Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-16T01:52:46Z",
     "body": "See the assets to download this desktop release.\n\nA teammate's Orchestrator on a shared machine now hears about its workers' pull requests by itself: opened, checks, reviews, judge verdicts, ready to merge and merged reach its inbox and wake it, as on its owner's own machine. They can arrive late while none of the teammate's windows is connected.\n\n<!-- terminal-release-run: 49694986486 -->\n<!-- terminal-delivery: {\"key\":\"batch:eabb6c48bdb30aad97e00a14a382e1cade92d31e\",\"sourceSha\":\"eabb6c48bdb30aad97e00a14a382e1cade92d31e\",\"version\":\"1.696.3\",\"publicationDate\":\"2026-12-16T01:42:27.782Z\",\"releaseId\":\"484139352\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:eabb6c48bdb30aad97e00a14a382e1cade92d31e\",\"sourceSha\":\"eabb6c48bdb30aad97e00a14a382e1cade92d31e\",\"version\":\"1.696.3\",\"publicationDate\":\"2026-12-16T01:42:27.782Z\",\"releaseId\":\"484139352\",\"releaseCommitSha\":\"1d79c9d53c0e254f2cb59d5e0fcce9060f7fb029\"} -->"
-  },
-  {
-    "tag_name": "v1.696.2",
-    "prerelease": true,
-    "published_at": "2026-12-16T01:35:07Z",
-    "body": "See the assets to download this desktop release.\n\nThe Orchestrator composer's model chip now shows a small Weekly usage table on hover: one line per subscription, with the phases using it, its percent and when it resets. The card no longer lists models, emails or machine names (the model menu still shows the models), and it shows an \"Updated\" line only when the reading is old.\n\n<!-- terminal-release-run: 49692356504 -->\n<!-- terminal-delivery: {\"key\":\"batch:82a983403ffae46e439c3e63f4f4944c002d3bb1\",\"sourceSha\":\"82a983403ffae46e439c3e63f4f4944c002d3bb1\",\"version\":\"1.696.2\",\"publicationDate\":\"2026-12-16T01:25:17.740Z\",\"releaseId\":\"484126187\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:82a983403ffae46e439c3e63f4f4944c002d3bb1\",\"sourceSha\":\"82a983403ffae46e439c3e63f4f4944c002d3bb1\",\"version\":\"1.696.2\",\"publicationDate\":\"2026-12-16T01:25:17.740Z\",\"releaseId\":\"484126187\",\"releaseCommitSha\":\"b0c7a77a414e3dcf0dff00b4800592e52f44cc1a\"} -->"
   }
 ]
