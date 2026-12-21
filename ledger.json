@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "4786d1f713b45a72ae5fa6207bf8ebfbc3aa6d2e",
+  "cursorSha": "db9028778808d366a302963fd43ace59e34db602",
   "highWaterVersion": "1.717.5",
   "rows": [
     {
@@ -259840,6 +259840,13 @@
       "sourceSha": "4786d1f713b45a72ae5fa6207bf8ebfbc3aa6d2e",
       "sourcePackageVersion": "1.717.5",
       "intentIds": []
+    },
+    {
+      "sourceSha": "db9028778808d366a302963fd43ace59e34db602",
+      "sourcePackageVersion": "1.717.5",
+      "intentIds": [
+        "machines-fold-leftover-urls:bb80047af5adaf41fc5f1b2e876d236bef77178aea86bcb0c98d15076ec54991"
+      ]
     }
   ],
   "intents": [
@@ -279578,6 +279585,14 @@
       "summary": "Switching between New chat and a conversation is faster when your Threads list is long. Background updates also do less work on unchanged rows.",
       "sourceSha": "27e1883f13408e360e9bba5087da0e5b8e6642f0",
       "identity": "lighter-chat-switches:6a0754095e807a28ceb6c28af87b161c54f2d84f773f5dde54c8ea3956dd6efa"
+    },
+    {
+      "id": "machines-fold-leftover-urls",
+      "digest": "bb80047af5adaf41fc5f1b2e876d236bef77178aea86bcb0c98d15076ec54991",
+      "type": "patch",
+      "summary": "The Machines menu no longer lists leftover Remote Access URLs of old registrations as ordinary rows: an offline one folds under Older machines with \"Offline since <date>\" or \"Not seen recently\", and every URL of a computer the list groups shows as that computer's one row.",
+      "sourceSha": "db9028778808d366a302963fd43ace59e34db602",
+      "identity": "machines-fold-leftover-urls:bb80047af5adaf41fc5f1b2e876d236bef77178aea86bcb0c98d15076ec54991"
     }
   ],
   "consumedIntentIds": [
