@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "3b2579cfe09884d5d574707575da429d7a436e19",
+  "cursorSha": "27e1883f13408e360e9bba5087da0e5b8e6642f0",
   "highWaterVersion": "1.717.4",
   "rows": [
     {
@@ -259623,6 +259623,13 @@
       "sourceSha": "3b2579cfe09884d5d574707575da429d7a436e19",
       "sourcePackageVersion": "1.717.4",
       "intentIds": []
+    },
+    {
+      "sourceSha": "27e1883f13408e360e9bba5087da0e5b8e6642f0",
+      "sourcePackageVersion": "1.717.4",
+      "intentIds": [
+        "lighter-chat-switches:6a0754095e807a28ceb6c28af87b161c54f2d84f773f5dde54c8ea3956dd6efa"
+      ]
     }
   ],
   "intents": [
@@ -279353,6 +279360,14 @@
       "summary": "An old Flow Map link opens your dashboard, like any other address that no longer exists.",
       "sourceSha": "569751eed7ca24122b1d8c3a2813a5d8833f6fa6",
       "identity": "retire-flow-map-app-link:bae3e320bd1c7de015adc13df91e7e3bcca95408f90e030c622144a5ce6d6250"
+    },
+    {
+      "id": "lighter-chat-switches",
+      "digest": "6a0754095e807a28ceb6c28af87b161c54f2d84f773f5dde54c8ea3956dd6efa",
+      "type": "patch",
+      "summary": "Switching between New chat and a conversation is faster when your Threads list is long. Background updates also do less work on unchanged rows.",
+      "sourceSha": "27e1883f13408e360e9bba5087da0e5b8e6642f0",
+      "identity": "lighter-chat-switches:6a0754095e807a28ceb6c28af87b161c54f2d84f773f5dde54c8ea3956dd6efa"
     }
   ],
   "consumedIntentIds": [
