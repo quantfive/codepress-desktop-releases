@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "3dd8f051941159ae3c9d969acb3bf65556826fd0",
+  "cursorSha": "1dc4e85411f2dad34a20962530a0aaae8a11ae1b",
   "highWaterVersion": "1.717.11",
   "rows": [
     {
@@ -260407,6 +260407,13 @@
       "sourceSha": "3dd8f051941159ae3c9d969acb3bf65556826fd0",
       "sourcePackageVersion": "1.717.9",
       "intentIds": []
+    },
+    {
+      "sourceSha": "1dc4e85411f2dad34a20962530a0aaae8a11ae1b",
+      "sourcePackageVersion": "1.717.9",
+      "intentIds": [
+        "teammate-landed-resume:7c5dcdc7c703b113c4601e4455aead679b0dcf0499c33d86a67fa3d5fb1dd040"
+      ]
     }
   ],
   "intents": [
@@ -280201,6 +280208,14 @@
       "summary": "New chats default to Claude Sonnet 5.6 and new Orchestrators to Opus 5.6 when nothing is saved. Opus 5.5 (with Fast mode) and Sonnet 5.5 stay selectable, and saved 5.5 choices stay on 5.5.",
       "sourceSha": "50fcc68e0f7f8b386927a554f3507938e8fc5e62",
       "identity": "claude-5-6-defaults:df74557651766cd10129393c533a4130415b6f3d8212c28c97a607289b5c746d"
+    },
+    {
+      "id": "teammate-landed-resume",
+      "digest": "7c5dcdc7c703b113c4601e4455aead679b0dcf0499c33d86a67fa3d5fb1dd040",
+      "type": "patch",
+      "summary": "Messaging a landed project on a shared machine restarts its Orchestrator on the same conversation instead of asking to start it again.",
+      "sourceSha": "1dc4e85411f2dad34a20962530a0aaae8a11ae1b",
+      "identity": "teammate-landed-resume:7c5dcdc7c703b113c4601e4455aead679b0dcf0499c33d86a67fa3d5fb1dd040"
     }
   ],
   "consumedIntentIds": [
