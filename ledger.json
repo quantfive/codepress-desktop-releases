@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "ab3400961af024c13e659da27c2f9bcb45e78c33",
+  "cursorSha": "c8dcde4c8fc700af7fbfe5584486471eb3e482d0",
   "highWaterVersion": "1.717.13",
   "rows": [
     {
@@ -260576,6 +260576,13 @@
       "intentIds": [
         "claude-5-6-context-window:e6a7fced8f40609244b307caf0155296ac0cb0a75183569cd577ba403957ed19"
       ]
+    },
+    {
+      "sourceSha": "c8dcde4c8fc700af7fbfe5584486471eb3e482d0",
+      "sourcePackageVersion": "1.717.12",
+      "intentIds": [
+        "picker-5-5-at-bottom:238c0953742eb3a38dd1943648225c9ea1839078854df89166c902356bf27dd6"
+      ]
     }
   ],
   "intents": [
@@ -280386,6 +280393,14 @@
       "summary": "Opus 5.6 and Sonnet 5.6 use their full 1M-token context: compaction windows above 200,000 tokens and the 400,000 default now apply to them.",
       "sourceSha": "ab3400961af024c13e659da27c2f9bcb45e78c33",
       "identity": "claude-5-6-context-window:e6a7fced8f40609244b307caf0155296ac0cb0a75183569cd577ba403957ed19"
+    },
+    {
+      "id": "picker-5-5-at-bottom",
+      "digest": "238c0953742eb3a38dd1943648225c9ea1839078854df89166c902356bf27dd6",
+      "type": "patch",
+      "summary": "The model picker lists Opus 5.6 and Sonnet 5.6 first; Opus 5.5 and Sonnet 5.5 move to the bottom of the Claude models.",
+      "sourceSha": "c8dcde4c8fc700af7fbfe5584486471eb3e482d0",
+      "identity": "picker-5-5-at-bottom:238c0953742eb3a38dd1943648225c9ea1839078854df89166c902356bf27dd6"
     }
   ],
   "consumedIntentIds": [
