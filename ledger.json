@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "1164525561bfc76adfbd5025749475dae6bfdc23",
+  "cursorSha": "09fa8618600e72885ea0bd25afeb9a329bce1b8b",
   "highWaterVersion": "1.717.0",
   "rows": [
     {
@@ -259145,6 +259145,13 @@
       "sourceSha": "1164525561bfc76adfbd5025749475dae6bfdc23",
       "sourcePackageVersion": "1.717.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "09fa8618600e72885ea0bd25afeb9a329bce1b8b",
+      "sourcePackageVersion": "1.717.0",
+      "intentIds": [
+        "faster-new-chat-folder-hints:6c4e2fd1233f8981217e361c1c475d03f951b65338e3127f46130089b4eb316e"
+      ]
     }
   ],
   "intents": [
@@ -278843,6 +278850,14 @@
       "summary": "Moving an Orchestrator project to another machine no longer fails because one worker can't move. A worker whose agent wandered into a scratch checkout or a detached HEAD moves as stopped from its own worktree, and a handoff claim left by an earlier move is released. A worker that still can't move is set aside: it stays on this machine, stopped, with its worktree, branch and uncommitted files. The Move dialog and the handoff status name each repaired or set-aside worker, with why and its next step. A Claude worker that changed into a subfolder is no longer refused because its transcript is filed under the folder it started in.",
       "sourceSha": "cce71158804b4ea2a4def2ccba2838c5751adb41",
       "identity": "handoff-per-worker-resilience:66adcbe16f82ee98632248a62f1ba0daec3e557562a6d39c5b3b183f9c252983"
+    },
+    {
+      "id": "faster-new-chat-folder-hints",
+      "digest": "6c4e2fd1233f8981217e361c1c475d03f951b65338e3127f46130089b4eb316e",
+      "type": "patch",
+      "summary": "New chat opens faster and does less work while you type, especially when your Threads list is long.",
+      "sourceSha": "09fa8618600e72885ea0bd25afeb9a329bce1b8b",
+      "identity": "faster-new-chat-folder-hints:6c4e2fd1233f8981217e361c1c475d03f951b65338e3127f46130089b4eb316e"
     }
   ],
   "consumedIntentIds": [
