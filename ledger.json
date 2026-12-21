@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "b4a0b0ffe56aaada0109223b06ba71a1d5e6c8c4",
+  "cursorSha": "18886183d4563fe48f9bac2608022d5634a68f36",
   "highWaterVersion": "1.717.8",
   "rows": [
     {
@@ -260121,6 +260121,23 @@
       "sourceSha": "b4a0b0ffe56aaada0109223b06ba71a1d5e6c8c4",
       "sourcePackageVersion": "1.717.8",
       "intentIds": []
+    },
+    {
+      "sourceSha": "4ae8764f240342345bbb23253081a397b79640e6",
+      "sourcePackageVersion": "1.717.8",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "7a1c65758314d554d99217a421a9ea46769eb096",
+      "sourcePackageVersion": "1.717.8",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "18886183d4563fe48f9bac2608022d5634a68f36",
+      "sourcePackageVersion": "1.717.8",
+      "intentIds": [
+        "anthropic-sdk-0-3-354:7a679ee31c12be6853bb899d6524bdafd6b2cbb08d3b99cdde633ae96cf8616c"
+      ]
     }
   ],
   "intents": [
@@ -279883,6 +279900,14 @@
       "summary": "Synced projects: a busy project's saved thread on other machines no longer falls hours behind. Saved state, thread pages, turns and reply acknowledgements now send without waiting behind worker checkpoint pushes and transcript uploads. Only each worker's newest queued checkpoint is pushed, and a checkpoint push that hangs ends at its timeout and is retried.",
       "sourceSha": "ad686456596a7f481f0e38fc281ff0b7f85bc934",
       "identity": "home-thread-copy-current:fb18e6ebabea98b616622e59c58d73a563c213e694fa8e8fd0590cb1c2a4d39d"
+    },
+    {
+      "id": "anthropic-sdk-0-3-354",
+      "digest": "7a679ee31c12be6853bb899d6524bdafd6b2cbb08d3b99cdde633ae96cf8616c",
+      "type": "patch",
+      "summary": "Update the Claude Agent SDK to 0.3.354.",
+      "sourceSha": "18886183d4563fe48f9bac2608022d5634a68f36",
+      "identity": "anthropic-sdk-0-3-354:7a679ee31c12be6853bb899d6524bdafd6b2cbb08d3b99cdde633ae96cf8616c"
     }
   ],
   "consumedIntentIds": [
