@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "8a41ad6254c3da1136d015d958de24e8efc6dad3",
-  "highWaterVersion": "1.717.7",
+  "highWaterVersion": "1.717.8",
   "rows": [
     {
       "schemaVersion": 1,
@@ -139525,6 +139525,49 @@
           "runId": "50885945753",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:8a41ad6254c3da1136d015d958de24e8efc6dad3",
+      "kind": "main",
+      "sequence": 3224,
+      "sourceSha": "8a41ad6254c3da1136d015d958de24e8efc6dad3",
+      "sourcePackageVersion": "1.717.7",
+      "version": "1.717.8",
+      "batch": {
+        "intentIds": [
+          "home-thread-copy-current:fb18e6ebabea98b616622e59c58d73a563c213e694fa8e8fd0590cb1c2a4d39d"
+        ],
+        "notesIntentIds": [
+          "home-thread-copy-current:fb18e6ebabea98b616622e59c58d73a563c213e694fa8e8fd0590cb1c2a4d39d"
+        ],
+        "throughSourceSha": "8a41ad6254c3da1136d015d958de24e8efc6dad3",
+        "previousThroughSourceSha": "579ff6306b220ec16fa47cdbf982f4cc881d68c2",
+        "baselineVersion": "1.717.7",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-21T20:19:36.816Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "50890059433",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-22T20:19:23.177Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -282256,7 +282299,8 @@
     "retire-flow-map-app-link:bae3e320bd1c7de015adc13df91e7e3bcca95408f90e030c622144a5ce6d6250",
     "lighter-chat-switches:6a0754095e807a28ceb6c28af87b161c54f2d84f773f5dde54c8ea3956dd6efa",
     "machines-fold-leftover-urls:bb80047af5adaf41fc5f1b2e876d236bef77178aea86bcb0c98d15076ec54991",
-    "viewer-newest-window:970620c1b5bde1a3f4b080688607dd3bcbf8bc53cd48cdcd1ff878f48f036931"
+    "viewer-newest-window:970620c1b5bde1a3f4b080688607dd3bcbf8bc53cd48cdcd1ff878f48f036931",
+    "home-thread-copy-current:fb18e6ebabea98b616622e59c58d73a563c213e694fa8e8fd0590cb1c2a4d39d"
   ],
-  "consumedThroughSha": "579ff6306b220ec16fa47cdbf982f4cc881d68c2"
+  "consumedThroughSha": "8a41ad6254c3da1136d015d958de24e8efc6dad3"
 }
