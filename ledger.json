@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "56b183da21722a11eee2f5bde5820addf197b3ca",
+  "cursorSha": "41ecf40defc00abd137378529a3384fceba4e582",
   "highWaterVersion": "1.715.0",
   "rows": [
     {
@@ -258261,6 +258261,38 @@
       "sourceSha": "56b183da21722a11eee2f5bde5820addf197b3ca",
       "sourcePackageVersion": "1.715.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "725503dd46f97f75792cccf7b07df3d40837a6f3",
+      "sourcePackageVersion": "1.715.0",
+      "intentIds": [
+        "auto-preset-survives-restart:9ae75a92696216688df092a1aa9ef1bc3ceface11f66b2b118be03ecd2c32315"
+      ]
+    },
+    {
+      "sourceSha": "94487ac753d9a2d2ee32ac4b3721fce2ddb1fce2",
+      "sourcePackageVersion": "1.715.0",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "b9700f9faeecc05057e757127bd1577394d04609",
+      "sourcePackageVersion": "1.715.0",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "8711f277be301d0874f08b873a6ca2e5b54fd4af",
+      "sourcePackageVersion": "1.715.0",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "2ca6960e58877398109ee8a76a0b89394b84e855",
+      "sourcePackageVersion": "1.715.0",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "41ecf40defc00abd137378529a3384fceba4e582",
+      "sourcePackageVersion": "1.715.0",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -277895,6 +277927,14 @@
       "summary": "Settings: Personal now lists Agents, with Agent accounts, Models & automation and Orchestrator as its tabs. Audit log is a tab of Members & teams, and App email a tab of Integrations. Old links and searches for those pages open the matching tab. Settings groups no longer fold: every group is listed open under a plain heading, and Automations keeps its waiting count and running dot.",
       "sourceSha": "1f693e18577b196480ec98e74fbba8ee75b44e77",
       "identity": "settings-agents-tabs-groups-open:d05f47160db379eaf44e15e6bda9d69ce03e5ea483e964d5454663f3445e4015"
+    },
+    {
+      "id": "auto-preset-survives-restart",
+      "digest": "9ae75a92696216688df092a1aa9ef1bc3ceface11f66b2b118be03ecd2c32315",
+      "type": "patch",
+      "summary": "New chat keeps an Auto preset after CodePress App restarts for an update. The window waits until its server has accepted it before asking where Auto would run, a check that could not be made no longer reads as \"Auto is unavailable.\", and the remembered preset waits up to 15 seconds for Auto's answer.",
+      "sourceSha": "725503dd46f97f75792cccf7b07df3d40837a6f3",
+      "identity": "auto-preset-survives-restart:9ae75a92696216688df092a1aa9ef1bc3ceface11f66b2b118be03ecd2c32315"
     }
   ],
   "consumedIntentIds": [
