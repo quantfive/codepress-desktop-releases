@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "e5d4b036d1936e156e118b69530d13d2076dac1e",
-  "highWaterVersion": "1.720.0",
+  "highWaterVersion": "1.720.1",
   "rows": [
     {
       "schemaVersion": 1,
@@ -141528,6 +141528,53 @@
           "runId": "51110441416",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:e5d4b036d1936e156e118b69530d13d2076dac1e",
+      "kind": "main",
+      "sequence": 3260,
+      "sourceSha": "e5d4b036d1936e156e118b69530d13d2076dac1e",
+      "sourcePackageVersion": "1.719.1",
+      "version": "1.720.1",
+      "batch": {
+        "intentIds": [
+          "project-move-recovers-itself:d252c66917a24fce1e170496f6dd8132ccfe62ff4e69f34b4e00de90e6a84f81",
+          "capacity-runner-symlinked-folder:cb6994ccdf5b650d4d7e03dce1e723a14d5dfe97af3f0326d3cee1a549ccb52f",
+          "conversation-true-account:3aefb632ef0be6cdf3cc76abe56f5464741ac0528d550b935f4049e760dbd1c5"
+        ],
+        "notesIntentIds": [
+          "project-move-recovers-itself:d252c66917a24fce1e170496f6dd8132ccfe62ff4e69f34b4e00de90e6a84f81",
+          "capacity-runner-symlinked-folder:cb6994ccdf5b650d4d7e03dce1e723a14d5dfe97af3f0326d3cee1a549ccb52f",
+          "conversation-true-account:3aefb632ef0be6cdf3cc76abe56f5464741ac0528d550b935f4049e760dbd1c5"
+        ],
+        "throughSourceSha": "e5d4b036d1936e156e118b69530d13d2076dac1e",
+        "previousThroughSourceSha": "8362a84fadfb1213bba7a50bf9af7176af7e19ac",
+        "baselineVersion": "1.720.0",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-22T16:55:12.966Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51115531571",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-23T16:54:55.288Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -286359,7 +286406,10 @@
     "stand-down-retry-after-stop:a0fe454e38217aa6b861d1d2c6a9fb4e1266b47fba095401e38ab8aa6cb459cb",
     "projects-follow-picked-instructions:e0b7fd7a8d10a98b271a7929dd4d6252647564fe97521a4031ecc6e6aac07bb3",
     "canvas-page-text-size-iphone:d19e5da6a64058886b7781081d07c0c3e48d0195dfe0a02048f4baa5521109e3",
-    "live-model-catalog-app:62d8ff20ad7fce49ce81b22b6f353ce110d65d841d4dd792bcf6697f359b2c02"
+    "live-model-catalog-app:62d8ff20ad7fce49ce81b22b6f353ce110d65d841d4dd792bcf6697f359b2c02",
+    "project-move-recovers-itself:d252c66917a24fce1e170496f6dd8132ccfe62ff4e69f34b4e00de90e6a84f81",
+    "capacity-runner-symlinked-folder:cb6994ccdf5b650d4d7e03dce1e723a14d5dfe97af3f0326d3cee1a549ccb52f",
+    "conversation-true-account:3aefb632ef0be6cdf3cc76abe56f5464741ac0528d550b935f4049e760dbd1c5"
   ],
-  "consumedThroughSha": "8362a84fadfb1213bba7a50bf9af7176af7e19ac"
+  "consumedThroughSha": "e5d4b036d1936e156e118b69530d13d2076dac1e"
 }
