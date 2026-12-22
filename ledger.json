@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "07ce1d276abe8601f8a2b1a07cc1b4def869452e",
+  "cursorSha": "daf680e828a03bf0e115d75b274caf5f82aa608e",
   "highWaterVersion": "1.718.2",
   "rows": [
     {
@@ -263191,6 +263191,13 @@
       "sourceSha": "07ce1d276abe8601f8a2b1a07cc1b4def869452e",
       "sourcePackageVersion": "1.718.2",
       "intentIds": []
+    },
+    {
+      "sourceSha": "daf680e828a03bf0e115d75b274caf5f82aa608e",
+      "sourcePackageVersion": "1.718.2",
+      "intentIds": [
+        "window-memory-left-chats:cf92844f989f895a6938663142ff3b4c81acc942e112e9de3859d613f91047fb"
+      ]
     }
   ],
   "intents": [
@@ -283217,6 +283224,14 @@
       "summary": "Moving an Orchestrator project to another of your machines now brings along the unpushed work of workers that had already stopped. Each arrives stopped, with its branch and uncommitted files, ready to relaunch there. When that work can't go along, the thread says which machine, folder and branch it is in. It also names unpushed commits a worker left on an earlier branch, and any process the move had to stop for a worker whose tab was closed.",
       "sourceSha": "1dfbef63888a58ee2ce2e80d2cf4fbddc5fe6b92",
       "identity": "move-carries-stopped-work:7c310f094a62ef35d054c1a2b3f004886ae09e2a5c71997b4d3515c200c85265"
+    },
+    {
+      "id": "window-memory-left-chats",
+      "digest": "cf92844f989f895a6938663142ff3b4c81acc942e112e9de3859d613f91047fb",
+      "type": "patch",
+      "summary": "CodePress App now lets go of chats after you leave them, so the window no longer grows by gigabytes over a day of moving between chats.",
+      "sourceSha": "daf680e828a03bf0e115d75b274caf5f82aa608e",
+      "identity": "window-memory-left-chats:cf92844f989f895a6938663142ff3b4c81acc942e112e9de3859d613f91047fb"
     }
   ],
   "consumedIntentIds": [
