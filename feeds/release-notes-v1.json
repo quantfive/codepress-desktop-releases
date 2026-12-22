@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.720.1",
+    "prerelease": true,
+    "published_at": "2026-12-22T17:07:34Z",
+    "body": "See the assets to download this desktop release.\n\nA project move that fails after its Orchestrator was stopped now tries once more, then brings the project back to where it was. The thread says why it failed, and the Orchestrator is woken with the reason. If the other machine might already have the project, it stays locked and the thread says so. An Orchestrator that moves its own project is also told when the move fails before it starts.\n\nThe machine capacity runner CodePress App ships now runs the command it was given when it is started through a symlinked folder, instead of exiting at once having run nothing.\n\nMoving a project, chat or session to another machine now names the account the conversation really ran on, so it keeps its prompt cache more often after you switch accounts. An Orchestrator's conversation is also found after an app restart, and restored first when storage clean-up had archived it.\n\n<!-- terminal-release-run: 51115531571 -->\n<!-- terminal-delivery: {\"key\":\"batch:e5d4b036d1936e156e118b69530d13d2076dac1e\",\"sourceSha\":\"e5d4b036d1936e156e118b69530d13d2076dac1e\",\"version\":\"1.720.1\",\"publicationDate\":\"2026-12-22T16:55:12.966Z\",\"releaseId\":\"493210383\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:e5d4b036d1936e156e118b69530d13d2076dac1e\",\"sourceSha\":\"e5d4b036d1936e156e118b69530d13d2076dac1e\",\"version\":\"1.720.1\",\"publicationDate\":\"2026-12-22T16:55:12.966Z\",\"releaseId\":\"493210383\",\"releaseCommitSha\":\"b62007db3cf644e22334b4a2040aaaeae97489d0\"} -->"
+  },
+  {
     "tag_name": "v1.720.0",
     "prerelease": true,
     "published_at": "2026-12-22T16:45:23Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-17T03:02:30Z",
     "body": "See the assets to download this desktop release.\n\nA local Orchestrator with no repository of its own now opens on the saved instructions of the GitHub repository its first message links, such as a pull request, so that repository's rules apply from the first turn.\n\nAdd an Instruction sets page, opened from Settings → Orchestrator: browse and search every Orchestrator instruction set in your organization, create one, edit or delete your own, duplicate anyone's, and save a repository's instructions as a new set.\n\nApp template installs: for organizations with browser compute turned on, the App page now works out the new packages' lockfile in the open window, showing \"Resolving dependencies in this browser…\" on the lock step, so no server build job is needed for it. If the window can't finish, or closes, the server makes the lockfile as before.\n\n<!-- terminal-release-run: 49962213012 -->\n<!-- terminal-delivery: {\"key\":\"batch:5be83e92872d5a8afbb8c350dfff59ead9a22147\",\"sourceSha\":\"5be83e92872d5a8afbb8c350dfff59ead9a22147\",\"version\":\"1.705.0\",\"publicationDate\":\"2026-12-17T02:48:21.174Z\",\"releaseId\":\"485763018\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:5be83e92872d5a8afbb8c350dfff59ead9a22147\",\"sourceSha\":\"5be83e92872d5a8afbb8c350dfff59ead9a22147\",\"version\":\"1.705.0\",\"publicationDate\":\"2026-12-17T02:48:21.174Z\",\"releaseId\":\"485763018\",\"releaseCommitSha\":\"d35ab682c57c174c9898bc3cc81d1f74a862fc68\"} -->"
-  },
-  {
-    "tag_name": "v1.704.4",
-    "prerelease": true,
-    "published_at": "2026-12-17T02:37:34Z",
-    "body": "See the assets to download this desktop release.\n\nA running Orchestrator now picks up repository instructions that change while it works. When a work item names a repository with its own saved instructions, or the saved instructions are edited, the Orchestrator receives the changed sections once instead of waiting for its next start.\n\n<!-- terminal-release-run: 49959126434 -->\n<!-- terminal-delivery: {\"key\":\"batch:4977135bc98d8348fd0858aea8d869ae279582be\",\"sourceSha\":\"4977135bc98d8348fd0858aea8d869ae279582be\",\"version\":\"1.704.4\",\"publicationDate\":\"2026-12-17T02:26:34.917Z\",\"releaseId\":\"485744987\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:4977135bc98d8348fd0858aea8d869ae279582be\",\"sourceSha\":\"4977135bc98d8348fd0858aea8d869ae279582be\",\"version\":\"1.704.4\",\"publicationDate\":\"2026-12-17T02:26:34.917Z\",\"releaseId\":\"485744987\",\"releaseCommitSha\":\"9c5dcf9db06f62d669e80800a588945365d6253c\"} -->"
   }
 ]
