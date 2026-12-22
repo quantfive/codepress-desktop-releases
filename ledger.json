@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "b05be691e9b38d30bea18eb1acfb217a2bf5bd5f",
+  "cursorSha": "26b83770c8ea6aa71313751a0ce346b0db81303f",
   "highWaterVersion": "1.722.0",
   "rows": [
     {
@@ -264851,6 +264851,13 @@
       "sourceSha": "b05be691e9b38d30bea18eb1acfb217a2bf5bd5f",
       "sourcePackageVersion": "1.721.7",
       "intentIds": []
+    },
+    {
+      "sourceSha": "26b83770c8ea6aa71313751a0ce346b0db81303f",
+      "sourcePackageVersion": "1.721.7",
+      "intentIds": [
+        "quiet-redraws-new-chat-typing:c7f1d3066e9bdfc1ca1666bf943a755549850f9efed82e6d8a9c9fa84a1a583b"
+      ]
     }
   ],
   "intents": [
@@ -285037,6 +285044,14 @@
       "summary": "Orchestrator projects can run a workflow, for organizations with custom orchestration passes on: each step is started in order, handed off with a verdict, repeated when it is sent back, and approved by you where the workflow asks. A pull request whose steps have not passed can be merged only by you. No screen starts such a project yet.",
       "sourceSha": "f507d178e56262ca2f47a2e5d0badd33937603df",
       "identity": "orchestrator-workflow-steps:e1e1548f02b930df8370998d4a1d0c4d465f5799f338ade17d54bb3bdbc57f0f"
+    },
+    {
+      "id": "quiet-redraws-new-chat-typing",
+      "digest": "c7f1d3066e9bdfc1ca1666bf943a755549850f9efed82e6d8a9c9fa84a1a583b",
+      "type": "patch",
+      "summary": "Typing in New chat stays quick while many chats are working. The chat list, its badge and the chat behind New chat no longer redraw for changes they do not show.",
+      "sourceSha": "26b83770c8ea6aa71313751a0ce346b0db81303f",
+      "identity": "quiet-redraws-new-chat-typing:c7f1d3066e9bdfc1ca1666bf943a755549850f9efed82e6d8a9c9fa84a1a583b"
     }
   ],
   "consumedIntentIds": [
