@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "a5368a5d1b122a16db1c89bdab1319550fa33519",
-  "highWaterVersion": "1.717.16",
+  "highWaterVersion": "1.717.17",
   "rows": [
     {
       "schemaVersion": 1,
@@ -140017,6 +140017,49 @@
           "runId": "50963308692",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:a5368a5d1b122a16db1c89bdab1319550fa33519",
+      "kind": "main",
+      "sequence": 3233,
+      "sourceSha": "a5368a5d1b122a16db1c89bdab1319550fa33519",
+      "sourcePackageVersion": "1.717.15",
+      "version": "1.717.17",
+      "batch": {
+        "intentIds": [
+          "narrow-data-folder-watch:de0871bb0b8945d53145b57fd619f4c97439d8f499ba07e281b4474b4d58d930"
+        ],
+        "notesIntentIds": [
+          "narrow-data-folder-watch:de0871bb0b8945d53145b57fd619f4c97439d8f499ba07e281b4474b4d58d930"
+        ],
+        "throughSourceSha": "a5368a5d1b122a16db1c89bdab1319550fa33519",
+        "previousThroughSourceSha": "796ae4debd26076a4c2b001c9a6948d8f8cb4677",
+        "baselineVersion": "1.717.16",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-22T03:51:47.194Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "50966488822",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-23T03:51:35.684Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -283302,7 +283345,8 @@
     "teammate-landed-resume:7c5dcdc7c703b113c4601e4455aead679b0dcf0499c33d86a67fa3d5fb1dd040",
     "claude-5-6-context-window:e6a7fced8f40609244b307caf0155296ac0cb0a75183569cd577ba403957ed19",
     "picker-5-5-at-bottom:238c0953742eb3a38dd1943648225c9ea1839078854df89166c902356bf27dd6",
-    "quiet-worker-cleanup-notes:69b155984cc16b2bc6911c787ef676c49ae0b67c0c6b5294fe4785a38ef7fb21"
+    "quiet-worker-cleanup-notes:69b155984cc16b2bc6911c787ef676c49ae0b67c0c6b5294fe4785a38ef7fb21",
+    "narrow-data-folder-watch:de0871bb0b8945d53145b57fd619f4c97439d8f499ba07e281b4474b4d58d930"
   ],
-  "consumedThroughSha": "796ae4debd26076a4c2b001c9a6948d8f8cb4677"
+  "consumedThroughSha": "a5368a5d1b122a16db1c89bdab1319550fa33519"
 }
