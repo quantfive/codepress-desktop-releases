@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "1bd7203d867768457f58fc1a16eaf3bfa38d4343",
+  "cursorSha": "56d9acd8bead7bdfbee6e18ad2e240196acc0e7c",
   "highWaterVersion": "1.717.23",
   "rows": [
     {
@@ -261698,6 +261698,20 @@
       "sourceSha": "1bd7203d867768457f58fc1a16eaf3bfa38d4343",
       "sourcePackageVersion": "1.717.23",
       "intentIds": []
+    },
+    {
+      "sourceSha": "8ae91bf4f1bf9c4ceb11b1a1ac9294d88698bf17",
+      "sourcePackageVersion": "1.717.23",
+      "intentIds": [
+        "phone-canvas-state:a792e176ad3deefa477c09b48fdaeb6989a6af8b56a8dbd0d13fb048b16f2208"
+      ]
+    },
+    {
+      "sourceSha": "56d9acd8bead7bdfbee6e18ad2e240196acc0e7c",
+      "sourcePackageVersion": "1.717.23",
+      "intentIds": [
+        "app-opens-running-project:b605e9077e9a31ac92baa46b1fc4b7b7d2628df31fc295cf09aff7a815ad21df"
+      ]
     }
   ],
   "intents": [
@@ -281580,6 +281594,22 @@
       "summary": "Finished Codex workers' tabs now close on their own even when Codex exited before the app restarted. Their conversation is kept, and relaunching one continues it.",
       "sourceSha": "2e2b9a75e3fa6d228de80314526c62ea81d44503",
       "identity": "close-exited-codex-workers:d9833f0a6894175f710492853d149452d1eb0396fbb04b022df99e08b4a8ae4c"
+    },
+    {
+      "id": "phone-canvas-state",
+      "digest": "a792e176ad3deefa477c09b48fdaeb6989a6af8b56a8dbd0d13fb048b16f2208",
+      "type": "patch",
+      "summary": "Designs in the phone app's Terminal tab: when iOS or Android stops the view and it has to reload, the phone app now sends CodePress a short report of what the canvas was drawing: its zoom, how many designs, previews and live designs were open, and whether it was drawn for touch. It helps us find the cause. The report never includes design names or content.",
+      "sourceSha": "8ae91bf4f1bf9c4ceb11b1a1ac9294d88698bf17",
+      "identity": "phone-canvas-state:a792e176ad3deefa477c09b48fdaeb6989a6af8b56a8dbd0d13fb048b16f2208"
+    },
+    {
+      "id": "app-opens-running-project",
+      "digest": "b605e9077e9a31ac92baa46b1fc4b7b7d2628df31fc295cf09aff7a815ad21df",
+      "type": "patch",
+      "summary": "Opening an App from Apps now shows its running project. A project with a question waiting for you comes first, with the chat column open; otherwise the App opens on whichever chat or project was active last. A project shown in the chat column can now be collapsed from its own header, as a chat can.",
+      "sourceSha": "56d9acd8bead7bdfbee6e18ad2e240196acc0e7c",
+      "identity": "app-opens-running-project:b605e9077e9a31ac92baa46b1fc4b7b7d2628df31fc295cf09aff7a815ad21df"
     }
   ],
   "consumedIntentIds": [
