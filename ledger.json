@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "8420e6fc12dcb4643c3c02e4c0e2d7338cfdb7a8",
+  "cursorSha": "38fe8bb7ef5a86ecc6377b7db389ef4862580e41",
   "highWaterVersion": "1.719.1",
   "rows": [
     {
@@ -263522,6 +263522,23 @@
       "sourceSha": "8420e6fc12dcb4643c3c02e4c0e2d7338cfdb7a8",
       "sourcePackageVersion": "1.719.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "99e2671df1abf668b2da1aff5b1db632896805b5",
+      "sourcePackageVersion": "1.719.1",
+      "intentIds": [
+        "projects-follow-picked-instructions:e0b7fd7a8d10a98b271a7929dd4d6252647564fe97521a4031ecc6e6aac07bb3"
+      ]
+    },
+    {
+      "sourceSha": "96cf5fba2f3183b338fd23eb84255c6141ebfea9",
+      "sourcePackageVersion": "1.719.1",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "38fe8bb7ef5a86ecc6377b7db389ef4862580e41",
+      "sourcePackageVersion": "1.719.1",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -283572,6 +283589,14 @@
       "summary": "A project's stand-down no longer keeps retrying in the background after project sync has stopped. The stand-down picks up where it left off the next time project sync starts.",
       "sourceSha": "7d3fca2ab06bea42c5623067db17a4858c1cd7d8",
       "identity": "stand-down-retry-after-stop:a0fe454e38217aa6b861d1d2c6a9fb4e1266b47fba095401e38ab8aa6cb459cb"
+    },
+    {
+      "id": "projects-follow-picked-instructions",
+      "digest": "e0b7fd7a8d10a98b271a7929dd4d6252647564fe97521a4031ecc6e6aac07bb3",
+      "type": "patch",
+      "summary": "A project you start on picked instructions now follows them. When someone edits them, the Orchestrator gets the changed sections on its next turn, and messages and timing change too. If they are deleted or made private, the project keeps the last text it read and Project settings says so. Projects you started before this update keep the text they started with.",
+      "sourceSha": "99e2671df1abf668b2da1aff5b1db632896805b5",
+      "identity": "projects-follow-picked-instructions:e0b7fd7a8d10a98b271a7929dd4d6252647564fe97521a4031ecc6e6aac07bb3"
     }
   ],
   "consumedIntentIds": [
