@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "c9f9c40911aef193be959a2954956795333cd698",
-  "highWaterVersion": "1.717.29",
+  "highWaterVersion": "1.717.30",
   "rows": [
     {
       "schemaVersion": 1,
@@ -140759,6 +140759,49 @@
           "runId": "51043851680",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:c9f9c40911aef193be959a2954956795333cd698",
+      "kind": "main",
+      "sequence": 3246,
+      "sourceSha": "c9f9c40911aef193be959a2954956795333cd698",
+      "sourcePackageVersion": "1.717.29",
+      "version": "1.717.30",
+      "batch": {
+        "intentIds": [
+          "orchestrator-setup-failure-resumes:c9b434b750aa966885b879dc767d8d5dd60bc8d8444e2da8743a360a77715ed0"
+        ],
+        "notesIntentIds": [
+          "orchestrator-setup-failure-resumes:c9b434b750aa966885b879dc767d8d5dd60bc8d8444e2da8743a360a77715ed0"
+        ],
+        "throughSourceSha": "c9f9c40911aef193be959a2954956795333cd698",
+        "previousThroughSourceSha": "92aee2dc24587c5273bfd0f3f79de7d604048c5a",
+        "baselineVersion": "1.717.29",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-22T11:29:46.489Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51045797619",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-23T11:29:33.207Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -284765,7 +284808,8 @@
     "chat-updates-only-changing-reply:068e819a971447e75de5d8a7c1f48357754de2f5e9c255b7bbed8f1248233e9a",
     "move-keeps-late-worker-commits:6dad8ef5b7c219ce3abffd8fcfb73fee9e5ede68de77fb18cbf161cceb2dd9ce",
     "model-change-answers-new-message:30360a4992235b2695d6cdc9d816617340d7b45aff728881112ef6b70ae736b4",
-    "orchestrator-move-keeps-conversation:3cc8c40ed6558598497acb986b004ef383cc7bba94c38dc2cce05d22e22a9b1e"
+    "orchestrator-move-keeps-conversation:3cc8c40ed6558598497acb986b004ef383cc7bba94c38dc2cce05d22e22a9b1e",
+    "orchestrator-setup-failure-resumes:c9b434b750aa966885b879dc767d8d5dd60bc8d8444e2da8743a360a77715ed0"
   ],
-  "consumedThroughSha": "92aee2dc24587c5273bfd0f3f79de7d604048c5a"
+  "consumedThroughSha": "c9f9c40911aef193be959a2954956795333cd698"
 }
