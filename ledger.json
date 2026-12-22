@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "56d9acd8bead7bdfbee6e18ad2e240196acc0e7c",
+  "cursorSha": "17a4808df6bcb707ac74350ffc73a484b7162a03",
   "highWaterVersion": "1.717.24",
   "rows": [
     {
@@ -261761,6 +261761,18 @@
       "intentIds": [
         "app-opens-running-project:b605e9077e9a31ac92baa46b1fc4b7b7d2628df31fc295cf09aff7a815ad21df"
       ]
+    },
+    {
+      "sourceSha": "d65c22c93a4c202061a71f6e61fa4c7003740d2a",
+      "sourcePackageVersion": "1.717.23",
+      "intentIds": [
+        "name-what-blocks-the-window:a56ebc4a1d89e92f42ef90e3ac677dbe195367dee256db3fc589aaa79bad770f"
+      ]
+    },
+    {
+      "sourceSha": "17a4808df6bcb707ac74350ffc73a484b7162a03",
+      "sourcePackageVersion": "1.717.23",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -281659,6 +281671,14 @@
       "summary": "Opening an App from Apps now shows its running project. A project with a question waiting for you comes first, with the chat column open; otherwise the App opens on whichever chat or project was active last. A project shown in the chat column can now be collapsed from its own header, as a chat can.",
       "sourceSha": "56d9acd8bead7bdfbee6e18ad2e240196acc0e7c",
       "identity": "app-opens-running-project:b605e9077e9a31ac92baa46b1fc4b7b7d2628df31fc295cf09aff7a815ad21df"
+    },
+    {
+      "id": "name-what-blocks-the-window",
+      "digest": "a56ebc4a1d89e92f42ef90e3ac677dbe195367dee256db3fc589aaa79bad770f",
+      "type": "patch",
+      "summary": "When the window freezes, the local log now says what kind of work blocked it. On macOS, diagnostics can again read the window's memory and CPU, and can show what its main thread was doing.",
+      "sourceSha": "d65c22c93a4c202061a71f6e61fa4c7003740d2a",
+      "identity": "name-what-blocks-the-window:a56ebc4a1d89e92f42ef90e3ac677dbe195367dee256db3fc589aaa79bad770f"
     }
   ],
   "consumedIntentIds": [
