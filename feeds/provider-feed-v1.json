@@ -1,31 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T22:10:12.000Z",
+  "generatedAt": "2026-12-21T23:43:57.000Z",
   "catalog": [
-    {
-      "id": "claude-opus-5-5",
-      "label": "Opus 5.5",
-      "description": "Opus with Fast mode",
-      "provider": "anthropic",
-      "agentType": "claude",
-      "family": "opus",
-      "status": "active",
-      "supportedEffortLevels": ["low", "medium", "high", "xhigh", "max"],
-      "supportsFastMode": true,
-      "inputModalities": ["text", "image"],
-      "outputModalities": ["text"],
-      "prices": [
-        {
-          "effectiveFrom": "2026-09-07",
-          "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
-          "inputUsdPerMillion": 4,
-          "cacheReadUsdPerMillion": 0.2,
-          "cacheWriteUsdPerMillion": 5,
-          "cacheWrite1hUsdPerMillion": 8,
-          "outputUsdPerMillion": 20
-        }
-      ]
-    },
     {
       "id": "claude-opus-5",
       "label": "Opus 5",
@@ -77,38 +53,6 @@
           "cacheWriteUsdPerMillion": 6.25,
           "cacheWrite1hUsdPerMillion": 10,
           "outputUsdPerMillion": 25
-        }
-      ]
-    },
-    {
-      "id": "claude-sonnet-5-5",
-      "label": "Sonnet 5.5",
-      "description": "Previous Sonnet",
-      "provider": "anthropic",
-      "agentType": "claude",
-      "family": "sonnet",
-      "status": "active",
-      "supportedEffortLevels": ["low", "medium", "high", "xhigh", "max"],
-      "inputModalities": ["text", "image"],
-      "outputModalities": ["text"],
-      "prices": [
-        {
-          "effectiveFrom": "2026-09-07",
-          "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
-          "inputUsdPerMillion": 2,
-          "cacheReadUsdPerMillion": 0.2,
-          "cacheWriteUsdPerMillion": 2.5,
-          "cacheWrite1hUsdPerMillion": 4,
-          "outputUsdPerMillion": 10
-        },
-        {
-          "effectiveFrom": "2026-10-07",
-          "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
-          "inputUsdPerMillion": 2,
-          "cacheReadUsdPerMillion": 0.1,
-          "cacheWriteUsdPerMillion": 2.5,
-          "cacheWrite1hUsdPerMillion": 4,
-          "outputUsdPerMillion": 10
         }
       ]
     },
@@ -191,6 +135,62 @@
             "cacheWrite1hUsdPerMillion": 1,
             "outputUsdPerMillion": 2.5
           }
+        }
+      ]
+    },
+    {
+      "id": "claude-opus-5-5",
+      "label": "Opus 5.5",
+      "description": "Opus with Fast mode",
+      "provider": "anthropic",
+      "agentType": "claude",
+      "family": "opus",
+      "status": "active",
+      "supportedEffortLevels": ["low", "medium", "high", "xhigh", "max"],
+      "supportsFastMode": true,
+      "inputModalities": ["text", "image"],
+      "outputModalities": ["text"],
+      "prices": [
+        {
+          "effectiveFrom": "2026-09-07",
+          "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
+          "inputUsdPerMillion": 4,
+          "cacheReadUsdPerMillion": 0.2,
+          "cacheWriteUsdPerMillion": 5,
+          "cacheWrite1hUsdPerMillion": 8,
+          "outputUsdPerMillion": 20
+        }
+      ]
+    },
+    {
+      "id": "claude-sonnet-5-5",
+      "label": "Sonnet 5.5",
+      "description": "Previous Sonnet",
+      "provider": "anthropic",
+      "agentType": "claude",
+      "family": "sonnet",
+      "status": "active",
+      "supportedEffortLevels": ["low", "medium", "high", "xhigh", "max"],
+      "inputModalities": ["text", "image"],
+      "outputModalities": ["text"],
+      "prices": [
+        {
+          "effectiveFrom": "2026-09-07",
+          "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
+          "inputUsdPerMillion": 2,
+          "cacheReadUsdPerMillion": 0.2,
+          "cacheWriteUsdPerMillion": 2.5,
+          "cacheWrite1hUsdPerMillion": 4,
+          "outputUsdPerMillion": 10
+        },
+        {
+          "effectiveFrom": "2026-10-07",
+          "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
+          "inputUsdPerMillion": 2,
+          "cacheReadUsdPerMillion": 0.1,
+          "cacheWriteUsdPerMillion": 2.5,
+          "cacheWrite1hUsdPerMillion": 4,
+          "outputUsdPerMillion": 10
         }
       ]
     },
