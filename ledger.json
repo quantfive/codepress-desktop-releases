@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "6eee57c7c6c747ec860751cfce08c757167ab06d",
+  "cursorSha": "8362a84fadfb1213bba7a50bf9af7176af7e19ac",
   "highWaterVersion": "1.719.2",
   "rows": [
     {
@@ -263616,6 +263616,20 @@
       "sourceSha": "6eee57c7c6c747ec860751cfce08c757167ab06d",
       "sourcePackageVersion": "1.719.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "4e6a1c2746c0c74d7d25067d39a5093a3c15ecf9",
+      "sourcePackageVersion": "1.719.1",
+      "intentIds": [
+        "canvas-page-text-size-iphone:d19e5da6a64058886b7781081d07c0c3e48d0195dfe0a02048f4baa5521109e3"
+      ]
+    },
+    {
+      "sourceSha": "8362a84fadfb1213bba7a50bf9af7176af7e19ac",
+      "sourcePackageVersion": "1.719.1",
+      "intentIds": [
+        "live-model-catalog-app:62d8ff20ad7fce49ce81b22b6f353ce110d65d841d4dd792bcf6697f359b2c02"
+      ]
     }
   ],
   "intents": [
@@ -283674,6 +283688,22 @@
       "summary": "A project you start on picked instructions now follows them. When someone edits them, the Orchestrator gets the changed sections on its next turn, and messages and timing change too. If they are deleted or made private, the project keeps the last text it read and Project settings says so. Projects you started before this update keep the text they started with.",
       "sourceSha": "99e2671df1abf668b2da1aff5b1db632896805b5",
       "identity": "projects-follow-picked-instructions:e0b7fd7a8d10a98b271a7929dd4d6252647564fe97521a4031ecc6e6aac07bb3"
+    },
+    {
+      "id": "canvas-page-text-size-iphone",
+      "digest": "d19e5da6a64058886b7781081d07c0c3e48d0195dfe0a02048f4baa5521109e3",
+      "type": "patch",
+      "summary": "On an iPhone, text in a live canvas page is now drawn at its designed size and no longer grows when the page goes live. This applies to every canvas page and overrides a `-webkit-text-size-adjust` that the page sets on its own `html` or `body`. Typing in a rich text box on a page that is not live yet now works in Safari. On a touch layout, resting a mouse or trackpad pointer on a page makes it live.",
+      "sourceSha": "4e6a1c2746c0c74d7d25067d39a5093a3c15ecf9",
+      "identity": "canvas-page-text-size-iphone:d19e5da6a64058886b7781081d07c0c3e48d0195dfe0a02048f4baa5521109e3"
+    },
+    {
+      "id": "live-model-catalog-app",
+      "digest": "62d8ff20ad7fce49ce81b22b6f353ce110d65d841d4dd792bcf6697f359b2c02",
+      "type": "minor",
+      "summary": "New models arrive without an app update. CodePress App checks the model catalog every minute, and again when you start a model it doesn't know yet. A new Claude or Codex model runs when the app's Claude or Codex runtime is new enough; when it isn't, the app says what to update. Default models, replacements for retired models and usage prices follow the same catalog, and a price you set yourself still wins.",
+      "sourceSha": "8362a84fadfb1213bba7a50bf9af7176af7e19ac",
+      "identity": "live-model-catalog-app:62d8ff20ad7fce49ce81b22b6f353ce110d65d841d4dd792bcf6697f359b2c02"
     }
   ],
   "consumedIntentIds": [
