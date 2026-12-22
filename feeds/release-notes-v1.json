@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.717.16",
+    "prerelease": true,
+    "published_at": "2026-12-22T03:41:28Z",
+    "body": "See the assets to download this desktop release.\n\nOrchestrator threads and a project's \"Now\" line no longer show CodePress App's own notes about why it kept a finished worker's tab (for example \"Worker docs-1: dirty_worktree.\"). Notes that are already stored are hidden too, including for projects you do not have open.\n\n<!-- terminal-release-run: 50963308692 -->\n<!-- terminal-delivery: {\"key\":\"batch:796ae4debd26076a4c2b001c9a6948d8f8cb4677\",\"sourceSha\":\"796ae4debd26076a4c2b001c9a6948d8f8cb4677\",\"version\":\"1.717.16\",\"publicationDate\":\"2026-12-22T03:28:53.410Z\",\"releaseId\":\"492208667\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:796ae4debd26076a4c2b001c9a6948d8f8cb4677\",\"sourceSha\":\"796ae4debd26076a4c2b001c9a6948d8f8cb4677\",\"version\":\"1.717.16\",\"publicationDate\":\"2026-12-22T03:28:53.410Z\",\"releaseId\":\"492208667\",\"releaseCommitSha\":\"f27d5a746e7d2e5884ee8e327161985efa2c180a\"} -->"
+  },
+  {
     "tag_name": "v1.717.15",
     "prerelease": false,
     "published_at": "2026-12-22T02:09:47Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-16T03:19:48Z",
     "body": "See the assets to download this desktop release.\n\nA Claude Orchestrator on this machine can now use Computer Use (`computer_execute`, `computer_reset` and `desktop_osascript`) when Computer Use is on and the Orchestrator has agent tools. Before, the Orchestrator kept its conversation open between turns and lost these tools. Each turn, message sent during a turn, and background-task wake gets its own permission, which ends with that turn.\n\n<!-- terminal-release-run: 49707281728 -->\n<!-- terminal-delivery: {\"key\":\"batch:0954a7f5d550feb5e56a8738bfacd590588e3be4\",\"sourceSha\":\"0954a7f5d550feb5e56a8738bfacd590588e3be4\",\"version\":\"1.697.1\",\"publicationDate\":\"2026-12-16T03:07:56.126Z\",\"releaseId\":\"484205035\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:0954a7f5d550feb5e56a8738bfacd590588e3be4\",\"sourceSha\":\"0954a7f5d550feb5e56a8738bfacd590588e3be4\",\"version\":\"1.697.1\",\"publicationDate\":\"2026-12-16T03:07:56.126Z\",\"releaseId\":\"484205035\",\"releaseCommitSha\":\"5ed71dd0cf9bf5150d31f95f4128ec68ab4f4440\"} -->"
-  },
-  {
-    "tag_name": "v1.697.0",
-    "prerelease": true,
-    "published_at": "2026-12-16T03:00:01Z",
-    "body": "See the assets to download this desktop release.\n\nThe App page's path beside Reload is now an address you can type in: click it, type a page inside the App such as `/play/7?x=1#top`, and press Enter to open it. Back and Forward and the dashboard address follow. A full URL or another site is refused in place. On a phone or a narrow pane, More has **Go to page…**, which opens the same field in a small dialog.\n\nTalk to your computer is now available on macOS. Turn on Computer Use and then Talk to your computer in Settings → Agents, where you can also allow Input Monitoring, change the ⌥ Space shortcut or turn it off, and pick the OpenAI Realtime model. Start a session from the Agents tab's Start menu (\"Talk to your computer\": what you typed becomes the first request) or press ⌥ Space in any app; press it again to stop. Long tasks can be handed off to a new Orchestrator project, from the model or with \"Hand off to Orchestrator\" in the session's thread, and the thread links to the project. Agents can turn the feature off but never on. Not available on Linux or Windows.\n\n<!-- terminal-release-run: 49704678073 -->\n<!-- terminal-delivery: {\"key\":\"batch:a1aa3b0e4ee745fc799a1768bae0bcc988bb6c89\",\"sourceSha\":\"a1aa3b0e4ee745fc799a1768bae0bcc988bb6c89\",\"version\":\"1.697.0\",\"publicationDate\":\"2026-12-16T02:49:52.322Z\",\"releaseId\":\"484191273\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:a1aa3b0e4ee745fc799a1768bae0bcc988bb6c89\",\"sourceSha\":\"a1aa3b0e4ee745fc799a1768bae0bcc988bb6c89\",\"version\":\"1.697.0\",\"publicationDate\":\"2026-12-16T02:49:52.322Z\",\"releaseId\":\"484191273\",\"releaseCommitSha\":\"8ca82f7d79ea5ad42dfd3be1360f9c6b18c405ff\"} -->"
   }
 ]
