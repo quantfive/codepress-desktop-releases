@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "4424f79ffb50866f8e8144f6b08e693e3a6c4b4b",
+  "cursorSha": "8b734027b7b1d1c2ea89571e9d1ae16391fc9487",
   "highWaterVersion": "1.717.25",
   "rows": [
     {
@@ -261862,6 +261862,13 @@
       "sourceSha": "4424f79ffb50866f8e8144f6b08e693e3a6c4b4b",
       "sourcePackageVersion": "1.717.23",
       "intentIds": []
+    },
+    {
+      "sourceSha": "8b734027b7b1d1c2ea89571e9d1ae16391fc9487",
+      "sourcePackageVersion": "1.717.23",
+      "intentIds": [
+        "chat-updates-only-changing-reply:068e819a971447e75de5d8a7c1f48357754de2f5e9c255b7bbed8f1248233e9a"
+      ]
     }
   ],
   "intents": [
@@ -281768,6 +281775,14 @@
       "summary": "When the window freezes, the local log now says what kind of work blocked it. On macOS, diagnostics can again read the window's memory and CPU, and can show what its main thread was doing.",
       "sourceSha": "d65c22c93a4c202061a71f6e61fa4c7003740d2a",
       "identity": "name-what-blocks-the-window:a56ebc4a1d89e92f42ef90e3ac677dbe195367dee256db3fc589aaa79bad770f"
+    },
+    {
+      "id": "chat-updates-only-changing-reply",
+      "digest": "068e819a971447e75de5d8a7c1f48357754de2f5e9c255b7bbed8f1248233e9a",
+      "type": "patch",
+      "summary": "Long Orchestrator chats stay smoother while a reply streams in: a live update now redraws only the reply that is changing, including in chats that live on another machine.",
+      "sourceSha": "8b734027b7b1d1c2ea89571e9d1ae16391fc9487",
+      "identity": "chat-updates-only-changing-reply:068e819a971447e75de5d8a7c1f48357754de2f5e9c255b7bbed8f1248233e9a"
     }
   ],
   "consumedIntentIds": [
