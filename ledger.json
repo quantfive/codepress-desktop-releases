@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "197281f01a659c3cc8cfded5045f9b4ff00c7116",
+  "cursorSha": "2d87d649579e3cd35d62c650f32972b08c9a5085",
   "highWaterVersion": "1.717.16",
   "rows": [
     {
@@ -260971,6 +260971,18 @@
       "sourceSha": "197281f01a659c3cc8cfded5045f9b4ff00c7116",
       "sourcePackageVersion": "1.717.15",
       "intentIds": []
+    },
+    {
+      "sourceSha": "ff6137d016024935d68a07b7ab7846830bf84d60",
+      "sourcePackageVersion": "1.717.15",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "2d87d649579e3cd35d62c650f32972b08c9a5085",
+      "sourcePackageVersion": "1.717.15",
+      "intentIds": [
+        "narrow-data-folder-watch:de0871bb0b8945d53145b57fd619f4c97439d8f499ba07e281b4474b4d58d930"
+      ]
     }
   ],
   "intents": [
@@ -280797,6 +280809,14 @@
       "summary": "Orchestrator threads and a project's \"Now\" line no longer show CodePress App's own notes about why it kept a finished worker's tab (for example \"Worker docs-1: dirty_worktree.\"). Notes that are already stored are hidden too, including for projects you do not have open.",
       "sourceSha": "796ae4debd26076a4c2b001c9a6948d8f8cb4677",
       "identity": "quiet-worker-cleanup-notes:69b155984cc16b2bc6911c787ef676c49ae0b67c0c6b5294fe4785a38ef7fb21"
+    },
+    {
+      "id": "narrow-data-folder-watch",
+      "digest": "de0871bb0b8945d53145b57fd619f4c97439d8f499ba07e281b4474b4d58d930",
+      "type": "patch",
+      "summary": "On macOS, CodePress App no longer receives every file change in its worktrees, checkouts and temp folders; it checks only the few files it needs.",
+      "sourceSha": "2d87d649579e3cd35d62c650f32972b08c9a5085",
+      "identity": "narrow-data-folder-watch:de0871bb0b8945d53145b57fd619f4c97439d8f499ba07e281b4474b4d58d930"
     }
   ],
   "consumedIntentIds": [
