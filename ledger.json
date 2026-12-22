@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "f874ae59d4a94d654bd26cdcc5b3a5ac592713f4",
-  "highWaterVersion": "1.717.21",
+  "highWaterVersion": "1.717.22",
   "rows": [
     {
       "schemaVersion": 1,
@@ -140302,6 +140302,49 @@
           "runId": "50989189584",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:f874ae59d4a94d654bd26cdcc5b3a5ac592713f4",
+      "kind": "main",
+      "sequence": 3238,
+      "sourceSha": "f874ae59d4a94d654bd26cdcc5b3a5ac592713f4",
+      "sourcePackageVersion": "1.717.20",
+      "version": "1.717.22",
+      "batch": {
+        "intentIds": [
+          "one-pass-holder-match:df9979d5302636d2f104b0f75632722467c375c838546aaff9b58f2809cd304c"
+        ],
+        "notesIntentIds": [
+          "one-pass-holder-match:df9979d5302636d2f104b0f75632722467c375c838546aaff9b58f2809cd304c"
+        ],
+        "throughSourceSha": "f874ae59d4a94d654bd26cdcc5b3a5ac592713f4",
+        "previousThroughSourceSha": "b168360351ae37e7642de14a7bb470f08e300b5f",
+        "baselineVersion": "1.717.21",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-22T06:44:59.902Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "50993092377",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-23T06:44:47.238Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -283847,7 +283890,8 @@
     "reorder-model-profiles:c10a11c56239875e3e5c9479c50bd3ce661d5248338484cdcfc71669114f2997",
     "git-push-names-its-failure:98c35291be05d7c94036903cddfba5a1beca190fd35f7b0affee58d30e6d1222",
     "loopback-peer-check-fast:f84f7e63a3021d8721dc2c81dd9d02f1cc05f1b09a223584b4f3fb8e0b4c6675",
-    "new-chat-folder-instructions:4fa3e7461dc13d2ad48d407b3cb308f9a087c3f7aa91a709951a1bc08fedee13"
+    "new-chat-folder-instructions:4fa3e7461dc13d2ad48d407b3cb308f9a087c3f7aa91a709951a1bc08fedee13",
+    "one-pass-holder-match:df9979d5302636d2f104b0f75632722467c375c838546aaff9b58f2809cd304c"
   ],
-  "consumedThroughSha": "b168360351ae37e7642de14a7bb470f08e300b5f"
+  "consumedThroughSha": "f874ae59d4a94d654bd26cdcc5b3a5ac592713f4"
 }
