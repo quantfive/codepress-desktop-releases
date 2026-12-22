@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.717.34",
+    "prerelease": true,
+    "published_at": "2026-12-22T13:01:41Z",
+    "body": "See the assets to download this desktop release.\n\nThe app can read the whole process list again on a machine with thousands of processes. Before, the list could be too long to read: restarting a tab failed, and closing one could leave agents running with nothing in the log. When the list can't be read, the app log now says so.\n\n<!-- terminal-release-run: 51061577246 -->\n<!-- terminal-delivery: {\"key\":\"batch:ae819a484a40ce26c4884b1abe6b8fa8c41f00fa\",\"sourceSha\":\"ae819a484a40ce26c4884b1abe6b8fa8c41f00fa\",\"version\":\"1.717.34\",\"publicationDate\":\"2026-12-22T12:50:27.131Z\",\"releaseId\":\"492840738\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:ae819a484a40ce26c4884b1abe6b8fa8c41f00fa\",\"sourceSha\":\"ae819a484a40ce26c4884b1abe6b8fa8c41f00fa\",\"version\":\"1.717.34\",\"publicationDate\":\"2026-12-22T12:50:27.131Z\",\"releaseId\":\"492840738\",\"releaseCommitSha\":\"646f32dacd44655a5c240f2f4af0203b3084742d\"} -->"
+  },
+  {
     "tag_name": "v1.717.33",
     "prerelease": true,
     "published_at": "2026-12-22T12:46:04Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-16T17:12:13Z",
     "body": "See the assets to download this desktop release.\n\nAgents can now hand a sign-in to the person in the agent's own browser window. `browser_human_interaction` takes `window: \"agent\"`: Terminal brings the agent's minimized browser window to the front, the person signs in there, and on complete the window is minimized again, so a login a site keeps only in that window (sessionStorage or an in-memory token) stays with the agent. The plain window stays the default, and agents use the agent window after a plain-window sign-in did not reach their browser.\n\n<!-- terminal-release-run: 49853336717 -->\n<!-- terminal-delivery: {\"key\":\"batch:3f2e90762d8ffaeb58c0a36d075705d012416e82\",\"sourceSha\":\"3f2e90762d8ffaeb58c0a36d075705d012416e82\",\"version\":\"1.703.0\",\"publicationDate\":\"2026-12-16T17:01:07.832Z\",\"releaseId\":\"485160418\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:3f2e90762d8ffaeb58c0a36d075705d012416e82\",\"sourceSha\":\"3f2e90762d8ffaeb58c0a36d075705d012416e82\",\"version\":\"1.703.0\",\"publicationDate\":\"2026-12-16T17:01:07.832Z\",\"releaseId\":\"485160418\",\"releaseCommitSha\":\"78eef97bbb802aba9543302e0c3c9df6aa0ca8c2\"} -->"
-  },
-  {
-    "tag_name": "v1.702.4",
-    "prerelease": false,
-    "published_at": "2026-12-16T14:31:39Z",
-    "body": "See the assets to download this desktop release.\n\nThreads is now the only feed layout. A remembered Chats or Projects tab opens Threads from the first frame, including at startup and offline, and projects that are not building stay in Recent even in a feed kept from before. New chat always opens the single Orchestrator composer with your last preset whenever the Agent feed is on.\n\n<!-- terminal-release-run: 49818087318 -->\n<!-- terminal-delivery: {\"key\":\"batch:54d8b0b2ef7628b7467f21d640abc76c906eb935\",\"sourceSha\":\"54d8b0b2ef7628b7467f21d640abc76c906eb935\",\"version\":\"1.702.4\",\"publicationDate\":\"2026-12-16T14:20:25.813Z\",\"releaseId\":\"484925747\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:54d8b0b2ef7628b7467f21d640abc76c906eb935\",\"sourceSha\":\"54d8b0b2ef7628b7467f21d640abc76c906eb935\",\"version\":\"1.702.4\",\"publicationDate\":\"2026-12-16T14:20:25.813Z\",\"releaseId\":\"484925747\",\"releaseCommitSha\":\"fdfc7a9155ac468d481a12525848cb2c72babe2b\"} -->"
   }
 ]
