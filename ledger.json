@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "1ac9a1460fd40d2381e5d1329b518e6605c48209",
+  "cursorSha": "e0ddba9d6cbfce0106cb11b83a5a30f9ab088dfa",
   "highWaterVersion": "1.717.34",
   "rows": [
     {
@@ -262774,6 +262774,13 @@
       "sourceSha": "1ac9a1460fd40d2381e5d1329b518e6605c48209",
       "sourcePackageVersion": "1.717.33",
       "intentIds": []
+    },
+    {
+      "sourceSha": "e0ddba9d6cbfce0106cb11b83a5a30f9ab088dfa",
+      "sourcePackageVersion": "1.717.33",
+      "intentIds": [
+        "every-agent-cache-outcome:b023fa43387e6f33649780599184a428821f3285ec0cb68cd3cc72bf5f1a2097"
+      ]
     }
   ],
   "intents": [
@@ -282760,6 +282767,14 @@
       "summary": "Every published plan page now also gets pictures as sharp as the live page on a phone screen, in light and dark when the page has both. They upload in the background after the publish, and pages published recently get them too. Text in page pictures, page snapshots and design screenshots no longer has colored edges.",
       "sourceSha": "b4e2eb305bdb5ea6f95dc297270379df5aee5634",
       "identity": "sharp-plan-page-pictures:d5e00d66bd77cd9489806f354acc0b81a32c84cd40c2b949c4d09e4e30818278"
+    },
+    {
+      "id": "every-agent-cache-outcome",
+      "digest": "b023fa43387e6f33649780599184a428821f3285ec0cb68cd3cc72bf5f1a2097",
+      "type": "patch",
+      "summary": "After a project moves to another machine, its thread says once which agents kept their prompt cache and which started cold, with the cause: another account, an account at its limit, another model, a compacted conversation, or a conversation that did not come along. An agent that has not taken a turn within 10 minutes is called unmeasured. Handoff status now records an outcome for every agent that moved, and no longer names a different CLI version as a cause.",
+      "sourceSha": "e0ddba9d6cbfce0106cb11b83a5a30f9ab088dfa",
+      "identity": "every-agent-cache-outcome:b023fa43387e6f33649780599184a428821f3285ec0cb68cd3cc72bf5f1a2097"
     }
   ],
   "consumedIntentIds": [
