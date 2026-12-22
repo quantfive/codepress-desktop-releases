@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "3bba571b45dfd088ce5eab1c278a9fe85bf7a76d",
+  "cursorSha": "d4aa6947b5b380608f697e04adb84e8e02017c0e",
   "highWaterVersion": "1.721.0",
   "rows": [
     {
@@ -263958,6 +263958,13 @@
       "sourceSha": "3bba571b45dfd088ce5eab1c278a9fe85bf7a76d",
       "sourcePackageVersion": "1.720.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "d4aa6947b5b380608f697e04adb84e8e02017c0e",
+      "sourcePackageVersion": "1.720.1",
+      "intentIds": [
+        "capacity-runner-ps-timeout:be9245eb94eb2b7e3dd207c95546a43599125c2b89a65ed76d1b69d8c0ba8c39"
+      ]
     }
   ],
   "intents": [
@@ -284072,6 +284079,14 @@
       "summary": "Apps: choose who can see a collection. New collection asks \"Who can see it\": Entire organization, Only me, or Specific people. Change it later from \"Who can see it…\" in the collection's ⋯ menu, or from the \"Only you\" or \"N people\" label beside its name. Private collections show a lock in the sidebar and can't have a share link.",
       "sourceSha": "3e9c4559eca0533636e43a66a41b97087a3fb8d4",
       "identity": "collection-access-app:19cc1add0e7cdde8b968122186e6b914bf2c0682dd22dbc5483a7beb68521f7c"
+    },
+    {
+      "id": "capacity-runner-ps-timeout",
+      "digest": "be9245eb94eb2b7e3dd207c95546a43599125c2b89a65ed76d1b69d8c0ba8c39",
+      "type": "patch",
+      "summary": "The machine capacity runner CodePress App ships now gives back its test slot as soon as a finished command's processes are gone, even when the machine is so loaded that listing processes times out, instead of holding the slot for up to an hour. Asked to stop while leftover processes remain, it ends them and frees the slot once they are gone.",
+      "sourceSha": "d4aa6947b5b380608f697e04adb84e8e02017c0e",
+      "identity": "capacity-runner-ps-timeout:be9245eb94eb2b7e3dd207c95546a43599125c2b89a65ed76d1b69d8c0ba8c39"
     }
   ],
   "consumedIntentIds": [
