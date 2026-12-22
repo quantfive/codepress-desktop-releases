@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "a75e2b4bce6d1185076261124b70580d71dc668d",
+  "cursorSha": "6924c62f75e26d5fc73433ee9c77f1717b5ebde0",
   "highWaterVersion": "1.717.32",
   "rows": [
     {
@@ -262561,6 +262561,13 @@
       "sourceSha": "a75e2b4bce6d1185076261124b70580d71dc668d",
       "sourcePackageVersion": "1.717.31",
       "intentIds": []
+    },
+    {
+      "sourceSha": "6924c62f75e26d5fc73433ee9c77f1717b5ebde0",
+      "sourcePackageVersion": "1.717.31",
+      "intentIds": [
+        "phone-app-chat-way-back:9b6f081c9dfd8adf3e87fcaa369bc4f334f7388b1ac8f6bc15c980d5bdd53b73"
+      ]
     }
   ],
   "intents": [
@@ -282523,6 +282530,14 @@
       "summary": "The Orchestrator's default instructions are now a general part followed by a Software chapter. Software projects receive both, with the same rules as before, and instructions you customized keep applying to the sections you edited.",
       "sourceSha": "495664e32219b1945edd24c09eac2dbf0d318bdc",
       "identity": "orchestrator-core-software-chapter:4dd674ae1497d3dee1b62ccd6162c1487f4af29eaa0f5177b40e59d03d4e0973"
+    },
+    {
+      "id": "phone-app-chat-way-back",
+      "digest": "9b6f081c9dfd8adf3e87fcaa369bc4f334f7388b1ac8f6bc15c980d5bdd53b73",
+      "type": "patch",
+      "summary": "On a phone, closing an App's project no longer loses it. The App's header has an Open chat button that brings back the same project and question, with an amber dot while a question waits for you. New chat now opens in the same sheet, and an App whose projects can't be loaded says so and offers Try again.",
+      "sourceSha": "6924c62f75e26d5fc73433ee9c77f1717b5ebde0",
+      "identity": "phone-app-chat-way-back:9b6f081c9dfd8adf3e87fcaa369bc4f334f7388b1ac8f6bc15c980d5bdd53b73"
     }
   ],
   "consumedIntentIds": [
