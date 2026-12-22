@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "c81c9f6da653d2d8bd42f99e9454fbb4dd18b3d6",
+  "cursorSha": "b168360351ae37e7642de14a7bb470f08e300b5f",
   "highWaterVersion": "1.717.20",
   "rows": [
     {
@@ -261397,6 +261397,13 @@
       "sourceSha": "c81c9f6da653d2d8bd42f99e9454fbb4dd18b3d6",
       "sourcePackageVersion": "1.717.20",
       "intentIds": []
+    },
+    {
+      "sourceSha": "b168360351ae37e7642de14a7bb470f08e300b5f",
+      "sourcePackageVersion": "1.717.20",
+      "intentIds": [
+        "new-chat-folder-instructions:4fa3e7461dc13d2ad48d407b3cb308f9a087c3f7aa91a709951a1bc08fedee13"
+      ]
     }
   ],
   "intents": [
@@ -281255,6 +281262,14 @@
       "summary": "On macOS, CodePress App stays quick when other programs, such as a container VM, hold hundreds of thousands of files open: it checks who opened a new local connection by looking at that one program instead of every open file.",
       "sourceSha": "3d1529fddfb95e8239e6254be369d74735631991",
       "identity": "loopback-peer-check-fast:f84f7e63a3021d8721dc2c81dd9d02f1cc05f1b09a223584b4f3fb8e0b4c6675"
+    },
+    {
+      "id": "new-chat-folder-instructions",
+      "digest": "4fa3e7461dc13d2ad48d407b3cb308f9a087c3f7aa91a709951a1bc08fedee13",
+      "type": "patch",
+      "summary": "New chat names the instructions a folder will really use. A folder of one owner's repositories shows that owner's instructions instead of \"CodePress App's default\", on this machine and on your other machines, and \"Edit for this project only…\" starts from them. When a machine can't say yet, New chat reads \"chosen when it starts\".",
+      "sourceSha": "b168360351ae37e7642de14a7bb470f08e300b5f",
+      "identity": "new-chat-folder-instructions:4fa3e7461dc13d2ad48d407b3cb308f9a087c3f7aa91a709951a1bc08fedee13"
     }
   ],
   "consumedIntentIds": [
