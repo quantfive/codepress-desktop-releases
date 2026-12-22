@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.718.2",
+    "prerelease": true,
+    "published_at": "2026-12-22T14:26:00Z",
+    "body": "See the assets to download this desktop release.\n\nA finished Codex worker's tab now closes while Codex is still open in it, also when the worker ran without the shared Codex daemon or that daemon stopped. Codex must be idle at an empty prompt with its last turn ended and nothing else running in the tab; otherwise the tab stays open. Its history, conversation and worktree are kept. Not available on Windows. An empty Codex conversation file no longer keeps finished worker tabs open.\n\nMoving an Orchestrator project to another of your machines now brings along the unpushed work of workers that had already stopped. Each arrives stopped, with its branch and uncommitted files, ready to relaunch there. When that work can't go along, the thread says which machine, folder and branch it is in. It also names unpushed commits a worker left on an earlier branch, and any process the move had to stop for a worker whose tab was closed.\n\n<!-- terminal-release-run: 51079266513 -->\n<!-- terminal-delivery: {\"key\":\"batch:9c08ac2c1e2a2883e3209633babb867152ac0d43\",\"sourceSha\":\"9c08ac2c1e2a2883e3209633babb867152ac0d43\",\"version\":\"1.718.2\",\"publicationDate\":\"2026-12-22T14:15:15.916Z\",\"releaseId\":\"492966489\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:9c08ac2c1e2a2883e3209633babb867152ac0d43\",\"sourceSha\":\"9c08ac2c1e2a2883e3209633babb867152ac0d43\",\"version\":\"1.718.2\",\"publicationDate\":\"2026-12-22T14:15:15.916Z\",\"releaseId\":\"492966489\",\"releaseCommitSha\":\"b52a987f5d96cc908b4cf6498967606b3d515de7\"} -->"
+  },
+  {
     "tag_name": "v1.718.1",
     "prerelease": true,
     "published_at": "2026-12-22T14:05:50Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-16T20:56:54Z",
     "body": "See the assets to download this desktop release.\n\nMake panning across large interactive plans smoother with a mouse or trackpad. The canvas draws wheel and drag movements once per animation frame, reuses visibility checks for unchanged page snapshots, and keeps state strip listeners attached while the view moves.\n\n<!-- terminal-release-run: 49900374814 -->\n<!-- terminal-delivery: {\"key\":\"batch:e8cafac9ef5d9231b79f5e704072ab69f1dcd254\",\"sourceSha\":\"e8cafac9ef5d9231b79f5e704072ab69f1dcd254\",\"version\":\"1.703.4\",\"publicationDate\":\"2026-12-16T20:44:40.060Z\",\"releaseId\":\"485439676\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:e8cafac9ef5d9231b79f5e704072ab69f1dcd254\",\"sourceSha\":\"e8cafac9ef5d9231b79f5e704072ab69f1dcd254\",\"version\":\"1.703.4\",\"publicationDate\":\"2026-12-16T20:44:40.060Z\",\"releaseId\":\"485439676\",\"releaseCommitSha\":\"f5850d781afdd58106f66582ad1dee467ab64eba\"} -->"
-  },
-  {
-    "tag_name": "v1.703.3",
-    "prerelease": false,
-    "published_at": "2026-12-16T19:41:43Z",
-    "body": "See the assets to download this desktop release.\n\nOn macOS, `fill_saved_login` now works in agent browser profiles whose saved passwords are under the macOS keychain (profiles created before Terminal gave agent profiles their own key), instead of refusing them with `key_unavailable`. Chrome fills its own saved login after one click on the login field, and Terminal never reads the keychain. In the background window Chrome fills only the login it prefers for the site; any other login is refused with the new `autofill_unavailable`, which asks the person to sign in once in the sign-in window.\n\n<!-- terminal-release-run: 49884771781 -->\n<!-- terminal-delivery: {\"key\":\"batch:0c36e6bf986601e893ee47ec8653acda7a70deb6\",\"sourceSha\":\"0c36e6bf986601e893ee47ec8653acda7a70deb6\",\"version\":\"1.703.3\",\"publicationDate\":\"2026-12-16T19:29:10.109Z\",\"releaseId\":\"485350306\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:0c36e6bf986601e893ee47ec8653acda7a70deb6\",\"sourceSha\":\"0c36e6bf986601e893ee47ec8653acda7a70deb6\",\"version\":\"1.703.3\",\"publicationDate\":\"2026-12-16T19:29:10.109Z\",\"releaseId\":\"485350306\",\"releaseCommitSha\":\"8050ca0079011f52f79f19a65b4027a2c536375d\"} -->"
   }
 ]
