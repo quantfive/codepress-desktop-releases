@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "e24604b936fcf84f265d21526a1358270da8dce2",
+  "cursorSha": "f507d178e56262ca2f47a2e5d0badd33937603df",
   "highWaterVersion": "1.722.0",
   "rows": [
     {
@@ -264824,6 +264824,18 @@
       "sourceSha": "e24604b936fcf84f265d21526a1358270da8dce2",
       "sourcePackageVersion": "1.721.7",
       "intentIds": []
+    },
+    {
+      "sourceSha": "9bcd51c4f9a57ae99ce78eee9df0576499c3af80",
+      "sourcePackageVersion": "1.721.7",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "f507d178e56262ca2f47a2e5d0badd33937603df",
+      "sourcePackageVersion": "1.721.7",
+      "intentIds": [
+        "orchestrator-workflow-steps:e1e1548f02b930df8370998d4a1d0c4d465f5799f338ade17d54bb3bdbc57f0f"
+      ]
     }
   ],
   "intents": [
@@ -285002,6 +285014,14 @@
       "summary": "A Claude Orchestrator, worker or session you move to another machine now keeps running on the account it was using, so its earlier conversation is still read from the prompt cache. The other agents on that machine stay on its own account. When that account can't be used there, the agent starts on the machine's account right away.",
       "sourceSha": "5a58edf6b710ac0ec0e230ec060094ec18f5ff51",
       "identity": "moved-agents-keep-their-account:c7357629f2d751f042484cd059a8c711cec04590f86f53c92e3d74c081a29b89"
+    },
+    {
+      "id": "orchestrator-workflow-steps",
+      "digest": "e1e1548f02b930df8370998d4a1d0c4d465f5799f338ade17d54bb3bdbc57f0f",
+      "type": "minor",
+      "summary": "Orchestrator projects can run a workflow, for organizations with custom orchestration passes on: each step is started in order, handed off with a verdict, repeated when it is sent back, and approved by you where the workflow asks. A pull request whose steps have not passed can be merged only by you. No screen starts such a project yet.",
+      "sourceSha": "f507d178e56262ca2f47a2e5d0badd33937603df",
+      "identity": "orchestrator-workflow-steps:e1e1548f02b930df8370998d4a1d0c4d465f5799f338ade17d54bb3bdbc57f0f"
     }
   ],
   "consumedIntentIds": [
