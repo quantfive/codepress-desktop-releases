@@ -140801,7 +140801,7 @@
         "failures": []
       },
       "linux": {
-        "status": "running",
+        "status": "failed",
         "generation": 1,
         "owner": {
           "ownerId": "terminal-macos-delivery",
@@ -140812,9 +140812,14 @@
         "dispatch": {
           "intentId": "same-run:dbc04aa8ac9d02f32a4d212f90ca40d42829a3b0527638bcf4461e8c52f07b3a",
           "runId": "51050165832",
-          "terminal": false
+          "terminal": true
         },
-        "failures": []
+        "failures": [
+          {
+            "code": "run_failed",
+            "at": "2026-12-22T12:03:59.499Z"
+          }
+        ]
       }
     },
     {
