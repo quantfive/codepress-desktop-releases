@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "daf680e828a03bf0e115d75b274caf5f82aa608e",
-  "highWaterVersion": "1.718.2",
+  "highWaterVersion": "1.718.3",
   "rows": [
     {
       "schemaVersion": 1,
@@ -141271,6 +141271,49 @@
             "at": "2026-12-22T14:40:09.457Z"
           }
         ]
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:daf680e828a03bf0e115d75b274caf5f82aa608e",
+      "kind": "main",
+      "sequence": 3255,
+      "sourceSha": "daf680e828a03bf0e115d75b274caf5f82aa608e",
+      "sourcePackageVersion": "1.718.2",
+      "version": "1.718.3",
+      "batch": {
+        "intentIds": [
+          "window-memory-left-chats:cf92844f989f895a6938663142ff3b4c81acc942e112e9de3859d613f91047fb"
+        ],
+        "notesIntentIds": [
+          "window-memory-left-chats:cf92844f989f895a6938663142ff3b4c81acc942e112e9de3859d613f91047fb"
+        ],
+        "throughSourceSha": "daf680e828a03bf0e115d75b274caf5f82aa608e",
+        "previousThroughSourceSha": "9c08ac2c1e2a2883e3209633babb867152ac0d43",
+        "baselineVersion": "1.718.2",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-22T14:43:19.976Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51085550651",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-23T14:43:05.978Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
       }
     }
   ],
@@ -285737,7 +285780,8 @@
     "one-instructions-list:067b9c44f9a179216b3d96a6593091e0962eb7e0bb4cc6ef2367564642d40b3a",
     "started-app-chat-model-chip:5b9bd3268404181d841ff83a356355de8fea0bd49efe6776b254d3f645e6706d",
     "close-open-codex-workers:c0a9fb4c018da66d0712e2bff6c05b827ec20792e1d4921791966417f48bcadf",
-    "move-carries-stopped-work:7c310f094a62ef35d054c1a2b3f004886ae09e2a5c71997b4d3515c200c85265"
+    "move-carries-stopped-work:7c310f094a62ef35d054c1a2b3f004886ae09e2a5c71997b4d3515c200c85265",
+    "window-memory-left-chats:cf92844f989f895a6938663142ff3b4c81acc942e112e9de3859d613f91047fb"
   ],
-  "consumedThroughSha": "9c08ac2c1e2a2883e3209633babb867152ac0d43"
+  "consumedThroughSha": "daf680e828a03bf0e115d75b274caf5f82aa608e"
 }
