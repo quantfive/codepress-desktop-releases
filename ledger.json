@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "448a1fe6208ed71c25b75416d4c7c20254c12109",
+  "cursorSha": "2e2c82a34391baad469d83a07fe8bfeadf74b205",
   "highWaterVersion": "1.721.6",
   "rows": [
     {
@@ -264650,6 +264650,13 @@
       "sourceSha": "448a1fe6208ed71c25b75416d4c7c20254c12109",
       "sourcePackageVersion": "1.721.5",
       "intentIds": []
+    },
+    {
+      "sourceSha": "2e2c82a34391baad469d83a07fe8bfeadf74b205",
+      "sourcePackageVersion": "1.721.5",
+      "intentIds": [
+        "canvas-keeps-typed-text:3ce7371a3fe9836b63971aca5086742eaf10ec558eff26b26261aa3d0b8a58b9"
+      ]
     }
   ],
   "intents": [
@@ -284812,6 +284819,14 @@
       "summary": "Files: a link to a line in a file now always scrolls to that line. Before, the file opened with the cursor on the right line, but the view could stop far above it.",
       "sourceSha": "0df057bb5dd98a7c3d8c2c7fe1670786c7ead262",
       "identity": "linked-line-on-screen:b5485ab54229b297a46beb0b7678c9a35794a375443961a3584ae37594fb87af"
+    },
+    {
+      "id": "canvas-keeps-typed-text",
+      "digest": "3ce7371a3fe9836b63971aca5086742eaf10ec558eff26b26261aa3d0b8a58b9",
+      "type": "patch",
+      "summary": "A canvas page keeps what a person typed or chose in it. When the page is used again after another one, its text fields, selects, checkboxes, radio buttons and rich text hold what they held, and the page's scripts hear the same events as from typing. A new publish or a Reset starts the page fresh. On a touch layout with a mouse, resting the mouse on another page makes that one live unless someone is typing in a text field.",
+      "sourceSha": "2e2c82a34391baad469d83a07fe8bfeadf74b205",
+      "identity": "canvas-keeps-typed-text:3ce7371a3fe9836b63971aca5086742eaf10ec558eff26b26261aa3d0b8a58b9"
     }
   ],
   "consumedIntentIds": [
