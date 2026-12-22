@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "b26e130119c1962a7b10917ce3e23733acbe83ce",
-  "highWaterVersion": "1.718.3",
+  "highWaterVersion": "1.719.0",
   "rows": [
     {
       "schemaVersion": 1,
@@ -141309,6 +141309,49 @@
           "runId": "51085550651",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:b26e130119c1962a7b10917ce3e23733acbe83ce",
+      "kind": "main",
+      "sequence": 3256,
+      "sourceSha": "b26e130119c1962a7b10917ce3e23733acbe83ce",
+      "sourcePackageVersion": "1.718.2",
+      "version": "1.719.0",
+      "batch": {
+        "intentIds": [
+          "new-app-draft-chat:0f8ef1dfe9f2cfb9309c4b8384cf43af4a3a1e8869bd6027f9084f93ab4f34fb"
+        ],
+        "notesIntentIds": [
+          "new-app-draft-chat:0f8ef1dfe9f2cfb9309c4b8384cf43af4a3a1e8869bd6027f9084f93ab4f34fb"
+        ],
+        "throughSourceSha": "b26e130119c1962a7b10917ce3e23733acbe83ce",
+        "previousThroughSourceSha": "daf680e828a03bf0e115d75b274caf5f82aa608e",
+        "baselineVersion": "1.718.3",
+        "type": "minor"
+      },
+      "publicationDate": "2026-12-22T15:08:51.456Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51091277300",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-23T15:08:35.870Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -285850,7 +285893,8 @@
     "started-app-chat-model-chip:5b9bd3268404181d841ff83a356355de8fea0bd49efe6776b254d3f645e6706d",
     "close-open-codex-workers:c0a9fb4c018da66d0712e2bff6c05b827ec20792e1d4921791966417f48bcadf",
     "move-carries-stopped-work:7c310f094a62ef35d054c1a2b3f004886ae09e2a5c71997b4d3515c200c85265",
-    "window-memory-left-chats:cf92844f989f895a6938663142ff3b4c81acc942e112e9de3859d613f91047fb"
+    "window-memory-left-chats:cf92844f989f895a6938663142ff3b4c81acc942e112e9de3859d613f91047fb",
+    "new-app-draft-chat:0f8ef1dfe9f2cfb9309c4b8384cf43af4a3a1e8869bd6027f9084f93ab4f34fb"
   ],
-  "consumedThroughSha": "daf680e828a03bf0e115d75b274caf5f82aa608e"
+  "consumedThroughSha": "b26e130119c1962a7b10917ce3e23733acbe83ce"
 }
