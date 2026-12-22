@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "8fe7cb349fa055cab4dcd7edb7de4b49957bbc05",
-  "highWaterVersion": "1.721.3",
+  "highWaterVersion": "1.721.4",
   "rows": [
     {
       "schemaVersion": 1,
@@ -141823,6 +141823,49 @@
           "runId": "51149630868",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:8fe7cb349fa055cab4dcd7edb7de4b49957bbc05",
+      "kind": "main",
+      "sequence": 3265,
+      "sourceSha": "8fe7cb349fa055cab4dcd7edb7de4b49957bbc05",
+      "sourcePackageVersion": "1.721.3",
+      "version": "1.721.4",
+      "batch": {
+        "intentIds": [
+          "new-app-first-message:e52843109827d5a515156d5ceef3e858bbced51216e8169d07d3a0cac6eb43ab"
+        ],
+        "notesIntentIds": [
+          "new-app-first-message:e52843109827d5a515156d5ceef3e858bbced51216e8169d07d3a0cac6eb43ab"
+        ],
+        "throughSourceSha": "8fe7cb349fa055cab4dcd7edb7de4b49957bbc05",
+        "previousThroughSourceSha": "64720a806347de8de89f1a7199b8dead5630a517",
+        "baselineVersion": "1.721.3",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-22T21:11:35.492Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51170143564",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-23T21:11:22.582Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -287014,7 +287057,8 @@
     "collection-access-app:19cc1add0e7cdde8b968122186e6b914bf2c0682dd22dbc5483a7beb68521f7c",
     "capacity-runner-ps-timeout:be9245eb94eb2b7e3dd207c95546a43599125c2b89a65ed76d1b69d8c0ba8c39",
     "still-copies-own-methods-app:7e7edc08340a6b5b2a5ca60e74e4ff14d2e3eddaa7e49def735480a331beb628",
-    "stop-suspended-agent:ef94217c2f304f4911d023bc363789bf650096fdba1c183ff585bf732ba1f204"
+    "stop-suspended-agent:ef94217c2f304f4911d023bc363789bf650096fdba1c183ff585bf732ba1f204",
+    "new-app-first-message:e52843109827d5a515156d5ceef3e858bbced51216e8169d07d3a0cac6eb43ab"
   ],
-  "consumedThroughSha": "64720a806347de8de89f1a7199b8dead5630a517"
+  "consumedThroughSha": "8fe7cb349fa055cab4dcd7edb7de4b49957bbc05"
 }
