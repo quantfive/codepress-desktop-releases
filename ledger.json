@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "010d9fcb92d9fb505f95421e1c355ffc2b88557d",
-  "highWaterVersion": "1.717.17",
+  "highWaterVersion": "1.717.18",
   "rows": [
     {
       "schemaVersion": 1,
@@ -140094,6 +140094,49 @@
             "at": "2026-12-22T04:36:47.509Z"
           }
         ]
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:010d9fcb92d9fb505f95421e1c355ffc2b88557d",
+      "kind": "main",
+      "sequence": 3234,
+      "sourceSha": "010d9fcb92d9fb505f95421e1c355ffc2b88557d",
+      "sourcePackageVersion": "1.717.17",
+      "version": "1.717.18",
+      "batch": {
+        "intentIds": [
+          "reorder-model-profiles:c10a11c56239875e3e5c9479c50bd3ce661d5248338484cdcfc71669114f2997"
+        ],
+        "notesIntentIds": [
+          "reorder-model-profiles:c10a11c56239875e3e5c9479c50bd3ce661d5248338484cdcfc71669114f2997"
+        ],
+        "throughSourceSha": "010d9fcb92d9fb505f95421e1c355ffc2b88557d",
+        "previousThroughSourceSha": "a5368a5d1b122a16db1c89bdab1319550fa33519",
+        "baselineVersion": "1.717.17",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-22T04:55:26.988Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "50976132346",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-23T04:55:14.349Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
       }
     }
   ],
@@ -283431,7 +283474,8 @@
     "claude-5-6-context-window:e6a7fced8f40609244b307caf0155296ac0cb0a75183569cd577ba403957ed19",
     "picker-5-5-at-bottom:238c0953742eb3a38dd1943648225c9ea1839078854df89166c902356bf27dd6",
     "quiet-worker-cleanup-notes:69b155984cc16b2bc6911c787ef676c49ae0b67c0c6b5294fe4785a38ef7fb21",
-    "narrow-data-folder-watch:de0871bb0b8945d53145b57fd619f4c97439d8f499ba07e281b4474b4d58d930"
+    "narrow-data-folder-watch:de0871bb0b8945d53145b57fd619f4c97439d8f499ba07e281b4474b4d58d930",
+    "reorder-model-profiles:c10a11c56239875e3e5c9479c50bd3ce661d5248338484cdcfc71669114f2997"
   ],
-  "consumedThroughSha": "a5368a5d1b122a16db1c89bdab1319550fa33519"
+  "consumedThroughSha": "010d9fcb92d9fb505f95421e1c355ffc2b88557d"
 }
