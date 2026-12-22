@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "0e8ffe7563b912bd29ceaa2b153329dd916e9abf",
+  "cursorSha": "ede97deefc85c9864ed7f845cd7c1c1313bb7e55",
   "highWaterVersion": "1.720.0",
   "rows": [
     {
@@ -263716,6 +263716,13 @@
       "sourceSha": "0e8ffe7563b912bd29ceaa2b153329dd916e9abf",
       "sourcePackageVersion": "1.719.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "ede97deefc85c9864ed7f845cd7c1c1313bb7e55",
+      "sourcePackageVersion": "1.719.1",
+      "intentIds": [
+        "capacity-runner-symlinked-folder:cb6994ccdf5b650d4d7e03dce1e723a14d5dfe97af3f0326d3cee1a549ccb52f"
+      ]
     }
   ],
   "intents": [
@@ -283798,6 +283805,14 @@
       "summary": "A project move that fails after its Orchestrator was stopped now tries once more, then brings the project back to where it was. The thread says why it failed, and the Orchestrator is woken with the reason. If the other machine might already have the project, it stays locked and the thread says so. An Orchestrator that moves its own project is also told when the move fails before it starts.",
       "sourceSha": "c55a859fdd1e62164b2e4fc332bfcc24bef68a80",
       "identity": "project-move-recovers-itself:d252c66917a24fce1e170496f6dd8132ccfe62ff4e69f34b4e00de90e6a84f81"
+    },
+    {
+      "id": "capacity-runner-symlinked-folder",
+      "digest": "cb6994ccdf5b650d4d7e03dce1e723a14d5dfe97af3f0326d3cee1a549ccb52f",
+      "type": "patch",
+      "summary": "The machine capacity runner CodePress App ships now runs the command it was given when it is started through a symlinked folder, instead of exiting at once having run nothing.",
+      "sourceSha": "ede97deefc85c9864ed7f845cd7c1c1313bb7e55",
+      "identity": "capacity-runner-symlinked-folder:cb6994ccdf5b650d4d7e03dce1e723a14d5dfe97af3f0326d3cee1a549ccb52f"
     }
   ],
   "consumedIntentIds": [
