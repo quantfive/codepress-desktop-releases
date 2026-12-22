@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "2c3d8032b1de5ef3e974f84a35a6358b92eb6796",
+  "cursorSha": "3846dae2755db7e1024c8a0495a1d37c0e0e498b",
   "highWaterVersion": "1.718.1",
   "rows": [
     {
@@ -263014,6 +263014,18 @@
       "sourceSha": "2c3d8032b1de5ef3e974f84a35a6358b92eb6796",
       "sourcePackageVersion": "1.718.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "05341fcf458400a41df65e98fa1777416fc6a2a5",
+      "sourcePackageVersion": "1.718.0",
+      "intentIds": [
+        "close-open-codex-workers:c0a9fb4c018da66d0712e2bff6c05b827ec20792e1d4921791966417f48bcadf"
+      ]
+    },
+    {
+      "sourceSha": "3846dae2755db7e1024c8a0495a1d37c0e0e498b",
+      "sourcePackageVersion": "1.718.0",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -283024,6 +283036,14 @@
       "summary": "An App chat keeps its model chip after the first message: change the models it runs on until you approve the build, and a reopened chat shows the models it is really on. If you change them in another window or app, the chip catches up after the next reply or when you come back to CodePress App.",
       "sourceSha": "d61d15f70cff1430da9441ab3eaac3ba2ffab2fe",
       "identity": "started-app-chat-model-chip:5b9bd3268404181d841ff83a356355de8fea0bd49efe6776b254d3f645e6706d"
+    },
+    {
+      "id": "close-open-codex-workers",
+      "digest": "c0a9fb4c018da66d0712e2bff6c05b827ec20792e1d4921791966417f48bcadf",
+      "type": "patch",
+      "summary": "A finished Codex worker's tab now closes while Codex is still open in it, also when the worker ran without the shared Codex daemon or that daemon stopped. Codex must be idle at an empty prompt with its last turn ended and nothing else running in the tab; otherwise the tab stays open. Its history, conversation and worktree are kept. Not available on Windows. An empty Codex conversation file no longer keeps finished worker tabs open.",
+      "sourceSha": "05341fcf458400a41df65e98fa1777416fc6a2a5",
+      "identity": "close-open-codex-workers:c0a9fb4c018da66d0712e2bff6c05b827ec20792e1d4921791966417f48bcadf"
     }
   ],
   "consumedIntentIds": [
