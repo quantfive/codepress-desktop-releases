@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "a9fe14a0111d664343f5135832fae3dc1b1bed56",
+  "cursorSha": "91bfba2afe7156a2dbc58a90b7eb91311f6349d3",
   "highWaterVersion": "1.721.1",
   "rows": [
     {
@@ -264052,6 +264052,13 @@
       "sourceSha": "a9fe14a0111d664343f5135832fae3dc1b1bed56",
       "sourcePackageVersion": "1.721.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "91bfba2afe7156a2dbc58a90b7eb91311f6349d3",
+      "sourcePackageVersion": "1.721.0",
+      "intentIds": [
+        "still-copies-own-methods-app:7e7edc08340a6b5b2a5ca60e74e4ff14d2e3eddaa7e49def735480a331beb628"
+      ]
     }
   ],
   "intents": [
@@ -284174,6 +284181,14 @@
       "summary": "The machine capacity runner CodePress App ships now gives back its test slot as soon as a finished command's processes are gone, even when the machine is so loaded that listing processes times out, instead of holding the slot for up to an hour. Asked to stop while leftover processes remain, it ends them and frees the slot once they are gone.",
       "sourceSha": "d4aa6947b5b380608f697e04adb84e8e02017c0e",
       "identity": "capacity-runner-ps-timeout:be9245eb94eb2b7e3dd207c95546a43599125c2b89a65ed76d1b69d8c0ba8c39"
+    },
+    {
+      "id": "still-copies-own-methods-app",
+      "digest": "7e7edc08340a6b5b2a5ca60e74e4ff14d2e3eddaa7e49def735480a331beb628",
+      "type": "patch",
+      "summary": "Designs: a design with a form whose fields have names such as `children` or `remove` is now drawn on the canvas like any other design.",
+      "sourceSha": "91bfba2afe7156a2dbc58a90b7eb91311f6349d3",
+      "identity": "still-copies-own-methods-app:7e7edc08340a6b5b2a5ca60e74e4ff14d2e3eddaa7e49def735480a331beb628"
     }
   ],
   "consumedIntentIds": [
