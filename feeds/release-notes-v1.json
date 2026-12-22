@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.718.1",
+    "prerelease": true,
+    "published_at": "2026-12-22T14:05:50Z",
+    "body": "See the assets to download this desktop release.\n\nAn App chat keeps its model chip after the first message: change the models it runs on until you approve the build, and a reopened chat shows the models it is really on. If you change them in another window or app, the chip catches up after the next reply or when you come back to CodePress App.\n\n<!-- terminal-release-run: 51074929290 -->\n<!-- terminal-delivery: {\"key\":\"batch:2c3d8032b1de5ef3e974f84a35a6358b92eb6796\",\"sourceSha\":\"2c3d8032b1de5ef3e974f84a35a6358b92eb6796\",\"version\":\"1.718.1\",\"publicationDate\":\"2026-12-22T13:55:09.065Z\",\"releaseId\":\"492935735\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:2c3d8032b1de5ef3e974f84a35a6358b92eb6796\",\"sourceSha\":\"2c3d8032b1de5ef3e974f84a35a6358b92eb6796\",\"version\":\"1.718.1\",\"publicationDate\":\"2026-12-22T13:55:09.065Z\",\"releaseId\":\"492935735\",\"releaseCommitSha\":\"4b54e28e885eafb707dcdd04426e8b08bc863fd8\"} -->"
+  },
+  {
     "tag_name": "v1.718.0",
     "prerelease": true,
     "published_at": "2026-12-22T13:43:44Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-16T19:41:43Z",
     "body": "See the assets to download this desktop release.\n\nOn macOS, `fill_saved_login` now works in agent browser profiles whose saved passwords are under the macOS keychain (profiles created before Terminal gave agent profiles their own key), instead of refusing them with `key_unavailable`. Chrome fills its own saved login after one click on the login field, and Terminal never reads the keychain. In the background window Chrome fills only the login it prefers for the site; any other login is refused with the new `autofill_unavailable`, which asks the person to sign in once in the sign-in window.\n\n<!-- terminal-release-run: 49884771781 -->\n<!-- terminal-delivery: {\"key\":\"batch:0c36e6bf986601e893ee47ec8653acda7a70deb6\",\"sourceSha\":\"0c36e6bf986601e893ee47ec8653acda7a70deb6\",\"version\":\"1.703.3\",\"publicationDate\":\"2026-12-16T19:29:10.109Z\",\"releaseId\":\"485350306\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:0c36e6bf986601e893ee47ec8653acda7a70deb6\",\"sourceSha\":\"0c36e6bf986601e893ee47ec8653acda7a70deb6\",\"version\":\"1.703.3\",\"publicationDate\":\"2026-12-16T19:29:10.109Z\",\"releaseId\":\"485350306\",\"releaseCommitSha\":\"8050ca0079011f52f79f19a65b4027a2c536375d\"} -->"
-  },
-  {
-    "tag_name": "v1.703.2",
-    "prerelease": true,
-    "published_at": "2026-12-16T19:10:27Z",
-    "body": "See the assets to download this desktop release.\n\nAgent browser: a click on a site's own \"Continue with Google\" button that Google's sign-in frame covers now lands on Google's frame, the same as a person's click, so the sign-in popup opens. The result says the click landed on the frame. Elements covered by anything else are still clicked as before.\n\n<!-- terminal-release-run: 49878499197 -->\n<!-- terminal-delivery: {\"key\":\"batch:6bb22f1c96ff349549191132f51ce9e66a6efbf3\",\"sourceSha\":\"6bb22f1c96ff349549191132f51ce9e66a6efbf3\",\"version\":\"1.703.2\",\"publicationDate\":\"2026-12-16T18:59:25.870Z\",\"releaseId\":\"485309155\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:6bb22f1c96ff349549191132f51ce9e66a6efbf3\",\"sourceSha\":\"6bb22f1c96ff349549191132f51ce9e66a6efbf3\",\"version\":\"1.703.2\",\"publicationDate\":\"2026-12-16T18:59:25.870Z\",\"releaseId\":\"485309155\",\"releaseCommitSha\":\"7a8fc41e93616a962a4fdb6a047518fa3d3573d4\"} -->"
   }
 ]
