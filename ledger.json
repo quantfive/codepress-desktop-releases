@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "3bafeca12cdaea67b7a0483ce64a1297b45da690",
+  "cursorSha": "3ce75e0950dee75a024d35029ad4a2ea28955d15",
   "highWaterVersion": "1.721.2",
   "rows": [
     {
@@ -264139,6 +264139,18 @@
       "sourceSha": "3bafeca12cdaea67b7a0483ce64a1297b45da690",
       "sourcePackageVersion": "1.721.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "d099bc3427c7a9fa35d45af986c056ecc3952462",
+      "sourcePackageVersion": "1.721.1",
+      "intentIds": [
+        "stop-suspended-agent:ef94217c2f304f4911d023bc363789bf650096fdba1c183ff585bf732ba1f204"
+      ]
+    },
+    {
+      "sourceSha": "3ce75e0950dee75a024d35029ad4a2ea28955d15",
+      "sourcePackageVersion": "1.721.1",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -284269,6 +284281,14 @@
       "summary": "Designs: a design with a form whose fields have names such as `children` or `remove` is now drawn on the canvas like any other design.",
       "sourceSha": "91bfba2afe7156a2dbc58a90b7eb91311f6349d3",
       "identity": "still-copies-own-methods-app:7e7edc08340a6b5b2a5ca60e74e4ff14d2e3eddaa7e49def735480a331beb628"
+    },
+    {
+      "id": "stop-suspended-agent",
+      "digest": "ef94217c2f304f4911d023bc363789bf650096fdba1c183ff585bf732ba1f204",
+      "type": "patch",
+      "summary": "Moving, stopping or closing a worker, chat or project now also ends its agent when the agent was left suspended after its shell ended. If a process still blocks a move or a stop, the message names it and says why it was not ended.",
+      "sourceSha": "d099bc3427c7a9fa35d45af986c056ecc3952462",
+      "identity": "stop-suspended-agent:ef94217c2f304f4911d023bc363789bf650096fdba1c183ff585bf732ba1f204"
     }
   ],
   "consumedIntentIds": [
