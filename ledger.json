@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "8fe7cb349fa055cab4dcd7edb7de4b49957bbc05",
+  "cursorSha": "3ef6ab827b2a8089cb86ebbeffee285777e340b4",
   "highWaterVersion": "1.721.4",
   "rows": [
     {
@@ -264396,6 +264396,23 @@
       "intentIds": [
         "new-app-first-message:e52843109827d5a515156d5ceef3e858bbced51216e8169d07d3a0cac6eb43ab"
       ]
+    },
+    {
+      "sourceSha": "97f404d40ed671420c6dc2e3a227885fc7d00518",
+      "sourcePackageVersion": "1.721.3",
+      "intentIds": [
+        "window-memory-open-chat:e139289eec53bc689dc9c9574fe45564264c7d0d8618e332d4e5fe6ccda6363a"
+      ]
+    },
+    {
+      "sourceSha": "6a770a88f78c0b12166937198fa1f349c78e5af3",
+      "sourcePackageVersion": "1.721.3",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "3ef6ab827b2a8089cb86ebbeffee285777e340b4",
+      "sourcePackageVersion": "1.721.3",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -284542,6 +284559,14 @@
       "summary": "A new App's chat shows your first message as you wrote it, with the instructions CodePress added folded under it. \"Starting a chat…\" goes away once the Orchestrator has answered, and the models you pick before starting an App survive a reload.",
       "sourceSha": "8fe7cb349fa055cab4dcd7edb7de4b49957bbc05",
       "identity": "new-app-first-message:e52843109827d5a515156d5ceef3e858bbced51216e8169d07d3a0cac6eb43ab"
+    },
+    {
+      "id": "window-memory-open-chat",
+      "digest": "e139289eec53bc689dc9c9574fe45564264c7d0d8618e332d4e5fe6ccda6363a",
+      "type": "patch",
+      "summary": "CodePress App's window no longer keeps growing while you leave a busy chat on this machine open and messages arrive in it and in other chats.",
+      "sourceSha": "97f404d40ed671420c6dc2e3a227885fc7d00518",
+      "identity": "window-memory-open-chat:e139289eec53bc689dc9c9574fe45564264c7d0d8618e332d4e5fe6ccda6363a"
     }
   ],
   "consumedIntentIds": [
