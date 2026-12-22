@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "322a993bba3e3aca08c92be0d13fbf24d6e5dafb",
+  "cursorSha": "d460bcc9a5e623cd5c00054358420cbeba469eeb",
   "highWaterVersion": "1.717.27",
   "rows": [
     {
@@ -262056,6 +262056,18 @@
       "sourceSha": "322a993bba3e3aca08c92be0d13fbf24d6e5dafb",
       "sourcePackageVersion": "1.717.26",
       "intentIds": []
+    },
+    {
+      "sourceSha": "49f231dcb59b8317a62e130511996317df1a43ea",
+      "sourcePackageVersion": "1.717.27",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "d460bcc9a5e623cd5c00054358420cbeba469eeb",
+      "sourcePackageVersion": "1.717.27",
+      "intentIds": [
+        "model-change-answers-new-message:30360a4992235b2695d6cdc9d816617340d7b45aff728881112ef6b70ae736b4"
+      ]
     }
   ],
   "intents": [
@@ -281978,6 +281990,14 @@
       "summary": "Moving an Orchestrator project to another machine now brings along a worker that commits while the move is starting, and a worker that has to stay behind no longer stops the rest of the project from moving.",
       "sourceSha": "00f626794082deb8be3c082adbd684a5db407981",
       "identity": "move-keeps-late-worker-commits:6dad8ef5b7c219ce3abffd8fcfb73fee9e5ede68de77fb18cbf161cceb2dd9ce"
+    },
+    {
+      "id": "model-change-answers-new-message",
+      "digest": "30360a4992235b2695d6cdc9d816617340d7b45aff728881112ef6b70ae736b4",
+      "type": "patch",
+      "summary": "After you change a chat's model, effort or speed, the agent answers your new message with the conversation in view, instead of repeating the chat's first request.",
+      "sourceSha": "d460bcc9a5e623cd5c00054358420cbeba469eeb",
+      "identity": "model-change-answers-new-message:30360a4992235b2695d6cdc9d816617340d7b45aff728881112ef6b70ae736b4"
     }
   ],
   "consumedIntentIds": [
