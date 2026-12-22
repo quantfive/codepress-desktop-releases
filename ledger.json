@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "2e2b9a75e3fa6d228de80314526c62ea81d44503",
-  "highWaterVersion": "1.717.22",
+  "highWaterVersion": "1.717.23",
   "rows": [
     {
       "schemaVersion": 1,
@@ -140373,6 +140373,49 @@
           "runId": "50996681481",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:2e2b9a75e3fa6d228de80314526c62ea81d44503",
+      "kind": "main",
+      "sequence": 3239,
+      "sourceSha": "2e2b9a75e3fa6d228de80314526c62ea81d44503",
+      "sourcePackageVersion": "1.717.22",
+      "version": "1.717.23",
+      "batch": {
+        "intentIds": [
+          "close-exited-codex-workers:d9833f0a6894175f710492853d149452d1eb0396fbb04b022df99e08b4a8ae4c"
+        ],
+        "notesIntentIds": [
+          "close-exited-codex-workers:d9833f0a6894175f710492853d149452d1eb0396fbb04b022df99e08b4a8ae4c"
+        ],
+        "throughSourceSha": "2e2b9a75e3fa6d228de80314526c62ea81d44503",
+        "previousThroughSourceSha": "f874ae59d4a94d654bd26cdcc5b3a5ac592713f4",
+        "baselineVersion": "1.717.22",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-22T07:34:56.544Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51001386359",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-23T07:34:43.426Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -283966,7 +284009,8 @@
     "git-push-names-its-failure:98c35291be05d7c94036903cddfba5a1beca190fd35f7b0affee58d30e6d1222",
     "loopback-peer-check-fast:f84f7e63a3021d8721dc2c81dd9d02f1cc05f1b09a223584b4f3fb8e0b4c6675",
     "new-chat-folder-instructions:4fa3e7461dc13d2ad48d407b3cb308f9a087c3f7aa91a709951a1bc08fedee13",
-    "one-pass-holder-match:df9979d5302636d2f104b0f75632722467c375c838546aaff9b58f2809cd304c"
+    "one-pass-holder-match:df9979d5302636d2f104b0f75632722467c375c838546aaff9b58f2809cd304c",
+    "close-exited-codex-workers:d9833f0a6894175f710492853d149452d1eb0396fbb04b022df99e08b4a8ae4c"
   ],
-  "consumedThroughSha": "f874ae59d4a94d654bd26cdcc5b3a5ac592713f4"
+  "consumedThroughSha": "2e2b9a75e3fa6d228de80314526c62ea81d44503"
 }
