@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "d902598ecc786289b17de02c745a273d27101d1c",
+  "cursorSha": "a645a1f4282e1c05e995b4f32da8effd28e72fbc",
   "highWaterVersion": "1.717.35",
   "rows": [
     {
@@ -262868,6 +262868,13 @@
       "sourceSha": "d902598ecc786289b17de02c745a273d27101d1c",
       "sourcePackageVersion": "1.717.34",
       "intentIds": []
+    },
+    {
+      "sourceSha": "a645a1f4282e1c05e995b4f32da8effd28e72fbc",
+      "sourcePackageVersion": "1.717.34",
+      "intentIds": [
+        "one-instructions-list:067b9c44f9a179216b3d96a6593091e0962eb7e0bb4cc6ef2367564642d40b3a"
+      ]
     }
   ],
   "intents": [
@@ -282862,6 +282869,14 @@
       "summary": "After a project moves to another machine, its thread says once which agents kept their prompt cache and which started cold, with the cause: another account, an account at its limit, another model, a compacted conversation, or a conversation that did not come along. An agent that has not taken a turn within 10 minutes is called unmeasured. Handoff status now records an outcome for every agent that moved, and no longer names a different CLI version as a cause.",
       "sourceSha": "e0ddba9d6cbfce0106cb11b83a5a30f9ab088dfa",
       "identity": "every-agent-cache-outcome:b023fa43387e6f33649780599184a428821f3285ec0cb68cd3cc72bf5f1a2097"
+    },
+    {
+      "id": "one-instructions-list",
+      "digest": "067b9c44f9a179216b3d96a6593091e0962eb7e0bb4cc6ef2367564642d40b3a",
+      "type": "minor",
+      "summary": "Settings has one Instructions list. It holds your repositories' instructions and your team's together, with search, and shows where each is used and who can see it. Choose \"Only you\" or \"Team\", and the repositories your projects use them in, right in the editor. A repository's card names its instructions and can change to others. Instructions you already have keep their text, messages, timing and repositories.",
+      "sourceSha": "a645a1f4282e1c05e995b4f32da8effd28e72fbc",
+      "identity": "one-instructions-list:067b9c44f9a179216b3d96a6593091e0962eb7e0bb4cc6ef2367564642d40b3a"
     }
   ],
   "consumedIntentIds": [
