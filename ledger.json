@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "3d1529fddfb95e8239e6254be369d74735631991",
-  "highWaterVersion": "1.717.19",
+  "highWaterVersion": "1.717.20",
   "rows": [
     {
       "schemaVersion": 1,
@@ -140208,6 +140208,49 @@
           "runId": "50984410375",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:3d1529fddfb95e8239e6254be369d74735631991",
+      "kind": "main",
+      "sequence": 3236,
+      "sourceSha": "3d1529fddfb95e8239e6254be369d74735631991",
+      "sourcePackageVersion": "1.717.18",
+      "version": "1.717.20",
+      "batch": {
+        "intentIds": [
+          "loopback-peer-check-fast:f84f7e63a3021d8721dc2c81dd9d02f1cc05f1b09a223584b4f3fb8e0b4c6675"
+        ],
+        "notesIntentIds": [
+          "loopback-peer-check-fast:f84f7e63a3021d8721dc2c81dd9d02f1cc05f1b09a223584b4f3fb8e0b4c6675"
+        ],
+        "throughSourceSha": "3d1529fddfb95e8239e6254be369d74735631991",
+        "previousThroughSourceSha": "1c34e3ba4401db5962ce5e97fa707491ce41ac3f",
+        "baselineVersion": "1.717.19",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-22T05:51:27.550Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "50984487252",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-23T05:51:16.029Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -283648,7 +283691,8 @@
     "quiet-worker-cleanup-notes:69b155984cc16b2bc6911c787ef676c49ae0b67c0c6b5294fe4785a38ef7fb21",
     "narrow-data-folder-watch:de0871bb0b8945d53145b57fd619f4c97439d8f499ba07e281b4474b4d58d930",
     "reorder-model-profiles:c10a11c56239875e3e5c9479c50bd3ce661d5248338484cdcfc71669114f2997",
-    "git-push-names-its-failure:98c35291be05d7c94036903cddfba5a1beca190fd35f7b0affee58d30e6d1222"
+    "git-push-names-its-failure:98c35291be05d7c94036903cddfba5a1beca190fd35f7b0affee58d30e6d1222",
+    "loopback-peer-check-fast:f84f7e63a3021d8721dc2c81dd9d02f1cc05f1b09a223584b4f3fb8e0b4c6675"
   ],
-  "consumedThroughSha": "1c34e3ba4401db5962ce5e97fa707491ce41ac3f"
+  "consumedThroughSha": "3d1529fddfb95e8239e6254be369d74735631991"
 }
