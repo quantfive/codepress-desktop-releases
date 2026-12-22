@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.717.23",
+    "prerelease": true,
+    "published_at": "2026-12-22T07:49:34Z",
+    "body": "See the assets to download this desktop release.\n\nFinished Codex workers' tabs now close on their own even when Codex exited before the app restarted. Their conversation is kept, and relaunching one continues it.\n\n<!-- terminal-release-run: 51001386359 -->\n<!-- terminal-delivery: {\"key\":\"batch:2e2b9a75e3fa6d228de80314526c62ea81d44503\",\"sourceSha\":\"2e2b9a75e3fa6d228de80314526c62ea81d44503\",\"version\":\"1.717.23\",\"publicationDate\":\"2026-12-22T07:34:56.544Z\",\"releaseId\":\"492423562\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:2e2b9a75e3fa6d228de80314526c62ea81d44503\",\"sourceSha\":\"2e2b9a75e3fa6d228de80314526c62ea81d44503\",\"version\":\"1.717.23\",\"publicationDate\":\"2026-12-22T07:34:56.544Z\",\"releaseId\":\"492423562\",\"releaseCommitSha\":\"b1b0546996ee65368bdf907f2e28d3c7ccba7ed2\"} -->"
+  },
+  {
     "tag_name": "v1.717.22",
     "prerelease": false,
     "published_at": "2026-12-22T06:55:22Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-16T07:22:05Z",
     "body": "See the assets to download this desktop release.\n\nRemote Desktop: a clear link now streams at 60 fps from the start and stays there during ordinary coding and scrolling, stepping down to 45, 30 and 15 fps only while the link is congested and climbing back once it clears. A home network with a low round trip can use up to 20 Mbps. Connecting is faster: the viewer checks its H.264 decoder once instead of on every connect, and a connect right after the machine's status was read reuses that read (hosting consent and the lock state are still checked at connect).\n\nSynced chats and projects from another machine now show new messages at once when you open them: the saved copy paints first and the home machine is read straight away, instead of after a few seconds, and an update pushed while a chat sits in the background is fetched before you click it.\n\n<!-- terminal-release-run: 49740871070 -->\n<!-- terminal-delivery: {\"key\":\"batch:a088b7a072d1fa42d04018735dcff102ca8ea91b\",\"sourceSha\":\"a088b7a072d1fa42d04018735dcff102ca8ea91b\",\"version\":\"1.700.0\",\"publicationDate\":\"2026-12-16T07:08:34.994Z\",\"releaseId\":\"484395524\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:a088b7a072d1fa42d04018735dcff102ca8ea91b\",\"sourceSha\":\"a088b7a072d1fa42d04018735dcff102ca8ea91b\",\"version\":\"1.700.0\",\"publicationDate\":\"2026-12-16T07:08:34.994Z\",\"releaseId\":\"484395524\",\"releaseCommitSha\":\"0c0e007adcde4d69d102e31a605835c5fe355426\"} -->"
-  },
-  {
-    "tag_name": "v1.699.2",
-    "prerelease": true,
-    "published_at": "2026-12-16T07:00:40Z",
-    "body": "See the assets to download this desktop release.\n\nRemote Desktop from a Windows machine now streams at the size the viewer asks for when it connects (up to 3840 pixels wide, so 4K and HiDPI displays are no longer capped at 1920), and sends one sharper keyframe 200 ms after scrolling or window motion stops, as macOS hosts already do.\n\n<!-- terminal-release-run: 49738135778 -->\n<!-- terminal-delivery: {\"key\":\"batch:13f3e1055c2e196e0feb0fcd5551a69f5958434e\",\"sourceSha\":\"13f3e1055c2e196e0feb0fcd5551a69f5958434e\",\"version\":\"1.699.2\",\"publicationDate\":\"2026-12-16T06:49:47.170Z\",\"releaseId\":\"484378402\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:13f3e1055c2e196e0feb0fcd5551a69f5958434e\",\"sourceSha\":\"13f3e1055c2e196e0feb0fcd5551a69f5958434e\",\"version\":\"1.699.2\",\"publicationDate\":\"2026-12-16T06:49:47.170Z\",\"releaseId\":\"484378402\",\"releaseCommitSha\":\"cd158f59e3230f4acb4a81ba28905a808eed59d8\"} -->"
   }
 ]
