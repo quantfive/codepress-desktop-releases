@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "3c7008255e0444bfae4b53454ac2c0ffdf29e93b",
+  "cursorSha": "8fe7cb349fa055cab4dcd7edb7de4b49957bbc05",
   "highWaterVersion": "1.721.3",
   "rows": [
     {
@@ -264337,6 +264337,18 @@
       "sourceSha": "3c7008255e0444bfae4b53454ac2c0ffdf29e93b",
       "sourcePackageVersion": "1.721.3",
       "intentIds": []
+    },
+    {
+      "sourceSha": "84974537b023c4554cc281d3efcc3e5b4906c247",
+      "sourcePackageVersion": "1.721.3",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "8fe7cb349fa055cab4dcd7edb7de4b49957bbc05",
+      "sourcePackageVersion": "1.721.3",
+      "intentIds": [
+        "new-app-first-message:e52843109827d5a515156d5ceef3e858bbced51216e8169d07d3a0cac6eb43ab"
+      ]
     }
   ],
   "intents": [
@@ -284475,6 +284487,14 @@
       "summary": "Moving, stopping or closing a worker, chat or project now also ends its agent when the agent was left suspended after its shell ended. If a process still blocks a move or a stop, the message names it and says why it was not ended.",
       "sourceSha": "d099bc3427c7a9fa35d45af986c056ecc3952462",
       "identity": "stop-suspended-agent:ef94217c2f304f4911d023bc363789bf650096fdba1c183ff585bf732ba1f204"
+    },
+    {
+      "id": "new-app-first-message",
+      "digest": "e52843109827d5a515156d5ceef3e858bbced51216e8169d07d3a0cac6eb43ab",
+      "type": "patch",
+      "summary": "A new App's chat shows your first message as you wrote it, with the instructions CodePress added folded under it. \"Starting a chat…\" goes away once the Orchestrator has answered, and the models you pick before starting an App survive a reload.",
+      "sourceSha": "8fe7cb349fa055cab4dcd7edb7de4b49957bbc05",
+      "identity": "new-app-first-message:e52843109827d5a515156d5ceef3e858bbced51216e8169d07d3a0cac6eb43ab"
     }
   ],
   "consumedIntentIds": [
