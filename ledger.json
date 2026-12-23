@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "06c4ea7357a0d5c41b8083cc50cf5db562be981c",
-  "highWaterVersion": "1.730.7",
+  "highWaterVersion": "1.731.0",
   "rows": [
     {
       "schemaVersion": 1,
@@ -143686,6 +143686,49 @@
           "runId": "51458049443",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:06c4ea7357a0d5c41b8083cc50cf5db562be981c",
+      "kind": "main",
+      "sequence": 3299,
+      "sourceSha": "06c4ea7357a0d5c41b8083cc50cf5db562be981c",
+      "sourcePackageVersion": "1.730.6",
+      "version": "1.731.0",
+      "batch": {
+        "intentIds": [
+          "workflows-without-a-repository:f55dd6b27fdd9cc27da7692925843b4d7519d98e4add1f431908188f8d7b40c8"
+        ],
+        "notesIntentIds": [
+          "workflows-without-a-repository:f55dd6b27fdd9cc27da7692925843b4d7519d98e4add1f431908188f8d7b40c8"
+        ],
+        "throughSourceSha": "06c4ea7357a0d5c41b8083cc50cf5db562be981c",
+        "previousThroughSourceSha": "1858d77438cb03bb68dfd5be9c8c94c5d62c6f87",
+        "baselineVersion": "1.730.7",
+        "type": "minor"
+      },
+      "publicationDate": "2026-12-23T23:14:37.114Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51461135270",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-24T23:14:23.485Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -290675,7 +290718,8 @@
     "webview-ghostty-ram-cleanup:03f06b0748d0dba2e6af4e48226cb8a01fddaaa1b2769cf2a0fc1c25c8b78317",
     "docker-build-cache-reclaim:63ce156898fba63d9b12eb2ea397e531b9b9c917ccf53465426762412632155d",
     "linux-lsof-cargo-pnpm-cache-fixes:11de0e3cf2625562875e99f2305d4a725b4a9eb581b123f0c60e1138e75cd927",
-    "memory-limit-room-terminal:d71e262fec7e25969edde8fadea9e77ad1c405e83117931a4a236755a5e56b16"
+    "memory-limit-room-terminal:d71e262fec7e25969edde8fadea9e77ad1c405e83117931a4a236755a5e56b16",
+    "workflows-without-a-repository:f55dd6b27fdd9cc27da7692925843b4d7519d98e4add1f431908188f8d7b40c8"
   ],
-  "consumedThroughSha": "1858d77438cb03bb68dfd5be9c8c94c5d62c6f87"
+  "consumedThroughSha": "06c4ea7357a0d5c41b8083cc50cf5db562be981c"
 }
