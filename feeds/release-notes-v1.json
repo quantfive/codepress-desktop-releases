@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.725.3",
+    "prerelease": true,
+    "published_at": "2026-12-23T05:44:23Z",
+    "body": "See the assets to download this desktop release.\n\nTyping `exit` in a project's terminal, or a shell that dies, no longer moves the project's folder away with its uncommitted files. While workers run, a fresh shell opens in its place in the same folder, and the view stays with the project's own terminals instead of jumping to a running worker's. A shell that can't start is opened once more at most, then the start page shows.\n\nA design at rest on the canvas always stays inside its card.\n\n<!-- terminal-release-run: 51257333435 -->\n<!-- terminal-delivery: {\"key\":\"batch:1a17f3939e88717399b67434495a39229e9ff05a\",\"sourceSha\":\"1a17f3939e88717399b67434495a39229e9ff05a\",\"version\":\"1.725.3\",\"publicationDate\":\"2026-12-23T05:34:49.622Z\",\"releaseId\":\"494068784\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:1a17f3939e88717399b67434495a39229e9ff05a\",\"sourceSha\":\"1a17f3939e88717399b67434495a39229e9ff05a\",\"version\":\"1.725.3\",\"publicationDate\":\"2026-12-23T05:34:49.622Z\",\"releaseId\":\"494068784\",\"releaseCommitSha\":\"882c753ddfd64b5c436606999351b1687f5a224e\"} -->"
+  },
+  {
     "tag_name": "v1.725.2",
     "prerelease": true,
     "published_at": "2026-12-23T05:29:31Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-18T01:36:00Z",
     "body": "See the assets to download this desktop release.\n\nOrchestrator merges whose outcome was unknown no longer stay stuck: when the pull request is seen merged, the waiting merge settles by itself, repeating the original merge after the PM restarts finds it again, and a refused merge now says which operation is in the way and since when.\n\nA machine Orchestrator now says an App is live only when its audience actually gets the release. When a release reads released but the App is still a preview, serves another release, or its shared backend is not linked, project_app_status and project_app_publish say so and say why.\n\n<!-- terminal-release-run: 50200274203 -->\n<!-- terminal-delivery: {\"key\":\"batch:c6f9eac8b7296e2cb83fbf1177e17890255512cb\",\"sourceSha\":\"c6f9eac8b7296e2cb83fbf1177e17890255512cb\",\"version\":\"1.711.3\",\"publicationDate\":\"2026-12-18T01:21:13.984Z\",\"releaseId\":\"487260143\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:c6f9eac8b7296e2cb83fbf1177e17890255512cb\",\"sourceSha\":\"c6f9eac8b7296e2cb83fbf1177e17890255512cb\",\"version\":\"1.711.3\",\"publicationDate\":\"2026-12-18T01:21:13.984Z\",\"releaseId\":\"487260143\",\"releaseCommitSha\":\"32f189fafe7c32d277bc8d889d4efed629f4973f\"} -->"
-  },
-  {
-    "tag_name": "v1.711.2",
-    "prerelease": true,
-    "published_at": "2026-12-18T01:09:54Z",
-    "body": "See the assets to download this desktop release.\n\nCode Wrapped history export: the chats source now reads only what the person typed in chats they drive. Automation, review and sub-chats are skipped, this machine's own synced Terminal tabs are no longer counted twice, and agent-driven chats (Orchestrator workers and spawned chats) record only which model ran them. The export also gets faster, since prompts are read only for those chats.\n\n<!-- terminal-release-run: 50196228441 -->\n<!-- terminal-delivery: {\"key\":\"batch:4e2e2dec723717cae2715e7ba620f858ddadfd75\",\"sourceSha\":\"4e2e2dec723717cae2715e7ba620f858ddadfd75\",\"version\":\"1.711.2\",\"publicationDate\":\"2026-12-18T00:53:32.355Z\",\"releaseId\":\"487240086\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:4e2e2dec723717cae2715e7ba620f858ddadfd75\",\"sourceSha\":\"4e2e2dec723717cae2715e7ba620f858ddadfd75\",\"version\":\"1.711.2\",\"publicationDate\":\"2026-12-18T00:53:32.355Z\",\"releaseId\":\"487240086\",\"releaseCommitSha\":\"092055402771be1ac43aea8cb511de1678dd4fc8\"} -->"
   }
 ]
