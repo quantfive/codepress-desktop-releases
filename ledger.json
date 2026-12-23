@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "a34c0429f07e00ebf56d508bdf05c33169809714",
+  "cursorSha": "ee30ebff0eebb59e4aa8c0e10d162f159c33d368",
   "highWaterVersion": "1.728.0",
   "rows": [
     {
@@ -266336,6 +266336,13 @@
       "sourceSha": "a34c0429f07e00ebf56d508bdf05c33169809714",
       "sourcePackageVersion": "1.727.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "ee30ebff0eebb59e4aa8c0e10d162f159c33d368",
+      "sourcePackageVersion": "1.727.1",
+      "intentIds": [
+        "stall-line-split:0e6c17693f8a12d2a106813a0813feef59c68a431c2c3a6a697acff15e804696"
+      ]
     }
   ],
   "intents": [
@@ -286658,6 +286665,14 @@
       "summary": "Projects: where your organization has custom steps on, the model menu picks a workflow as well. Each workflow keeps its own steps and saved profiles, and you can add, change, move or remove a step without leaving the menu. On a cloud project that is already running, you can still change the steps that have not started. The question about a finished step no longer offers a Dismiss that fails, and Ask for changes waits for your words. The profiles panel on an App's project has its Manage link, and an App chat says in the menu why a model was refused.",
       "sourceSha": "d2fa2007892c006f531c398572751aac5a9cde49",
       "identity": "project-menu-workflows:92f0e32832c41ad9d8085ca72a71efe69de35de7ae5aeaa78da50075680e2b24"
+    },
+    {
+      "id": "stall-line-split",
+      "digest": "0e6c17693f8a12d2a106813a0813feef59c68a431c2c3a6a697acff15e804696",
+      "type": "patch",
+      "summary": "When the window freezes, the app's log now says where the time went (waiting before the click or key was handled, handling it, or laying out the result) and how busy the machine was.",
+      "sourceSha": "ee30ebff0eebb59e4aa8c0e10d162f159c33d368",
+      "identity": "stall-line-split:0e6c17693f8a12d2a106813a0813feef59c68a431c2c3a6a697acff15e804696"
     }
   ],
   "consumedIntentIds": [
