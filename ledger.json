@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "94445b9575465acf59a24815717eb6dff0e68476",
+  "cursorSha": "d55ab7ac9fb67327224f5c30048832380cc11be2",
   "highWaterVersion": "1.723.3",
   "rows": [
     {
@@ -265199,6 +265199,13 @@
       "sourceSha": "94445b9575465acf59a24815717eb6dff0e68476",
       "sourcePackageVersion": "1.723.3",
       "intentIds": []
+    },
+    {
+      "sourceSha": "d55ab7ac9fb67327224f5c30048832380cc11be2",
+      "sourcePackageVersion": "1.723.3",
+      "intentIds": [
+        "orchestrator-app-preview-link:a30f993c6e2d5b36a2b7e0eb4ca96617585c52364c3608a62426c9a88eedcc71"
+      ]
     }
   ],
   "intents": [
@@ -285417,6 +285424,14 @@
       "summary": "A chat's Designs tab now downloads each design once: the page's picture and its live frame share one download, and switching to Thread and back reads nothing again. A chat reply that is still streaming no longer re-reads the chat's Artifacts list. Pages of synced copies and cloud projects are also read from CodePress once per version for both their picture and their frame.",
       "sourceSha": "01098c67ac8226626d030b3f6738f2778c6c2edd",
       "identity": "chat-designs-read-once:1b93cc80ff1ccf3aac6cafa99f63fa5db9ae9bca95453f5973eae97e3a3e1f77"
+    },
+    {
+      "id": "orchestrator-app-preview-link",
+      "digest": "a30f993c6e2d5b36a2b7e0eb4ca96617585c52364c3608a62426c9a88eedcc71",
+      "type": "patch",
+      "summary": "Orchestrator for Apps: when it asks you to try an App it is building, it now gives you a link that opens the preview.",
+      "sourceSha": "d55ab7ac9fb67327224f5c30048832380cc11be2",
+      "identity": "orchestrator-app-preview-link:a30f993c6e2d5b36a2b7e0eb4ca96617585c52364c3608a62426c9a88eedcc71"
     }
   ],
   "consumedIntentIds": [
