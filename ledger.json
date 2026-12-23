@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "eaa02f932b382bdda2cfdb0b26d1e83634e0a132",
+  "cursorSha": "9a8a06202a988be30d5d771c81c24043fc3c2069",
   "highWaterVersion": "1.725.3",
   "rows": [
     {
@@ -265865,6 +265865,13 @@
       "sourceSha": "eaa02f932b382bdda2cfdb0b26d1e83634e0a132",
       "sourcePackageVersion": "1.725.3",
       "intentIds": []
+    },
+    {
+      "sourceSha": "9a8a06202a988be30d5d771c81c24043fc3c2069",
+      "sourcePackageVersion": "1.725.3",
+      "intentIds": [
+        "app-chat-machine-proof:0e633e38a11972c574a8bee61b19cc52b790a1afe5ca21b74aabd18189c59422"
+      ]
     }
   ],
   "intents": [
@@ -286139,6 +286146,14 @@
       "summary": "A design at rest on the canvas always stays inside its card.",
       "sourceSha": "7896a2bd9d8408ae883556d7b8989b0fe9238070",
       "identity": "design-at-rest-inside-card:8dc9e5eba764fd1f00b181b61d3604e4b70b5765e90528509a5dd3e3de9ad08b"
+    },
+    {
+      "id": "app-chat-machine-proof",
+      "digest": "0e633e38a11972c574a8bee61b19cc52b790a1afe5ca21b74aabd18189c59422",
+      "type": "patch",
+      "summary": "Chats: a message sent to a Cloud chat from CodePress App now carries this machine's proof, so it is no longer refused with \"Sign in again to do this\". When a message is refused, the chat says it was not sent and your text and files go back in the box.",
+      "sourceSha": "9a8a06202a988be30d5d771c81c24043fc3c2069",
+      "identity": "app-chat-machine-proof:0e633e38a11972c574a8bee61b19cc52b790a1afe5ca21b74aabd18189c59422"
     }
   ],
   "consumedIntentIds": [
