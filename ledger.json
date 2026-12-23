@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "3c5b961741971eede501b50c6b22138b43d92ead",
+  "cursorSha": "363cbb8815a98ee68ca062c769ac587a95739620",
   "highWaterVersion": "1.729.3",
   "rows": [
     {
@@ -266779,6 +266779,18 @@
       "sourceSha": "3c5b961741971eede501b50c6b22138b43d92ead",
       "sourcePackageVersion": "1.729.3",
       "intentIds": []
+    },
+    {
+      "sourceSha": "8abfd217684ffacb458b72fd94a87e603cc5bf60",
+      "sourcePackageVersion": "1.729.3",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "363cbb8815a98ee68ca062c769ac587a95739620",
+      "sourcePackageVersion": "1.729.3",
+      "intentIds": [
+        "desktop-oom-continue:36f0038e9eb84f9655fb6fe7d9e260e52ddb1582a59685941c666773f70cf6cf"
+      ]
     }
   ],
   "intents": [
@@ -287141,6 +287153,14 @@
       "summary": "On macOS, an icon that appears in or leaves the Dock no longer makes CodePress App's main window redraw everything, which could cause a short hitch while typing or clicking.",
       "sourceSha": "3a54fee1256fb10acd72bda114f344ade372f616",
       "identity": "dock-icon-redraw-terminal:67edd35fbb287e29d6ff91636f3c22f01d852aaae293e5c278cb92d2104950ca"
+    },
+    {
+      "id": "desktop-oom-continue",
+      "digest": "36f0038e9eb84f9655fb6fe7d9e260e52ddb1582a59685941c666773f70cf6cf",
+      "type": "patch",
+      "summary": "Linux: when the kernel kills an agent's command for using too much memory, CodePress App's background service keeps running instead of restarting and interrupting every agent.",
+      "sourceSha": "363cbb8815a98ee68ca062c769ac587a95739620",
+      "identity": "desktop-oom-continue:36f0038e9eb84f9655fb6fe7d9e260e52ddb1582a59685941c666773f70cf6cf"
     }
   ],
   "consumedIntentIds": [
