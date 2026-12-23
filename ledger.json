@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "e6c6efa44148bf965cf8ba9ba4b43be915fdeed5",
+  "cursorSha": "3a54fee1256fb10acd72bda114f344ade372f616",
   "highWaterVersion": "1.729.2",
   "rows": [
     {
@@ -266702,6 +266702,13 @@
       "sourceSha": "e6c6efa44148bf965cf8ba9ba4b43be915fdeed5",
       "sourcePackageVersion": "1.729.2",
       "intentIds": []
+    },
+    {
+      "sourceSha": "3a54fee1256fb10acd72bda114f344ade372f616",
+      "sourcePackageVersion": "1.729.2",
+      "intentIds": [
+        "dock-icon-redraw-terminal:67edd35fbb287e29d6ff91636f3c22f01d852aaae293e5c278cb92d2104950ca"
+      ]
     }
   ],
   "intents": [
@@ -287056,6 +287063,14 @@
       "summary": "Typing a reply is quicker while other chats are working. In Threads, rows now stay in place while you press one or have its menu open, so a click can't land on another action. If the chat is archived or removed on another machine, its menu closes.",
       "sourceSha": "4fa6fc0e6c74a8fc814ad123c82e50e474c4c916",
       "identity": "reply-box-typing:fa1fc71a3bd0081325120d3c9f46b192e4f44bab2d36daa7354cdc277e990d3a"
+    },
+    {
+      "id": "dock-icon-redraw-terminal",
+      "digest": "67edd35fbb287e29d6ff91636f3c22f01d852aaae293e5c278cb92d2104950ca",
+      "type": "patch",
+      "summary": "On macOS, an icon that appears in or leaves the Dock no longer makes CodePress App's main window redraw everything, which could cause a short hitch while typing or clicking.",
+      "sourceSha": "3a54fee1256fb10acd72bda114f344ade372f616",
+      "identity": "dock-icon-redraw-terminal:67edd35fbb287e29d6ff91636f3c22f01d852aaae293e5c278cb92d2104950ca"
     }
   ],
   "consumedIntentIds": [
