@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "936033416dcdb1d74a1d1e76d921c8bcaed8e12c",
+  "cursorSha": "7896a2bd9d8408ae883556d7b8989b0fe9238070",
   "highWaterVersion": "1.725.2",
   "rows": [
     {
@@ -265743,6 +265743,13 @@
       "sourceSha": "936033416dcdb1d74a1d1e76d921c8bcaed8e12c",
       "sourcePackageVersion": "1.725.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "7896a2bd9d8408ae883556d7b8989b0fe9238070",
+      "sourcePackageVersion": "1.725.1",
+      "intentIds": [
+        "design-at-rest-inside-card:8dc9e5eba764fd1f00b181b61d3604e4b70b5765e90528509a5dd3e3de9ad08b"
+      ]
     }
   ],
   "intents": [
@@ -286009,6 +286016,14 @@
       "summary": "Typing `exit` in a project's terminal, or a shell that dies, no longer moves the project's folder away with its uncommitted files. While workers run, a fresh shell opens in its place in the same folder, and the view stays with the project's own terminals instead of jumping to a running worker's. A shell that can't start is opened once more at most, then the start page shows.",
       "sourceSha": "826a02474f4d9836c13118073e6cbdfceb13ed80",
       "identity": "exit-keeps-project-folder:f3c506c4da27113d6614405eceb5a68bb66750ad683f8c0b6368a682d35ff7e6"
+    },
+    {
+      "id": "design-at-rest-inside-card",
+      "digest": "8dc9e5eba764fd1f00b181b61d3604e4b70b5765e90528509a5dd3e3de9ad08b",
+      "type": "patch",
+      "summary": "A design at rest on the canvas always stays inside its card.",
+      "sourceSha": "7896a2bd9d8408ae883556d7b8989b0fe9238070",
+      "identity": "design-at-rest-inside-card:8dc9e5eba764fd1f00b181b61d3604e4b70b5765e90528509a5dd3e3de9ad08b"
     }
   ],
   "consumedIntentIds": [
