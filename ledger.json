@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "5c17ce042a3c06c34b860b9e5b0ebed70ac47b4d",
+  "cursorSha": "d0cba0ce81f0c028fd8f9fa902950fcadc0a1e8a",
   "highWaterVersion": "1.729.0",
   "rows": [
     {
@@ -266472,6 +266472,13 @@
       "sourceSha": "5c17ce042a3c06c34b860b9e5b0ebed70ac47b4d",
       "sourcePackageVersion": "1.728.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "d0cba0ce81f0c028fd8f9fa902950fcadc0a1e8a",
+      "sourcePackageVersion": "1.728.1",
+      "intentIds": [
+        "agent-view-stays-hidden:8c181f266b67ed841bdb30e50dd7dc62a045ecfd3169763f332ba70e4eb08d7a"
+      ]
     }
   ],
   "intents": [
@@ -286810,6 +286817,14 @@
       "summary": "Workers with no agent running now bring their conversation when an Orchestrator project moves to another machine. A resting worker stays at rest until its next message, a worker the move stopped mid-work picks up where it was, and a stopped worker resumes its conversation when it is relaunched.",
       "sourceSha": "b590b6a939c0bb712f2ac8d44e27a284aed1cdee",
       "identity": "resting-workers-bring-conversations:b36c28f77d3f506fce21a252f4cc4af2f8d6e256b62f16dd1909cc9da8f29ffc"
+    },
+    {
+      "id": "agent-view-stays-hidden",
+      "digest": "8c181f266b67ed841bdb30e50dd7dc62a045ecfd3169763f332ba70e4eb08d7a",
+      "type": "patch",
+      "summary": "The Agent view stays hidden while another view is shown.",
+      "sourceSha": "d0cba0ce81f0c028fd8f9fa902950fcadc0a1e8a",
+      "identity": "agent-view-stays-hidden:8c181f266b67ed841bdb30e50dd7dc62a045ecfd3169763f332ba70e4eb08d7a"
     }
   ],
   "consumedIntentIds": [
