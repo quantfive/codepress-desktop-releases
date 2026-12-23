@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "5c17ce042a3c06c34b860b9e5b0ebed70ac47b4d",
-  "highWaterVersion": "1.728.1",
+  "highWaterVersion": "1.729.0",
   "rows": [
     {
       "schemaVersion": 1,
@@ -142968,6 +142968,49 @@
           "runId": "51305303350",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:5c17ce042a3c06c34b860b9e5b0ebed70ac47b4d",
+      "kind": "main",
+      "sequence": 3286,
+      "sourceSha": "5c17ce042a3c06c34b860b9e5b0ebed70ac47b4d",
+      "sourcePackageVersion": "1.728.1",
+      "version": "1.729.0",
+      "batch": {
+        "intentIds": [
+          "resting-workers-bring-conversations:b36c28f77d3f506fce21a252f4cc4af2f8d6e256b62f16dd1909cc9da8f29ffc"
+        ],
+        "notesIntentIds": [
+          "resting-workers-bring-conversations:b36c28f77d3f506fce21a252f4cc4af2f8d6e256b62f16dd1909cc9da8f29ffc"
+        ],
+        "throughSourceSha": "5c17ce042a3c06c34b860b9e5b0ebed70ac47b4d",
+        "previousThroughSourceSha": "6960458ae1bf527f24256d39888f9480c531f977",
+        "baselineVersion": "1.728.1",
+        "type": "minor"
+      },
+      "publicationDate": "2026-12-23T10:33:06.772Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51310288229",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-24T10:32:53.058Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -289306,7 +289349,8 @@
     "share-dialog-guests:4d6195c292449dbda2f48972bd22f508e2633d9f5f2a718a6936414dcb412e46",
     "spoken-messages-in-projects:b2d4761b9c0f3b8ad2e789ae0e69b669cc3cc6b12782701313c0444e3f115397",
     "project-menu-workflows:92f0e32832c41ad9d8085ca72a71efe69de35de7ae5aeaa78da50075680e2b24",
-    "stall-line-split:0e6c17693f8a12d2a106813a0813feef59c68a431c2c3a6a697acff15e804696"
+    "stall-line-split:0e6c17693f8a12d2a106813a0813feef59c68a431c2c3a6a697acff15e804696",
+    "resting-workers-bring-conversations:b36c28f77d3f506fce21a252f4cc4af2f8d6e256b62f16dd1909cc9da8f29ffc"
   ],
-  "consumedThroughSha": "6960458ae1bf527f24256d39888f9480c531f977"
+  "consumedThroughSha": "5c17ce042a3c06c34b860b9e5b0ebed70ac47b4d"
 }
