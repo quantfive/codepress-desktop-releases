@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "dca93146cce7e37fd43811e29bac62ae37072f3f",
-  "highWaterVersion": "1.730.2",
+  "highWaterVersion": "1.730.3",
   "rows": [
     {
       "schemaVersion": 1,
@@ -143414,6 +143414,49 @@
           "runId": "51437045084",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:dca93146cce7e37fd43811e29bac62ae37072f3f",
+      "kind": "main",
+      "sequence": 3294,
+      "sourceSha": "dca93146cce7e37fd43811e29bac62ae37072f3f",
+      "sourcePackageVersion": "1.730.1",
+      "version": "1.730.3",
+      "batch": {
+        "intentIds": [
+          "fd-inotify-tmp-guard:c2705c446e7fc2dae6adaa7656d85a886345275da75b1124955790d0d764120a"
+        ],
+        "notesIntentIds": [
+          "fd-inotify-tmp-guard:c2705c446e7fc2dae6adaa7656d85a886345275da75b1124955790d0d764120a"
+        ],
+        "throughSourceSha": "dca93146cce7e37fd43811e29bac62ae37072f3f",
+        "previousThroughSourceSha": "f64d65f2e9d80efd856c3c1084185eff306d1173",
+        "baselineVersion": "1.730.2",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-23T21:24:01.480Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51441287281",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-24T21:23:48.461Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -290223,7 +290266,8 @@
     "app-memory-runtime-bounds:089b282c6e8f0cfebd08406531b206474c674069b7c3ca2dd5722ce333c643b4",
     "fix-worker-delete-ptmp-reclaim:3786e4c927d350e655076e29872125c2da2d1ed75bc90fa8a78b2d5a1252f038",
     "reclaim-untracked-storage:1a574605cf59e8274638580edb329f3c071166519c62d75c6b058fa1ddf40872",
-    "orchestrator-warm-instructions:3d6b53bcdf523635adccf9266cd76302e4753c48374afb440795152a9c2cd2f1"
+    "orchestrator-warm-instructions:3d6b53bcdf523635adccf9266cd76302e4753c48374afb440795152a9c2cd2f1",
+    "fd-inotify-tmp-guard:c2705c446e7fc2dae6adaa7656d85a886345275da75b1124955790d0d764120a"
   ],
-  "consumedThroughSha": "f64d65f2e9d80efd856c3c1084185eff306d1173"
+  "consumedThroughSha": "dca93146cce7e37fd43811e29bac62ae37072f3f"
 }
