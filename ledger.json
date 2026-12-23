@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "d2925945c0d1ea007ee4d2e9265ae94fd105a34c",
+  "cursorSha": "c9b03d52b2941ee569b0d197fd90321e71a1624c",
   "highWaterVersion": "1.730.0",
   "rows": [
     {
@@ -266993,6 +266993,30 @@
       "sourceSha": "d2925945c0d1ea007ee4d2e9265ae94fd105a34c",
       "sourcePackageVersion": "1.730.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "de62890315b02c20e6ab2695bdaef5df710def7f",
+      "sourcePackageVersion": "1.730.0",
+      "intentIds": [
+        "teammate-keyring-daemons-terminal:d7af909e910d15147bc6a49629ded3438079451da597e4452ca595d08f227e80"
+      ]
+    },
+    {
+      "sourceSha": "d258511093b6ae6a27d31418de5fd52ac1fcf90d",
+      "sourcePackageVersion": "1.730.0",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "7f869afde8931ed331849cad7c050da16c4924a4",
+      "sourcePackageVersion": "1.730.0",
+      "intentIds": [
+        "app-memory-runtime-bounds:089b282c6e8f0cfebd08406531b206474c674069b7c3ca2dd5722ce333c643b4"
+      ]
+    },
+    {
+      "sourceSha": "c9b03d52b2941ee569b0d197fd90321e71a1624c",
+      "sourcePackageVersion": "1.730.0",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -287371,6 +287395,22 @@
       "summary": "You can now change the workflow of a project that is running on one of your machines, from that machine, from another one, or from the web app: add, reorder, change and remove steps that have not started, and pick another model for any step.",
       "sourceSha": "ac9fe9b961ee491fde62a9af6c0fbe4c06e8c3d2",
       "identity": "change-running-workflow-on-machine:189dc3737a9899894b2c99a1ef89fc9172ac9cdace6214b97cc610de1e64aeed"
+    },
+    {
+      "id": "teammate-keyring-daemons-terminal",
+      "digest": "d7af909e910d15147bc6a49629ded3438079451da597e4452ca595d08f227e80",
+      "type": "patch",
+      "summary": "On Linux, a teammate's sessions no longer leave a keyring and a D-Bus process running each time a tool such as `gh` looks for a saved login. Your own sessions get the same fix on a machine with no D-Bus session, no display and no saved keyring.",
+      "sourceSha": "de62890315b02c20e6ab2695bdaef5df710def7f",
+      "identity": "teammate-keyring-daemons-terminal:d7af909e910d15147bc6a49629ded3438079451da597e4452ca595d08f227e80"
+    },
+    {
+      "id": "app-memory-runtime-bounds",
+      "digest": "089b282c6e8f0cfebd08406531b206474c674069b7c3ca2dd5722ce333c643b4",
+      "type": "patch",
+      "summary": "Bound CodePress App's Node daemon and Orchestrator host memory with V8 old-space caps, Linux malloc arena caps, and active memory-pressure GC; bound SQLite connection page/temp memory; release idle unviewed agent screen models; and fix unbounded cache/state leaks in TypeScript `.d.ts` resolution, render diagnostics, ephemeral PostgreSQL pools, and cloud chat UI state.",
+      "sourceSha": "7f869afde8931ed331849cad7c050da16c4924a4",
+      "identity": "app-memory-runtime-bounds:089b282c6e8f0cfebd08406531b206474c674069b7c3ca2dd5722ce333c643b4"
     }
   ],
   "consumedIntentIds": [
