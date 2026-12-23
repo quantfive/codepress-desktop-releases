@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "76a0b01ab247f63a5d24899fe0fd1812862faaa5",
+  "cursorSha": "ac9fe9b961ee491fde62a9af6c0fbe4c06e8c3d2",
   "highWaterVersion": "1.729.4",
   "rows": [
     {
@@ -266871,6 +266871,13 @@
       "sourceSha": "76a0b01ab247f63a5d24899fe0fd1812862faaa5",
       "sourcePackageVersion": "1.729.4",
       "intentIds": []
+    },
+    {
+      "sourceSha": "ac9fe9b961ee491fde62a9af6c0fbe4c06e8c3d2",
+      "sourcePackageVersion": "1.729.4",
+      "intentIds": [
+        "change-running-workflow-on-machine:189dc3737a9899894b2c99a1ef89fc9172ac9cdace6214b97cc610de1e64aeed"
+      ]
     }
   ],
   "intents": [
@@ -287241,6 +287248,14 @@
       "summary": "Linux: when the kernel kills an agent's command for using too much memory, CodePress App's background service keeps running instead of restarting and interrupting every agent.",
       "sourceSha": "363cbb8815a98ee68ca062c769ac587a95739620",
       "identity": "desktop-oom-continue:36f0038e9eb84f9655fb6fe7d9e260e52ddb1582a59685941c666773f70cf6cf"
+    },
+    {
+      "id": "change-running-workflow-on-machine",
+      "digest": "189dc3737a9899894b2c99a1ef89fc9172ac9cdace6214b97cc610de1e64aeed",
+      "type": "minor",
+      "summary": "You can now change the workflow of a project that is running on one of your machines, from that machine, from another one, or from the web app: add, reorder, change and remove steps that have not started, and pick another model for any step.",
+      "sourceSha": "ac9fe9b961ee491fde62a9af6c0fbe4c06e8c3d2",
+      "identity": "change-running-workflow-on-machine:189dc3737a9899894b2c99a1ef89fc9172ac9cdace6214b97cc610de1e64aeed"
     }
   ],
   "consumedIntentIds": [
