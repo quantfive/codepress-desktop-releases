@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "3a54fee1256fb10acd72bda114f344ade372f616",
-  "highWaterVersion": "1.729.2",
+  "highWaterVersion": "1.729.3",
   "rows": [
     {
       "schemaVersion": 1,
@@ -143149,6 +143149,49 @@
           "runId": "51345418322",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:3a54fee1256fb10acd72bda114f344ade372f616",
+      "kind": "main",
+      "sequence": 3289,
+      "sourceSha": "3a54fee1256fb10acd72bda114f344ade372f616",
+      "sourcePackageVersion": "1.729.2",
+      "version": "1.729.3",
+      "batch": {
+        "intentIds": [
+          "dock-icon-redraw-terminal:67edd35fbb287e29d6ff91636f3c22f01d852aaae293e5c278cb92d2104950ca"
+        ],
+        "notesIntentIds": [
+          "dock-icon-redraw-terminal:67edd35fbb287e29d6ff91636f3c22f01d852aaae293e5c278cb92d2104950ca"
+        ],
+        "throughSourceSha": "3a54fee1256fb10acd72bda114f344ade372f616",
+        "previousThroughSourceSha": "4fa6fc0e6c74a8fc814ad123c82e50e474c4c916",
+        "baselineVersion": "1.729.2",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-23T17:07:31.178Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51389977318",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-24T17:07:17.016Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -289617,7 +289660,8 @@
     "stall-line-split:0e6c17693f8a12d2a106813a0813feef59c68a431c2c3a6a697acff15e804696",
     "resting-workers-bring-conversations:b36c28f77d3f506fce21a252f4cc4af2f8d6e256b62f16dd1909cc9da8f29ffc",
     "agent-view-stays-hidden:8c181f266b67ed841bdb30e50dd7dc62a045ecfd3169763f332ba70e4eb08d7a",
-    "reply-box-typing:fa1fc71a3bd0081325120d3c9f46b192e4f44bab2d36daa7354cdc277e990d3a"
+    "reply-box-typing:fa1fc71a3bd0081325120d3c9f46b192e4f44bab2d36daa7354cdc277e990d3a",
+    "dock-icon-redraw-terminal:67edd35fbb287e29d6ff91636f3c22f01d852aaae293e5c278cb92d2104950ca"
   ],
-  "consumedThroughSha": "4fa6fc0e6c74a8fc814ad123c82e50e474c4c916"
+  "consumedThroughSha": "3a54fee1256fb10acd72bda114f344ade372f616"
 }
