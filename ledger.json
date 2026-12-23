@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "8709407ec21aeb3ae839c5cf080433851534ff47",
+  "cursorSha": "49a03bab0b539d56865098388545f4db0c125ce5",
   "highWaterVersion": "1.730.1",
   "rows": [
     {
@@ -267091,6 +267091,18 @@
       "sourceSha": "8709407ec21aeb3ae839c5cf080433851534ff47",
       "sourcePackageVersion": "1.730.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "c24ab79cd796698cad146c2e0d70b72c3779bba3",
+      "sourcePackageVersion": "1.730.0",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "49a03bab0b539d56865098388545f4db0c125ce5",
+      "sourcePackageVersion": "1.730.0",
+      "intentIds": [
+        "fix-worker-delete-ptmp-reclaim:3786e4c927d350e655076e29872125c2da2d1ed75bc90fa8a78b2d5a1252f038"
+      ]
     }
   ],
   "intents": [
@@ -287485,6 +287497,14 @@
       "summary": "Bound CodePress App's Node daemon and Orchestrator host memory with V8 old-space caps, Linux malloc arena caps, and active memory-pressure GC; bound SQLite connection page/temp memory; release idle unviewed agent screen models; and fix unbounded cache/state leaks in TypeScript `.d.ts` resolution, render diagnostics, ephemeral PostgreSQL pools, and cloud chat UI state.",
       "sourceSha": "7f869afde8931ed331849cad7c050da16c4924a4",
       "identity": "app-memory-runtime-bounds:089b282c6e8f0cfebd08406531b206474c674069b7c3ca2dd5722ce333c643b4"
+    },
+    {
+      "id": "fix-worker-delete-ptmp-reclaim",
+      "digest": "3786e4c927d350e655076e29872125c2da2d1ed75bc90fa8a78b2d5a1252f038",
+      "type": "patch",
+      "summary": "Reclaim finished workers' temp folders while the project session remains open, clean up project temp folders when a project is deleted, attribute kept temp folders to their project in Settings → Storage, and stop repeated retry loops on root-owned Docker bind-mount files and worktree path conflicts.",
+      "sourceSha": "49a03bab0b539d56865098388545f4db0c125ce5",
+      "identity": "fix-worker-delete-ptmp-reclaim:3786e4c927d350e655076e29872125c2da2d1ed75bc90fa8a78b2d5a1252f038"
     }
   ],
   "consumedIntentIds": [
