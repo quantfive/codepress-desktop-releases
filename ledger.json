@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "2ef16eb8ad7bc2e6c4d7702b5126517a7d02817b",
+  "cursorSha": "731edd9d54ae9652bbbf96b61e2ea50f90cc1328",
   "highWaterVersion": "1.730.5",
   "rows": [
     {
@@ -267474,6 +267474,13 @@
       "sourceSha": "2ef16eb8ad7bc2e6c4d7702b5126517a7d02817b",
       "sourcePackageVersion": "1.730.3",
       "intentIds": []
+    },
+    {
+      "sourceSha": "731edd9d54ae9652bbbf96b61e2ea50f90cc1328",
+      "sourcePackageVersion": "1.730.3",
+      "intentIds": [
+        "linux-lsof-cargo-pnpm-cache-fixes:11de0e3cf2625562875e99f2305d4a725b4a9eb581b123f0c60e1138e75cd927"
+      ]
     }
   ],
   "intents": [
@@ -287916,6 +287923,14 @@
       "summary": "Pass `--all` with `--filter until=<hours>h` to Docker BuildKit prunes, recognize `-media` staging tags and superseded `<none>` CodePress ECR images (removing untagged CodePress images by ID after `RepoDigests` verification), and report remaining BuildKit build cache after `builderPrune`.",
       "sourceSha": "76c6889822adcf304de67869ca36f5362abb6f17",
       "identity": "docker-build-cache-reclaim:63ce156898fba63d9b12eb2ea397e531b9b9c917ccf53465426762412632155d"
+    },
+    {
+      "id": "linux-lsof-cargo-pnpm-cache-fixes",
+      "digest": "11de0e3cf2625562875e99f2305d4a725b4a9eb581b123f0c60e1138e75cd927",
+      "type": "patch",
+      "summary": "Fix four CodePress App storage cleanup issues on this machine: pass `-w` to `lsof` in `probeClaimedPath` so benign Linux Docker/FUSE mount-stat warnings no longer block cleanup (while preserving fail-closed behavior on macOS, Linux, and Windows where `lsof` is unavailable); step down `cargoCache` target-slot pruning ages when over budget even outside low disk, suppress misleading `\"tool unavailable\"` Kept entries on stable Cargo, and note when remaining registry/git overage requires nightly Cargo (`-Zgc`) to prune; surface older sibling `pnpm` store versions (`store/v<N>` with a lower version than the active store) in Kept without auto-deleting them; and sweep stale, unheld CodePress-owned `<cache>/codepress-qa/*` and `<cache>/codepress-ghostty-contracts/*` folders on macOS and Linux (not available on Windows, where `lsof` holder probing is unavailable so the sweep fails closed as a safe no-op).",
+      "sourceSha": "731edd9d54ae9652bbbf96b61e2ea50f90cc1328",
+      "identity": "linux-lsof-cargo-pnpm-cache-fixes:11de0e3cf2625562875e99f2305d4a725b4a9eb581b123f0c60e1138e75cd927"
     }
   ],
   "consumedIntentIds": [
