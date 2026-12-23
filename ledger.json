@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "90ea4a3d1956dfa9aaa6221967a8167c9ce3d59e",
+  "cursorSha": "0ca77dcab5bbbde8b381a124d95f23a01b6724b5",
   "highWaterVersion": "1.725.4",
   "rows": [
     {
@@ -265967,6 +265967,13 @@
       "sourceSha": "90ea4a3d1956dfa9aaa6221967a8167c9ce3d59e",
       "sourcePackageVersion": "1.725.4",
       "intentIds": []
+    },
+    {
+      "sourceSha": "0ca77dcab5bbbde8b381a124d95f23a01b6724b5",
+      "sourcePackageVersion": "1.725.4",
+      "intentIds": [
+        "close-terminal-tabs-other-machine:909136a07183eb0064700b7824d287900dbf6e018c78fb6f43bb8b1c6c174332"
+      ]
     }
   ],
   "intents": [
@@ -286249,6 +286256,14 @@
       "summary": "Chats: a message sent to a Cloud chat from CodePress App now carries this machine's proof, so it is no longer refused with \"Sign in again to do this\". When a message is refused, the chat says it was not sent and your text and files go back in the box.",
       "sourceSha": "9a8a06202a988be30d5d771c81c24043fc3c2069",
       "identity": "app-chat-machine-proof:0e633e38a11972c574a8bee61b19cc52b790a1afe5ca21b74aabd18189c59422"
+    },
+    {
+      "id": "close-terminal-tabs-other-machine",
+      "digest": "909136a07183eb0064700b7824d287900dbf6e018c78fb6f43bb8b1c6c174332",
+      "type": "minor",
+      "summary": "You can close terminal tabs in a chat that runs on another of your machines, from CodePress App, the web app or your phone. The other machine needs this version too. CodePress App asks first when something is still running in the tab. \"Stop this worker?\" now opens on Cancel, so a stray Enter doesn't stop the worker, and a tab that can't close because it is being handed to another machine says so.",
+      "sourceSha": "0ca77dcab5bbbde8b381a124d95f23a01b6724b5",
+      "identity": "close-terminal-tabs-other-machine:909136a07183eb0064700b7824d287900dbf6e018c78fb6f43bb8b1c6c174332"
     }
   ],
   "consumedIntentIds": [
