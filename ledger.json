@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "49a03bab0b539d56865098388545f4db0c125ce5",
+  "cursorSha": "8c5721723ae054d6fc35ac98005c9f9d181ae351",
   "highWaterVersion": "1.730.1",
   "rows": [
     {
@@ -267103,6 +267103,13 @@
       "intentIds": [
         "fix-worker-delete-ptmp-reclaim:3786e4c927d350e655076e29872125c2da2d1ed75bc90fa8a78b2d5a1252f038"
       ]
+    },
+    {
+      "sourceSha": "8c5721723ae054d6fc35ac98005c9f9d181ae351",
+      "sourcePackageVersion": "1.730.0",
+      "intentIds": [
+        "reclaim-untracked-storage:1a574605cf59e8274638580edb329f3c071166519c62d75c6b058fa1ddf40872"
+      ]
     }
   ],
   "intents": [
@@ -287505,6 +287512,14 @@
       "summary": "Reclaim finished workers' temp folders while the project session remains open, clean up project temp folders when a project is deleted, attribute kept temp folders to their project in Settings → Storage, and stop repeated retry loops on root-owned Docker bind-mount files and worktree path conflicts.",
       "sourceSha": "49a03bab0b539d56865098388545f4db0c125ce5",
       "identity": "fix-worker-delete-ptmp-reclaim:3786e4c927d350e655076e29872125c2da2d1ed75bc90fa8a78b2d5a1252f038"
+    },
+    {
+      "id": "reclaim-untracked-storage",
+      "digest": "1a574605cf59e8274638580edb329f3c071166519c62d75c6b058fa1ddf40872",
+      "type": "patch",
+      "summary": "Reclaim unused managed CLI runtime versions, oversized disposable browser caches, dead broker generations, excess daemon runtime generations, and large finished agy dump folders during automatic storage cleanup, and report their disk usage in storage metrics. Automatic background pruning for managed CLI runtime versions, browser caches, broker generations, and daemon generations is not available on Windows (disk usage reporting works on macOS, Linux, and Windows).",
+      "sourceSha": "8c5721723ae054d6fc35ac98005c9f9d181ae351",
+      "identity": "reclaim-untracked-storage:1a574605cf59e8274638580edb329f3c071166519c62d75c6b058fa1ddf40872"
     }
   ],
   "consumedIntentIds": [
