@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "c57dcf3718047b7394d2dde24924bc9feea5f1cd",
+  "cursorSha": "b590b6a939c0bb712f2ac8d44e27a284aed1cdee",
   "highWaterVersion": "1.728.1",
   "rows": [
     {
@@ -266408,6 +266408,13 @@
       "sourceSha": "c57dcf3718047b7394d2dde24924bc9feea5f1cd",
       "sourcePackageVersion": "1.728.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "b590b6a939c0bb712f2ac8d44e27a284aed1cdee",
+      "sourcePackageVersion": "1.728.0",
+      "intentIds": [
+        "resting-workers-bring-conversations:b36c28f77d3f506fce21a252f4cc4af2f8d6e256b62f16dd1909cc9da8f29ffc"
+      ]
     }
   ],
   "intents": [
@@ -286738,6 +286745,14 @@
       "summary": "When the window freezes, the app's log now says where the time went (waiting before the click or key was handled, handling it, or laying out the result) and how busy the machine was.",
       "sourceSha": "ee30ebff0eebb59e4aa8c0e10d162f159c33d368",
       "identity": "stall-line-split:0e6c17693f8a12d2a106813a0813feef59c68a431c2c3a6a697acff15e804696"
+    },
+    {
+      "id": "resting-workers-bring-conversations",
+      "digest": "b36c28f77d3f506fce21a252f4cc4af2f8d6e256b62f16dd1909cc9da8f29ffc",
+      "type": "minor",
+      "summary": "Workers with no agent running now bring their conversation when an Orchestrator project moves to another machine. A resting worker stays at rest until its next message, a worker the move stopped mid-work picks up where it was, and a stopped worker resumes its conversation when it is relaunched.",
+      "sourceSha": "b590b6a939c0bb712f2ac8d44e27a284aed1cdee",
+      "identity": "resting-workers-bring-conversations:b36c28f77d3f506fce21a252f4cc4af2f8d6e256b62f16dd1909cc9da8f29ffc"
     }
   ],
   "consumedIntentIds": [
