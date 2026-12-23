@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "dc6d7aa3eed029cf8f0fa482feaf7a442d8c06d3",
+  "cursorSha": "06c4ea7357a0d5c41b8083cc50cf5db562be981c",
   "highWaterVersion": "1.730.7",
   "rows": [
     {
@@ -267643,6 +267643,13 @@
       "sourceSha": "dc6d7aa3eed029cf8f0fa482feaf7a442d8c06d3",
       "sourcePackageVersion": "1.730.6",
       "intentIds": []
+    },
+    {
+      "sourceSha": "06c4ea7357a0d5c41b8083cc50cf5db562be981c",
+      "sourcePackageVersion": "1.730.6",
+      "intentIds": [
+        "workflows-without-a-repository:f55dd6b27fdd9cc27da7692925843b4d7519d98e4add1f431908188f8d7b40c8"
+      ]
     }
   ],
   "intents": [
@@ -288101,6 +288108,14 @@
       "summary": "On Linux, CodePress App now notices a memory limit set on it, such as a container's, and holds new workers before that limit is reached instead of measuring the whole machine.",
       "sourceSha": "25986d0152dd7c379896f4ebf41dc9822998d51e",
       "identity": "memory-limit-room-terminal:d71e262fec7e25969edde8fadea9e77ad1c405e83117931a4a236755a5e56b16"
+    },
+    {
+      "id": "workflows-without-a-repository",
+      "digest": "f55dd6b27fdd9cc27da7692925843b4d7519d98e4add1f431908188f8d7b40c8",
+      "type": "minor",
+      "summary": "Projects: where your organization has custom steps on, a workflow that ends when its steps have passed runs without a repository. Approving its plan starts the work with one question, each work item gets a folder of its own, and the text files a step names go on to the next step, also when the project moves to another machine or the cloud.",
+      "sourceSha": "06c4ea7357a0d5c41b8083cc50cf5db562be981c",
+      "identity": "workflows-without-a-repository:f55dd6b27fdd9cc27da7692925843b4d7519d98e4add1f431908188f8d7b40c8"
     }
   ],
   "consumedIntentIds": [
