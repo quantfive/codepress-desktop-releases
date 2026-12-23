@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "0ca77dcab5bbbde8b381a124d95f23a01b6724b5",
-  "highWaterVersion": "1.725.4",
+  "highWaterVersion": "1.726.0",
   "rows": [
     {
       "schemaVersion": 1,
@@ -142707,6 +142707,49 @@
           "runId": "51278036754",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:0ca77dcab5bbbde8b381a124d95f23a01b6724b5",
+      "kind": "main",
+      "sequence": 3281,
+      "sourceSha": "0ca77dcab5bbbde8b381a124d95f23a01b6724b5",
+      "sourcePackageVersion": "1.725.4",
+      "version": "1.726.0",
+      "batch": {
+        "intentIds": [
+          "close-terminal-tabs-other-machine:909136a07183eb0064700b7824d287900dbf6e018c78fb6f43bb8b1c6c174332"
+        ],
+        "notesIntentIds": [
+          "close-terminal-tabs-other-machine:909136a07183eb0064700b7824d287900dbf6e018c78fb6f43bb8b1c6c174332"
+        ],
+        "throughSourceSha": "0ca77dcab5bbbde8b381a124d95f23a01b6724b5",
+        "previousThroughSourceSha": "9a8a06202a988be30d5d771c81c24043fc3c2069",
+        "baselineVersion": "1.725.4",
+        "type": "minor"
+      },
+      "publicationDate": "2026-12-23T07:47:59.588Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51279382666",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-24T07:47:46.238Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -288801,7 +288844,8 @@
     "designs-canvas-pages-menu-instant:104a68c0090bd1a6be60571ec482a5ea7e53ca52b3d9dcd74155fda1035552b5",
     "exit-keeps-project-folder:f3c506c4da27113d6614405eceb5a68bb66750ad683f8c0b6368a682d35ff7e6",
     "design-at-rest-inside-card:8dc9e5eba764fd1f00b181b61d3604e4b70b5765e90528509a5dd3e3de9ad08b",
-    "app-chat-machine-proof:0e633e38a11972c574a8bee61b19cc52b790a1afe5ca21b74aabd18189c59422"
+    "app-chat-machine-proof:0e633e38a11972c574a8bee61b19cc52b790a1afe5ca21b74aabd18189c59422",
+    "close-terminal-tabs-other-machine:909136a07183eb0064700b7824d287900dbf6e018c78fb6f43bb8b1c6c174332"
   ],
-  "consumedThroughSha": "9a8a06202a988be30d5d771c81c24043fc3c2069"
+  "consumedThroughSha": "0ca77dcab5bbbde8b381a124d95f23a01b6724b5"
 }
