@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.730.2",
+    "prerelease": true,
+    "published_at": "2026-12-23T21:12:19Z",
+    "body": "See the assets to download this desktop release.\n\nReclaim finished workers' temp folders while the project session remains open, clean up project temp folders when a project is deleted, attribute kept temp folders to their project in Settings → Storage, and stop repeated retry loops on root-owned Docker bind-mount files and worktree path conflicts.\n\nReclaim unused managed CLI runtime versions, oversized disposable browser caches, dead broker generations, excess daemon runtime generations, and large finished agy dump folders during automatic storage cleanup, and report their disk usage in storage metrics. Automatic background pruning for managed CLI runtime versions, browser caches, broker generations, and daemon generations is not available on Windows (disk usage reporting works on macOS, Linux, and Windows).\n\nA Claude Orchestrator that moves to another machine, or reopens after an app restart, within an hour of its last turn now gets the same instructions as before, so its prompt cache is kept. When a move does change them, the project thread says so.\n\n<!-- terminal-release-run: 51437045084 -->\n<!-- terminal-delivery: {\"key\":\"batch:f64d65f2e9d80efd856c3c1084185eff306d1173\",\"sourceSha\":\"f64d65f2e9d80efd856c3c1084185eff306d1173\",\"version\":\"1.730.2\",\"publicationDate\":\"2026-12-23T21:01:45.982Z\",\"releaseId\":\"495230137\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:f64d65f2e9d80efd856c3c1084185eff306d1173\",\"sourceSha\":\"f64d65f2e9d80efd856c3c1084185eff306d1173\",\"version\":\"1.730.2\",\"publicationDate\":\"2026-12-23T21:01:45.982Z\",\"releaseId\":\"495230137\",\"releaseCommitSha\":\"a713da125704cfe424d8a75a079cf0980644cea6\"} -->"
+  },
+  {
     "tag_name": "v1.730.1",
     "prerelease": true,
     "published_at": "2026-12-23T20:43:41Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-18T21:09:59Z",
     "body": "See the assets to download this desktop release.\n\nSign in with Google for Gemini works again on agy 1.6.0 (it showed a black page). Accounts → Google now opens Google's own sign-in page and asks you to paste the code Google shows, for this machine, Personal and Team. A Copy Google's sign-in link action covers a browser that didn't open or another device.\n\n<!-- terminal-release-run: 50386932008 -->\n<!-- terminal-delivery: {\"key\":\"batch:b90cc8cbc2162b60787348de1f82abd942dffc0b\",\"sourceSha\":\"b90cc8cbc2162b60787348de1f82abd942dffc0b\",\"version\":\"1.713.14\",\"publicationDate\":\"2026-12-18T20:58:52.134Z\",\"releaseId\":\"488471286\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:b90cc8cbc2162b60787348de1f82abd942dffc0b\",\"sourceSha\":\"b90cc8cbc2162b60787348de1f82abd942dffc0b\",\"version\":\"1.713.14\",\"publicationDate\":\"2026-12-18T20:58:52.134Z\",\"releaseId\":\"488471286\",\"releaseCommitSha\":\"9cbdddc121c5f7540de610b1104901448333bbf4\"} -->"
-  },
-  {
-    "tag_name": "v1.713.13",
-    "prerelease": true,
-    "published_at": "2026-12-18T20:49:58Z",
-    "body": "See the assets to download this desktop release.\n\nSettings → This machine → App & device has a new System tools section. It lists the programs CodePress App uses from this machine but does not bundle: Chrome or Chromium, Xvfb, git, gh, xdg-utils, secret-tool, FFmpeg, wmctrl, pkexec, Podman or Docker, and QEMU. Each row shows whether the tool is installed and offers Install…, a command to copy, or a download page. \"Install all missing\" installs everything missing behind one password dialog. The .deb now recommends the browser, Xvfb, xdg-utils, secret-tool, FFmpeg, wmctrl and pkexec, so apt installs them unless you opt out. Agents can list these tools and ask you to install one, but can never start an install themselves.\n\nApps: a collection can hold a link. Add link in a collection's ⋯ menu adds a card with a title, a one-line description and an address, a CodePress dashboard page or an https:// site, shown beside the collection's apps. Its ⋯ menu edits or removes it.\n\n<!-- terminal-release-run: 50383049507 -->\n<!-- terminal-delivery: {\"key\":\"batch:c945835b5cc5ca66fa6f7ad5d738310d1735e7de\",\"sourceSha\":\"c945835b5cc5ca66fa6f7ad5d738310d1735e7de\",\"version\":\"1.713.13\",\"publicationDate\":\"2026-12-18T20:35:35.009Z\",\"releaseId\":\"488449974\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:c945835b5cc5ca66fa6f7ad5d738310d1735e7de\",\"sourceSha\":\"c945835b5cc5ca66fa6f7ad5d738310d1735e7de\",\"version\":\"1.713.13\",\"publicationDate\":\"2026-12-18T20:35:35.009Z\",\"releaseId\":\"488449974\",\"releaseCommitSha\":\"b9e3ea69e0f685dceed88376f274e7ea06204381\"} -->"
   }
 ]
