@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "072c4ac9b49a72040e12a74fe394a96b4b19e4d3",
+  "cursorSha": "d2fa2007892c006f531c398572751aac5a9cde49",
   "highWaterVersion": "1.727.1",
   "rows": [
     {
@@ -266277,6 +266277,13 @@
       "sourceSha": "072c4ac9b49a72040e12a74fe394a96b4b19e4d3",
       "sourcePackageVersion": "1.727.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "d2fa2007892c006f531c398572751aac5a9cde49",
+      "sourcePackageVersion": "1.727.1",
+      "intentIds": [
+        "project-menu-workflows:92f0e32832c41ad9d8085ca72a71efe69de35de7ae5aeaa78da50075680e2b24"
+      ]
     }
   ],
   "intents": [
@@ -286591,6 +286598,14 @@
       "summary": "Prepares Orchestrator projects and chats on your machine for spoken messages: once a later update lets you speak to them, their agent will answer in short sentences that work read aloud.",
       "sourceSha": "b6ce8e2cf2f89d1c4677028ecba1666b8ebe9f9a",
       "identity": "spoken-messages-in-projects:b2d4761b9c0f3b8ad2e789ae0e69b669cc3cc6b12782701313c0444e3f115397"
+    },
+    {
+      "id": "project-menu-workflows",
+      "digest": "92f0e32832c41ad9d8085ca72a71efe69de35de7ae5aeaa78da50075680e2b24",
+      "type": "minor",
+      "summary": "Projects: where your organization has custom steps on, the model menu picks a workflow as well. Each workflow keeps its own steps and saved profiles, and you can add, change, move or remove a step without leaving the menu. On a cloud project that is already running, you can still change the steps that have not started. The question about a finished step no longer offers a Dismiss that fails, and Ask for changes waits for your words. The profiles panel on an App's project has its Manage link, and an App chat says in the menu why a model was refused.",
+      "sourceSha": "d2fa2007892c006f531c398572751aac5a9cde49",
+      "identity": "project-menu-workflows:92f0e32832c41ad9d8085ca72a71efe69de35de7ae5aeaa78da50075680e2b24"
     }
   ],
   "consumedIntentIds": [
