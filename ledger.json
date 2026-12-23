@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "7bcfaefa1da378ead0f545d685103da1baebb868",
-  "highWaterVersion": "1.724.0",
+  "highWaterVersion": "1.725.0",
   "rows": [
     {
       "schemaVersion": 1,
@@ -142430,6 +142430,49 @@
           "runId": "51231754010",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:7bcfaefa1da378ead0f545d685103da1baebb868",
+      "kind": "main",
+      "sequence": 3276,
+      "sourceSha": "7bcfaefa1da378ead0f545d685103da1baebb868",
+      "sourcePackageVersion": "1.724.0",
+      "version": "1.725.0",
+      "batch": {
+        "intentIds": [
+          "close-terminal-view-tabs:e52e19f7bfd66696ec700b6d8094eec1ebe1742d019d90b61e19f3f0a44b3cb5"
+        ],
+        "notesIntentIds": [
+          "close-terminal-view-tabs:e52e19f7bfd66696ec700b6d8094eec1ebe1742d019d90b61e19f3f0a44b3cb5"
+        ],
+        "throughSourceSha": "7bcfaefa1da378ead0f545d685103da1baebb868",
+        "previousThroughSourceSha": "68e4d2160bda97a1e62aa8ca5311547b9a378b66",
+        "baselineVersion": "1.724.0",
+        "type": "minor"
+      },
+      "publicationDate": "2026-12-23T03:18:31.292Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51236192720",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-24T03:18:18.118Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -288228,7 +288271,8 @@
     "new-app-asks-who-can-open:64b408ee04a6e6dbd56c800bd9c84f510e9b34e01626ce40cf24e515ab3e3215",
     "chat-designs-read-once:1b93cc80ff1ccf3aac6cafa99f63fa5db9ae9bca95453f5973eae97e3a3e1f77",
     "orchestrator-app-preview-link:a30f993c6e2d5b36a2b7e0eb4ca96617585c52364c3608a62426c9a88eedcc71",
-    "pick-any-orchestrator-instructions:700c222ec57fc1da50de4ca03633e15dc5e254820190ebbe567c11971a70f3ed"
+    "pick-any-orchestrator-instructions:700c222ec57fc1da50de4ca03633e15dc5e254820190ebbe567c11971a70f3ed",
+    "close-terminal-view-tabs:e52e19f7bfd66696ec700b6d8094eec1ebe1742d019d90b61e19f3f0a44b3cb5"
   ],
-  "consumedThroughSha": "68e4d2160bda97a1e62aa8ca5311547b9a378b66"
+  "consumedThroughSha": "7bcfaefa1da378ead0f545d685103da1baebb868"
 }
