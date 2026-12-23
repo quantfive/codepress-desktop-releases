@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "c1ab8579056d1a4df0a84095a431ea3fd382c10e",
+  "cursorSha": "e1115f1dccc0c9c0dd35a5851fcb49b94a9f8d92",
   "highWaterVersion": "1.731.0",
   "rows": [
     {
@@ -267720,6 +267720,13 @@
       "sourceSha": "c1ab8579056d1a4df0a84095a431ea3fd382c10e",
       "sourcePackageVersion": "1.730.6",
       "intentIds": []
+    },
+    {
+      "sourceSha": "e1115f1dccc0c9c0dd35a5851fcb49b94a9f8d92",
+      "sourcePackageVersion": "1.730.6",
+      "intentIds": [
+        "docker-containers-volumes-reclaim:989a9739b316b24c72b4bd3e99e03af2a22609297e6cf52fdd89a5de0047e3b1"
+      ]
     }
   ],
   "intents": [
@@ -288186,6 +288193,14 @@
       "summary": "Projects: where your organization has custom steps on, a workflow that ends when its steps have passed runs without a repository. Approving its plan starts the work with one question, each work item gets a folder of its own, and the text files a step names go on to the next step, also when the project moves to another machine or the cloud.",
       "sourceSha": "06c4ea7357a0d5c41b8083cc50cf5db562be981c",
       "identity": "workflows-without-a-repository:f55dd6b27fdd9cc27da7692925843b4d7519d98e4add1f431908188f8d7b40c8"
+    },
+    {
+      "id": "docker-containers-volumes-reclaim",
+      "digest": "989a9739b316b24c72b4bd3e99e03af2a22609297e6cf52fdd89a5de0047e3b1",
+      "type": "patch",
+      "summary": "Reclaim old stopped CodePress-owned Docker containers (`docker rm -v`, freeing their attached anonymous volumes) inside the Docker storage janitor target, respecting `maxAgeDays`, `lowDisk` 24-hour grace, oldest-first ordering before the per-run cap, and active Docker builds or deploys, and surface unowned dangling anonymous 64-character hex Docker volumes in Kept as manual-only (`docker volume prune`).",
+      "sourceSha": "e1115f1dccc0c9c0dd35a5851fcb49b94a9f8d92",
+      "identity": "docker-containers-volumes-reclaim:989a9739b316b24c72b4bd3e99e03af2a22609297e6cf52fdd89a5de0047e3b1"
     }
   ],
   "consumedIntentIds": [
