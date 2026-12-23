@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.730.1",
+    "prerelease": true,
+    "published_at": "2026-12-23T20:43:41Z",
+    "body": "See the assets to download this desktop release.\n\nOn Linux, a teammate's sessions no longer leave a keyring and a D-Bus process running each time a tool such as `gh` looks for a saved login. Your own sessions get the same fix on a machine with no D-Bus session, no display and no saved keyring.\n\nBound CodePress App's Node daemon and Orchestrator host memory with V8 old-space caps, Linux malloc arena caps, and active memory-pressure GC; bound SQLite connection page/temp memory; release idle unviewed agent screen models; and fix unbounded cache/state leaks in TypeScript `.d.ts` resolution, render diagnostics, ephemeral PostgreSQL pools, and cloud chat UI state.\n\n<!-- terminal-release-run: 51431443213 -->\n<!-- terminal-delivery: {\"key\":\"batch:c9b03d52b2941ee569b0d197fd90321e71a1624c\",\"sourceSha\":\"c9b03d52b2941ee569b0d197fd90321e71a1624c\",\"version\":\"1.730.1\",\"publicationDate\":\"2026-12-23T20:32:29.184Z\",\"releaseId\":\"495198286\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:c9b03d52b2941ee569b0d197fd90321e71a1624c\",\"sourceSha\":\"c9b03d52b2941ee569b0d197fd90321e71a1624c\",\"version\":\"1.730.1\",\"publicationDate\":\"2026-12-23T20:32:29.184Z\",\"releaseId\":\"495198286\",\"releaseCommitSha\":\"7c9894c5165996beac25a3c1f446243db352890f\"} -->"
+  },
+  {
     "tag_name": "v1.730.0",
     "prerelease": false,
     "published_at": "2026-12-23T19:43:43Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-18T20:49:58Z",
     "body": "See the assets to download this desktop release.\n\nSettings → This machine → App & device has a new System tools section. It lists the programs CodePress App uses from this machine but does not bundle: Chrome or Chromium, Xvfb, git, gh, xdg-utils, secret-tool, FFmpeg, wmctrl, pkexec, Podman or Docker, and QEMU. Each row shows whether the tool is installed and offers Install…, a command to copy, or a download page. \"Install all missing\" installs everything missing behind one password dialog. The .deb now recommends the browser, Xvfb, xdg-utils, secret-tool, FFmpeg, wmctrl and pkexec, so apt installs them unless you opt out. Agents can list these tools and ask you to install one, but can never start an install themselves.\n\nApps: a collection can hold a link. Add link in a collection's ⋯ menu adds a card with a title, a one-line description and an address, a CodePress dashboard page or an https:// site, shown beside the collection's apps. Its ⋯ menu edits or removes it.\n\n<!-- terminal-release-run: 50383049507 -->\n<!-- terminal-delivery: {\"key\":\"batch:c945835b5cc5ca66fa6f7ad5d738310d1735e7de\",\"sourceSha\":\"c945835b5cc5ca66fa6f7ad5d738310d1735e7de\",\"version\":\"1.713.13\",\"publicationDate\":\"2026-12-18T20:35:35.009Z\",\"releaseId\":\"488449974\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:c945835b5cc5ca66fa6f7ad5d738310d1735e7de\",\"sourceSha\":\"c945835b5cc5ca66fa6f7ad5d738310d1735e7de\",\"version\":\"1.713.13\",\"publicationDate\":\"2026-12-18T20:35:35.009Z\",\"releaseId\":\"488449974\",\"releaseCommitSha\":\"b9e3ea69e0f685dceed88376f274e7ea06204381\"} -->"
-  },
-  {
-    "tag_name": "v1.713.12",
-    "prerelease": true,
-    "published_at": "2026-12-18T20:28:16Z",
-    "body": "See the assets to download this desktop release.\n\nIn an App's chat, typing @ now lists your chats so you can mention one, and a chat started in an App's chat shows the App's name beside it in every @ list.\n\nSettings: Personal → Agents & models is now Models & automation. Pull request automation holds Auto-verify, Auto-resume on review and Use Factory: Previous; the unused Auto-delegation and Auto-post verification switches are gone. Keep my machines up to date moved to Machines → Machine updates. Agent accounts and Models & automation each say what they are for and link the other.\n\n<!-- terminal-release-run: 50379265974 -->\n<!-- terminal-delivery: {\"key\":\"batch:c25838798afa2893550dbb8346fa353496465a4b\",\"sourceSha\":\"c25838798afa2893550dbb8346fa353496465a4b\",\"version\":\"1.713.12\",\"publicationDate\":\"2026-12-18T20:14:57.457Z\",\"releaseId\":\"488430289\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:c25838798afa2893550dbb8346fa353496465a4b\",\"sourceSha\":\"c25838798afa2893550dbb8346fa353496465a4b\",\"version\":\"1.713.12\",\"publicationDate\":\"2026-12-18T20:14:57.457Z\",\"releaseId\":\"488430289\",\"releaseCommitSha\":\"0a7f00f79b509d1f1a20853849b9b55fa10202e7\"} -->"
   }
 ]
