@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.730.6",
+    "prerelease": true,
+    "published_at": "2026-12-23T22:43:09Z",
+    "body": "See the assets to download this desktop release.\n\nFix four CodePress App storage cleanup issues on this machine: pass `-w` to `lsof` in `probeClaimedPath` so benign Linux Docker/FUSE mount-stat warnings no longer block cleanup (while preserving fail-closed behavior on macOS, Linux, and Windows where `lsof` is unavailable); step down `cargoCache` target-slot pruning ages when over budget even outside low disk, suppress misleading `\"tool unavailable\"` Kept entries on stable Cargo, and note when remaining registry/git overage requires nightly Cargo (`-Zgc`) to prune; surface older sibling `pnpm` store versions (`store/v<N>` with a lower version than the active store) in Kept without auto-deleting them; and sweep stale, unheld CodePress-owned `<cache>/codepress-qa/*` and `<cache>/codepress-ghostty-contracts/*` folders on macOS and Linux (not available on Windows, where `lsof` holder probing is unavailable so the sweep fails closed as a safe no-op).\n\n<!-- terminal-release-run: 51453865813 -->\n<!-- terminal-delivery: {\"key\":\"batch:731edd9d54ae9652bbbf96b61e2ea50f90cc1328\",\"sourceSha\":\"731edd9d54ae9652bbbf96b61e2ea50f90cc1328\",\"version\":\"1.730.6\",\"publicationDate\":\"2026-12-23T22:32:12.966Z\",\"releaseId\":\"495324694\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:731edd9d54ae9652bbbf96b61e2ea50f90cc1328\",\"sourceSha\":\"731edd9d54ae9652bbbf96b61e2ea50f90cc1328\",\"version\":\"1.730.6\",\"publicationDate\":\"2026-12-23T22:32:12.966Z\",\"releaseId\":\"495324694\",\"releaseCommitSha\":\"84b91d013e88693b08404820bf0d7b314cd0cc94\"} -->"
+  },
+  {
     "tag_name": "v1.730.5",
     "prerelease": true,
     "published_at": "2026-12-23T22:19:32Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-18T23:18:23Z",
     "body": "See the assets to download this desktop release.\n\nKeep CodePress App typing and background Orchestrator views responsive by keeping shared component stylesheets permanently attached in the document head and skipping redundant re-renders on unchanged background polls and stream frames.\n\n<!-- terminal-release-run: 50407467916 -->\n<!-- terminal-delivery: {\"key\":\"batch:86db4360accb663fceb6aca473d87862664c26b1\",\"sourceSha\":\"86db4360accb663fceb6aca473d87862664c26b1\",\"version\":\"1.713.18\",\"publicationDate\":\"2026-12-18T23:08:00.084Z\",\"releaseId\":\"488582195\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:86db4360accb663fceb6aca473d87862664c26b1\",\"sourceSha\":\"86db4360accb663fceb6aca473d87862664c26b1\",\"version\":\"1.713.18\",\"publicationDate\":\"2026-12-18T23:08:00.084Z\",\"releaseId\":\"488582195\",\"releaseCommitSha\":\"d453126c02e92e1d6e2f477c9831afc2342952b9\"} -->"
-  },
-  {
-    "tag_name": "v1.713.17",
-    "prerelease": true,
-    "published_at": "2026-12-18T22:42:07Z",
-    "body": "See the assets to download this desktop release.\n\nThe conversation map in an Orchestrator thread now shows as soon as the thread opens, even when its newest posts hold none of your messages.\n\n<!-- terminal-release-run: 50401794973 -->\n<!-- terminal-delivery: {\"key\":\"batch:967bba136acb4419ec482eab609d37da96cefd3f\",\"sourceSha\":\"967bba136acb4419ec482eab609d37da96cefd3f\",\"version\":\"1.713.17\",\"publicationDate\":\"2026-12-18T22:29:44.975Z\",\"releaseId\":\"488553658\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:967bba136acb4419ec482eab609d37da96cefd3f\",\"sourceSha\":\"967bba136acb4419ec482eab609d37da96cefd3f\",\"version\":\"1.713.17\",\"publicationDate\":\"2026-12-18T22:29:44.975Z\",\"releaseId\":\"488553658\",\"releaseCommitSha\":\"9d6224c9be832b19130b590a5f0bb2106ae47d83\"} -->"
   }
 ]
