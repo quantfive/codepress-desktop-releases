@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "a6cfd9ce11938b775f7f9a6edeefcc437c0338c0",
+  "cursorSha": "df85c8f8243696d9c501bf37d7d551c61591344d",
   "highWaterVersion": "1.723.1",
   "rows": [
     {
@@ -265020,6 +265020,13 @@
       "sourceSha": "a6cfd9ce11938b775f7f9a6edeefcc437c0338c0",
       "sourcePackageVersion": "1.723.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "df85c8f8243696d9c501bf37d7d551c61591344d",
+      "sourcePackageVersion": "1.723.1",
+      "intentIds": [
+        "new-app-asks-who-can-open:64b408ee04a6e6dbd56c800bd9c84f510e9b34e01626ce40cf24e515ab3e3215"
+      ]
     }
   ],
   "intents": [
@@ -285222,6 +285229,14 @@
       "summary": "Apps: an App that was never published now opens on its change's preview instead of \"Building your app\", and its card says \"Preview ready\". An App shared with specific people now lists its open changes too. The preview of a change with its own test backend now uses that backend.",
       "sourceSha": "a9c07af3966c361977367c7abfbf7bdc692b7924",
       "identity": "app-unpublished-preview-app:1a1227d42e65fe0bc7a560f8f5e9d3c913a8f85c856ca2b5725e9fb7c0244851"
+    },
+    {
+      "id": "new-app-asks-who-can-open",
+      "digest": "64b408ee04a6e6dbd56c800bd9c84f510e9b34e01626ce40cf24e515ab3e3215",
+      "type": "patch",
+      "summary": "New app asks who can open the app before its chat: Entire organization, Only me or Specific people. It starts on the people of a private collection, and you can change it until you send the first message.",
+      "sourceSha": "df85c8f8243696d9c501bf37d7d551c61591344d",
+      "identity": "new-app-asks-who-can-open:64b408ee04a6e6dbd56c800bd9c84f510e9b34e01626ce40cf24e515ab3e3215"
     }
   ],
   "consumedIntentIds": [
