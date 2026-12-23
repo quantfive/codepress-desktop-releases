@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.731.0",
+    "prerelease": true,
+    "published_at": "2026-12-23T23:26:34Z",
+    "body": "See the assets to download this desktop release.\n\nProjects: where your organization has custom steps on, a workflow that ends when its steps have passed runs without a repository. Approving its plan starts the work with one question, each work item gets a folder of its own, and the text files a step names go on to the next step, also when the project moves to another machine or the cloud.\n\n<!-- terminal-release-run: 51461135270 -->\n<!-- terminal-delivery: {\"key\":\"batch:06c4ea7357a0d5c41b8083cc50cf5db562be981c\",\"sourceSha\":\"06c4ea7357a0d5c41b8083cc50cf5db562be981c\",\"version\":\"1.731.0\",\"publicationDate\":\"2026-12-23T23:14:37.114Z\",\"releaseId\":\"495364388\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:06c4ea7357a0d5c41b8083cc50cf5db562be981c\",\"sourceSha\":\"06c4ea7357a0d5c41b8083cc50cf5db562be981c\",\"version\":\"1.731.0\",\"publicationDate\":\"2026-12-23T23:14:37.114Z\",\"releaseId\":\"495364388\",\"releaseCommitSha\":\"717847e07770d160d764c15fd174b9c55edbed3a\"} -->"
+  },
+  {
     "tag_name": "v1.730.7",
     "prerelease": true,
     "published_at": "2026-12-23T23:07:01Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-19T00:02:07Z",
     "body": "See the assets to download this desktop release.\n\nCodePress App diagnostics now expose on-demand WebView process metrics, event-driven composer typing latency and stylesheet churn counters, daemon stall sample summaries, enriched CPU cap/pressure telemetry, and a local-only `capture_webview_sample` MCP tool for macOS sampling.\n\n<!-- terminal-release-run: 50413561243 -->\n<!-- terminal-delivery: {\"key\":\"batch:91e35cc3266c516771601e3a527be5fca75f7a93\",\"sourceSha\":\"91e35cc3266c516771601e3a527be5fca75f7a93\",\"version\":\"1.713.20\",\"publicationDate\":\"2026-12-18T23:52:26.626Z\",\"releaseId\":\"488614333\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:91e35cc3266c516771601e3a527be5fca75f7a93\",\"sourceSha\":\"91e35cc3266c516771601e3a527be5fca75f7a93\",\"version\":\"1.713.20\",\"publicationDate\":\"2026-12-18T23:52:26.626Z\",\"releaseId\":\"488614333\",\"releaseCommitSha\":\"94378f3f2e271b9ec640e793683d662b3333cf6f\"} -->"
-  },
-  {
-    "tag_name": "v1.713.19",
-    "prerelease": true,
-    "published_at": "2026-12-18T23:35:08Z",
-    "body": "See the assets to download this desktop release.\n\nStop the macOS CPU load-hold flap loop by requiring sustained saturation before load-driven pressure triggers and adding a post-release cooldown before re-holding background workers, bound concurrent `taskpolicy` moves, and show actual CPU busy percentage alongside load average in the Processes pressure tooltip.\n\nCodePress App background daemon: reduce event-loop stalls and redundant background `ps`/`vm_stat`/`sysctl` subprocess spawns under busy agent fleets by caching UTF-8 serialized project-sync state across unchanged sync cycles, coalescing overlapping process-table scans, and keeping background macOS host-memory sampling on a 10 s cadence during 2 s CPU-lease ticks.\n\n<!-- terminal-release-run: 50409973511 -->\n<!-- terminal-delivery: {\"key\":\"batch:788a8365589e11089baa9fd65c72ec982b4a3a2d\",\"sourceSha\":\"788a8365589e11089baa9fd65c72ec982b4a3a2d\",\"version\":\"1.713.19\",\"publicationDate\":\"2026-12-18T23:25:22.372Z\",\"releaseId\":\"488595210\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:788a8365589e11089baa9fd65c72ec982b4a3a2d\",\"sourceSha\":\"788a8365589e11089baa9fd65c72ec982b4a3a2d\",\"version\":\"1.713.19\",\"publicationDate\":\"2026-12-18T23:25:22.372Z\",\"releaseId\":\"488595210\",\"releaseCommitSha\":\"35ae21b5967bf5e1adbd4571d657fa6bd6e4edb4\"} -->"
   }
 ]
