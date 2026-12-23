@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.730.7",
+    "prerelease": true,
+    "published_at": "2026-12-23T23:07:01Z",
+    "body": "See the assets to download this desktop release.\n\nOn Linux, CodePress App now notices a memory limit set on it, such as a container's, and holds new workers before that limit is reached instead of measuring the whole machine.\n\n<!-- terminal-release-run: 51458049443 -->\n<!-- terminal-delivery: {\"key\":\"batch:1858d77438cb03bb68dfd5be9c8c94c5d62c6f87\",\"sourceSha\":\"1858d77438cb03bb68dfd5be9c8c94c5d62c6f87\",\"version\":\"1.730.7\",\"publicationDate\":\"2026-12-23T22:56:54.124Z\",\"releaseId\":\"495347633\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:1858d77438cb03bb68dfd5be9c8c94c5d62c6f87\",\"sourceSha\":\"1858d77438cb03bb68dfd5be9c8c94c5d62c6f87\",\"version\":\"1.730.7\",\"publicationDate\":\"2026-12-23T22:56:54.124Z\",\"releaseId\":\"495347633\",\"releaseCommitSha\":\"4ced28f022df74bf1cf827e458c63d5ea64e6952\"} -->"
+  },
+  {
     "tag_name": "v1.730.6",
     "prerelease": true,
     "published_at": "2026-12-23T22:43:09Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-18T23:35:08Z",
     "body": "See the assets to download this desktop release.\n\nStop the macOS CPU load-hold flap loop by requiring sustained saturation before load-driven pressure triggers and adding a post-release cooldown before re-holding background workers, bound concurrent `taskpolicy` moves, and show actual CPU busy percentage alongside load average in the Processes pressure tooltip.\n\nCodePress App background daemon: reduce event-loop stalls and redundant background `ps`/`vm_stat`/`sysctl` subprocess spawns under busy agent fleets by caching UTF-8 serialized project-sync state across unchanged sync cycles, coalescing overlapping process-table scans, and keeping background macOS host-memory sampling on a 10 s cadence during 2 s CPU-lease ticks.\n\n<!-- terminal-release-run: 50409973511 -->\n<!-- terminal-delivery: {\"key\":\"batch:788a8365589e11089baa9fd65c72ec982b4a3a2d\",\"sourceSha\":\"788a8365589e11089baa9fd65c72ec982b4a3a2d\",\"version\":\"1.713.19\",\"publicationDate\":\"2026-12-18T23:25:22.372Z\",\"releaseId\":\"488595210\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:788a8365589e11089baa9fd65c72ec982b4a3a2d\",\"sourceSha\":\"788a8365589e11089baa9fd65c72ec982b4a3a2d\",\"version\":\"1.713.19\",\"publicationDate\":\"2026-12-18T23:25:22.372Z\",\"releaseId\":\"488595210\",\"releaseCommitSha\":\"35ae21b5967bf5e1adbd4571d657fa6bd6e4edb4\"} -->"
-  },
-  {
-    "tag_name": "v1.713.18",
-    "prerelease": true,
-    "published_at": "2026-12-18T23:18:23Z",
-    "body": "See the assets to download this desktop release.\n\nKeep CodePress App typing and background Orchestrator views responsive by keeping shared component stylesheets permanently attached in the document head and skipping redundant re-renders on unchanged background polls and stream frames.\n\n<!-- terminal-release-run: 50407467916 -->\n<!-- terminal-delivery: {\"key\":\"batch:86db4360accb663fceb6aca473d87862664c26b1\",\"sourceSha\":\"86db4360accb663fceb6aca473d87862664c26b1\",\"version\":\"1.713.18\",\"publicationDate\":\"2026-12-18T23:08:00.084Z\",\"releaseId\":\"488582195\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:86db4360accb663fceb6aca473d87862664c26b1\",\"sourceSha\":\"86db4360accb663fceb6aca473d87862664c26b1\",\"version\":\"1.713.18\",\"publicationDate\":\"2026-12-18T23:08:00.084Z\",\"releaseId\":\"488582195\",\"releaseCommitSha\":\"d453126c02e92e1d6e2f477c9831afc2342952b9\"} -->"
   }
 ]
