@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "1858d77438cb03bb68dfd5be9c8c94c5d62c6f87",
-  "highWaterVersion": "1.730.6",
+  "highWaterVersion": "1.730.7",
   "rows": [
     {
       "schemaVersion": 1,
@@ -143631,6 +143631,49 @@
           "runId": "51453865813",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:1858d77438cb03bb68dfd5be9c8c94c5d62c6f87",
+      "kind": "main",
+      "sequence": 3298,
+      "sourceSha": "1858d77438cb03bb68dfd5be9c8c94c5d62c6f87",
+      "sourcePackageVersion": "1.730.6",
+      "version": "1.730.7",
+      "batch": {
+        "intentIds": [
+          "memory-limit-room-terminal:d71e262fec7e25969edde8fadea9e77ad1c405e83117931a4a236755a5e56b16"
+        ],
+        "notesIntentIds": [
+          "memory-limit-room-terminal:d71e262fec7e25969edde8fadea9e77ad1c405e83117931a4a236755a5e56b16"
+        ],
+        "throughSourceSha": "1858d77438cb03bb68dfd5be9c8c94c5d62c6f87",
+        "previousThroughSourceSha": "731edd9d54ae9652bbbf96b61e2ea50f90cc1328",
+        "baselineVersion": "1.730.6",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-23T22:56:54.124Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51458049443",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-24T22:56:40.052Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -290579,7 +290622,8 @@
     "fd-inotify-tmp-guard:c2705c446e7fc2dae6adaa7656d85a886345275da75b1124955790d0d764120a",
     "webview-ghostty-ram-cleanup:03f06b0748d0dba2e6af4e48226cb8a01fddaaa1b2769cf2a0fc1c25c8b78317",
     "docker-build-cache-reclaim:63ce156898fba63d9b12eb2ea397e531b9b9c917ccf53465426762412632155d",
-    "linux-lsof-cargo-pnpm-cache-fixes:11de0e3cf2625562875e99f2305d4a725b4a9eb581b123f0c60e1138e75cd927"
+    "linux-lsof-cargo-pnpm-cache-fixes:11de0e3cf2625562875e99f2305d4a725b4a9eb581b123f0c60e1138e75cd927",
+    "memory-limit-room-terminal:d71e262fec7e25969edde8fadea9e77ad1c405e83117931a4a236755a5e56b16"
   ],
-  "consumedThroughSha": "731edd9d54ae9652bbbf96b61e2ea50f90cc1328"
+  "consumedThroughSha": "1858d77438cb03bb68dfd5be9c8c94c5d62c6f87"
 }
