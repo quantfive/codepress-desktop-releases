@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.731.1",
+    "prerelease": true,
+    "published_at": "2026-12-23T23:48:19Z",
+    "body": "See the assets to download this desktop release.\n\nReclaim old stopped CodePress-owned Docker containers (`docker rm -v`, freeing their attached anonymous volumes) inside the Docker storage janitor target, respecting `maxAgeDays`, `lowDisk` 24-hour grace, oldest-first ordering before the per-run cap, and active Docker builds or deploys, and surface unowned dangling anonymous 64-character hex Docker volumes in Kept as manual-only (`docker volume prune`).\n\nAdd one-click \"Remove all unused…\" bulk removal (with inline confirmation, live safety re-checks, and MCP parity via `remove_unused_terminal_storage_kept`) and root-owned `sudo rm -rf` copy buttons to Settings → Storage → Kept, and replace the opaque runtime row in Settings → Storage with per-category CodePress App data rows including an inline \"Clear cache\" action (`clear_terminal_browser_cache`).\n\n<!-- terminal-release-run: 51464718020 -->\n<!-- terminal-delivery: {\"key\":\"batch:ee2c43abf8013578256048ad90ab79e81a771a78\",\"sourceSha\":\"ee2c43abf8013578256048ad90ab79e81a771a78\",\"version\":\"1.731.1\",\"publicationDate\":\"2026-12-23T23:35:35.899Z\",\"releaseId\":\"495385043\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:ee2c43abf8013578256048ad90ab79e81a771a78\",\"sourceSha\":\"ee2c43abf8013578256048ad90ab79e81a771a78\",\"version\":\"1.731.1\",\"publicationDate\":\"2026-12-23T23:35:35.899Z\",\"releaseId\":\"495385043\",\"releaseCommitSha\":\"5b66ece7b7abc4bf29506b41032eda0c1fd96bd6\"} -->"
+  },
+  {
     "tag_name": "v1.731.0",
     "prerelease": true,
     "published_at": "2026-12-23T23:26:34Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-19T02:56:28Z",
     "body": "See the assets to download this desktop release.\n\nAn agent started on this machine with machine_spawn_agent now opens in a work folder of its own under CodePress App's data folder, which it trusts for that run, instead of the home folder, so Claude Code no longer stops at \"Do you trust this folder?\" and Codex no longer stops at \"Trust this folder?\". When the person lets an automation's agents run without asking on this machine, Claude Code starts with --dangerously-skip-permissions and Codex with --dangerously-bypass-approvals-and-sandbox; any other agent command is refused before a tab opens. Otherwise the agent keeps this machine's own permission settings.\n\n<!-- terminal-release-run: 50433392650 -->\n<!-- terminal-delivery: {\"key\":\"batch:d7da3606ca7a9b1687fd43af333f7814d2b82762\",\"sourceSha\":\"d7da3606ca7a9b1687fd43af333f7814d2b82762\",\"version\":\"1.713.21\",\"publicationDate\":\"2026-12-19T02:45:13.527Z\",\"releaseId\":\"488717789\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:d7da3606ca7a9b1687fd43af333f7814d2b82762\",\"sourceSha\":\"d7da3606ca7a9b1687fd43af333f7814d2b82762\",\"version\":\"1.713.21\",\"publicationDate\":\"2026-12-19T02:45:13.527Z\",\"releaseId\":\"488717789\",\"releaseCommitSha\":\"bbbc8cada213f2521ef339744a0386f495970a61\"} -->"
-  },
-  {
-    "tag_name": "v1.713.20",
-    "prerelease": false,
-    "published_at": "2026-12-19T00:02:07Z",
-    "body": "See the assets to download this desktop release.\n\nCodePress App diagnostics now expose on-demand WebView process metrics, event-driven composer typing latency and stylesheet churn counters, daemon stall sample summaries, enriched CPU cap/pressure telemetry, and a local-only `capture_webview_sample` MCP tool for macOS sampling.\n\n<!-- terminal-release-run: 50413561243 -->\n<!-- terminal-delivery: {\"key\":\"batch:91e35cc3266c516771601e3a527be5fca75f7a93\",\"sourceSha\":\"91e35cc3266c516771601e3a527be5fca75f7a93\",\"version\":\"1.713.20\",\"publicationDate\":\"2026-12-18T23:52:26.626Z\",\"releaseId\":\"488614333\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:91e35cc3266c516771601e3a527be5fca75f7a93\",\"sourceSha\":\"91e35cc3266c516771601e3a527be5fca75f7a93\",\"version\":\"1.713.20\",\"publicationDate\":\"2026-12-18T23:52:26.626Z\",\"releaseId\":\"488614333\",\"releaseCommitSha\":\"94378f3f2e271b9ec640e793683d662b3333cf6f\"} -->"
   }
 ]
