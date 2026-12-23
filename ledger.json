@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "da0dc7538679a6a5595622b066a19e312ff1ecdd",
+  "cursorSha": "4adc5b63785236f06e928423d7299ccf7717b5d3",
   "highWaterVersion": "1.726.0",
   "rows": [
     {
@@ -266048,6 +266048,13 @@
       "sourceSha": "da0dc7538679a6a5595622b066a19e312ff1ecdd",
       "sourcePackageVersion": "1.725.4",
       "intentIds": []
+    },
+    {
+      "sourceSha": "4adc5b63785236f06e928423d7299ccf7717b5d3",
+      "sourcePackageVersion": "1.725.4",
+      "intentIds": [
+        "share-dialog-guests:4d6195c292449dbda2f48972bd22f508e2633d9f5f2a718a6936414dcb412e46"
+      ]
     }
   ],
   "intents": [
@@ -286346,6 +286353,14 @@
       "summary": "A busy chat on another machine no longer keeps adding to CodePress App's memory while it stays open: past 500 messages, a reply leaves the screen with its message, and scrolling back loads both again. Messages no longer go missing when you leave such a chat while older ones load, or when you reopen it after new ones arrived.",
       "sourceSha": "2f3d0c9b25d787ca823bd10bcce01aa2e71ea62c",
       "identity": "remote-chat-window-memory:f23d8dacc33117c03e48b9dd1bb43cd79a874a414b819767be2c8563667617b2"
+    },
+    {
+      "id": "share-dialog-guests",
+      "digest": "4d6195c292449dbda2f48972bd22f508e2633d9f5f2a718a6936414dcb412e46",
+      "type": "minor",
+      "summary": "Invite people outside your organization to one App. In an App's Share dialog, a Team only link now has a Guests list: add an email or a whole email domain, and they sign in with an emailed link and see only that App.",
+      "sourceSha": "4adc5b63785236f06e928423d7299ccf7717b5d3",
+      "identity": "share-dialog-guests:4d6195c292449dbda2f48972bd22f508e2633d9f5f2a718a6936414dcb412e46"
     }
   ],
   "consumedIntentIds": [
