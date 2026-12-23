@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "1a17f3939e88717399b67434495a39229e9ff05a",
-  "highWaterVersion": "1.725.2",
+  "highWaterVersion": "1.725.3",
   "rows": [
     {
       "schemaVersion": 1,
@@ -142579,6 +142579,51 @@
           "runId": "51254912874",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:1a17f3939e88717399b67434495a39229e9ff05a",
+      "kind": "main",
+      "sequence": 3279,
+      "sourceSha": "1a17f3939e88717399b67434495a39229e9ff05a",
+      "sourcePackageVersion": "1.725.1",
+      "version": "1.725.3",
+      "batch": {
+        "intentIds": [
+          "exit-keeps-project-folder:f3c506c4da27113d6614405eceb5a68bb66750ad683f8c0b6368a682d35ff7e6",
+          "design-at-rest-inside-card:8dc9e5eba764fd1f00b181b61d3604e4b70b5765e90528509a5dd3e3de9ad08b"
+        ],
+        "notesIntentIds": [
+          "exit-keeps-project-folder:f3c506c4da27113d6614405eceb5a68bb66750ad683f8c0b6368a682d35ff7e6",
+          "design-at-rest-inside-card:8dc9e5eba764fd1f00b181b61d3604e4b70b5765e90528509a5dd3e3de9ad08b"
+        ],
+        "throughSourceSha": "1a17f3939e88717399b67434495a39229e9ff05a",
+        "previousThroughSourceSha": "d2fed978beac8b7d2716697fef32f1952a43c3b0",
+        "baselineVersion": "1.725.2",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-23T05:34:49.622Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51257333435",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-24T05:34:36.185Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -288563,7 +288608,9 @@
     "pick-any-orchestrator-instructions:700c222ec57fc1da50de4ca03633e15dc5e254820190ebbe567c11971a70f3ed",
     "close-terminal-view-tabs:e52e19f7bfd66696ec700b6d8094eec1ebe1742d019d90b61e19f3f0a44b3cb5",
     "quick-usage-read:b3b1a1da4a7b37fd7533db1093d5a2808bd26abaf19bf35a788f4a9bdfae179f",
-    "designs-canvas-pages-menu-instant:104a68c0090bd1a6be60571ec482a5ea7e53ca52b3d9dcd74155fda1035552b5"
+    "designs-canvas-pages-menu-instant:104a68c0090bd1a6be60571ec482a5ea7e53ca52b3d9dcd74155fda1035552b5",
+    "exit-keeps-project-folder:f3c506c4da27113d6614405eceb5a68bb66750ad683f8c0b6368a682d35ff7e6",
+    "design-at-rest-inside-card:8dc9e5eba764fd1f00b181b61d3604e4b70b5765e90528509a5dd3e3de9ad08b"
   ],
-  "consumedThroughSha": "d2fed978beac8b7d2716697fef32f1952a43c3b0"
+  "consumedThroughSha": "1a17f3939e88717399b67434495a39229e9ff05a"
 }
