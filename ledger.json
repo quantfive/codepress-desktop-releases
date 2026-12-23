@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "2177ba168342e080387a57049831b84a8e06edd0",
+  "cursorSha": "76c6889822adcf304de67869ca36f5362abb6f17",
   "highWaterVersion": "1.730.4",
   "rows": [
     {
@@ -267390,6 +267390,13 @@
       "sourceSha": "2177ba168342e080387a57049831b84a8e06edd0",
       "sourcePackageVersion": "1.730.3",
       "intentIds": []
+    },
+    {
+      "sourceSha": "76c6889822adcf304de67869ca36f5362abb6f17",
+      "sourcePackageVersion": "1.730.3",
+      "intentIds": [
+        "docker-build-cache-reclaim:63ce156898fba63d9b12eb2ea397e531b9b9c917ccf53465426762412632155d"
+      ]
     }
   ],
   "intents": [
@@ -287824,6 +287831,14 @@
       "summary": "Lower CodePress App memory usage on Linux and long-running sessions by tuning WebKitGTK caches and memory pressure limits, reclaiming hidden embedded views sooner and under memory pressure, shedding cached project snapshots and clean hidden file editors under pressure, capping per-session terminal scrollback bytes, and reclaiming idle Gemini fleet workers.",
       "sourceSha": "2cc9094f6eb0f0834095e64bf8a77f38ec4452e1",
       "identity": "webview-ghostty-ram-cleanup:03f06b0748d0dba2e6af4e48226cb8a01fddaaa1b2769cf2a0fc1c25c8b78317"
+    },
+    {
+      "id": "docker-build-cache-reclaim",
+      "digest": "63ce156898fba63d9b12eb2ea397e531b9b9c917ccf53465426762412632155d",
+      "type": "patch",
+      "summary": "Pass `--all` with `--filter until=<hours>h` to Docker BuildKit prunes, recognize `-media` staging tags and superseded `<none>` CodePress ECR images (removing untagged CodePress images by ID after `RepoDigests` verification), and report remaining BuildKit build cache after `builderPrune`.",
+      "sourceSha": "76c6889822adcf304de67869ca36f5362abb6f17",
+      "identity": "docker-build-cache-reclaim:63ce156898fba63d9b12eb2ea397e531b9b9c917ccf53465426762412632155d"
     }
   ],
   "consumedIntentIds": [
