@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "5f6914d2772144b8a7d83a05c0427ef1cd73ca2c",
-  "highWaterVersion": "1.723.0",
+  "highWaterVersion": "1.723.1",
   "rows": [
     {
       "schemaVersion": 1,
@@ -142139,6 +142139,49 @@
           "runId": "51201856571",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:5f6914d2772144b8a7d83a05c0427ef1cd73ca2c",
+      "kind": "main",
+      "sequence": 3271,
+      "sourceSha": "5f6914d2772144b8a7d83a05c0427ef1cd73ca2c",
+      "sourcePackageVersion": "1.722.0",
+      "version": "1.723.1",
+      "batch": {
+        "intentIds": [
+          "app-unpublished-preview-app:1a1227d42e65fe0bc7a560f8f5e9d3c913a8f85c856ca2b5725e9fb7c0244851"
+        ],
+        "notesIntentIds": [
+          "app-unpublished-preview-app:1a1227d42e65fe0bc7a560f8f5e9d3c913a8f85c856ca2b5725e9fb7c0244851"
+        ],
+        "throughSourceSha": "5f6914d2772144b8a7d83a05c0427ef1cd73ca2c",
+        "previousThroughSourceSha": "482de524e188506fa224fb0fc80a305195137843",
+        "baselineVersion": "1.723.0",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-23T00:11:09.088Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51205197608",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-24T00:10:55.237Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -287670,7 +287713,8 @@
     "canvas-keeps-typed-text:3ce7371a3fe9836b63971aca5086742eaf10ec558eff26b26261aa3d0b8a58b9",
     "moved-agents-keep-their-account:c7357629f2d751f042484cd059a8c711cec04590f86f53c92e3d74c081a29b89",
     "orchestrator-workflow-steps:e1e1548f02b930df8370998d4a1d0c4d465f5799f338ade17d54bb3bdbc57f0f",
-    "quiet-redraws-new-chat-typing:c7f1d3066e9bdfc1ca1666bf943a755549850f9efed82e6d8a9c9fa84a1a583b"
+    "quiet-redraws-new-chat-typing:c7f1d3066e9bdfc1ca1666bf943a755549850f9efed82e6d8a9c9fa84a1a583b",
+    "app-unpublished-preview-app:1a1227d42e65fe0bc7a560f8f5e9d3c913a8f85c856ca2b5725e9fb7c0244851"
   ],
-  "consumedThroughSha": "482de524e188506fa224fb0fc80a305195137843"
+  "consumedThroughSha": "5f6914d2772144b8a7d83a05c0427ef1cd73ca2c"
 }
