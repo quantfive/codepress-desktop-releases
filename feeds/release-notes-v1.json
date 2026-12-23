@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.729.4",
+    "prerelease": true,
+    "published_at": "2026-12-23T18:19:24Z",
+    "body": "See the assets to download this desktop release.\n\nLinux: when the kernel kills an agent's command for using too much memory, CodePress App's background service keeps running instead of restarting and interrupting every agent.\n\n<!-- terminal-release-run: 51402423153 -->\n<!-- terminal-delivery: {\"key\":\"batch:363cbb8815a98ee68ca062c769ac587a95739620\",\"sourceSha\":\"363cbb8815a98ee68ca062c769ac587a95739620\",\"version\":\"1.729.4\",\"publicationDate\":\"2026-12-23T18:07:32.718Z\",\"releaseId\":\"495018390\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:363cbb8815a98ee68ca062c769ac587a95739620\",\"sourceSha\":\"363cbb8815a98ee68ca062c769ac587a95739620\",\"version\":\"1.729.4\",\"publicationDate\":\"2026-12-23T18:07:32.718Z\",\"releaseId\":\"495018390\",\"releaseCommitSha\":\"51cded1b62ecdb6db4e47f6b0b2925582cc4448c\"} -->"
+  },
+  {
     "tag_name": "v1.729.3",
     "prerelease": false,
     "published_at": "2026-12-23T17:18:21Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-18T19:56:51Z",
     "body": "See the assets to download this desktop release.\n\nSettings → This machine is shorter. Switches that only brought back a fixed bug are gone, and their fixes are always on: Claude Code Scroll Fix, Codex TUI Compatibility, Direct TUI Redraw, Screen Model Repair, Keep Only Recent Terminals Loaded and Keep Codex running between turns. An old saved off is ignored. The Terminal compatibility group is gone. Reclaim Idle Agents, Stop Leftover Processes on Tab Close, Reload Unresponsive Windows Quietly, Use native Wayland, Terminal Render Metrics, Capacity coordination, Keep Orchestrators running, Host-owned subscription proxy and Native backend leave the menu and stay available for troubleshooting.\n\n<!-- terminal-release-run: 50374313991 -->\n<!-- terminal-delivery: {\"key\":\"batch:aa95340259c78183de2b82226b70b0e3ad2f86ad\",\"sourceSha\":\"aa95340259c78183de2b82226b70b0e3ad2f86ad\",\"version\":\"1.713.11\",\"publicationDate\":\"2026-12-18T19:44:35.058Z\",\"releaseId\":\"488399188\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:aa95340259c78183de2b82226b70b0e3ad2f86ad\",\"sourceSha\":\"aa95340259c78183de2b82226b70b0e3ad2f86ad\",\"version\":\"1.713.11\",\"publicationDate\":\"2026-12-18T19:44:35.058Z\",\"releaseId\":\"488399188\",\"releaseCommitSha\":\"d844b70128bd9142475aea04f84877b4088d8d46\"} -->"
-  },
-  {
-    "tag_name": "v1.713.10",
-    "prerelease": false,
-    "published_at": "2026-12-18T19:07:20Z",
-    "body": "See the assets to download this desktop release.\n\nAgent browser on Linux desktops: with Xvfb installed, the agents' background Chrome now runs on a private display, so nothing it opens (tabs, sign-in popups, new windows) can appear on your screen or take your focus. When an agent asks you to sign in in its own tab, you get a live view of that tab in CodePress App instead of a window popping up. Without Xvfb the browser keeps using minimized windows, and the agent is told once how to install it (`sudo dnf install xorg-x11-server-Xvfb` on Fedora, `sudo apt install xvfb` on Debian/Ubuntu). macOS and Windows are unchanged.\n\n<!-- terminal-release-run: 50365464105 -->\n<!-- terminal-delivery: {\"key\":\"batch:dde6b2767962e3339a31cc3686a5b52179edf855\",\"sourceSha\":\"dde6b2767962e3339a31cc3686a5b52179edf855\",\"version\":\"1.713.10\",\"publicationDate\":\"2026-12-18T18:55:53.073Z\",\"releaseId\":\"488346955\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:dde6b2767962e3339a31cc3686a5b52179edf855\",\"sourceSha\":\"dde6b2767962e3339a31cc3686a5b52179edf855\",\"version\":\"1.713.10\",\"publicationDate\":\"2026-12-18T18:55:53.073Z\",\"releaseId\":\"488346955\",\"releaseCommitSha\":\"be768e823c38d1b5d2018ccc88189fd4015bb384\"} -->"
   }
 ]
