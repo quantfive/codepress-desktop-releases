@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "4cc5b3bc6cbc830b2389914e30635b3c1242f4ff",
+  "cursorSha": "25986d0152dd7c379896f4ebf41dc9822998d51e",
   "highWaterVersion": "1.730.6",
   "rows": [
     {
@@ -267538,6 +267538,13 @@
       "sourceSha": "4cc5b3bc6cbc830b2389914e30635b3c1242f4ff",
       "sourcePackageVersion": "1.730.5",
       "intentIds": []
+    },
+    {
+      "sourceSha": "25986d0152dd7c379896f4ebf41dc9822998d51e",
+      "sourcePackageVersion": "1.730.5",
+      "intentIds": [
+        "memory-limit-room-terminal:d71e262fec7e25969edde8fadea9e77ad1c405e83117931a4a236755a5e56b16"
+      ]
     }
   ],
   "intents": [
@@ -287988,6 +287995,14 @@
       "summary": "Fix four CodePress App storage cleanup issues on this machine: pass `-w` to `lsof` in `probeClaimedPath` so benign Linux Docker/FUSE mount-stat warnings no longer block cleanup (while preserving fail-closed behavior on macOS, Linux, and Windows where `lsof` is unavailable); step down `cargoCache` target-slot pruning ages when over budget even outside low disk, suppress misleading `\"tool unavailable\"` Kept entries on stable Cargo, and note when remaining registry/git overage requires nightly Cargo (`-Zgc`) to prune; surface older sibling `pnpm` store versions (`store/v<N>` with a lower version than the active store) in Kept without auto-deleting them; and sweep stale, unheld CodePress-owned `<cache>/codepress-qa/*` and `<cache>/codepress-ghostty-contracts/*` folders on macOS and Linux (not available on Windows, where `lsof` holder probing is unavailable so the sweep fails closed as a safe no-op).",
       "sourceSha": "731edd9d54ae9652bbbf96b61e2ea50f90cc1328",
       "identity": "linux-lsof-cargo-pnpm-cache-fixes:11de0e3cf2625562875e99f2305d4a725b4a9eb581b123f0c60e1138e75cd927"
+    },
+    {
+      "id": "memory-limit-room-terminal",
+      "digest": "d71e262fec7e25969edde8fadea9e77ad1c405e83117931a4a236755a5e56b16",
+      "type": "patch",
+      "summary": "On Linux, CodePress App now notices a memory limit set on it, such as a container's, and holds new workers before that limit is reached instead of measuring the whole machine.",
+      "sourceSha": "25986d0152dd7c379896f4ebf41dc9822998d51e",
+      "identity": "memory-limit-room-terminal:d71e262fec7e25969edde8fadea9e77ad1c405e83117931a4a236755a5e56b16"
     }
   ],
   "consumedIntentIds": [
