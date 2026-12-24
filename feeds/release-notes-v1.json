@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.734.0",
+    "prerelease": true,
+    "published_at": "2026-12-24T09:53:52Z",
+    "body": "See the assets to download this desktop release.\n\nMoving an Orchestrator project is faster when the other machine already has the repository: workers are restored from its checkout instead of a new download from GitHub, and that copy starts while the move is still being prepared. The log shows how long each restore step took and why a failed attempt was tried again.\n\nAuto now picks a machine that can run the work. Machines signed out of the project's agent, at that agent's usage limit, overloaded, or short of memory come after the ones that are ready, and the Runs on menu says why each one was passed over. When none is ready, Auto names the best one and says its workers will wait.\n\n<!-- terminal-release-run: 51557735512 -->\n<!-- terminal-delivery: {\"key\":\"batch:be2b3bfa36bafda8d250a0c85d1e2c0fe26fffa6\",\"sourceSha\":\"be2b3bfa36bafda8d250a0c85d1e2c0fe26fffa6\",\"version\":\"1.734.0\",\"publicationDate\":\"2026-12-24T09:41:52.383Z\",\"releaseId\":\"495908440\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:be2b3bfa36bafda8d250a0c85d1e2c0fe26fffa6\",\"sourceSha\":\"be2b3bfa36bafda8d250a0c85d1e2c0fe26fffa6\",\"version\":\"1.734.0\",\"publicationDate\":\"2026-12-24T09:41:52.383Z\",\"releaseId\":\"495908440\",\"releaseCommitSha\":\"6d1efbd6b0885391ac8cc31a3a406cbb3e1676b9\"} -->"
+  },
+  {
     "tag_name": "v1.733.3",
     "prerelease": true,
     "published_at": "2026-12-24T09:27:57Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-20T23:43:41Z",
     "body": "See the assets to download this desktop release.\n\nSettings: Personal now lists Agents, with Agent accounts, Models & automation and Orchestrator as its tabs. Audit log is a tab of Members & teams, and App email a tab of Integrations. Old links and searches for those pages open the matching tab. Settings groups no longer fold: every group is listed open under a plain heading, and Automations keeps its waiting count and running dot.\n\n<!-- terminal-release-run: 50695374396 -->\n<!-- terminal-delivery: {\"key\":\"batch:1f693e18577b196480ec98e74fbba8ee75b44e77\",\"sourceSha\":\"1f693e18577b196480ec98e74fbba8ee75b44e77\",\"version\":\"1.715.0\",\"publicationDate\":\"2026-12-20T23:34:46.464Z\",\"releaseId\":\"490510357\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:1f693e18577b196480ec98e74fbba8ee75b44e77\",\"sourceSha\":\"1f693e18577b196480ec98e74fbba8ee75b44e77\",\"version\":\"1.715.0\",\"publicationDate\":\"2026-12-20T23:34:46.464Z\",\"releaseId\":\"490510357\",\"releaseCommitSha\":\"3c789086bf7f701065a10ca524257d07d6079714\"} -->"
-  },
-  {
-    "tag_name": "v1.714.14",
-    "prerelease": false,
-    "published_at": "2026-12-20T23:07:45Z",
-    "body": "See the assets to download this desktop release.\n\nSettings → This machine has four entries instead of seven: App & device now holds File editor as a tab, Local agents holds Automations as a tab (where this machine may run automations, with the waiting count and running dot on Local agents), and Storage & activity holds Storage, Local usage and GitHub Stats. Old links and searches for the retired pages open the right tab.\n\n<!-- terminal-release-run: 50691449841 -->\n<!-- terminal-delivery: {\"key\":\"batch:0832fa58eea0010b7c19edbbe58f5655a618fea1\",\"sourceSha\":\"0832fa58eea0010b7c19edbbe58f5655a618fea1\",\"version\":\"1.714.14\",\"publicationDate\":\"2026-12-20T22:56:41.965Z\",\"releaseId\":\"490485121\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:0832fa58eea0010b7c19edbbe58f5655a618fea1\",\"sourceSha\":\"0832fa58eea0010b7c19edbbe58f5655a618fea1\",\"version\":\"1.714.14\",\"publicationDate\":\"2026-12-20T22:56:41.965Z\",\"releaseId\":\"490485121\",\"releaseCommitSha\":\"3e34fa756bfec86dd96499c62e6ffa2d9c1f5a51\"} -->"
   }
 ]
