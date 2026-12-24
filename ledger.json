@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "65f541fbfc2f18d977d9e8932131b353158442b6",
+  "cursorSha": "1ad925d5bd664a42dfcafe7028e2291494e8cefe",
   "highWaterVersion": "1.735.6",
   "rows": [
     {
@@ -270310,6 +270310,13 @@
       "sourceSha": "65f541fbfc2f18d977d9e8932131b353158442b6",
       "sourcePackageVersion": "1.735.6",
       "intentIds": []
+    },
+    {
+      "sourceSha": "1ad925d5bd664a42dfcafe7028e2291494e8cefe",
+      "sourcePackageVersion": "1.735.6",
+      "intentIds": [
+        "machine-window-signs-in-terminal:05d83ebba70d319715957d68ba0b77790fa0a3c879dd33e79c2a7e622f10514b"
+      ]
     }
   ],
   "intents": [
@@ -291080,6 +291087,14 @@
       "summary": "An App saved in your sidebar no longer shows a \"Back to Apps\" arrow, at any window width. In a narrow window its header has the menu button instead, and pressing Apps from there opens Apps straight away.",
       "sourceSha": "0d3ed9b57ab7f5a9a566a883c0a823eef9cfe4dc",
       "identity": "sidebar-app-no-back-to-apps:931542e53b9613188256f4a5eaf72479c5a2a0553ddf89868dc53f3f299618a4"
+    },
+    {
+      "id": "machine-window-signs-in-terminal",
+      "digest": "05d83ebba70d319715957d68ba0b77790fa0a3c879dd33e79c2a7e622f10514b",
+      "type": "patch",
+      "summary": "New window opens another machine already signed in, also when secure access is on. If a machine's window does show a sign-in, pressing it signs that same window in instead of opening your browser, and says why when it can't. Opening a machine again repairs a window that is stuck, and only brings forward one that is working.",
+      "sourceSha": "1ad925d5bd664a42dfcafe7028e2291494e8cefe",
+      "identity": "machine-window-signs-in-terminal:05d83ebba70d319715957d68ba0b77790fa0a3c879dd33e79c2a7e622f10514b"
     }
   ],
   "consumedIntentIds": [
