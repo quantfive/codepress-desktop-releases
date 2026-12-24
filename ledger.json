@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "1ad925d5bd664a42dfcafe7028e2291494e8cefe",
-  "highWaterVersion": "1.735.6",
+  "highWaterVersion": "1.735.7",
   "rows": [
     {
       "schemaVersion": 1,
@@ -145158,6 +145158,49 @@
           "runId": "51592932464",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:1ad925d5bd664a42dfcafe7028e2291494e8cefe",
+      "kind": "main",
+      "sequence": 3325,
+      "sourceSha": "1ad925d5bd664a42dfcafe7028e2291494e8cefe",
+      "sourcePackageVersion": "1.735.6",
+      "version": "1.735.7",
+      "batch": {
+        "intentIds": [
+          "machine-window-signs-in-terminal:05d83ebba70d319715957d68ba0b77790fa0a3c879dd33e79c2a7e622f10514b"
+        ],
+        "notesIntentIds": [
+          "machine-window-signs-in-terminal:05d83ebba70d319715957d68ba0b77790fa0a3c879dd33e79c2a7e622f10514b"
+        ],
+        "throughSourceSha": "1ad925d5bd664a42dfcafe7028e2291494e8cefe",
+        "previousThroughSourceSha": "fef5585d3317da47e77e8f69583cf7991ac88bd8",
+        "baselineVersion": "1.735.6",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-24T13:23:15.244Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51593808950",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-25T13:23:00.751Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -293693,7 +293736,8 @@
     "phone-folds:543a42fcd947a2380cb0b7d8547bfdb386eb0c97aa6a3c431e62792beadea5ca",
     "subagent-steps-name-their-subject:3bbec3fe6801c6ebfe67b52a9bc8000d65db55eb9ba94e75b8bb90d93ca109e3",
     "live-model-menus:20bf01403aa6ba5b3a2b6eef23ab1488218e8fe33aef537af85be7b165207ec5",
-    "sidebar-app-no-back-to-apps:931542e53b9613188256f4a5eaf72479c5a2a0553ddf89868dc53f3f299618a4"
+    "sidebar-app-no-back-to-apps:931542e53b9613188256f4a5eaf72479c5a2a0553ddf89868dc53f3f299618a4",
+    "machine-window-signs-in-terminal:05d83ebba70d319715957d68ba0b77790fa0a3c879dd33e79c2a7e622f10514b"
   ],
-  "consumedThroughSha": "fef5585d3317da47e77e8f69583cf7991ac88bd8"
+  "consumedThroughSha": "1ad925d5bd664a42dfcafe7028e2291494e8cefe"
 }
