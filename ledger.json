@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "86618f1f2ed9a6e5d7c00a313365357374c806a5",
+  "cursorSha": "d515726d2802c6a5c3212364a13006ee4ed43e25",
   "highWaterVersion": "1.733.3",
   "rows": [
     {
@@ -269515,6 +269515,18 @@
       "sourceSha": "86618f1f2ed9a6e5d7c00a313365357374c806a5",
       "sourcePackageVersion": "1.733.2",
       "intentIds": []
+    },
+    {
+      "sourceSha": "e8b8a4f37b142b76cffecab6621c047a8878f858",
+      "sourcePackageVersion": "1.733.2",
+      "intentIds": [
+        "moved-workers-local-checkout:6a247863b6d4e2f0565be03ea4c6181afe88231cac8d1fcde7b7e036f0c9e4db"
+      ]
+    },
+    {
+      "sourceSha": "d515726d2802c6a5c3212364a13006ee4ed43e25",
+      "sourcePackageVersion": "1.733.2",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -290189,6 +290201,14 @@
       "summary": "When usage telemetry is on, the app now also counts two problems it could not see before: text typed in a design that is not there when you come back to its page, and a linked line in a file that opens off screen. A linked line that is on screen is no longer counted as covered. Only the count is sent, never the text, the file or the line.",
       "sourceSha": "cabb3205b4b285ec8e65fb522c1866ab8d71f0a7",
       "identity": "interactions-surface-checks:f56216b05f0ffa5b32167dc3de71b4aea87f2add9e414e459efed9ec9ef79ae3"
+    },
+    {
+      "id": "moved-workers-local-checkout",
+      "digest": "6a247863b6d4e2f0565be03ea4c6181afe88231cac8d1fcde7b7e036f0c9e4db",
+      "type": "patch",
+      "summary": "Moving an Orchestrator project is faster when the other machine already has the repository: workers are restored from its checkout instead of a new download from GitHub, and that copy starts while the move is still being prepared. The log shows how long each restore step took and why a failed attempt was tried again.",
+      "sourceSha": "e8b8a4f37b142b76cffecab6621c047a8878f858",
+      "identity": "moved-workers-local-checkout:6a247863b6d4e2f0565be03ea4c6181afe88231cac8d1fcde7b7e036f0c9e4db"
     }
   ],
   "consumedIntentIds": [
