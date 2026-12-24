@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "fef5585d3317da47e77e8f69583cf7991ac88bd8",
-  "highWaterVersion": "1.735.5",
+  "highWaterVersion": "1.735.6",
   "rows": [
     {
       "schemaVersion": 1,
@@ -145085,6 +145085,51 @@
           "runId": "51585480793",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:fef5585d3317da47e77e8f69583cf7991ac88bd8",
+      "kind": "main",
+      "sequence": 3324,
+      "sourceSha": "fef5585d3317da47e77e8f69583cf7991ac88bd8",
+      "sourcePackageVersion": "1.735.4",
+      "version": "1.735.6",
+      "batch": {
+        "intentIds": [
+          "live-model-menus:20bf01403aa6ba5b3a2b6eef23ab1488218e8fe33aef537af85be7b165207ec5",
+          "sidebar-app-no-back-to-apps:931542e53b9613188256f4a5eaf72479c5a2a0553ddf89868dc53f3f299618a4"
+        ],
+        "notesIntentIds": [
+          "live-model-menus:20bf01403aa6ba5b3a2b6eef23ab1488218e8fe33aef537af85be7b165207ec5",
+          "sidebar-app-no-back-to-apps:931542e53b9613188256f4a5eaf72479c5a2a0553ddf89868dc53f3f299618a4"
+        ],
+        "throughSourceSha": "fef5585d3317da47e77e8f69583cf7991ac88bd8",
+        "previousThroughSourceSha": "d68fc09ae6455e56446d0ce4eeb36cda70a726e6",
+        "baselineVersion": "1.735.5",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-24T12:53:36.704Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51588944994",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-25T12:53:22.242Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -293576,7 +293621,9 @@
     "busy-machine-project-move:3488198bd21fe51064f0abc0d777c380d58ce1f92394905f8dd220e7ccaa535c",
     "fewer-git-and-lsof-checks:c6eaeffc4247a29c27e74aa1713e1211826ae8e690cd563ffa3dd06f40ec6376",
     "phone-folds:543a42fcd947a2380cb0b7d8547bfdb386eb0c97aa6a3c431e62792beadea5ca",
-    "subagent-steps-name-their-subject:3bbec3fe6801c6ebfe67b52a9bc8000d65db55eb9ba94e75b8bb90d93ca109e3"
+    "subagent-steps-name-their-subject:3bbec3fe6801c6ebfe67b52a9bc8000d65db55eb9ba94e75b8bb90d93ca109e3",
+    "live-model-menus:20bf01403aa6ba5b3a2b6eef23ab1488218e8fe33aef537af85be7b165207ec5",
+    "sidebar-app-no-back-to-apps:931542e53b9613188256f4a5eaf72479c5a2a0553ddf89868dc53f3f299618a4"
   ],
-  "consumedThroughSha": "d68fc09ae6455e56446d0ce4eeb36cda70a726e6"
+  "consumedThroughSha": "fef5585d3317da47e77e8f69583cf7991ac88bd8"
 }
