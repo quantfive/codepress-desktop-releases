@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "dd6f47446623cc223442184af26bd6bddd04f3ab",
-  "highWaterVersion": "1.735.0",
+  "highWaterVersion": "1.735.1",
   "rows": [
     {
       "schemaVersion": 1,
@@ -144806,6 +144806,51 @@
           "runId": "51562446131",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:dd6f47446623cc223442184af26bd6bddd04f3ab",
+      "kind": "main",
+      "sequence": 3319,
+      "sourceSha": "dd6f47446623cc223442184af26bd6bddd04f3ab",
+      "sourcePackageVersion": "1.734.0",
+      "version": "1.735.1",
+      "batch": {
+        "intentIds": [
+          "open-subagent-from-row-web:35ebddad86b57305a977dba92e825bd7b1ff388ecc129f3fbb4e2554ea2ba117",
+          "phone-question-card-motion:dc3c5b8492621e5948bdff6634dfa5c41e1278aba475233cb61e1533ef822433"
+        ],
+        "notesIntentIds": [
+          "open-subagent-from-row-web:35ebddad86b57305a977dba92e825bd7b1ff388ecc129f3fbb4e2554ea2ba117",
+          "phone-question-card-motion:dc3c5b8492621e5948bdff6634dfa5c41e1278aba475233cb61e1533ef822433"
+        ],
+        "throughSourceSha": "dd6f47446623cc223442184af26bd6bddd04f3ab",
+        "previousThroughSourceSha": "47cb1bc7c5d95d76649e57b0660c6d0e3eb50551",
+        "baselineVersion": "1.735.0",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-24T10:36:18.548Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51566834689",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-25T10:36:03.907Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -293045,7 +293090,9 @@
     "interactions-surface-checks:f56216b05f0ffa5b32167dc3de71b4aea87f2add9e414e459efed9ec9ef79ae3",
     "moved-workers-local-checkout:6a247863b6d4e2f0565be03ea4c6181afe88231cac8d1fcde7b7e036f0c9e4db",
     "auto-picks-machines-that-can-run:4ba44a4309d730f5528b791a7e232500b71d887c430128cdd0075dcd0d5c7d1f",
-    "hand-off-to-cloud-from-anywhere:cff228d9fe6d286a4655275f63b99345ecc764b16569418629d4c330cc1e5dac"
+    "hand-off-to-cloud-from-anywhere:cff228d9fe6d286a4655275f63b99345ecc764b16569418629d4c330cc1e5dac",
+    "open-subagent-from-row-web:35ebddad86b57305a977dba92e825bd7b1ff388ecc129f3fbb4e2554ea2ba117",
+    "phone-question-card-motion:dc3c5b8492621e5948bdff6634dfa5c41e1278aba475233cb61e1533ef822433"
   ],
-  "consumedThroughSha": "47cb1bc7c5d95d76649e57b0660c6d0e3eb50551"
+  "consumedThroughSha": "dd6f47446623cc223442184af26bd6bddd04f3ab"
 }
