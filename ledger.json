@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "9c5c63fb692113670b5fb2217590574d25571ca1",
-  "highWaterVersion": "1.732.1",
+  "highWaterVersion": "1.732.2",
   "rows": [
     {
       "schemaVersion": 1,
@@ -143924,6 +143924,49 @@
           "runId": "51475972940",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:9c5c63fb692113670b5fb2217590574d25571ca1",
+      "kind": "main",
+      "sequence": 3303,
+      "sourceSha": "9c5c63fb692113670b5fb2217590574d25571ca1",
+      "sourcePackageVersion": "1.732.1",
+      "version": "1.732.2",
+      "batch": {
+        "intentIds": [
+          "phone-designs-from-pictures:8d0afaa2dc951ebdfee37161754d8a89ca1df22e3d3e01510d59bab259d797c4"
+        ],
+        "notesIntentIds": [
+          "phone-designs-from-pictures:8d0afaa2dc951ebdfee37161754d8a89ca1df22e3d3e01510d59bab259d797c4"
+        ],
+        "throughSourceSha": "9c5c63fb692113670b5fb2217590574d25571ca1",
+        "previousThroughSourceSha": "87c2b0a091890be17b84a543465a22f8b99bd7d8",
+        "baselineVersion": "1.732.1",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-24T01:50:56.916Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51485928314",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-25T01:50:43.311Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -291110,7 +291153,8 @@
     "docker-containers-volumes-reclaim:989a9739b316b24c72b4bd3e99e03af2a22609297e6cf52fdd89a5de0047e3b1",
     "storage-settings-kept-ui:37ae231d229804ae4da7953c820c4b799c42a8cc0f2759643652c273bca6e886",
     "workflow-builder:b061118c5258d25d67c8a25e3cffd9fb63b0e166ddd0b4b280fbae7478c06173",
-    "paused-projects-fold:a901c013f24560150ebd7cf6db75a7984916729df9ca8c396327c4a5e73a1ef6"
+    "paused-projects-fold:a901c013f24560150ebd7cf6db75a7984916729df9ca8c396327c4a5e73a1ef6",
+    "phone-designs-from-pictures:8d0afaa2dc951ebdfee37161754d8a89ca1df22e3d3e01510d59bab259d797c4"
   ],
-  "consumedThroughSha": "87c2b0a091890be17b84a543465a22f8b99bd7d8"
+  "consumedThroughSha": "9c5c63fb692113670b5fb2217590574d25571ca1"
 }
