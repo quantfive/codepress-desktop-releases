@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "df622232c6994866576ad438a52978d67f373b70",
+  "cursorSha": "cfb3aa2e36a9e6651422c1d6652c496724c4500a",
   "highWaterVersion": "1.735.11",
   "rows": [
     {
@@ -270726,6 +270726,13 @@
       "sourceSha": "df622232c6994866576ad438a52978d67f373b70",
       "sourcePackageVersion": "1.735.10",
       "intentIds": []
+    },
+    {
+      "sourceSha": "cfb3aa2e36a9e6651422c1d6652c496724c4500a",
+      "sourcePackageVersion": "1.735.10",
+      "intentIds": [
+        "only-own-pick-changes-model:56cb618824892d2a5c5f10ba128d02c9ef5967a4eb154a0c3fa0d935eeb85dd6"
+      ]
     }
   ],
   "intents": [
@@ -291544,6 +291551,14 @@
       "summary": "On a phone, the state buttons above a canvas page (such as Default, Empty and Reset) now stay large enough to tap when you zoom out, instead of shrinking to a thin line.",
       "sourceSha": "45a7204fc95d52112ca6822e550346303ae7d265",
       "identity": "canvas-state-pills-touch-size-terminal:01efe4d0756b2180c8c5b502cc4b8171306014e7946c994bfe33187e443c2196"
+    },
+    {
+      "id": "only-own-pick-changes-model",
+      "digest": "56cb618824892d2a5c5f10ba128d02c9ef5967a4eb154a0c3fa0d935eeb85dd6",
+      "type": "patch",
+      "summary": "Only your own pick changes a model or turns on Fast. In an App chat whose model was retired, changing only the effort keeps the chat on its model. When a model is retired while you have Fast on, its replacement starts at Standard until you turn Fast on for it, in New project and in Build with Orchestrator. On the web, sending a project again after a lost answer finds the first project even if a default model has changed since. Changing it from Team to Personal first starts a new, Personal project. The New tab menu adds a model that becomes available while it is open.",
+      "sourceSha": "cfb3aa2e36a9e6651422c1d6652c496724c4500a",
+      "identity": "only-own-pick-changes-model:56cb618824892d2a5c5f10ba128d02c9ef5967a4eb154a0c3fa0d935eeb85dd6"
     }
   ],
   "consumedIntentIds": [
