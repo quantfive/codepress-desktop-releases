@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "92290c7d89f794194ff74eb59b0401f6374e279f",
+  "cursorSha": "edf4948140525de4ae607c9cb70dbc305b1a3c6a",
   "highWaterVersion": "1.735.20",
   "rows": [
     {
@@ -271515,6 +271515,18 @@
       "intentIds": [
         "auto-asks-the-machine:452ae0508ba5bf2b2cd559dfe723bfef1f287138a8e2e673fea990da517dd5e4"
       ]
+    },
+    {
+      "sourceSha": "68aa676670bb0333089c35b2c5b26a39bfe0e638",
+      "sourcePackageVersion": "1.735.18",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "edf4948140525de4ae607c9cb70dbc305b1a3c6a",
+      "sourcePackageVersion": "1.735.18",
+      "intentIds": [
+        "apps-keep-answers-when-hidden:7f575a3fe41e6e9756aa9c7466ee1b74901409b88a4fd631c0ea8d5932e8ec39"
+      ]
     }
   ],
   "intents": [
@@ -292413,6 +292425,14 @@
       "summary": "Auto now asks each machine whether it can run your project before it picks one, and shows its pick as soon as New project opens. The machine checks once more as the project starts. If it can no longer run it, Auto starts it on the next machine for you, and the first line of the thread says why.",
       "sourceSha": "92290c7d89f794194ff74eb59b0401f6374e279f",
       "identity": "auto-asks-the-machine:452ae0508ba5bf2b2cd559dfe723bfef1f287138a8e2e673fea990da517dd5e4"
+    },
+    {
+      "id": "apps-keep-answers-when-hidden",
+      "digest": "7f575a3fe41e6e9756aa9c7466ee1b74901409b88a4fd631c0ea8d5932e8ec39",
+      "type": "patch",
+      "summary": "An App you open from the sidebar now finishes loading if you switch to something else while it loads. Before, it could show its loading state until you reloaded it.",
+      "sourceSha": "edf4948140525de4ae607c9cb70dbc305b1a3c6a",
+      "identity": "apps-keep-answers-when-hidden:7f575a3fe41e6e9756aa9c7466ee1b74901409b88a4fd631c0ea8d5932e8ec39"
     }
   ],
   "consumedIntentIds": [
