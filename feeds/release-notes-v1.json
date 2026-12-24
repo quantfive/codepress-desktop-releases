@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.732.4",
+    "prerelease": true,
+    "published_at": "2026-12-24T02:47:23Z",
+    "body": "See the assets to download this desktop release.\n\nMoving a project to another machine no longer starts a turn for a worker that was only waiting at its prompt. It arrives resting with its conversation, and runs again when someone messages it. A message sent to a worker just before the move stops it now arrives with it. With Auto-Deliver Reviews off, a review waiting on its tab waits on its new tab for the same click.\n\n<!-- terminal-release-run: 51492823956 -->\n<!-- terminal-delivery: {\"key\":\"batch:227f09d9114305eeb2e0f3ac266a63edc557d471\",\"sourceSha\":\"227f09d9114305eeb2e0f3ac266a63edc557d471\",\"version\":\"1.732.4\",\"publicationDate\":\"2026-12-24T02:36:17.486Z\",\"releaseId\":\"495532724\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:227f09d9114305eeb2e0f3ac266a63edc557d471\",\"sourceSha\":\"227f09d9114305eeb2e0f3ac266a63edc557d471\",\"version\":\"1.732.4\",\"publicationDate\":\"2026-12-24T02:36:17.486Z\",\"releaseId\":\"495532724\",\"releaseCommitSha\":\"29b05de091be6caf1fe7d535b615d77f06348481\"} -->"
+  },
+  {
     "tag_name": "v1.732.3",
     "prerelease": true,
     "published_at": "2026-12-24T02:23:50Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-19T05:33:52Z",
     "body": "See the assets to download this desktop release.\n\nThe agent's browser `navigate` now returns once the requested page has loaded, not on a late load of the blank page a new tab starts on. `fill_saved_login` waits up to 5 seconds for Chrome to fill a saved login as the page loads before it clicks. On Windows it also reuses the profile's unlocked password key instead of asking Windows for it on every fill.\n\n<!-- terminal-release-run: 50448600331 -->\n<!-- terminal-delivery: {\"key\":\"batch:04c888526523f2eddb4e96ceb72fd378a0486673\",\"sourceSha\":\"04c888526523f2eddb4e96ceb72fd378a0486673\",\"version\":\"1.714.4\",\"publicationDate\":\"2026-12-19T05:24:44.694Z\",\"releaseId\":\"488806039\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:04c888526523f2eddb4e96ceb72fd378a0486673\",\"sourceSha\":\"04c888526523f2eddb4e96ceb72fd378a0486673\",\"version\":\"1.714.4\",\"publicationDate\":\"2026-12-19T05:24:44.694Z\",\"releaseId\":\"488806039\",\"releaseCommitSha\":\"9a4ea010f3751864eb59209a6e6662658ca7ff3c\"} -->"
-  },
-  {
-    "tag_name": "v1.714.3",
-    "prerelease": false,
-    "published_at": "2026-12-19T05:04:19Z",
-    "body": "See the assets to download this desktop release.\n\nA New Orchestrator preset saved on Auto with a folder now runs on the folder's machine instead of failing when Auto picks a different machine. When that machine can't take the work, the message names it.\n\n<!-- terminal-release-run: 50445664209 -->\n<!-- terminal-delivery: {\"key\":\"batch:e390c2707ff899cc098e4778f965e83d0eb53bf5\",\"sourceSha\":\"e390c2707ff899cc098e4778f965e83d0eb53bf5\",\"version\":\"1.714.3\",\"publicationDate\":\"2026-12-19T04:53:29.894Z\",\"releaseId\":\"488789539\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:e390c2707ff899cc098e4778f965e83d0eb53bf5\",\"sourceSha\":\"e390c2707ff899cc098e4778f965e83d0eb53bf5\",\"version\":\"1.714.3\",\"publicationDate\":\"2026-12-19T04:53:29.894Z\",\"releaseId\":\"488789539\",\"releaseCommitSha\":\"b5dfd2fc4944bdf64179b8669c131921ed6e4aab\"} -->"
   }
 ]
