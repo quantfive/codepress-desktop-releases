@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "89389bcce989a4c374cd7b05e14822d64f8e11e4",
+  "cursorSha": "1fdc9171d2799fdcc8e6a0bb8b886b0047a1292e",
   "highWaterVersion": "1.732.6",
   "rows": [
     {
@@ -268566,6 +268566,13 @@
       "sourceSha": "89389bcce989a4c374cd7b05e14822d64f8e11e4",
       "sourcePackageVersion": "1.732.5",
       "intentIds": []
+    },
+    {
+      "sourceSha": "1fdc9171d2799fdcc8e6a0bb8b886b0047a1292e",
+      "sourcePackageVersion": "1.732.5",
+      "intentIds": [
+        "phone-overlay-motion:e02415ac1096a396b75683d8f0ff0680a59494c66aeebef8c8ccfc2919704d5c"
+      ]
     }
   ],
   "intents": [
@@ -289112,6 +289119,14 @@
       "summary": "Show more in the chat list now shows a spinner from the press until the older chats arrive, and says \"Couldn't load more. Try again\" when they don't. The button lines up with the chat titles above it and sits close to its own list instead of halfway to the next section.",
       "sourceSha": "0f82a7c0cc02e0f5a1b7977f02657fa751345d93",
       "identity": "chat-list-show-more-spinner:c10147bed1a3b53c322e05ec8252a95e369e603a67be0c07290c1c44dcc1700b"
+    },
+    {
+      "id": "phone-overlay-motion",
+      "digest": "e02415ac1096a396b75683d8f0ff0680a59494c66aeebef8c8ccfc2919704d5c",
+      "type": "patch",
+      "summary": "On a phone, menus, selects, dialogs and notices now open and close with a short animation, and buttons respond to a press.",
+      "sourceSha": "1fdc9171d2799fdcc8e6a0bb8b886b0047a1292e",
+      "identity": "phone-overlay-motion:e02415ac1096a396b75683d8f0ff0680a59494c66aeebef8c8ccfc2919704d5c"
     }
   ],
   "consumedIntentIds": [
