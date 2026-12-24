@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "c0e2cf94990dfa8247b8a3dbf55096b2484748af",
+  "cursorSha": "642da75eb11c3884569b025591079cd76a6fff6e",
   "highWaterVersion": "1.732.2",
   "rows": [
     {
@@ -268109,6 +268109,18 @@
       "intentIds": [
         "plus-menu-one-style:ce432a32e9c4a43bbac2b2558674c55aa2942b52b9a4be127f5e6769b0e2d1dc"
       ]
+    },
+    {
+      "sourceSha": "aa4d44d27c03e6e20e06a70d1ffa3e4e38c61584",
+      "sourcePackageVersion": "1.732.1",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "642da75eb11c3884569b025591079cd76a6fff6e",
+      "sourcePackageVersion": "1.732.1",
+      "intentIds": [
+        "not-responding-machines:2224a3337db8659aa38d609acf1559f27f0b50c584396a9a471567ec8b71babd"
+      ]
     }
   ],
   "intents": [
@@ -288623,6 +288635,14 @@
       "summary": "Every row of the message box's + menu now looks the same: a small grey icon, one line, and its state at the right. Skydive mode's description moved to its tooltip.",
       "sourceSha": "c0e2cf94990dfa8247b8a3dbf55096b2484748af",
       "identity": "plus-menu-one-style:ce432a32e9c4a43bbac2b2558674c55aa2942b52b9a4be127f5e6769b0e2d1dc"
+    },
+    {
+      "id": "not-responding-machines",
+      "digest": "2224a3337db8659aa38d609acf1559f27f0b50c584396a9a471567ec8b71babd",
+      "type": "patch",
+      "summary": "A machine that stops responding now reads \"not responding\" with an alert icon instead of \"asleep\", so it no longer looks like something you should wait for. A machine that went to sleep still reads \"asleep\", and one that was quit still reads \"offline\".",
+      "sourceSha": "642da75eb11c3884569b025591079cd76a6fff6e",
+      "identity": "not-responding-machines:2224a3337db8659aa38d609acf1559f27f0b50c584396a9a471567ec8b71babd"
     }
   ],
   "consumedIntentIds": [
