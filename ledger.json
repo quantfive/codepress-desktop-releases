@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "acc017d48d84b75f63be7f5f4940210601c6d349",
+  "cursorSha": "e3e3c1c3560006b38803ec03fb6b0539d461f616",
   "highWaterVersion": "1.733.2",
   "rows": [
     {
@@ -269424,6 +269424,23 @@
       "sourceSha": "acc017d48d84b75f63be7f5f4940210601c6d349",
       "sourcePackageVersion": "1.733.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "cabb3205b4b285ec8e65fb522c1866ab8d71f0a7",
+      "sourcePackageVersion": "1.733.1",
+      "intentIds": [
+        "interactions-surface-checks:f56216b05f0ffa5b32167dc3de71b4aea87f2add9e414e459efed9ec9ef79ae3"
+      ]
+    },
+    {
+      "sourceSha": "30064def379871e6249fd627ea1d07bbc83f82cb",
+      "sourcePackageVersion": "1.733.1",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "e3e3c1c3560006b38803ec03fb6b0539d461f616",
+      "sourcePackageVersion": "1.733.1",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -290090,6 +290107,14 @@
       "summary": "On a phone or touch screen, switching a project's tabs now slides the page the same way the tab highlight moves. Designs stays still, and nothing moves when reduced motion is on.",
       "sourceSha": "c258a831ba655cc10aff19122e0699c889226179",
       "identity": "phone-tabs-slide:8201441970111d9d570e843c835830dee091a34f6a99abdae35e0416bb5bf177"
+    },
+    {
+      "id": "interactions-surface-checks",
+      "digest": "f56216b05f0ffa5b32167dc3de71b4aea87f2add9e414e459efed9ec9ef79ae3",
+      "type": "patch",
+      "summary": "When usage telemetry is on, the app now also counts two problems it could not see before: text typed in a design that is not there when you come back to its page, and a linked line in a file that opens off screen. A linked line that is on screen is no longer counted as covered. Only the count is sent, never the text, the file or the line.",
+      "sourceSha": "cabb3205b4b285ec8e65fb522c1866ab8d71f0a7",
+      "identity": "interactions-surface-checks:f56216b05f0ffa5b32167dc3de71b4aea87f2add9e414e459efed9ec9ef79ae3"
     }
   ],
   "consumedIntentIds": [
