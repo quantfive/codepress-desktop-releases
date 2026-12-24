@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "c74f00191bb00e917659755d1dccff2caa358678",
+  "cursorSha": "b283008103df018294a03cec635f37a0df2e4256",
   "highWaterVersion": "1.735.2",
   "rows": [
     {
@@ -269933,6 +269933,13 @@
       "sourceSha": "c74f00191bb00e917659755d1dccff2caa358678",
       "sourcePackageVersion": "1.735.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "b283008103df018294a03cec635f37a0df2e4256",
+      "sourcePackageVersion": "1.735.1",
+      "intentIds": [
+        "fewer-git-and-lsof-checks:c6eaeffc4247a29c27e74aa1713e1211826ae8e690cd563ffa3dd06f40ec6376"
+      ]
     }
   ],
   "intents": [
@@ -290663,6 +290670,14 @@
       "summary": "Moving a project to another machine now finishes when the app is busy closing other tabs. If a move does fail partway, every worker it stopped comes back, and you see the first reason it failed.",
       "sourceSha": "0a86baaeb9e0f8d016d437d20b8ff0276e8f0478",
       "identity": "busy-machine-project-move:3488198bd21fe51064f0abc0d777c380d58ce1f92394905f8dd220e7ccaa535c"
+    },
+    {
+      "id": "fewer-git-and-lsof-checks",
+      "digest": "c6eaeffc4247a29c27e74aa1713e1211826ae8e690cd563ffa3dd06f40ec6376",
+      "type": "patch",
+      "summary": "CodePress App uses much less CPU to keep track of changed files. Its views now share one `git status` answer per worktree, and each check costs far less in a large repository. Heavy commands also keep one connection to the app, so it no longer looks up who is calling every few seconds.",
+      "sourceSha": "b283008103df018294a03cec635f37a0df2e4256",
+      "identity": "fewer-git-and-lsof-checks:c6eaeffc4247a29c27e74aa1713e1211826ae8e690cd563ffa3dd06f40ec6376"
     }
   ],
   "consumedIntentIds": [
