@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "76d7b377c9304c2b395c8f5cbf9cc10ccbc5e902",
+  "cursorSha": "0a86baaeb9e0f8d016d437d20b8ff0276e8f0478",
   "highWaterVersion": "1.735.2",
   "rows": [
     {
@@ -269906,6 +269906,13 @@
       "sourceSha": "76d7b377c9304c2b395c8f5cbf9cc10ccbc5e902",
       "sourcePackageVersion": "1.735.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "0a86baaeb9e0f8d016d437d20b8ff0276e8f0478",
+      "sourcePackageVersion": "1.735.1",
+      "intentIds": [
+        "busy-machine-project-move:3488198bd21fe51064f0abc0d777c380d58ce1f92394905f8dd220e7ccaa535c"
+      ]
     }
   ],
   "intents": [
@@ -290628,6 +290635,14 @@
       "summary": "On a phone, the Organizations, Machine and Account drawers and the menu you get by holding a chat now slide up and down. Swipe any bottom drawer down from anywhere on it to close it, not only from its handle. In dark mode, every bottom drawer now has a visible edge and handle.",
       "sourceSha": "95cb612a89bf6859cb2535f55cb6153a0230589c",
       "identity": "shared-bottom-drawer:d5050814493078db8863d81828b74d7559cc36d80bc19699375dd50393c644a9"
+    },
+    {
+      "id": "busy-machine-project-move",
+      "digest": "3488198bd21fe51064f0abc0d777c380d58ce1f92394905f8dd220e7ccaa535c",
+      "type": "patch",
+      "summary": "Moving a project to another machine now finishes when the app is busy closing other tabs. If a move does fail partway, every worker it stopped comes back, and you see the first reason it failed.",
+      "sourceSha": "0a86baaeb9e0f8d016d437d20b8ff0276e8f0478",
+      "identity": "busy-machine-project-move:3488198bd21fe51064f0abc0d777c380d58ce1f92394905f8dd220e7ccaa535c"
     }
   ],
   "consumedIntentIds": [
