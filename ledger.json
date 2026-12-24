@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "f69c7069b94ca6c36eec406943b57aa930844719",
+  "cursorSha": "d3bdf23da586348badd2f997a21d3918109d49a1",
   "highWaterVersion": "1.735.3",
   "rows": [
     {
@@ -270017,6 +270017,18 @@
       "sourceSha": "f69c7069b94ca6c36eec406943b57aa930844719",
       "sourcePackageVersion": "1.735.2",
       "intentIds": []
+    },
+    {
+      "sourceSha": "79675187baf45350106c114497276b49b3a9f4d0",
+      "sourcePackageVersion": "1.735.2",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "d3bdf23da586348badd2f997a21d3918109d49a1",
+      "sourcePackageVersion": "1.735.2",
+      "intentIds": [
+        "phone-folds:543a42fcd947a2380cb0b7d8547bfdb386eb0c97aa6a3c431e62792beadea5ca"
+      ]
     }
   ],
   "intents": [
@@ -290755,6 +290767,14 @@
       "summary": "CodePress App uses much less CPU to keep track of changed files. Its views now share one `git status` answer per worktree, and each check costs far less in a large repository. Heavy commands also keep one connection to the app, so it no longer looks up who is calling every few seconds.",
       "sourceSha": "b283008103df018294a03cec635f37a0df2e4256",
       "identity": "fewer-git-and-lsof-checks:c6eaeffc4247a29c27e74aa1713e1211826ae8e690cd563ffa3dd06f40ec6376"
+    },
+    {
+      "id": "phone-folds",
+      "digest": "543a42fcd947a2380cb0b7d8547bfdb386eb0c97aa6a3c431e62792beadea5ca",
+      "type": "patch",
+      "summary": "On a phone, tool activity, edited files, sub-agent details, Settings groups and the landing summary now open and close smoothly.",
+      "sourceSha": "d3bdf23da586348badd2f997a21d3918109d49a1",
+      "identity": "phone-folds:543a42fcd947a2380cb0b7d8547bfdb386eb0c97aa6a3c431e62792beadea5ca"
     }
   ],
   "consumedIntentIds": [
