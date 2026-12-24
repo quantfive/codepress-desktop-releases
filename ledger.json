@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "767a740ef338fb9a40c03c10d0d51173847a79e9",
-  "highWaterVersion": "1.735.17",
+  "highWaterVersion": "1.735.18",
   "rows": [
     {
       "schemaVersion": 1,
@@ -145762,6 +145762,49 @@
           "runId": "51651725650",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:767a740ef338fb9a40c03c10d0d51173847a79e9",
+      "kind": "main",
+      "sequence": 3336,
+      "sourceSha": "767a740ef338fb9a40c03c10d0d51173847a79e9",
+      "sourcePackageVersion": "1.735.17",
+      "version": "1.735.18",
+      "batch": {
+        "intentIds": [
+          "worker-brief-names-message:e64f8595bd2a11c527350b4b4389a833208838831d3358a8532167a0d7ac36d2"
+        ],
+        "notesIntentIds": [
+          "worker-brief-names-message:e64f8595bd2a11c527350b4b4389a833208838831d3358a8532167a0d7ac36d2"
+        ],
+        "throughSourceSha": "767a740ef338fb9a40c03c10d0d51173847a79e9",
+        "previousThroughSourceSha": "6bd4cd06e20f1507e103974621a831cd9c85153b",
+        "baselineVersion": "1.735.17",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-24T19:54:55.906Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51656584038",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-25T19:54:42.415Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -294784,7 +294827,8 @@
     "moved-project-worker-tabs-close:76b04386aff9526f5281bf36f0b7d11db810cf05fa8ea009050111b99257ed6d",
     "find-goes-to-the-next-match:bbf06243af9e2c55a50ef86257e88539d571c29fa97a696850e3ee3c170a23a2",
     "orchestrator-waiting-line:9e33f3ed045732f7bd393c2ff93c505b35bd715c8aba86b49428e7d7ab96f292",
-    "single-session-account:48d6e4de9a6c9b044e992045cfc5fa1824906a5616c62198d5951a9c78e5f73b"
+    "single-session-account:48d6e4de9a6c9b044e992045cfc5fa1824906a5616c62198d5951a9c78e5f73b",
+    "worker-brief-names-message:e64f8595bd2a11c527350b4b4389a833208838831d3358a8532167a0d7ac36d2"
   ],
-  "consumedThroughSha": "6bd4cd06e20f1507e103974621a831cd9c85153b"
+  "consumedThroughSha": "767a740ef338fb9a40c03c10d0d51173847a79e9"
 }
