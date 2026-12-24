@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "179424525e6943c1ac8e0a01e963f7099001694d",
+  "cursorSha": "aff1bb1dce9a71f96ab065736595a9af02f99fec",
   "highWaterVersion": "1.736.3",
   "rows": [
     {
@@ -271898,6 +271898,18 @@
       "sourceSha": "179424525e6943c1ac8e0a01e963f7099001694d",
       "sourcePackageVersion": "1.736.2",
       "intentIds": []
+    },
+    {
+      "sourceSha": "a11fc0b6b4ec856d38238b1659b327b0c1f65f2d",
+      "sourcePackageVersion": "1.736.2",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "aff1bb1dce9a71f96ab065736595a9af02f99fec",
+      "sourcePackageVersion": "1.736.2",
+      "intentIds": [
+        "posts-workflow-terminal:c6e14896138ae77b967a21f52f7b7f9c874d061ad7c76b9379c67c91e50d3d5f"
+      ]
     }
   ],
   "intents": [
@@ -292844,6 +292856,14 @@
       "summary": "Orchestrator: a project's chat no longer says that it waits on a worker that has finished its work. Such a worker counts again while it works on something new.",
       "sourceSha": "1b5e826b4138947a6d25b09d49132c14b7bdb8da",
       "identity": "finished-worker-line:1b2088f76561c4fdd0ef924d69d5717c50da220a8e96d82bd04c8da88e8d17cc"
+    },
+    {
+      "id": "posts-workflow-terminal",
+      "digest": "c6e14896138ae77b967a21f52f7b7f9c874d061ad7c76b9379c67c91e50d3d5f",
+      "type": "minor",
+      "summary": "New workflow: Posts. Where your organization has custom steps on, pick Posts for a new Orchestrator project, say what you want to talk about and approve the plan. You get drafts for X and LinkedIn, each fact-checked against its sources and approved by you one at a time, with its length counted by the network's own rule and a button that copies the text exactly. It needs no repository and publishes nothing. Projects whose workflow ends with its steps also stop mentioning builds, pull requests and branches.",
+      "sourceSha": "aff1bb1dce9a71f96ab065736595a9af02f99fec",
+      "identity": "posts-workflow-terminal:c6e14896138ae77b967a21f52f7b7f9c874d061ad7c76b9379c67c91e50d3d5f"
     }
   ],
   "consumedIntentIds": [
