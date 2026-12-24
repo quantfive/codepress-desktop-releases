@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "ff8cf0a330bff086f13a05b4c1e346881dc69de2",
-  "highWaterVersion": "1.735.8",
+  "highWaterVersion": "1.735.9",
   "rows": [
     {
       "schemaVersion": 1,
@@ -145252,6 +145252,49 @@
           "runId": "51597272372",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:ff8cf0a330bff086f13a05b4c1e346881dc69de2",
+      "kind": "main",
+      "sequence": 3327,
+      "sourceSha": "ff8cf0a330bff086f13a05b4c1e346881dc69de2",
+      "sourcePackageVersion": "1.735.8",
+      "version": "1.735.9",
+      "batch": {
+        "intentIds": [
+          "thread-count-complete-or-hidden:b379203922f5b9a81bb1558edc1635c7983da31b54ca6dc68d038a700657b5ad"
+        ],
+        "notesIntentIds": [
+          "thread-count-complete-or-hidden:b379203922f5b9a81bb1558edc1635c7983da31b54ca6dc68d038a700657b5ad"
+        ],
+        "throughSourceSha": "ff8cf0a330bff086f13a05b4c1e346881dc69de2",
+        "previousThroughSourceSha": "2a65825cd1ae38c0b08800b02d69e351594680e6",
+        "baselineVersion": "1.735.8",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-24T14:09:59.013Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51601459559",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-25T14:09:45.421Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -293872,7 +293915,8 @@
     "live-model-menus:20bf01403aa6ba5b3a2b6eef23ab1488218e8fe33aef537af85be7b165207ec5",
     "sidebar-app-no-back-to-apps:931542e53b9613188256f4a5eaf72479c5a2a0553ddf89868dc53f3f299618a4",
     "machine-window-signs-in-terminal:05d83ebba70d319715957d68ba0b77790fa0a3c879dd33e79c2a7e622f10514b",
-    "older-iphone-pictures:bb7dd283c6cfe6cf584c675fbef0c8d4346ae9d8769cf145312ba491c9c7c4b4"
+    "older-iphone-pictures:bb7dd283c6cfe6cf584c675fbef0c8d4346ae9d8769cf145312ba491c9c7c4b4",
+    "thread-count-complete-or-hidden:b379203922f5b9a81bb1558edc1635c7983da31b54ca6dc68d038a700657b5ad"
   ],
-  "consumedThroughSha": "2a65825cd1ae38c0b08800b02d69e351594680e6"
+  "consumedThroughSha": "ff8cf0a330bff086f13a05b4c1e346881dc69de2"
 }
