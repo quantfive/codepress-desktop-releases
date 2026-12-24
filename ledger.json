@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "0b27af4398ca708f49759faf8b54d72b2916680e",
+  "cursorSha": "c90b236cfe0066b38bc3f7825689fb6e0d9d3e2c",
   "highWaterVersion": "1.732.9",
   "rows": [
     {
@@ -268894,6 +268894,13 @@
       "sourceSha": "0b27af4398ca708f49759faf8b54d72b2916680e",
       "sourcePackageVersion": "1.732.9",
       "intentIds": []
+    },
+    {
+      "sourceSha": "c90b236cfe0066b38bc3f7825689fb6e0d9d3e2c",
+      "sourcePackageVersion": "1.732.9",
+      "intentIds": [
+        "chats-no-plan-mode:4ef8f47e9053b87651db49906f73b05dd7b758ed62ca4c700a0eba071e84d930"
+      ]
     }
   ],
   "intents": [
@@ -289472,6 +289479,14 @@
       "summary": "Files: a link to a line takes you there once, when you click it. After that the file comes back where you left it, after another file, a folder, the thread or another project.",
       "sourceSha": "6ced1e670a5b58152da5e5b44f6dd581aa167b18",
       "identity": "file-tab-linked-line-once:6723eaaa653fec42ccb0ed3cd82ad339bc2378299368b4b1b1059cee15da88d9"
+    },
+    {
+      "id": "chats-no-plan-mode",
+      "digest": "4ef8f47e9053b87651db49906f73b05dd7b758ed62ca4c700a0eba071e84d930",
+      "type": "patch",
+      "summary": "Cloud chats no longer show an Approve button on a plan. Ask for a plan in your message and the agent answers with one; plans in older chats still read as text.",
+      "sourceSha": "c90b236cfe0066b38bc3f7825689fb6e0d9d3e2c",
+      "identity": "chats-no-plan-mode:4ef8f47e9053b87651db49906f73b05dd7b758ed62ca4c700a0eba071e84d930"
     }
   ],
   "consumedIntentIds": [
