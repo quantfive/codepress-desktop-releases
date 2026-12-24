@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "2911c037564c0365bcd6b3010eef5844307a9f42",
+  "cursorSha": "8b17d4ddc3036d998723dedb85678c0c2be9d51c",
   "highWaterVersion": "1.735.7",
   "rows": [
     {
@@ -270384,6 +270384,13 @@
       "sourceSha": "2911c037564c0365bcd6b3010eef5844307a9f42",
       "sourcePackageVersion": "1.735.6",
       "intentIds": []
+    },
+    {
+      "sourceSha": "8b17d4ddc3036d998723dedb85678c0c2be9d51c",
+      "sourcePackageVersion": "1.735.6",
+      "intentIds": [
+        "older-iphone-pictures:bb7dd283c6cfe6cf584c675fbef0c8d4346ae9d8769cf145312ba491c9c7c4b4"
+      ]
     }
   ],
   "intents": [
@@ -291162,6 +291169,14 @@
       "summary": "New window opens another machine already signed in, also when secure access is on. If a machine's window does show a sign-in, pressing it signs that same window in instead of opening your browser, and says why when it can't. Opening a machine again repairs a window that is stuck, and only brings forward one that is working.",
       "sourceSha": "1ad925d5bd664a42dfcafe7028e2291494e8cefe",
       "identity": "machine-window-signs-in-terminal:05d83ebba70d319715957d68ba0b77790fa0a3c879dd33e79c2a7e622f10514b"
+    },
+    {
+      "id": "older-iphone-pictures",
+      "digest": "bb7dd283c6cfe6cf584c675fbef0c8d4346ae9d8769cf145312ba491c9c7c4b4",
+      "type": "patch",
+      "summary": "Designs on an iPhone with iOS 26 now draw zoomed-out pages from pictures too, as newer iPhones do: sharper, and without using up the phone's memory.",
+      "sourceSha": "8b17d4ddc3036d998723dedb85678c0c2be9d51c",
+      "identity": "older-iphone-pictures:bb7dd283c6cfe6cf584c675fbef0c8d4346ae9d8769cf145312ba491c9c7c4b4"
     }
   ],
   "consumedIntentIds": [
