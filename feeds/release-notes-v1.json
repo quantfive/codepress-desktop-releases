@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.733.3",
+    "prerelease": true,
+    "published_at": "2026-12-24T09:27:57Z",
+    "body": "See the assets to download this desktop release.\n\nOn phones, a tapped picture grows out of its thumbnail and shrinks back when closed. Swipe it down to close.\n\nOn a phone or touch screen, switching a project's tabs now slides the page the same way the tab highlight moves. Designs stays still, and nothing moves when reduced motion is on.\n\nWhen usage telemetry is on, the app now also counts two problems it could not see before: text typed in a design that is not there when you come back to its page, and a linked line in a file that opens off screen. A linked line that is on screen is no longer counted as covered. Only the count is sent, never the text, the file or the line.\n\n<!-- terminal-release-run: 51553501524 -->\n<!-- terminal-delivery: {\"key\":\"batch:c825ddfdbfaec3546280318da205769b3d995862\",\"sourceSha\":\"c825ddfdbfaec3546280318da205769b3d995862\",\"version\":\"1.733.3\",\"publicationDate\":\"2026-12-24T09:16:39.205Z\",\"releaseId\":\"495881361\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:c825ddfdbfaec3546280318da205769b3d995862\",\"sourceSha\":\"c825ddfdbfaec3546280318da205769b3d995862\",\"version\":\"1.733.3\",\"publicationDate\":\"2026-12-24T09:16:39.205Z\",\"releaseId\":\"495881361\",\"releaseCommitSha\":\"9b0a12f76327bd7f8111179e2334ab8bb0cca7f8\"} -->"
+  },
+  {
     "tag_name": "v1.733.2",
     "prerelease": true,
     "published_at": "2026-12-24T09:02:52Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-20T23:07:45Z",
     "body": "See the assets to download this desktop release.\n\nSettings → This machine has four entries instead of seven: App & device now holds File editor as a tab, Local agents holds Automations as a tab (where this machine may run automations, with the waiting count and running dot on Local agents), and Storage & activity holds Storage, Local usage and GitHub Stats. Old links and searches for the retired pages open the right tab.\n\n<!-- terminal-release-run: 50691449841 -->\n<!-- terminal-delivery: {\"key\":\"batch:0832fa58eea0010b7c19edbbe58f5655a618fea1\",\"sourceSha\":\"0832fa58eea0010b7c19edbbe58f5655a618fea1\",\"version\":\"1.714.14\",\"publicationDate\":\"2026-12-20T22:56:41.965Z\",\"releaseId\":\"490485121\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:0832fa58eea0010b7c19edbbe58f5655a618fea1\",\"sourceSha\":\"0832fa58eea0010b7c19edbbe58f5655a618fea1\",\"version\":\"1.714.14\",\"publicationDate\":\"2026-12-20T22:56:41.965Z\",\"releaseId\":\"490485121\",\"releaseCommitSha\":\"3e34fa756bfec86dd96499c62e6ffa2d9c1f5a51\"} -->"
-  },
-  {
-    "tag_name": "v1.714.13",
-    "prerelease": false,
-    "published_at": "2026-12-20T21:26:12Z",
-    "body": "See the assets to download this desktop release.\n\nStorage cleanup now removes the app copies Chrome on macOS leaves in a temp folder when it is stopped abruptly (\"Chrome code-sign clones\", off until you turn it on, macOS only). It never touches a copy a running Chrome may use, the person's own included. The run reports the space the disk really got back, which is far less than the copies' folder size. Chrome started by CodePress now runs outside project folders, so it no longer keeps a finished project's temp folder in use, and CodePress stops it gently first so it can remove its own copy.\n\n<!-- terminal-release-run: 50680825471 -->\n<!-- terminal-delivery: {\"key\":\"batch:69f99fdf0df5fe68a1168e6b4fc4041a357a9517\",\"sourceSha\":\"69f99fdf0df5fe68a1168e6b4fc4041a357a9517\",\"version\":\"1.714.13\",\"publicationDate\":\"2026-12-20T21:15:28.187Z\",\"releaseId\":\"490416065\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:69f99fdf0df5fe68a1168e6b4fc4041a357a9517\",\"sourceSha\":\"69f99fdf0df5fe68a1168e6b4fc4041a357a9517\",\"version\":\"1.714.13\",\"publicationDate\":\"2026-12-20T21:15:28.187Z\",\"releaseId\":\"490416065\",\"releaseCommitSha\":\"56f2367ed47e06257e692dfbcceda0b2248ec238\"} -->"
   }
 ]
