@@ -2,6 +2,8 @@
 
 A native terminal for macOS that you can connect to remotely from your phone or browser, so you never have to stop working.
 
+Learn more at [codepress.dev/app](https://codepress.dev/app) ([CodePress](https://codepress.dev)).
+
 ![CodePress Terminal](screenshot.png)
 
 ## Features
