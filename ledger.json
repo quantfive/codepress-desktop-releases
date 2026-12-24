@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "db878a83ad89e22dd70bd5e5571331c57f323ff3",
-  "highWaterVersion": "1.732.4",
+  "highWaterVersion": "1.732.5",
   "rows": [
     {
       "schemaVersion": 1,
@@ -144088,6 +144088,49 @@
           "runId": "51496317241",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:db878a83ad89e22dd70bd5e5571331c57f323ff3",
+      "kind": "main",
+      "sequence": 3306,
+      "sourceSha": "db878a83ad89e22dd70bd5e5571331c57f323ff3",
+      "sourcePackageVersion": "1.732.4",
+      "version": "1.732.5",
+      "batch": {
+        "intentIds": [
+          "worker-progress-reports:62c8f95422f56fda976bf82079a4dcd044e03d986dd5e8ef1872026d102a89fe"
+        ],
+        "notesIntentIds": [
+          "worker-progress-reports:62c8f95422f56fda976bf82079a4dcd044e03d986dd5e8ef1872026d102a89fe"
+        ],
+        "throughSourceSha": "db878a83ad89e22dd70bd5e5571331c57f323ff3",
+        "previousThroughSourceSha": "227f09d9114305eeb2e0f3ac266a63edc557d471",
+        "baselineVersion": "1.732.4",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-24T03:28:07.086Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51500440198",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-25T03:27:52.967Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -291478,7 +291521,8 @@
     "phone-designs-from-pictures:8d0afaa2dc951ebdfee37161754d8a89ca1df22e3d3e01510d59bab259d797c4",
     "plus-menu-one-style:ce432a32e9c4a43bbac2b2558674c55aa2942b52b9a4be127f5e6769b0e2d1dc",
     "not-responding-machines:2224a3337db8659aa38d609acf1559f27f0b50c584396a9a471567ec8b71babd",
-    "idle-agents-arrive-resting:becde0e25cec2d0b57f09d4d79e4892078eb1de31fc57a0abff64dc568b979be"
+    "idle-agents-arrive-resting:becde0e25cec2d0b57f09d4d79e4892078eb1de31fc57a0abff64dc568b979be",
+    "worker-progress-reports:62c8f95422f56fda976bf82079a4dcd044e03d986dd5e8ef1872026d102a89fe"
   ],
-  "consumedThroughSha": "227f09d9114305eeb2e0f3ac266a63edc557d471"
+  "consumedThroughSha": "db878a83ad89e22dd70bd5e5571331c57f323ff3"
 }
