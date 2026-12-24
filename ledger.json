@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "f8eed5ff8cd4381f0655b989907e1c7d0d67cfe1",
-  "highWaterVersion": "1.731.1",
+  "highWaterVersion": "1.732.0",
   "rows": [
     {
       "schemaVersion": 1,
@@ -143814,6 +143814,49 @@
           "runId": "51468309621",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:f8eed5ff8cd4381f0655b989907e1c7d0d67cfe1",
+      "kind": "main",
+      "sequence": 3301,
+      "sourceSha": "f8eed5ff8cd4381f0655b989907e1c7d0d67cfe1",
+      "sourcePackageVersion": "1.731.1",
+      "version": "1.732.0",
+      "batch": {
+        "intentIds": [
+          "workflow-builder:b061118c5258d25d67c8a25e3cffd9fb63b0e166ddd0b4b280fbae7478c06173"
+        ],
+        "notesIntentIds": [
+          "workflow-builder:b061118c5258d25d67c8a25e3cffd9fb63b0e166ddd0b4b280fbae7478c06173"
+        ],
+        "throughSourceSha": "f8eed5ff8cd4381f0655b989907e1c7d0d67cfe1",
+        "previousThroughSourceSha": "ee2c43abf8013578256048ad90ab79e81a771a78",
+        "baselineVersion": "1.731.1",
+        "type": "minor"
+      },
+      "publicationDate": "2026-12-24T00:09:11.748Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51470059102",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-25T00:08:57.971Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -290893,7 +290936,8 @@
     "memory-limit-room-terminal:d71e262fec7e25969edde8fadea9e77ad1c405e83117931a4a236755a5e56b16",
     "workflows-without-a-repository:f55dd6b27fdd9cc27da7692925843b4d7519d98e4add1f431908188f8d7b40c8",
     "docker-containers-volumes-reclaim:989a9739b316b24c72b4bd3e99e03af2a22609297e6cf52fdd89a5de0047e3b1",
-    "storage-settings-kept-ui:37ae231d229804ae4da7953c820c4b799c42a8cc0f2759643652c273bca6e886"
+    "storage-settings-kept-ui:37ae231d229804ae4da7953c820c4b799c42a8cc0f2759643652c273bca6e886",
+    "workflow-builder:b061118c5258d25d67c8a25e3cffd9fb63b0e166ddd0b4b280fbae7478c06173"
   ],
-  "consumedThroughSha": "ee2c43abf8013578256048ad90ab79e81a771a78"
+  "consumedThroughSha": "f8eed5ff8cd4381f0655b989907e1c7d0d67cfe1"
 }
