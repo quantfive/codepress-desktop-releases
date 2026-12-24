@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "4e26d752fb48133e232cac07ed854fbf3c4b5232",
+  "cursorSha": "55a57cce20e4625d55477283efbb1da0fc535c32",
   "highWaterVersion": "1.732.10",
   "rows": [
     {
@@ -268963,6 +268963,18 @@
       "sourceSha": "4e26d752fb48133e232cac07ed854fbf3c4b5232",
       "sourcePackageVersion": "1.732.9",
       "intentIds": []
+    },
+    {
+      "sourceSha": "8f65b0bc50e5caec94202fc0d1081e525bf1091a",
+      "sourcePackageVersion": "1.732.9",
+      "intentIds": [
+        "at-menu-height-and-searching:f564a537756f0ae9fce77a5b813108659d01fb81efd93c1c03b40a4ed04c498e"
+      ]
+    },
+    {
+      "sourceSha": "55a57cce20e4625d55477283efbb1da0fc535c32",
+      "sourcePackageVersion": "1.732.9",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -289549,6 +289561,14 @@
       "summary": "Cloud chats no longer show an Approve button on a plan. Ask for a plan in your message and the agent answers with one; plans in older chats still read as text.",
       "sourceSha": "c90b236cfe0066b38bc3f7825689fb6e0d9d3e2c",
       "identity": "chats-no-plan-mode:4ef8f47e9053b87651db49906f73b05dd7b758ed62ca4c700a0eba071e84d930"
+    },
+    {
+      "id": "at-menu-height-and-searching",
+      "digest": "f564a537756f0ae9fce77a5b813108659d01fb81efd93c1c03b40a4ed04c498e",
+      "type": "patch",
+      "summary": "The @ menu no longer covers the line you're typing when a row arrives late, such as \"Can't search files right now\" for a machine that is offline. While a chat or file search is still running and nothing else matches, the menu says \"Searching…\" instead of \"No matching mentions\", and a space no longer closes it before the search has answered. Enter still sends a message such as \"@param is wrong\" in one press.",
+      "sourceSha": "8f65b0bc50e5caec94202fc0d1081e525bf1091a",
+      "identity": "at-menu-height-and-searching:f564a537756f0ae9fce77a5b813108659d01fb81efd93c1c03b40a4ed04c498e"
     }
   ],
   "consumedIntentIds": [
