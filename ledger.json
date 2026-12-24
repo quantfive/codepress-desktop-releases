@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "be99936f80240de04462f72395da51b6804ec22a",
+  "cursorSha": "92290c7d89f794194ff74eb59b0401f6374e279f",
   "highWaterVersion": "1.735.20",
   "rows": [
     {
@@ -271508,6 +271508,13 @@
       "sourceSha": "be99936f80240de04462f72395da51b6804ec22a",
       "sourcePackageVersion": "1.735.18",
       "intentIds": []
+    },
+    {
+      "sourceSha": "92290c7d89f794194ff74eb59b0401f6374e279f",
+      "sourcePackageVersion": "1.735.18",
+      "intentIds": [
+        "auto-asks-the-machine:452ae0508ba5bf2b2cd559dfe723bfef1f287138a8e2e673fea990da517dd5e4"
+      ]
     }
   ],
   "intents": [
@@ -292398,6 +292405,14 @@
       "summary": "Moving an Orchestrator project to another machine that is slow to answer now waits for it, up to a minute, before stopping anything. The move keeps its agents' accounts, so they go on without paying again for what they had already read. If the machine never answers, the move says so and the project keeps running where it is.",
       "sourceSha": "9348be15ac7ae1a0e79b0e81d9c011bed95e087a",
       "identity": "project-move-waits-for-late-answer-terminal:db77d57b409fdf489bb1a99edfff8c3d3f2df5096cd4a6ff2b209d9ccac90f4c"
+    },
+    {
+      "id": "auto-asks-the-machine",
+      "digest": "452ae0508ba5bf2b2cd559dfe723bfef1f287138a8e2e673fea990da517dd5e4",
+      "type": "minor",
+      "summary": "Auto now asks each machine whether it can run your project before it picks one, and shows its pick as soon as New project opens. The machine checks once more as the project starts. If it can no longer run it, Auto starts it on the next machine for you, and the first line of the thread says why.",
+      "sourceSha": "92290c7d89f794194ff74eb59b0401f6374e279f",
+      "identity": "auto-asks-the-machine:452ae0508ba5bf2b2cd559dfe723bfef1f287138a8e2e673fea990da517dd5e4"
     }
   ],
   "consumedIntentIds": [
