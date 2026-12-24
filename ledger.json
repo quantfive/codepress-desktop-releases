@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "1b5e826b4138947a6d25b09d49132c14b7bdb8da",
-  "highWaterVersion": "1.736.2",
+  "highWaterVersion": "1.736.3",
   "rows": [
     {
       "schemaVersion": 1,
@@ -146095,6 +146095,49 @@
           "runId": "51683848716",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:1b5e826b4138947a6d25b09d49132c14b7bdb8da",
+      "kind": "main",
+      "sequence": 3342,
+      "sourceSha": "1b5e826b4138947a6d25b09d49132c14b7bdb8da",
+      "sourcePackageVersion": "1.736.1",
+      "version": "1.736.3",
+      "batch": {
+        "intentIds": [
+          "finished-worker-line:1b2088f76561c4fdd0ef924d69d5717c50da220a8e96d82bd04c8da88e8d17cc"
+        ],
+        "notesIntentIds": [
+          "finished-worker-line:1b2088f76561c4fdd0ef924d69d5717c50da220a8e96d82bd04c8da88e8d17cc"
+        ],
+        "throughSourceSha": "1b5e826b4138947a6d25b09d49132c14b7bdb8da",
+        "previousThroughSourceSha": "1b049dd38fec4269963dbb84eccca19a15f994d3",
+        "baselineVersion": "1.736.2",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-24T23:14:26.479Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51684386257",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-25T23:14:12.460Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -295381,7 +295424,8 @@
     "one-voice-button-app:cbf7d21495339b535ce35d12379099bf4c1bd9dc8fd12247db6470e2338a8b4e",
     "agent-panel-jump-links:4301f93c25709a3666227c6cf92f56a013c4485ca7846e35f6c1c4d8f6d0b79c",
     "page-browser-time-limit:4c211050f0e25ac64994c6a29c463f060a7a76caf8e09edcb8eee599bf9aae8b",
-    "spare-background-agents:29b582942fbed0eb163a2c36cf3b994edc54f733b0c63aaccf8e97ebc522070c"
+    "spare-background-agents:29b582942fbed0eb163a2c36cf3b994edc54f733b0c63aaccf8e97ebc522070c",
+    "finished-worker-line:1b2088f76561c4fdd0ef924d69d5717c50da220a8e96d82bd04c8da88e8d17cc"
   ],
-  "consumedThroughSha": "1b049dd38fec4269963dbb84eccca19a15f994d3"
+  "consumedThroughSha": "1b5e826b4138947a6d25b09d49132c14b7bdb8da"
 }
