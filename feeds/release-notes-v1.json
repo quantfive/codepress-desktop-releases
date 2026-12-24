@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.733.1",
+    "prerelease": true,
+    "published_at": "2026-12-24T08:36:12Z",
+    "body": "See the assets to download this desktop release.\n\nOpening a machine in a browser now lets you sign in there. GitHub, Google and Apple open in the same tab instead of answering \"Server not ready\", and signing in through CodePress keeps your account when machine rules are on. In another machine's window, a Sign in with CodePress button replaces the provider buttons that couldn't finish there, and email sign-in stays.\n\nCodePress App uses much less of your computer while agents work. Before and after every tool call, an agent now starts one small process for the app instead of dozens. The first Codex tab you open after updating asks you once to review the changed hooks.\n\nOn a Mac, agents moved to the slow cores while it was busy or hot always come back, even after CodePress App restarts, updates or crashes.\n\n<!-- terminal-release-run: 51544420573 -->\n<!-- terminal-delivery: {\"key\":\"batch:b663939a26e1a0c78b3d62d77e78c6d692866d68\",\"sourceSha\":\"b663939a26e1a0c78b3d62d77e78c6d692866d68\",\"version\":\"1.733.1\",\"publicationDate\":\"2026-12-24T08:22:38.485Z\",\"releaseId\":\"495824496\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:b663939a26e1a0c78b3d62d77e78c6d692866d68\",\"sourceSha\":\"b663939a26e1a0c78b3d62d77e78c6d692866d68\",\"version\":\"1.733.1\",\"publicationDate\":\"2026-12-24T08:22:38.485Z\",\"releaseId\":\"495824496\",\"releaseCommitSha\":\"cdefbe332f360ee37d3687c070dde93d66bc5c2a\"} -->"
+  },
+  {
     "tag_name": "v1.733.0",
     "prerelease": true,
     "published_at": "2026-12-24T08:12:43Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-20T21:04:04Z",
     "body": "See the assets to download this desktop release.\n\nLanding or archiving a project now also stops processes its workers left running in the project's own temp folder or worktrees, such as an orphaned headless Chrome, so they stop holding disk. Storage cleanup does the same for projects that already finished, removing the folder on its next run. A folder that is in use by the person's own shell or editor, or by another project, is still kept, and the Kept list names that process.\n\n<!-- terminal-release-run: 50678318640 -->\n<!-- terminal-delivery: {\"key\":\"batch:be6f5bf0179eb459ee2b29f8f29f4946c862bed5\",\"sourceSha\":\"be6f5bf0179eb459ee2b29f8f29f4946c862bed5\",\"version\":\"1.714.12\",\"publicationDate\":\"2026-12-20T20:52:00.490Z\",\"releaseId\":\"490398545\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:be6f5bf0179eb459ee2b29f8f29f4946c862bed5\",\"sourceSha\":\"be6f5bf0179eb459ee2b29f8f29f4946c862bed5\",\"version\":\"1.714.12\",\"publicationDate\":\"2026-12-20T20:52:00.490Z\",\"releaseId\":\"490398545\",\"releaseCommitSha\":\"7fdbd03315a6c1bfb908003173a1a7bf0609c38c\"} -->"
-  },
-  {
-    "tag_name": "v1.714.11",
-    "prerelease": true,
-    "published_at": "2026-12-20T19:45:33Z",
-    "body": "See the assets to download this desktop release.\n\nStorage cleanup now prunes the uv cache only once it is over a budget (15 GB by default, set under Settings → Storage → Shared cache pruning or with `targets.uvCache.budgetGb`), like the pnpm store. A long-running uv or uvx, such as an MCP server, no longer makes every run skip the cache silently: cleanup waits up to 60 seconds for uv's cache lock and, if the process still holds it, keeps the cache with a reason that names the process to quit. It never forces the prune, so a running tool's environment is never removed.\n\n<!-- terminal-release-run: 50670253150 -->\n<!-- terminal-delivery: {\"key\":\"batch:98c98fb1ee3609947cd701407240b7981934602e\",\"sourceSha\":\"98c98fb1ee3609947cd701407240b7981934602e\",\"version\":\"1.714.11\",\"publicationDate\":\"2026-12-20T19:34:31.131Z\",\"releaseId\":\"490341105\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:98c98fb1ee3609947cd701407240b7981934602e\",\"sourceSha\":\"98c98fb1ee3609947cd701407240b7981934602e\",\"version\":\"1.714.11\",\"publicationDate\":\"2026-12-20T19:34:31.131Z\",\"releaseId\":\"490341105\",\"releaseCommitSha\":\"39f54ea152cccc970c6866770c20d54648b2c21e\"} -->"
   }
 ]
