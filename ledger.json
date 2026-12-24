@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "66db988057ee41f4de58625877584506db01d2e0",
+  "cursorSha": "9348be15ac7ae1a0e79b0e81d9c011bed95e087a",
   "highWaterVersion": "1.735.19",
   "rows": [
     {
@@ -271429,6 +271429,13 @@
       "sourceSha": "66db988057ee41f4de58625877584506db01d2e0",
       "sourcePackageVersion": "1.735.18",
       "intentIds": []
+    },
+    {
+      "sourceSha": "9348be15ac7ae1a0e79b0e81d9c011bed95e087a",
+      "sourcePackageVersion": "1.735.18",
+      "intentIds": [
+        "project-move-waits-for-late-answer-terminal:db77d57b409fdf489bb1a99edfff8c3d3f2df5096cd4a6ff2b209d9ccac90f4c"
+      ]
     }
   ],
   "intents": [
@@ -292311,6 +292318,14 @@
       "summary": "Worker tabs that a project left behind when it moved to another machine now close by themselves however often the app restarted or updated since the move",
       "sourceSha": "add6fde8cb6eb4e9e496ba122b6aa0d9027494fb",
       "identity": "old-worker-tabs-after-restarts:da94cd31135739732862cf041dda9f12fe05e25f85a9258990b82d167395e009"
+    },
+    {
+      "id": "project-move-waits-for-late-answer-terminal",
+      "digest": "db77d57b409fdf489bb1a99edfff8c3d3f2df5096cd4a6ff2b209d9ccac90f4c",
+      "type": "patch",
+      "summary": "Moving an Orchestrator project to another machine that is slow to answer now waits for it, up to a minute, before stopping anything. The move keeps its agents' accounts, so they go on without paying again for what they had already read. If the machine never answers, the move says so and the project keeps running where it is.",
+      "sourceSha": "9348be15ac7ae1a0e79b0e81d9c011bed95e087a",
+      "identity": "project-move-waits-for-late-answer-terminal:db77d57b409fdf489bb1a99edfff8c3d3f2df5096cd4a6ff2b209d9ccac90f4c"
     }
   ],
   "consumedIntentIds": [
