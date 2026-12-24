@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "8e03b49abab07a2f556b41998a3fcd6df0a55c61",
+  "cursorSha": "1b5e826b4138947a6d25b09d49132c14b7bdb8da",
   "highWaterVersion": "1.736.2",
   "rows": [
     {
@@ -271809,6 +271809,13 @@
       "sourceSha": "8e03b49abab07a2f556b41998a3fcd6df0a55c61",
       "sourcePackageVersion": "1.736.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "1b5e826b4138947a6d25b09d49132c14b7bdb8da",
+      "sourcePackageVersion": "1.736.1",
+      "intentIds": [
+        "finished-worker-line:1b2088f76561c4fdd0ef924d69d5717c50da220a8e96d82bd04c8da88e8d17cc"
+      ]
     }
   ],
   "intents": [
@@ -292747,6 +292754,14 @@
       "summary": "When one of the Orchestrator's background agents finishes and the app holds its result (the project is paused, or the Orchestrator is waiting on a timer it set), the other background agents keep running. Before, they were all stopped. \"Send now\" leaves them running too. Stop, a model change and closing the Orchestrator still end them, and the Orchestrator is told when it was the app, not you, that set a turn aside.",
       "sourceSha": "1b049dd38fec4269963dbb84eccca19a15f994d3",
       "identity": "spare-background-agents:29b582942fbed0eb163a2c36cf3b994edc54f733b0c63aaccf8e97ebc522070c"
+    },
+    {
+      "id": "finished-worker-line",
+      "digest": "1b2088f76561c4fdd0ef924d69d5717c50da220a8e96d82bd04c8da88e8d17cc",
+      "type": "patch",
+      "summary": "Orchestrator: a project's chat no longer says that it waits on a worker that has finished its work. Such a worker counts again while it works on something new.",
+      "sourceSha": "1b5e826b4138947a6d25b09d49132c14b7bdb8da",
+      "identity": "finished-worker-line:1b2088f76561c4fdd0ef924d69d5717c50da220a8e96d82bd04c8da88e8d17cc"
     }
   ],
   "consumedIntentIds": [
