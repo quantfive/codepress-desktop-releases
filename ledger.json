@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "2625dd76487bf7fe57a303f60391a8e65dcfc59d",
-  "highWaterVersion": "1.735.2",
+  "highWaterVersion": "1.735.3",
   "rows": [
     {
       "schemaVersion": 1,
@@ -144918,6 +144918,51 @@
           "runId": "51570833666",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:2625dd76487bf7fe57a303f60391a8e65dcfc59d",
+      "kind": "main",
+      "sequence": 3321,
+      "sourceSha": "2625dd76487bf7fe57a303f60391a8e65dcfc59d",
+      "sourcePackageVersion": "1.735.1",
+      "version": "1.735.3",
+      "batch": {
+        "intentIds": [
+          "busy-machine-project-move:3488198bd21fe51064f0abc0d777c380d58ce1f92394905f8dd220e7ccaa535c",
+          "fewer-git-and-lsof-checks:c6eaeffc4247a29c27e74aa1713e1211826ae8e690cd563ffa3dd06f40ec6376"
+        ],
+        "notesIntentIds": [
+          "busy-machine-project-move:3488198bd21fe51064f0abc0d777c380d58ce1f92394905f8dd220e7ccaa535c",
+          "fewer-git-and-lsof-checks:c6eaeffc4247a29c27e74aa1713e1211826ae8e690cd563ffa3dd06f40ec6376"
+        ],
+        "throughSourceSha": "2625dd76487bf7fe57a303f60391a8e65dcfc59d",
+        "previousThroughSourceSha": "90fcbe6e0881a32988a618a6f054cc25141b10d4",
+        "baselineVersion": "1.735.2",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-24T11:31:24.679Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51575683295",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-25T11:31:10.154Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -293280,7 +293325,9 @@
     "hand-off-to-cloud-from-anywhere:cff228d9fe6d286a4655275f63b99345ecc764b16569418629d4c330cc1e5dac",
     "open-subagent-from-row-web:35ebddad86b57305a977dba92e825bd7b1ff388ecc129f3fbb4e2554ea2ba117",
     "phone-question-card-motion:dc3c5b8492621e5948bdff6634dfa5c41e1278aba475233cb61e1533ef822433",
-    "shared-bottom-drawer:d5050814493078db8863d81828b74d7559cc36d80bc19699375dd50393c644a9"
+    "shared-bottom-drawer:d5050814493078db8863d81828b74d7559cc36d80bc19699375dd50393c644a9",
+    "busy-machine-project-move:3488198bd21fe51064f0abc0d777c380d58ce1f92394905f8dd220e7ccaa535c",
+    "fewer-git-and-lsof-checks:c6eaeffc4247a29c27e74aa1713e1211826ae8e690cd563ffa3dd06f40ec6376"
   ],
-  "consumedThroughSha": "90fcbe6e0881a32988a618a6f054cc25141b10d4"
+  "consumedThroughSha": "2625dd76487bf7fe57a303f60391a8e65dcfc59d"
 }
