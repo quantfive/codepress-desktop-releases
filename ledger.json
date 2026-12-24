@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "c825ddfdbfaec3546280318da205769b3d995862",
-  "highWaterVersion": "1.733.2",
+  "highWaterVersion": "1.733.3",
   "rows": [
     {
       "schemaVersion": 1,
@@ -144635,6 +144635,53 @@
           "runId": "51549050710",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:c825ddfdbfaec3546280318da205769b3d995862",
+      "kind": "main",
+      "sequence": 3316,
+      "sourceSha": "c825ddfdbfaec3546280318da205769b3d995862",
+      "sourcePackageVersion": "1.733.1",
+      "version": "1.733.3",
+      "batch": {
+        "intentIds": [
+          "phone-picture-viewer:d164f163ef9bb9062f5badc5e633e018a3bdf439424552da245c3d118bac5e21",
+          "phone-tabs-slide:8201441970111d9d570e843c835830dee091a34f6a99abdae35e0416bb5bf177",
+          "interactions-surface-checks:f56216b05f0ffa5b32167dc3de71b4aea87f2add9e414e459efed9ec9ef79ae3"
+        ],
+        "notesIntentIds": [
+          "phone-picture-viewer:d164f163ef9bb9062f5badc5e633e018a3bdf439424552da245c3d118bac5e21",
+          "phone-tabs-slide:8201441970111d9d570e843c835830dee091a34f6a99abdae35e0416bb5bf177",
+          "interactions-surface-checks:f56216b05f0ffa5b32167dc3de71b4aea87f2add9e414e459efed9ec9ef79ae3"
+        ],
+        "throughSourceSha": "c825ddfdbfaec3546280318da205769b3d995862",
+        "previousThroughSourceSha": "b6b6c0f3395172a540846ab318019bd4add0ea0b",
+        "baselineVersion": "1.733.2",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-24T09:16:39.205Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51553501524",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-25T09:16:24.562Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -292708,7 +292755,10 @@
     "app-one-hook-process:a804ef8bd550707a92b0f62b4e2fa436c938d06663e084102b33fe63b21d1514",
     "held-agents-always-come-back:6b6254cdaeb68488f364390c7dcfcbb08948e36a30c4157c18f475d1d789ed25",
     "move-sends-once:befe30da90099b39bc0a7beaf06e29669db60a1c9169f9519cb7b88ac495e481",
-    "apps-opens-apps:c21b44082ca6edadbd8244947a8c9e6140036ef87d1505dbc7ba808abaeb29ac"
+    "apps-opens-apps:c21b44082ca6edadbd8244947a8c9e6140036ef87d1505dbc7ba808abaeb29ac",
+    "phone-picture-viewer:d164f163ef9bb9062f5badc5e633e018a3bdf439424552da245c3d118bac5e21",
+    "phone-tabs-slide:8201441970111d9d570e843c835830dee091a34f6a99abdae35e0416bb5bf177",
+    "interactions-surface-checks:f56216b05f0ffa5b32167dc3de71b4aea87f2add9e414e459efed9ec9ef79ae3"
   ],
-  "consumedThroughSha": "b6b6c0f3395172a540846ab318019bd4add0ea0b"
+  "consumedThroughSha": "c825ddfdbfaec3546280318da205769b3d995862"
 }
