@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "908332ca03fde689d12b686bbacabf01e244ee05",
+  "cursorSha": "4fa6521fd3ff5063d200188aa9ea37414b1a1df4",
   "highWaterVersion": "1.735.0",
   "rows": [
     {
@@ -269725,6 +269725,13 @@
       "sourceSha": "908332ca03fde689d12b686bbacabf01e244ee05",
       "sourcePackageVersion": "1.734.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "4fa6521fd3ff5063d200188aa9ea37414b1a1df4",
+      "sourcePackageVersion": "1.734.0",
+      "intentIds": [
+        "phone-question-card-motion:dc3c5b8492621e5948bdff6634dfa5c41e1278aba475233cb61e1533ef822433"
+      ]
     }
   ],
   "intents": [
@@ -290431,6 +290438,14 @@
       "summary": "On the website and phone, clicking a sub-agent's row in a project that runs on one of your machines now opens what it was asked and what it did, and keeps up while it runs. In CodePress App, a sub-agent with a very long task or very many steps now shows all of them: some steps could be left out, and a finished one stopped after 40 pages. If the rest cannot be loaded, the steps already shown stay, the view says so, and Retry goes on from the last one. Opening a sub-agent now moves keyboard focus into its view, and closing it returns focus to its row. A sub-agent that finishes while the window is hidden now shows its last steps when you come back, and choosing another tab, such as Designs or Files, now closes an open sub-agent instead of leaving it on top of that tab. A row whose sub-agent is no longer listed no longer looks like it can be opened. After you use find in a thread short enough to fit the screen, a short new reply no longer lands partly out of sight.",
       "sourceSha": "130b3be0248f3e46ea213055d6694a669478ddba",
       "identity": "open-subagent-from-row-web:35ebddad86b57305a977dba92e825bd7b1ff388ecc129f3fbb4e2554ea2ba117"
+    },
+    {
+      "id": "phone-question-card-motion",
+      "digest": "dc3c5b8492621e5948bdff6634dfa5c41e1278aba475233cb61e1533ef822433",
+      "type": "patch",
+      "summary": "On a phone, a question card now rises above the message box and folds away when you answer it, and a message you send rises into the conversation.",
+      "sourceSha": "4fa6521fd3ff5063d200188aa9ea37414b1a1df4",
+      "identity": "phone-question-card-motion:dc3c5b8492621e5948bdff6634dfa5c41e1278aba475233cb61e1533ef822433"
     }
   ],
   "consumedIntentIds": [
