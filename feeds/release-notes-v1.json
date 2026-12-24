@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.733.0",
+    "prerelease": true,
+    "published_at": "2026-12-24T08:12:43Z",
+    "body": "See the assets to download this desktop release.\n\nThe ⋯ menu on an Orchestrator thread now has Find in thread. On the website and phone, where threads had no search before, it opens the same find bar CodePress App has, and so does Ctrl+F or ⌘F on the website.\n\nOn a phone, find no longer leaves a match in the first message hidden behind its own bar, and the first tap on Previous, Next or Close no longer gets lost while the keyboard is up.\n\nWhere the Details panel covers part of the thread, opening find closes it, so the match is never hidden underneath. Details stays open if you have typed something there and not saved it.\n\nIn the find bar, Enter on Previous or Close now presses that button.\n\nWorkers are now told about processes they left running, and when memory runs low the Orchestrators whose projects use the most of it are told what is using it. These messages do not stop anything. An idle worker with a new leftover process keeps running up to about ten minutes longer, so that it can be told.\n\n<!-- terminal-release-run: 51540970541 -->\n<!-- terminal-delivery: {\"key\":\"batch:c2a59adc8ff1b9d76807d151bc790c6d9e57a2af\",\"sourceSha\":\"c2a59adc8ff1b9d76807d151bc790c6d9e57a2af\",\"version\":\"1.733.0\",\"publicationDate\":\"2026-12-24T08:00:50.610Z\",\"releaseId\":\"495802815\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:c2a59adc8ff1b9d76807d151bc790c6d9e57a2af\",\"sourceSha\":\"c2a59adc8ff1b9d76807d151bc790c6d9e57a2af\",\"version\":\"1.733.0\",\"publicationDate\":\"2026-12-24T08:00:50.610Z\",\"releaseId\":\"495802815\",\"releaseCommitSha\":\"e29feb876ac69eeab4ae041b49fae1ad7efa1a42\"} -->"
+  },
+  {
     "tag_name": "v1.732.11",
     "prerelease": true,
     "published_at": "2026-12-24T07:50:58Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-20T19:45:33Z",
     "body": "See the assets to download this desktop release.\n\nStorage cleanup now prunes the uv cache only once it is over a budget (15 GB by default, set under Settings → Storage → Shared cache pruning or with `targets.uvCache.budgetGb`), like the pnpm store. A long-running uv or uvx, such as an MCP server, no longer makes every run skip the cache silently: cleanup waits up to 60 seconds for uv's cache lock and, if the process still holds it, keeps the cache with a reason that names the process to quit. It never forces the prune, so a running tool's environment is never removed.\n\n<!-- terminal-release-run: 50670253150 -->\n<!-- terminal-delivery: {\"key\":\"batch:98c98fb1ee3609947cd701407240b7981934602e\",\"sourceSha\":\"98c98fb1ee3609947cd701407240b7981934602e\",\"version\":\"1.714.11\",\"publicationDate\":\"2026-12-20T19:34:31.131Z\",\"releaseId\":\"490341105\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:98c98fb1ee3609947cd701407240b7981934602e\",\"sourceSha\":\"98c98fb1ee3609947cd701407240b7981934602e\",\"version\":\"1.714.11\",\"publicationDate\":\"2026-12-20T19:34:31.131Z\",\"releaseId\":\"490341105\",\"releaseCommitSha\":\"39f54ea152cccc970c6866770c20d54648b2c21e\"} -->"
-  },
-  {
-    "tag_name": "v1.714.10",
-    "prerelease": true,
-    "published_at": "2026-12-20T11:26:01Z",
-    "body": "See the assets to download this desktop release.\n\nThe Orchestrator now asks before allowing a saved secret in a request body, query or header. Review the affected hosts and methods in the Dock and use Edit access in Settings to revoke permission later.\n\n<!-- terminal-release-run: 50617740011 -->\n<!-- terminal-delivery: {\"key\":\"batch:7f8ee80ce3a57ceee67182a00ad3680a2263c4ee\",\"sourceSha\":\"7f8ee80ce3a57ceee67182a00ad3680a2263c4ee\",\"version\":\"1.714.10\",\"publicationDate\":\"2026-12-20T11:14:02.105Z\",\"releaseId\":\"489949768\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:7f8ee80ce3a57ceee67182a00ad3680a2263c4ee\",\"sourceSha\":\"7f8ee80ce3a57ceee67182a00ad3680a2263c4ee\",\"version\":\"1.714.10\",\"publicationDate\":\"2026-12-20T11:14:02.105Z\",\"releaseId\":\"489949768\",\"releaseCommitSha\":\"d4a6f5469fd3462b6a2931099c42835dbdd470ea\"} -->"
   }
 ]
