@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "8569b576838d5e6b870430689d33e323f8264a1b",
-  "highWaterVersion": "1.735.3",
+  "highWaterVersion": "1.735.4",
   "rows": [
     {
       "schemaVersion": 1,
@@ -144975,6 +144975,49 @@
           "runId": "51575683295",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:8569b576838d5e6b870430689d33e323f8264a1b",
+      "kind": "main",
+      "sequence": 3322,
+      "sourceSha": "8569b576838d5e6b870430689d33e323f8264a1b",
+      "sourcePackageVersion": "1.735.3",
+      "version": "1.735.4",
+      "batch": {
+        "intentIds": [
+          "phone-folds:543a42fcd947a2380cb0b7d8547bfdb386eb0c97aa6a3c431e62792beadea5ca"
+        ],
+        "notesIntentIds": [
+          "phone-folds:543a42fcd947a2380cb0b7d8547bfdb386eb0c97aa6a3c431e62792beadea5ca"
+        ],
+        "throughSourceSha": "8569b576838d5e6b870430689d33e323f8264a1b",
+        "previousThroughSourceSha": "2625dd76487bf7fe57a303f60391a8e65dcfc59d",
+        "baselineVersion": "1.735.3",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-24T11:59:48.020Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51580247509",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-25T11:59:34.125Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -293374,7 +293417,8 @@
     "phone-question-card-motion:dc3c5b8492621e5948bdff6634dfa5c41e1278aba475233cb61e1533ef822433",
     "shared-bottom-drawer:d5050814493078db8863d81828b74d7559cc36d80bc19699375dd50393c644a9",
     "busy-machine-project-move:3488198bd21fe51064f0abc0d777c380d58ce1f92394905f8dd220e7ccaa535c",
-    "fewer-git-and-lsof-checks:c6eaeffc4247a29c27e74aa1713e1211826ae8e690cd563ffa3dd06f40ec6376"
+    "fewer-git-and-lsof-checks:c6eaeffc4247a29c27e74aa1713e1211826ae8e690cd563ffa3dd06f40ec6376",
+    "phone-folds:543a42fcd947a2380cb0b7d8547bfdb386eb0c97aa6a3c431e62792beadea5ca"
   ],
-  "consumedThroughSha": "2625dd76487bf7fe57a303f60391a8e65dcfc59d"
+  "consumedThroughSha": "8569b576838d5e6b870430689d33e323f8264a1b"
 }
