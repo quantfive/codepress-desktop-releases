@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "a3ab00b1781e17f54fd01f9326a50f0cf4a51ff1",
+  "cursorSha": "d4b47ac04408ad7fad6787bcee959735e52cc737",
   "highWaterVersion": "1.735.14",
   "rows": [
     {
@@ -270994,6 +270994,13 @@
       "sourceSha": "a3ab00b1781e17f54fd01f9326a50f0cf4a51ff1",
       "sourcePackageVersion": "1.735.13",
       "intentIds": []
+    },
+    {
+      "sourceSha": "d4b47ac04408ad7fad6787bcee959735e52cc737",
+      "sourcePackageVersion": "1.735.13",
+      "intentIds": [
+        "find-goes-to-the-next-match:bbf06243af9e2c55a50ef86257e88539d571c29fa97a696850e3ee3c170a23a2"
+      ]
     }
   ],
   "intents": [
@@ -291836,6 +291843,14 @@
       "summary": "After a project moves to another machine, its worker tabs on the machine it left now close. Before, they stayed locked: some looked like running agents and none could be closed. Tabs left over from earlier moves close after the app starts. Worktrees and uncommitted files stay, and so does a terminal of your own that is still running a command.",
       "sourceSha": "efc783e9380fa917ab613be21c82d3415f96f844",
       "identity": "moved-project-worker-tabs-close:76b04386aff9526f5281bf36f0b7d11db810cf05fa8ea009050111b99257ed6d"
+    },
+    {
+      "id": "find-goes-to-the-next-match",
+      "digest": "bbf06243af9e2c55a50ef86257e88539d571c29fa97a696850e3ee3c170a23a2",
+      "type": "patch",
+      "summary": "Find in a long Orchestrator thread now goes to the next match, whichever one you are on. In a thread long enough that only part of it is drawn, Enter could jump from the second match to the last and then go round the same few, and going back from the first match could miss the newest. If you scroll away between presses, find goes on from the match you were last on. When the Orchestrator posts in the middle of a reply, the matches in that reply are taken where the thread shows them. In CodePress App, for a project on the machine in use, they can still come out of order and some can be passed over. Find also no longer misses text that comes after a long message.",
+      "sourceSha": "d4b47ac04408ad7fad6787bcee959735e52cc737",
+      "identity": "find-goes-to-the-next-match:bbf06243af9e2c55a50ef86257e88539d571c29fa97a696850e3ee3c170a23a2"
     }
   ],
   "consumedIntentIds": [
