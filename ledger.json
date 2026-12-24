@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "f9f664dc359fa570a42f119cf63fc79ab4df8b91",
+  "cursorSha": "4c04d0879f0030ed86e77ae02cb26917fb554601",
   "highWaterVersion": "1.733.1",
   "rows": [
     {
@@ -269306,6 +269306,18 @@
       "sourceSha": "f9f664dc359fa570a42f119cf63fc79ab4df8b91",
       "sourcePackageVersion": "1.733.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "230b845e9741ae83ef1a160887c205e746ca0e4a",
+      "sourcePackageVersion": "1.733.0",
+      "intentIds": [
+        "apps-opens-apps:c21b44082ca6edadbd8244947a8c9e6140036ef87d1505dbc7ba808abaeb29ac"
+      ]
+    },
+    {
+      "sourceSha": "4c04d0879f0030ed86e77ae02cb26917fb554601",
+      "sourcePackageVersion": "1.733.0",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -289948,6 +289960,14 @@
       "summary": "Moving a project to a busy machine is faster: the project is sent once, and the move continues as soon as the other machine has imported it. Resume here now works while the other machine is still importing.",
       "sourceSha": "b64cb043dc61efa2b2a885a7eaa23fa0efb86ed8",
       "identity": "move-sends-once:befe30da90099b39bc0a7beaf06e29669db60a1c9169f9519cb7b88ac495e481"
+    },
+    {
+      "id": "apps-opens-apps",
+      "digest": "c21b44082ca6edadbd8244947a8c9e6140036ef87d1505dbc7ba808abaeb29ac",
+      "type": "patch",
+      "summary": "Clicking Apps no longer reopens an App that has its own link in the sidebar. It opens Apps where you left it. Leaving some Apps, such as one linked to a page on codepress.dev, also takes one click now instead of two.",
+      "sourceSha": "230b845e9741ae83ef1a160887c205e746ca0e4a",
+      "identity": "apps-opens-apps:c21b44082ca6edadbd8244947a8c9e6140036ef87d1505dbc7ba808abaeb29ac"
     }
   ],
   "consumedIntentIds": [
