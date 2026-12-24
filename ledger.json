@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "b84f063666138a14b9c95c0ccfa45fb4804d1863",
+  "cursorSha": "f8eed5ff8cd4381f0655b989907e1c7d0d67cfe1",
   "highWaterVersion": "1.731.1",
   "rows": [
     {
@@ -267834,6 +267834,13 @@
       "sourceSha": "b84f063666138a14b9c95c0ccfa45fb4804d1863",
       "sourcePackageVersion": "1.731.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "f8eed5ff8cd4381f0655b989907e1c7d0d67cfe1",
+      "sourcePackageVersion": "1.731.1",
+      "intentIds": [
+        "workflow-builder:b061118c5258d25d67c8a25e3cffd9fb63b0e166ddd0b4b280fbae7478c06173"
+      ]
     }
   ],
   "intents": [
@@ -288316,6 +288323,14 @@
       "summary": "Add one-click \"Remove all unused…\" bulk removal (with inline confirmation, live safety re-checks, and MCP parity via `remove_unused_terminal_storage_kept`) and root-owned `sudo rm -rf` copy buttons to Settings → Storage → Kept, and replace the opaque runtime row in Settings → Storage with per-category CodePress App data rows including an inline \"Clear cache\" action (`clear_terminal_browser_cache`).",
       "sourceSha": "70897a787f1b84fa08a121225ad5bd4d78186a6d",
       "identity": "storage-settings-kept-ui:37ae231d229804ae4da7953c820c4b799c42a8cc0f2759643652c273bca6e886"
+    },
+    {
+      "id": "workflow-builder",
+      "digest": "b061118c5258d25d67c8a25e3cffd9fb63b0e166ddd0b4b280fbae7478c06173",
+      "type": "minor",
+      "summary": "Settings: where your organization has custom steps on, Agents → Orchestrator lists your workflows and opens each one to edit. Change its steps, who does them, when it asks you and which skills and models it uses, then save. Describe how you work to get a first draft, or start from Software or a blank one, and ask for a change in your own words. You can duplicate a workflow, delete it, or make it the default for new projects. The project menu links here with New workflow and Edit workflows.",
+      "sourceSha": "f8eed5ff8cd4381f0655b989907e1c7d0d67cfe1",
+      "identity": "workflow-builder:b061118c5258d25d67c8a25e3cffd9fb63b0e166ddd0b4b280fbae7478c06173"
     }
   ],
   "consumedIntentIds": [
