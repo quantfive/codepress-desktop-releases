@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "2a65825cd1ae38c0b08800b02d69e351594680e6",
-  "highWaterVersion": "1.735.7",
+  "highWaterVersion": "1.735.8",
   "rows": [
     {
       "schemaVersion": 1,
@@ -145197,6 +145197,49 @@
           "runId": "51593808950",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:2a65825cd1ae38c0b08800b02d69e351594680e6",
+      "kind": "main",
+      "sequence": 3326,
+      "sourceSha": "2a65825cd1ae38c0b08800b02d69e351594680e6",
+      "sourcePackageVersion": "1.735.6",
+      "version": "1.735.8",
+      "batch": {
+        "intentIds": [
+          "older-iphone-pictures:bb7dd283c6cfe6cf584c675fbef0c8d4346ae9d8769cf145312ba491c9c7c4b4"
+        ],
+        "notesIntentIds": [
+          "older-iphone-pictures:bb7dd283c6cfe6cf584c675fbef0c8d4346ae9d8769cf145312ba491c9c7c4b4"
+        ],
+        "throughSourceSha": "2a65825cd1ae38c0b08800b02d69e351594680e6",
+        "previousThroughSourceSha": "1ad925d5bd664a42dfcafe7028e2291494e8cefe",
+        "baselineVersion": "1.735.7",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-24T13:44:57.178Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51597272372",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-25T13:44:42.806Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -293781,7 +293824,8 @@
     "subagent-steps-name-their-subject:3bbec3fe6801c6ebfe67b52a9bc8000d65db55eb9ba94e75b8bb90d93ca109e3",
     "live-model-menus:20bf01403aa6ba5b3a2b6eef23ab1488218e8fe33aef537af85be7b165207ec5",
     "sidebar-app-no-back-to-apps:931542e53b9613188256f4a5eaf72479c5a2a0553ddf89868dc53f3f299618a4",
-    "machine-window-signs-in-terminal:05d83ebba70d319715957d68ba0b77790fa0a3c879dd33e79c2a7e622f10514b"
+    "machine-window-signs-in-terminal:05d83ebba70d319715957d68ba0b77790fa0a3c879dd33e79c2a7e622f10514b",
+    "older-iphone-pictures:bb7dd283c6cfe6cf584c675fbef0c8d4346ae9d8769cf145312ba491c9c7c4b4"
   ],
-  "consumedThroughSha": "1ad925d5bd664a42dfcafe7028e2291494e8cefe"
+  "consumedThroughSha": "2a65825cd1ae38c0b08800b02d69e351594680e6"
 }
