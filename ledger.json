@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "5b8881f7debae90c9585e0d36974d16f71ec9402",
+  "cursorSha": "fa91d96f817af5339e61d564973d7984a4570188",
   "highWaterVersion": "1.735.12",
   "rows": [
     {
@@ -270848,6 +270848,13 @@
       "sourceSha": "5b8881f7debae90c9585e0d36974d16f71ec9402",
       "sourcePackageVersion": "1.735.12",
       "intentIds": []
+    },
+    {
+      "sourceSha": "fa91d96f817af5339e61d564973d7984a4570188",
+      "sourcePackageVersion": "1.735.12",
+      "intentIds": [
+        "message-count-while-asleep:663f504f69353ac30cb86f4548591698a1d29bec352c83289c4a1433f6a7911c"
+      ]
     }
   ],
   "intents": [
@@ -291674,6 +291681,14 @@
       "summary": "Only your own pick changes a model or turns on Fast. In an App chat whose model was retired, changing only the effort keeps the chat on its model. When a model is retired while you have Fast on, its replacement starts at Standard until you turn Fast on for it, in New project and in Build with Orchestrator. On the web, sending a project again after a lost answer finds the first project even if a default model has changed since. Changing it from Team to Personal first starts a new, Personal project. The New tab menu adds a model that becomes available while it is open.",
       "sourceSha": "cfb3aa2e36a9e6651422c1d6652c496724c4500a",
       "identity": "only-own-pick-changes-model:56cb618824892d2a5c5f10ba128d02c9ef5967a4eb154a0c3fa0d935eeb85dd6"
+    },
+    {
+      "id": "message-count-while-asleep",
+      "digest": "663f504f69353ac30cb86f4548591698a1d29bec352c83289c4a1433f6a7911c",
+      "type": "patch",
+      "summary": "The number on the Thread tab is now right while a project's machine is asleep, and from the first moment you open the thread. The machine saves the list of the messages you sent with its copy of the thread, so the web and phone apps can count them without waking it. Each thread gets its list the next time that machine saves it.",
+      "sourceSha": "fa91d96f817af5339e61d564973d7984a4570188",
+      "identity": "message-count-while-asleep:663f504f69353ac30cb86f4548591698a1d29bec352c83289c4a1433f6a7911c"
     }
   ],
   "consumedIntentIds": [
