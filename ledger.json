@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "4ff0c2678edcdfd2c7ec97447398107b6c4207c0",
+  "cursorSha": "1b049dd38fec4269963dbb84eccca19a15f994d3",
   "highWaterVersion": "1.736.1",
   "rows": [
     {
@@ -271714,6 +271714,13 @@
       "sourceSha": "4ff0c2678edcdfd2c7ec97447398107b6c4207c0",
       "sourcePackageVersion": "1.736.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "1b049dd38fec4269963dbb84eccca19a15f994d3",
+      "sourcePackageVersion": "1.736.0",
+      "intentIds": [
+        "spare-background-agents:29b582942fbed0eb163a2c36cf3b994edc54f733b0c63aaccf8e97ebc522070c"
+      ]
     }
   ],
   "intents": [
@@ -292644,6 +292651,14 @@
       "summary": "Starting an Orchestrator worker no longer hangs when the hidden browser that draws the plan's mockups stops answering. The worker starts within the usual time limit with the mockups as HTML files, the stuck browser is ended, and the next worker gets its pictures again.",
       "sourceSha": "ce0b11719cd849bf86dda4f137df636ae5a69bbf",
       "identity": "page-browser-time-limit:4c211050f0e25ac64994c6a29c463f060a7a76caf8e09edcb8eee599bf9aae8b"
+    },
+    {
+      "id": "spare-background-agents",
+      "digest": "29b582942fbed0eb163a2c36cf3b994edc54f733b0c63aaccf8e97ebc522070c",
+      "type": "patch",
+      "summary": "When one of the Orchestrator's background agents finishes and the app holds its result (the project is paused, or the Orchestrator is waiting on a timer it set), the other background agents keep running. Before, they were all stopped. \"Send now\" leaves them running too. Stop, a model change and closing the Orchestrator still end them, and the Orchestrator is told when it was the app, not you, that set a turn aside.",
+      "sourceSha": "1b049dd38fec4269963dbb84eccca19a15f994d3",
+      "identity": "spare-background-agents:29b582942fbed0eb163a2c36cf3b994edc54f733b0c63aaccf8e97ebc522070c"
     }
   ],
   "consumedIntentIds": [
