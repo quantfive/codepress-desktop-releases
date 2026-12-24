@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.733.2",
+    "prerelease": true,
+    "published_at": "2026-12-24T09:02:52Z",
+    "body": "See the assets to download this desktop release.\n\nMoving a project to a busy machine is faster: the project is sent once, and the move continues as soon as the other machine has imported it. Resume here now works while the other machine is still importing.\n\nClicking Apps no longer reopens an App that has its own link in the sidebar. It opens Apps where you left it. Leaving some Apps, such as one linked to a page on codepress.dev, also takes one click now instead of two.\n\n<!-- terminal-release-run: 51549050710 -->\n<!-- terminal-delivery: {\"key\":\"batch:b6b6c0f3395172a540846ab318019bd4add0ea0b\",\"sourceSha\":\"b6b6c0f3395172a540846ab318019bd4add0ea0b\",\"version\":\"1.733.2\",\"publicationDate\":\"2026-12-24T08:51:23.282Z\",\"releaseId\":\"495854451\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:b6b6c0f3395172a540846ab318019bd4add0ea0b\",\"sourceSha\":\"b6b6c0f3395172a540846ab318019bd4add0ea0b\",\"version\":\"1.733.2\",\"publicationDate\":\"2026-12-24T08:51:23.282Z\",\"releaseId\":\"495854451\",\"releaseCommitSha\":\"14cd8ff1c2fff971598488a10be8f772dd2af66f\"} -->"
+  },
+  {
     "tag_name": "v1.733.1",
     "prerelease": true,
     "published_at": "2026-12-24T08:36:12Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-20T21:26:12Z",
     "body": "See the assets to download this desktop release.\n\nStorage cleanup now removes the app copies Chrome on macOS leaves in a temp folder when it is stopped abruptly (\"Chrome code-sign clones\", off until you turn it on, macOS only). It never touches a copy a running Chrome may use, the person's own included. The run reports the space the disk really got back, which is far less than the copies' folder size. Chrome started by CodePress now runs outside project folders, so it no longer keeps a finished project's temp folder in use, and CodePress stops it gently first so it can remove its own copy.\n\n<!-- terminal-release-run: 50680825471 -->\n<!-- terminal-delivery: {\"key\":\"batch:69f99fdf0df5fe68a1168e6b4fc4041a357a9517\",\"sourceSha\":\"69f99fdf0df5fe68a1168e6b4fc4041a357a9517\",\"version\":\"1.714.13\",\"publicationDate\":\"2026-12-20T21:15:28.187Z\",\"releaseId\":\"490416065\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:69f99fdf0df5fe68a1168e6b4fc4041a357a9517\",\"sourceSha\":\"69f99fdf0df5fe68a1168e6b4fc4041a357a9517\",\"version\":\"1.714.13\",\"publicationDate\":\"2026-12-20T21:15:28.187Z\",\"releaseId\":\"490416065\",\"releaseCommitSha\":\"56f2367ed47e06257e692dfbcceda0b2248ec238\"} -->"
-  },
-  {
-    "tag_name": "v1.714.12",
-    "prerelease": false,
-    "published_at": "2026-12-20T21:04:04Z",
-    "body": "See the assets to download this desktop release.\n\nLanding or archiving a project now also stops processes its workers left running in the project's own temp folder or worktrees, such as an orphaned headless Chrome, so they stop holding disk. Storage cleanup does the same for projects that already finished, removing the folder on its next run. A folder that is in use by the person's own shell or editor, or by another project, is still kept, and the Kept list names that process.\n\n<!-- terminal-release-run: 50678318640 -->\n<!-- terminal-delivery: {\"key\":\"batch:be6f5bf0179eb459ee2b29f8f29f4946c862bed5\",\"sourceSha\":\"be6f5bf0179eb459ee2b29f8f29f4946c862bed5\",\"version\":\"1.714.12\",\"publicationDate\":\"2026-12-20T20:52:00.490Z\",\"releaseId\":\"490398545\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:be6f5bf0179eb459ee2b29f8f29f4946c862bed5\",\"sourceSha\":\"be6f5bf0179eb459ee2b29f8f29f4946c862bed5\",\"version\":\"1.714.12\",\"publicationDate\":\"2026-12-20T20:52:00.490Z\",\"releaseId\":\"490398545\",\"releaseCommitSha\":\"7fdbd03315a6c1bfb908003173a1a7bf0609c38c\"} -->"
   }
 ]
