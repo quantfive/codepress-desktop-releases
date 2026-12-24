@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "cd681a0b2133823c2655c232890966ee7ec01288",
+  "cursorSha": "3eb263db2d8f444ab5237649702a86999d1ea4e3",
   "highWaterVersion": "1.735.15",
   "rows": [
     {
@@ -271081,6 +271081,13 @@
       "sourceSha": "cd681a0b2133823c2655c232890966ee7ec01288",
       "sourcePackageVersion": "1.735.14",
       "intentIds": []
+    },
+    {
+      "sourceSha": "3eb263db2d8f444ab5237649702a86999d1ea4e3",
+      "sourcePackageVersion": "1.735.14",
+      "intentIds": [
+        "orchestrator-waiting-line:9e33f3ed045732f7bd393c2ff93c505b35bd715c8aba86b49428e7d7ab96f292"
+      ]
     }
   ],
   "intents": [
@@ -291931,6 +291938,14 @@
       "summary": "Find in a long Orchestrator thread now goes to the next match, whichever one you are on. In a thread long enough that only part of it is drawn, Enter could jump from the second match to the last and then go round the same few, and going back from the first match could miss the newest. If you scroll away between presses, find goes on from the match you were last on. When the Orchestrator posts in the middle of a reply, the matches in that reply are taken where the thread shows them. In CodePress App, for a project on the machine in use, they can still come out of order and some can be passed over. Find also no longer misses text that comes after a long message.",
       "sourceSha": "d4b47ac04408ad7fad6787bcee959735e52cc737",
       "identity": "find-goes-to-the-next-match:bbf06243af9e2c55a50ef86257e88539d571c29fa97a696850e3ee3c170a23a2"
+    },
+    {
+      "id": "orchestrator-waiting-line",
+      "digest": "9e33f3ed045732f7bd393c2ff93c505b35bd715c8aba86b49428e7d7ab96f292",
+      "type": "patch",
+      "summary": "Orchestrator: a cloud project's chat now says what the Orchestrator is waiting on between turns, as a project on a machine does. While it waits on workers, the line also says when one was last active: \"active now\", or \"last active 14 min ago\".",
+      "sourceSha": "3eb263db2d8f444ab5237649702a86999d1ea4e3",
+      "identity": "orchestrator-waiting-line:9e33f3ed045732f7bd393c2ff93c505b35bd715c8aba86b49428e7d7ab96f292"
     }
   ],
   "consumedIntentIds": [
