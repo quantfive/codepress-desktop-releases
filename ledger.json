@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "993f43f32e326608097e39cc5f32c290a67d7141",
+  "cursorSha": "d719783d894ea3b56c3f621f39aecc34a8e3756c",
   "highWaterVersion": "1.732.3",
   "rows": [
     {
@@ -268185,6 +268185,13 @@
       "sourceSha": "993f43f32e326608097e39cc5f32c290a67d7141",
       "sourcePackageVersion": "1.732.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "d719783d894ea3b56c3f621f39aecc34a8e3756c",
+      "sourcePackageVersion": "1.732.1",
+      "intentIds": [
+        "idle-agents-arrive-resting:becde0e25cec2d0b57f09d4d79e4892078eb1de31fc57a0abff64dc568b979be"
+      ]
     }
   ],
   "intents": [
@@ -288707,6 +288714,14 @@
       "summary": "A machine that stops responding now reads \"not responding\" with an alert icon instead of \"asleep\", so it no longer looks like something you should wait for. A machine that went to sleep still reads \"asleep\", and one that was quit still reads \"offline\".",
       "sourceSha": "642da75eb11c3884569b025591079cd76a6fff6e",
       "identity": "not-responding-machines:2224a3337db8659aa38d609acf1559f27f0b50c584396a9a471567ec8b71babd"
+    },
+    {
+      "id": "idle-agents-arrive-resting",
+      "digest": "becde0e25cec2d0b57f09d4d79e4892078eb1de31fc57a0abff64dc568b979be",
+      "type": "patch",
+      "summary": "Moving a project to another machine no longer starts a turn for a worker that was only waiting at its prompt. It arrives resting with its conversation, and runs again when someone messages it. A message sent to a worker just before the move stops it now arrives with it. With Auto-Deliver Reviews off, a review waiting on its tab waits on its new tab for the same click.",
+      "sourceSha": "d719783d894ea3b56c3f621f39aecc34a8e3756c",
+      "identity": "idle-agents-arrive-resting:becde0e25cec2d0b57f09d4d79e4892078eb1de31fc57a0abff64dc568b979be"
     }
   ],
   "consumedIntentIds": [
