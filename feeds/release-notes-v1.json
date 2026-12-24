@@ -1,7 +1,7 @@
 [
   {
     "tag_name": "v1.731.1",
-    "prerelease": true,
+    "prerelease": false,
     "published_at": "2026-12-23T23:48:19Z",
     "body": "See the assets to download this desktop release.\n\nReclaim old stopped CodePress-owned Docker containers (`docker rm -v`, freeing their attached anonymous volumes) inside the Docker storage janitor target, respecting `maxAgeDays`, `lowDisk` 24-hour grace, oldest-first ordering before the per-run cap, and active Docker builds or deploys, and surface unowned dangling anonymous 64-character hex Docker volumes in Kept as manual-only (`docker volume prune`).\n\nAdd one-click \"Remove all unused…\" bulk removal (with inline confirmation, live safety re-checks, and MCP parity via `remove_unused_terminal_storage_kept`) and root-owned `sudo rm -rf` copy buttons to Settings → Storage → Kept, and replace the opaque runtime row in Settings → Storage with per-category CodePress App data rows including an inline \"Clear cache\" action (`clear_terminal_browser_cache`).\n\n<!-- terminal-release-run: 51464718020 -->\n<!-- terminal-delivery: {\"key\":\"batch:ee2c43abf8013578256048ad90ab79e81a771a78\",\"sourceSha\":\"ee2c43abf8013578256048ad90ab79e81a771a78\",\"version\":\"1.731.1\",\"publicationDate\":\"2026-12-23T23:35:35.899Z\",\"releaseId\":\"495385043\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:ee2c43abf8013578256048ad90ab79e81a771a78\",\"sourceSha\":\"ee2c43abf8013578256048ad90ab79e81a771a78\",\"version\":\"1.731.1\",\"publicationDate\":\"2026-12-23T23:35:35.899Z\",\"releaseId\":\"495385043\",\"releaseCommitSha\":\"5b66ece7b7abc4bf29506b41032eda0c1fd96bd6\"} -->"
   },
