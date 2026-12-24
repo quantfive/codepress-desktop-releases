@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "a9a7d5b27074fb7d45aaa26b9ef315ddf083af8f",
+  "cursorSha": "88486f0ebe6026b7f25f62f624441d6ae425177e",
   "highWaterVersion": "1.735.10",
   "rows": [
     {
@@ -270630,6 +270630,35 @@
       "intentIds": [
         "phone-panels-on-shared-drawer:1f8aa800ecd6652b0fa9340f6db1b809bfa16a681c8584d45ea4d85430bfee10"
       ]
+    },
+    {
+      "sourceSha": "eed35ae69b667486ceb872b100ee523097def838",
+      "sourcePackageVersion": "1.735.9",
+      "intentIds": [
+        "update-menu-notes-read-ahead-terminal:5d4db445eecab04462132f1a90f7591cf58d370cd4c87bed2b245ca429b32d85"
+      ]
+    },
+    {
+      "sourceSha": "00ae6acbd1364f4d04a3456c9f507cc321cf6f05",
+      "sourcePackageVersion": "1.735.9",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "45a7204fc95d52112ca6822e550346303ae7d265",
+      "sourcePackageVersion": "1.735.9",
+      "intentIds": [
+        "canvas-state-pills-touch-size-terminal:01efe4d0756b2180c8c5b502cc4b8171306014e7946c994bfe33187e443c2196"
+      ]
+    },
+    {
+      "sourceSha": "a38f1a111571ccac096478b7d2f06eed8d0fb71d",
+      "sourcePackageVersion": "1.735.9",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "88486f0ebe6026b7f25f62f624441d6ae425177e",
+      "sourcePackageVersion": "1.735.9",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -291432,6 +291461,22 @@
       "summary": "On a phone, an App's Layers and Collection panel and the element details in Interactions now slide in and out, follow your finger and glide between heights. The page behind them stays usable.",
       "sourceSha": "a9a7d5b27074fb7d45aaa26b9ef315ddf083af8f",
       "identity": "phone-panels-on-shared-drawer:1f8aa800ecd6652b0fa9340f6db1b809bfa16a681c8584d45ea4d85430bfee10"
+    },
+    {
+      "id": "update-menu-notes-read-ahead-terminal",
+      "digest": "5d4db445eecab04462132f1a90f7591cf58d370cd4c87bed2b245ca429b32d85",
+      "type": "patch",
+      "summary": "The update menu reads What's new as soon as an update is ready, so opening it shows the release notes at once instead of a loading placeholder.",
+      "sourceSha": "eed35ae69b667486ceb872b100ee523097def838",
+      "identity": "update-menu-notes-read-ahead-terminal:5d4db445eecab04462132f1a90f7591cf58d370cd4c87bed2b245ca429b32d85"
+    },
+    {
+      "id": "canvas-state-pills-touch-size-terminal",
+      "digest": "01efe4d0756b2180c8c5b502cc4b8171306014e7946c994bfe33187e443c2196",
+      "type": "patch",
+      "summary": "On a phone, the state buttons above a canvas page (such as Default, Empty and Reset) now stay large enough to tap when you zoom out, instead of shrinking to a thin line.",
+      "sourceSha": "45a7204fc95d52112ca6822e550346303ae7d265",
+      "identity": "canvas-state-pills-touch-size-terminal:01efe4d0756b2180c8c5b502cc4b8171306014e7946c994bfe33187e443c2196"
     }
   ],
   "consumedIntentIds": [
