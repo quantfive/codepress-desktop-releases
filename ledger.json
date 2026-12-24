@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "fa91d96f817af5339e61d564973d7984a4570188",
-  "highWaterVersion": "1.735.12",
+  "highWaterVersion": "1.735.13",
   "rows": [
     {
       "schemaVersion": 1,
@@ -145487,6 +145487,49 @@
           "runId": "51631000856",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:fa91d96f817af5339e61d564973d7984a4570188",
+      "kind": "main",
+      "sequence": 3331,
+      "sourceSha": "fa91d96f817af5339e61d564973d7984a4570188",
+      "sourcePackageVersion": "1.735.12",
+      "version": "1.735.13",
+      "batch": {
+        "intentIds": [
+          "message-count-while-asleep:663f504f69353ac30cb86f4548591698a1d29bec352c83289c4a1433f6a7911c"
+        ],
+        "notesIntentIds": [
+          "message-count-while-asleep:663f504f69353ac30cb86f4548591698a1d29bec352c83289c4a1433f6a7911c"
+        ],
+        "throughSourceSha": "fa91d96f817af5339e61d564973d7984a4570188",
+        "previousThroughSourceSha": "f0d845068b8dd1b1692c42412b43b154a3eca16a",
+        "baselineVersion": "1.735.12",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-24T17:14:47.774Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51632176447",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-25T17:14:33.233Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -294294,7 +294337,8 @@
     "phone-panels-on-shared-drawer:1f8aa800ecd6652b0fa9340f6db1b809bfa16a681c8584d45ea4d85430bfee10",
     "update-menu-notes-read-ahead-terminal:5d4db445eecab04462132f1a90f7591cf58d370cd4c87bed2b245ca429b32d85",
     "canvas-state-pills-touch-size-terminal:01efe4d0756b2180c8c5b502cc4b8171306014e7946c994bfe33187e443c2196",
-    "only-own-pick-changes-model:56cb618824892d2a5c5f10ba128d02c9ef5967a4eb154a0c3fa0d935eeb85dd6"
+    "only-own-pick-changes-model:56cb618824892d2a5c5f10ba128d02c9ef5967a4eb154a0c3fa0d935eeb85dd6",
+    "message-count-while-asleep:663f504f69353ac30cb86f4548591698a1d29bec352c83289c4a1433f6a7911c"
   ],
-  "consumedThroughSha": "f0d845068b8dd1b1692c42412b43b154a3eca16a"
+  "consumedThroughSha": "fa91d96f817af5339e61d564973d7984a4570188"
 }
