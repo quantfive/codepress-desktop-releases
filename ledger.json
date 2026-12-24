@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "e39f9dca62eef96867b1def3237e0bc4421ab0f4",
+  "cursorSha": "b63846a6b3448163e9b07b4293e84bd62be06d05",
   "highWaterVersion": "1.733.0",
   "rows": [
     {
@@ -269136,6 +269136,18 @@
       "sourceSha": "e39f9dca62eef96867b1def3237e0bc4421ab0f4",
       "sourcePackageVersion": "1.732.11",
       "intentIds": []
+    },
+    {
+      "sourceSha": "5e2e0d5918a2b67fcc64fa8728fcc38a30a5361c",
+      "sourcePackageVersion": "1.732.11",
+      "intentIds": [
+        "browser-sign-in-keeps-account-terminal:61fffdf0e23cbacf0243567db388914358971a54fef4b979c0b06fa4653a8640"
+      ]
+    },
+    {
+      "sourceSha": "b63846a6b3448163e9b07b4293e84bd62be06d05",
+      "sourcePackageVersion": "1.732.11",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -289746,6 +289758,14 @@
       "summary": "Workers are now told about processes they left running, and when memory runs low the Orchestrators whose projects use the most of it are told what is using it. These messages do not stop anything. An idle worker with a new leftover process keeps running up to about ten minutes longer, so that it can be told.",
       "sourceSha": "c2a59adc8ff1b9d76807d151bc790c6d9e57a2af",
       "identity": "leftover-notices-terminal:3618a21f740ff1c22a9671247e5e7f9b2b2a04af03e6209d645a3637c15b343a"
+    },
+    {
+      "id": "browser-sign-in-keeps-account-terminal",
+      "digest": "61fffdf0e23cbacf0243567db388914358971a54fef4b979c0b06fa4653a8640",
+      "type": "patch",
+      "summary": "Opening a machine in a browser now lets you sign in there. GitHub, Google and Apple open in the same tab instead of answering \"Server not ready\", and signing in through CodePress keeps your account when machine rules are on. In another machine's window, a Sign in with CodePress button replaces the provider buttons that couldn't finish there, and email sign-in stays.",
+      "sourceSha": "5e2e0d5918a2b67fcc64fa8728fcc38a30a5361c",
+      "identity": "browser-sign-in-keeps-account-terminal:61fffdf0e23cbacf0243567db388914358971a54fef4b979c0b06fa4653a8640"
     }
   ],
   "consumedIntentIds": [
