@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "9cef2fa437ae91b37892077b5085ca09654b9d28",
+  "cursorSha": "cdda1e1550efd19acb2310e6b6e0853a48a5d826",
   "highWaterVersion": "1.735.8",
   "rows": [
     {
@@ -270466,6 +270466,13 @@
       "sourceSha": "9cef2fa437ae91b37892077b5085ca09654b9d28",
       "sourcePackageVersion": "1.735.7",
       "intentIds": []
+    },
+    {
+      "sourceSha": "cdda1e1550efd19acb2310e6b6e0853a48a5d826",
+      "sourcePackageVersion": "1.735.7",
+      "intentIds": [
+        "thread-count-complete-or-hidden:b379203922f5b9a81bb1558edc1635c7983da31b54ca6dc68d038a700657b5ad"
+      ]
     }
   ],
   "intents": [
@@ -291252,6 +291259,14 @@
       "summary": "Designs on an iPhone with iOS 26 now draw zoomed-out pages from pictures too, as newer iPhones do: sharper, and without using up the phone's memory.",
       "sourceSha": "8b17d4ddc3036d998723dedb85678c0c2be9d51c",
       "identity": "older-iphone-pictures:bb7dd283c6cfe6cf584c675fbef0c8d4346ae9d8769cf145312ba491c9c7c4b4"
+    },
+    {
+      "id": "thread-count-complete-or-hidden",
+      "digest": "b379203922f5b9a81bb1558edc1635c7983da31b54ca6dc68d038a700657b5ad",
+      "type": "patch",
+      "summary": "The phone view's Thread tab no longer shows a number while CodePress App knows only some of the messages you sent. The number returns once the full list is read.\n\nA message you took back is no longer counted, and the notice that a message could not be opened can be dismissed. **Retry** in that notice now takes you to the message.",
+      "sourceSha": "cdda1e1550efd19acb2310e6b6e0853a48a5d826",
+      "identity": "thread-count-complete-or-hidden:b379203922f5b9a81bb1558edc1635c7983da31b54ca6dc68d038a700657b5ad"
     }
   ],
   "consumedIntentIds": [
