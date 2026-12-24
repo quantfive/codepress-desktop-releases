@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "b6b6c0f3395172a540846ab318019bd4add0ea0b",
-  "highWaterVersion": "1.733.1",
+  "highWaterVersion": "1.733.2",
   "rows": [
     {
       "schemaVersion": 1,
@@ -144578,6 +144578,51 @@
           "runId": "51544420573",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:b6b6c0f3395172a540846ab318019bd4add0ea0b",
+      "kind": "main",
+      "sequence": 3315,
+      "sourceSha": "b6b6c0f3395172a540846ab318019bd4add0ea0b",
+      "sourcePackageVersion": "1.733.0",
+      "version": "1.733.2",
+      "batch": {
+        "intentIds": [
+          "move-sends-once:befe30da90099b39bc0a7beaf06e29669db60a1c9169f9519cb7b88ac495e481",
+          "apps-opens-apps:c21b44082ca6edadbd8244947a8c9e6140036ef87d1505dbc7ba808abaeb29ac"
+        ],
+        "notesIntentIds": [
+          "move-sends-once:befe30da90099b39bc0a7beaf06e29669db60a1c9169f9519cb7b88ac495e481",
+          "apps-opens-apps:c21b44082ca6edadbd8244947a8c9e6140036ef87d1505dbc7ba808abaeb29ac"
+        ],
+        "throughSourceSha": "b6b6c0f3395172a540846ab318019bd4add0ea0b",
+        "previousThroughSourceSha": "b663939a26e1a0c78b3d62d77e78c6d692866d68",
+        "baselineVersion": "1.733.1",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-24T08:51:23.282Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51549050710",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-25T08:51:09.591Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -292564,7 +292609,9 @@
     "leftover-notices-terminal:3618a21f740ff1c22a9671247e5e7f9b2b2a04af03e6209d645a3637c15b343a",
     "browser-sign-in-keeps-account-terminal:61fffdf0e23cbacf0243567db388914358971a54fef4b979c0b06fa4653a8640",
     "app-one-hook-process:a804ef8bd550707a92b0f62b4e2fa436c938d06663e084102b33fe63b21d1514",
-    "held-agents-always-come-back:6b6254cdaeb68488f364390c7dcfcbb08948e36a30c4157c18f475d1d789ed25"
+    "held-agents-always-come-back:6b6254cdaeb68488f364390c7dcfcbb08948e36a30c4157c18f475d1d789ed25",
+    "move-sends-once:befe30da90099b39bc0a7beaf06e29669db60a1c9169f9519cb7b88ac495e481",
+    "apps-opens-apps:c21b44082ca6edadbd8244947a8c9e6140036ef87d1505dbc7ba808abaeb29ac"
   ],
-  "consumedThroughSha": "b663939a26e1a0c78b3d62d77e78c6d692866d68"
+  "consumedThroughSha": "b6b6c0f3395172a540846ab318019bd4add0ea0b"
 }
