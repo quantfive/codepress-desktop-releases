@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "b1804c64178d310bb69187fadab09fff6fbe02be",
-  "highWaterVersion": "1.735.20",
+  "highWaterVersion": "1.736.0",
   "rows": [
     {
       "schemaVersion": 1,
@@ -145908,6 +145908,53 @@
           "runId": "51665970893",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:b1804c64178d310bb69187fadab09fff6fbe02be",
+      "kind": "main",
+      "sequence": 3339,
+      "sourceSha": "b1804c64178d310bb69187fadab09fff6fbe02be",
+      "sourcePackageVersion": "1.735.18",
+      "version": "1.736.0",
+      "batch": {
+        "intentIds": [
+          "auto-asks-the-machine:452ae0508ba5bf2b2cd559dfe723bfef1f287138a8e2e673fea990da517dd5e4",
+          "apps-keep-answers-when-hidden:7f575a3fe41e6e9756aa9c7466ee1b74901409b88a4fd631c0ea8d5932e8ec39",
+          "one-voice-button-app:cbf7d21495339b535ce35d12379099bf4c1bd9dc8fd12247db6470e2338a8b4e"
+        ],
+        "notesIntentIds": [
+          "auto-asks-the-machine:452ae0508ba5bf2b2cd559dfe723bfef1f287138a8e2e673fea990da517dd5e4",
+          "apps-keep-answers-when-hidden:7f575a3fe41e6e9756aa9c7466ee1b74901409b88a4fd631c0ea8d5932e8ec39",
+          "one-voice-button-app:cbf7d21495339b535ce35d12379099bf4c1bd9dc8fd12247db6470e2338a8b4e"
+        ],
+        "throughSourceSha": "b1804c64178d310bb69187fadab09fff6fbe02be",
+        "previousThroughSourceSha": "be99936f80240de04462f72395da51b6804ec22a",
+        "baselineVersion": "1.735.20",
+        "type": "minor"
+      },
+      "publicationDate": "2026-12-24T21:33:41.510Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51670638843",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-25T21:33:27.442Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -295076,7 +295123,10 @@
     "single-session-account:48d6e4de9a6c9b044e992045cfc5fa1824906a5616c62198d5951a9c78e5f73b",
     "worker-brief-names-message:e64f8595bd2a11c527350b4b4389a833208838831d3358a8532167a0d7ac36d2",
     "old-worker-tabs-after-restarts:da94cd31135739732862cf041dda9f12fe05e25f85a9258990b82d167395e009",
-    "project-move-waits-for-late-answer-terminal:db77d57b409fdf489bb1a99edfff8c3d3f2df5096cd4a6ff2b209d9ccac90f4c"
+    "project-move-waits-for-late-answer-terminal:db77d57b409fdf489bb1a99edfff8c3d3f2df5096cd4a6ff2b209d9ccac90f4c",
+    "auto-asks-the-machine:452ae0508ba5bf2b2cd559dfe723bfef1f287138a8e2e673fea990da517dd5e4",
+    "apps-keep-answers-when-hidden:7f575a3fe41e6e9756aa9c7466ee1b74901409b88a4fd631c0ea8d5932e8ec39",
+    "one-voice-button-app:cbf7d21495339b535ce35d12379099bf4c1bd9dc8fd12247db6470e2338a8b4e"
   ],
-  "consumedThroughSha": "be99936f80240de04462f72395da51b6804ec22a"
+  "consumedThroughSha": "b1804c64178d310bb69187fadab09fff6fbe02be"
 }
