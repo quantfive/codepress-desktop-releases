@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "bc0d2e8238167c3e0e20c41d2a20e8b8d5c2d91c",
+  "cursorSha": "efc783e9380fa917ab613be21c82d3415f96f844",
   "highWaterVersion": "1.735.13",
   "rows": [
     {
@@ -270907,6 +270907,13 @@
       "sourceSha": "bc0d2e8238167c3e0e20c41d2a20e8b8d5c2d91c",
       "sourcePackageVersion": "1.735.12",
       "intentIds": []
+    },
+    {
+      "sourceSha": "efc783e9380fa917ab613be21c82d3415f96f844",
+      "sourcePackageVersion": "1.735.12",
+      "intentIds": [
+        "moved-project-worker-tabs-close:76b04386aff9526f5281bf36f0b7d11db810cf05fa8ea009050111b99257ed6d"
+      ]
     }
   ],
   "intents": [
@@ -291741,6 +291748,14 @@
       "summary": "The number on the Thread tab is now right while a project's machine is asleep, and from the first moment you open the thread. The machine saves the list of the messages you sent with its copy of the thread, so the web and phone apps can count them without waking it. Each thread gets its list the next time that machine saves it.",
       "sourceSha": "fa91d96f817af5339e61d564973d7984a4570188",
       "identity": "message-count-while-asleep:663f504f69353ac30cb86f4548591698a1d29bec352c83289c4a1433f6a7911c"
+    },
+    {
+      "id": "moved-project-worker-tabs-close",
+      "digest": "76b04386aff9526f5281bf36f0b7d11db810cf05fa8ea009050111b99257ed6d",
+      "type": "patch",
+      "summary": "After a project moves to another machine, its worker tabs on the machine it left now close. Before, they stayed locked: some looked like running agents and none could be closed. Tabs left over from earlier moves close after the app starts. Worktrees and uncommitted files stay, and so does a terminal of your own that is still running a command.",
+      "sourceSha": "efc783e9380fa917ab613be21c82d3415f96f844",
+      "identity": "moved-project-worker-tabs-close:76b04386aff9526f5281bf36f0b7d11db810cf05fa8ea009050111b99257ed6d"
     }
   ],
   "consumedIntentIds": [
