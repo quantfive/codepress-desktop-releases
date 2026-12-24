@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "084d5f1cd5961296b2e5d472a10011c2b8112b56",
+  "cursorSha": "b1804c64178d310bb69187fadab09fff6fbe02be",
   "highWaterVersion": "1.735.20",
   "rows": [
     {
@@ -271542,6 +271542,13 @@
       "sourceSha": "084d5f1cd5961296b2e5d472a10011c2b8112b56",
       "sourcePackageVersion": "1.735.18",
       "intentIds": []
+    },
+    {
+      "sourceSha": "b1804c64178d310bb69187fadab09fff6fbe02be",
+      "sourcePackageVersion": "1.735.18",
+      "intentIds": [
+        "one-voice-button-app:cbf7d21495339b535ce35d12379099bf4c1bd9dc8fd12247db6470e2338a8b4e"
+      ]
     }
   ],
   "intents": [
@@ -292448,6 +292455,14 @@
       "summary": "An App you open from the sidebar now finishes loading if you switch to something else while it loads. Before, it could show its loading state until you reloaded it.",
       "sourceSha": "edf4948140525de4ae607c9cb70dbc305b1a3c6a",
       "identity": "apps-keep-answers-when-hidden:7f575a3fe41e6e9756aa9c7466ee1b74901409b88a4fd631c0ea8d5932e8ec39"
+    },
+    {
+      "id": "one-voice-button-app",
+      "digest": "cbf7d21495339b535ce35d12379099bf4c1bd9dc8fd12247db6470e2338a8b4e",
+      "type": "minor",
+      "summary": "The message box has one voice button. In projects with Talk to the Orchestrator you can dictate again: a Dictate | Talk switch appears while voice is in use, and the button remembers which one you used last. In a phone-width window, a talk shows a panel with large Mute and End buttons where the message box was.",
+      "sourceSha": "b1804c64178d310bb69187fadab09fff6fbe02be",
+      "identity": "one-voice-button-app:cbf7d21495339b535ce35d12379099bf4c1bd9dc8fd12247db6470e2338a8b4e"
     }
   ],
   "consumedIntentIds": [
