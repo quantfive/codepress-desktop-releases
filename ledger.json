@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "79b33d9964302e20706f9c2ecb9c676ac6c597fc",
+  "cursorSha": "d68fc09ae6455e56446d0ce4eeb36cda70a726e6",
   "highWaterVersion": "1.735.4",
   "rows": [
     {
@@ -270122,6 +270122,13 @@
       "sourceSha": "79b33d9964302e20706f9c2ecb9c676ac6c597fc",
       "sourcePackageVersion": "1.735.4",
       "intentIds": []
+    },
+    {
+      "sourceSha": "d68fc09ae6455e56446d0ce4eeb36cda70a726e6",
+      "sourcePackageVersion": "1.735.4",
+      "intentIds": [
+        "subagent-steps-name-their-subject:3bbec3fe6801c6ebfe67b52a9bc8000d65db55eb9ba94e75b8bb90d93ca109e3"
+      ]
     }
   ],
   "intents": [
@@ -290868,6 +290875,14 @@
       "summary": "On a phone, tool activity, edited files, sub-agent details, Settings groups and the landing summary now open and close smoothly.",
       "sourceSha": "d3bdf23da586348badd2f997a21d3918109d49a1",
       "identity": "phone-folds:543a42fcd947a2380cb0b7d8547bfdb386eb0c97aa6a3c431e62792beadea5ca"
+    },
+    {
+      "id": "subagent-steps-name-their-subject",
+      "digest": "3bbec3fe6801c6ebfe67b52a9bc8000d65db55eb9ba94e75b8bb90d93ca109e3",
+      "type": "patch",
+      "summary": "When you open a sub-agent's work on the website, on your phone or from another machine, each step now says what it worked on, such as \"Read export.csv\" instead of \"Read a file\". Common forms of passwords, tokens and keys in a command or address are masked, though not every secret can be recognised. Steps in the thread there now name what a search looked for instead of the folder it looked in.",
+      "sourceSha": "d68fc09ae6455e56446d0ce4eeb36cda70a726e6",
+      "identity": "subagent-steps-name-their-subject:3bbec3fe6801c6ebfe67b52a9bc8000d65db55eb9ba94e75b8bb90d93ca109e3"
     }
   ],
   "consumedIntentIds": [
