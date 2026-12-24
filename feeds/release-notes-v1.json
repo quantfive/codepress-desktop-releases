@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.735.14",
+    "prerelease": true,
+    "published_at": "2026-12-24T17:54:04Z",
+    "body": "See the assets to download this desktop release.\n\nAfter a project moves to another machine, its worker tabs on the machine it left now close. Before, they stayed locked: some looked like running agents and none could be closed. Tabs left over from earlier moves close after the app starts. Worktrees and uncommitted files stay, and so does a terminal of your own that is still running a command.\n\n<!-- terminal-release-run: 51635633845 -->\n<!-- terminal-delivery: {\"key\":\"batch:bbe121f80ac0134b800c818d79c10e29196fb0ea\",\"sourceSha\":\"bbe121f80ac0134b800c818d79c10e29196fb0ea\",\"version\":\"1.735.14\",\"publicationDate\":\"2026-12-24T17:35:49.777Z\",\"releaseId\":\"496426015\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:bbe121f80ac0134b800c818d79c10e29196fb0ea\",\"sourceSha\":\"bbe121f80ac0134b800c818d79c10e29196fb0ea\",\"version\":\"1.735.14\",\"publicationDate\":\"2026-12-24T17:35:49.777Z\",\"releaseId\":\"496426015\",\"releaseCommitSha\":\"898a4631386a0c8b4174fa4d1266aedf8a9e4c9f\"} -->"
+  },
+  {
     "tag_name": "v1.735.13",
     "prerelease": true,
     "published_at": "2026-12-24T17:25:30Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-21T22:55:09Z",
     "body": "See the assets to download this desktop release.\n\nMessaging a landed project on a shared machine restarts its Orchestrator on the same conversation instead of asking to start it again.\n\n<!-- terminal-release-run: 50916373355 -->\n<!-- terminal-delivery: {\"key\":\"batch:6428fd256ae3b412936a789799d8edd3a182693d\",\"sourceSha\":\"6428fd256ae3b412936a789799d8edd3a182693d\",\"version\":\"1.717.12\",\"publicationDate\":\"2026-12-21T22:39:15.343Z\",\"releaseId\":\"491964670\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:6428fd256ae3b412936a789799d8edd3a182693d\",\"sourceSha\":\"6428fd256ae3b412936a789799d8edd3a182693d\",\"version\":\"1.717.12\",\"publicationDate\":\"2026-12-21T22:39:15.343Z\",\"releaseId\":\"491964670\",\"releaseCommitSha\":\"90ed84789fec934b4e037d367eb14fa2b7bb0a29\"} -->"
-  },
-  {
-    "tag_name": "v1.717.11",
-    "prerelease": true,
-    "published_at": "2026-12-21T22:28:14Z",
-    "body": "See the assets to download this desktop release.\n\nRemote Access: a new data folder on a machine you already have (a reinstall, a reset, a dev build) now takes over that machine's URL and name instead of making a new one. While another CodePress App on the machine is serving the URL, this one gets none and says so in Settings, then takes the URL over once the other one closes. A CodePress App that reopens after another one on the same machine took its URL stops its tunnel and waits for the URL, instead of serving it alongside the other one.\n\nThe model picker offers Claude Opus 5.6 and Sonnet 5.6, with efforts low to max. Opus 5.6 has no Fast mode; Opus 5.5 is now described as the Opus with Fast mode.\n\nNew chats default to Claude Sonnet 5.6 and new Orchestrators to Opus 5.6 when nothing is saved. Opus 5.5 (with Fast mode) and Sonnet 5.5 stay selectable, and saved 5.5 choices stay on 5.5.\n\n<!-- terminal-release-run: 50911231897 -->\n<!-- terminal-delivery: {\"key\":\"batch:50fcc68e0f7f8b386927a554f3507938e8fc5e62\",\"sourceSha\":\"50fcc68e0f7f8b386927a554f3507938e8fc5e62\",\"version\":\"1.717.11\",\"publicationDate\":\"2026-12-21T22:11:57.741Z\",\"releaseId\":\"491940282\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:50fcc68e0f7f8b386927a554f3507938e8fc5e62\",\"sourceSha\":\"50fcc68e0f7f8b386927a554f3507938e8fc5e62\",\"version\":\"1.717.11\",\"publicationDate\":\"2026-12-21T22:11:57.741Z\",\"releaseId\":\"491940282\",\"releaseCommitSha\":\"c808ed64ebcf4fb553b5e7fb3ea29fce1c00686f\"} -->"
   }
 ]
