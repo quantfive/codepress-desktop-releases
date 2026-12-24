@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "84875676c6afba83d8d6ffe7905795de1f896673",
-  "highWaterVersion": "1.732.6",
+  "highWaterVersion": "1.732.7",
   "rows": [
     {
       "schemaVersion": 1,
@@ -144182,6 +144182,49 @@
           "runId": "51514781040",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:84875676c6afba83d8d6ffe7905795de1f896673",
+      "kind": "main",
+      "sequence": 3308,
+      "sourceSha": "84875676c6afba83d8d6ffe7905795de1f896673",
+      "sourcePackageVersion": "1.732.5",
+      "version": "1.732.7",
+      "batch": {
+        "intentIds": [
+          "phone-overlay-motion:e02415ac1096a396b75683d8f0ff0680a59494c66aeebef8c8ccfc2919704d5c"
+        ],
+        "notesIntentIds": [
+          "phone-overlay-motion:e02415ac1096a396b75683d8f0ff0680a59494c66aeebef8c8ccfc2919704d5c"
+        ],
+        "throughSourceSha": "84875676c6afba83d8d6ffe7905795de1f896673",
+        "previousThroughSourceSha": "0f82a7c0cc02e0f5a1b7977f02657fa751345d93",
+        "baselineVersion": "1.732.6",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-24T05:31:18.598Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51518207763",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-25T05:31:04.153Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -291702,7 +291745,8 @@
     "not-responding-machines:2224a3337db8659aa38d609acf1559f27f0b50c584396a9a471567ec8b71babd",
     "idle-agents-arrive-resting:becde0e25cec2d0b57f09d4d79e4892078eb1de31fc57a0abff64dc568b979be",
     "worker-progress-reports:62c8f95422f56fda976bf82079a4dcd044e03d986dd5e8ef1872026d102a89fe",
-    "chat-list-show-more-spinner:c10147bed1a3b53c322e05ec8252a95e369e603a67be0c07290c1c44dcc1700b"
+    "chat-list-show-more-spinner:c10147bed1a3b53c322e05ec8252a95e369e603a67be0c07290c1c44dcc1700b",
+    "phone-overlay-motion:e02415ac1096a396b75683d8f0ff0680a59494c66aeebef8c8ccfc2919704d5c"
   ],
-  "consumedThroughSha": "0f82a7c0cc02e0f5a1b7977f02657fa751345d93"
+  "consumedThroughSha": "84875676c6afba83d8d6ffe7905795de1f896673"
 }
