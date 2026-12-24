@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "f425b292039f7c96d27600449e49df6f9458d99f",
+  "cursorSha": "6ced1e670a5b58152da5e5b44f6dd581aa167b18",
   "highWaterVersion": "1.732.8",
   "rows": [
     {
@@ -268759,6 +268759,13 @@
       "sourceSha": "f425b292039f7c96d27600449e49df6f9458d99f",
       "sourcePackageVersion": "1.732.7",
       "intentIds": []
+    },
+    {
+      "sourceSha": "6ced1e670a5b58152da5e5b44f6dd581aa167b18",
+      "sourcePackageVersion": "1.732.7",
+      "intentIds": [
+        "file-tab-linked-line-once:6723eaaa653fec42ccb0ed3cd82ad339bc2378299368b4b1b1059cee15da88d9"
+      ]
     }
   ],
   "intents": [
@@ -289329,6 +289336,14 @@
       "summary": "Files waiting in a message box come back the way you left them. They keep their order when one failed to upload and you retried it, and a large photo that was made smaller for upload keeps its new name. A file that was still uploading when you left now asks you to attach it again if its upload fails when you return, instead of disappearing.",
       "sourceSha": "ac35894f06775cbb5ee544c4ec648babbf29b055",
       "identity": "saved-files-come-back-whole:0be133d57f1b7220e98e1f1d8484b6ece5958937a2d0909c0330529ca9871c9f"
+    },
+    {
+      "id": "file-tab-linked-line-once",
+      "digest": "6723eaaa653fec42ccb0ed3cd82ad339bc2378299368b4b1b1059cee15da88d9",
+      "type": "patch",
+      "summary": "Files: a link to a line takes you there once, when you click it. After that the file comes back where you left it, after another file, a folder, the thread or another project.",
+      "sourceSha": "6ced1e670a5b58152da5e5b44f6dd581aa167b18",
+      "identity": "file-tab-linked-line-once:6723eaaa653fec42ccb0ed3cd82ad339bc2378299368b4b1b1059cee15da88d9"
     }
   ],
   "consumedIntentIds": [
