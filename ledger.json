@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "88d730cf1eb69b884795b5fa5c7f8a66a49c2cbb",
+  "cursorSha": "e50fd0f0a55e57788f37316c2768ba559fe5de8d",
   "highWaterVersion": "1.743.1",
   "rows": [
     {
@@ -275476,6 +275476,13 @@
       "intentIds": [
         "talk-with-any-model-app:edaee1492c94978108ce098adb73e1f147ed619ba6157cfe1b719333d36a6fe2"
       ]
+    },
+    {
+      "sourceSha": "e50fd0f0a55e57788f37316c2768ba559fe5de8d",
+      "sourcePackageVersion": "1.743.0",
+      "intentIds": [
+        "cloud-code-not-saved-words:85c2e437b6affc85d4af02bf6da657a5aab80167d2c14604428a4c5943a2f271"
+      ]
     }
   ],
   "intents": [
@@ -296862,6 +296869,14 @@
       "summary": "Talk with any model in CodePress App. In your projects, chats and New chat, the voice button's Talk side now works with Claude and every other model, not only GPT: say something, it goes to the agent as a message, and the reply is read to you. Talk hears with the engine you chose for dictation, so with on-device only neither your voice nor the replies leave this machine for speech. One window talks at a time, and Talk and Skydive mode don't run together. A project you start in New chat with an App picked is now started for that App; before, the App you picked was left off without a word. Talk in a Cloud chat now talks to that chat; before, it could start a live call with the GPT project you had open last. The same is fixed in New chat: with a GPT model and another machine or the cloud picked, Talk could call the project you had open before. Changing where it runs, or its model, while the call connects now ends that call. A live call now ends when Home, or a subagent's run, covers the project and its End button, and starts again when you come back, as it does when you switch projects; before, the microphone stayed on with no way to end it from there.",
       "sourceSha": "88d730cf1eb69b884795b5fa5c7f8a66a49c2cbb",
       "identity": "talk-with-any-model-app:edaee1492c94978108ce098adb73e1f147ed619ba6157cfe1b719333d36a6fe2"
+    },
+    {
+      "id": "cloud-code-not-saved-words",
+      "digest": "85c2e437b6affc85d4af02bf6da657a5aab80167d2c14604428a4c5943a2f271",
+      "type": "patch",
+      "summary": "Handing a cloud session to a machine in the second after it answers, while the cloud is still saving its code, no longer tells you to wait for its next turn. It now says to try again in a moment.",
+      "sourceSha": "e50fd0f0a55e57788f37316c2768ba559fe5de8d",
+      "identity": "cloud-code-not-saved-words:85c2e437b6affc85d4af02bf6da657a5aab80167d2c14604428a4c5943a2f271"
     }
   ],
   "consumedIntentIds": [
