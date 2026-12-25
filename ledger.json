@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "be367282f4af0435910c93182f08f8a6b71884e5",
-  "highWaterVersion": "1.738.14",
+  "highWaterVersion": "1.739.0",
   "rows": [
     {
       "schemaVersion": 1,
@@ -147138,6 +147138,49 @@
           "runId": "51746282990",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:be367282f4af0435910c93182f08f8a6b71884e5",
+      "kind": "main",
+      "sequence": 3361,
+      "sourceSha": "be367282f4af0435910c93182f08f8a6b71884e5",
+      "sourcePackageVersion": "1.738.14",
+      "version": "1.739.0",
+      "batch": {
+        "intentIds": [
+          "agents-use-every-core-terminal:d85bf1f80eed1c66f24b3d8c357e30a647a75402f534e51ba89329a71f1fdca7"
+        ],
+        "notesIntentIds": [
+          "agents-use-every-core-terminal:d85bf1f80eed1c66f24b3d8c357e30a647a75402f534e51ba89329a71f1fdca7"
+        ],
+        "throughSourceSha": "be367282f4af0435910c93182f08f8a6b71884e5",
+        "previousThroughSourceSha": "79bab66525e42c81f2f4577e6f3d8872db91bd0b",
+        "baselineVersion": "1.738.14",
+        "type": "minor"
+      },
+      "publicationDate": "2026-12-25T07:42:12.698Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51749184767",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-26T07:41:58.758Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -297323,7 +297366,8 @@
     "closed-phone-drawer-fewer-chats-app:e8adbe854f5b584c46f0d037a336eb2e2017ea77c5945aa779d5c9ea59776690",
     "phone-drawers-shared:a7895ba69b8968cbf7acdc5ce6a6cb654f7ddce2d5632ea44aba944aa2b1caa0",
     "desktop-rerender-counts:c8c5247bf13a04ebb20b089dbf58bacc279782681e4cd5e1921ead3d691987be",
-    "live-model-catalog:f859a7d6d321556a440fc4a49909442f59f3b8c2eba8ef7e5c1c3b92834c4169"
+    "live-model-catalog:f859a7d6d321556a440fc4a49909442f59f3b8c2eba8ef7e5c1c3b92834c4169",
+    "agents-use-every-core-terminal:d85bf1f80eed1c66f24b3d8c357e30a647a75402f534e51ba89329a71f1fdca7"
   ],
-  "consumedThroughSha": "79bab66525e42c81f2f4577e6f3d8872db91bd0b"
+  "consumedThroughSha": "be367282f4af0435910c93182f08f8a6b71884e5"
 }
