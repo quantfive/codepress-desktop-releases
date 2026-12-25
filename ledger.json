@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "4df26cb3f613662b1c3204ddc6a0c71b778e8650",
+  "cursorSha": "c03c900bcaf4bcd7959ca6a9e84ba1c26421c258",
   "highWaterVersion": "1.739.6",
   "rows": [
     {
@@ -274141,6 +274141,13 @@
       "sourceSha": "4df26cb3f613662b1c3204ddc6a0c71b778e8650",
       "sourcePackageVersion": "1.739.5",
       "intentIds": []
+    },
+    {
+      "sourceSha": "c03c900bcaf4bcd7959ca6a9e84ba1c26421c258",
+      "sourcePackageVersion": "1.739.5",
+      "intentIds": [
+        "shell-simulators-queue:afec6cd9af83ee085e3034a8c9864e291bd3005cc866c6a04bc3f3e14e70f03b"
+      ]
     }
   ],
   "intents": [
@@ -295343,6 +295350,14 @@
       "summary": "A background Orchestrator keeps running when this machine is too busy to check the Claude or Codex sign-in. It replies on the account already in use, or keeps your message and tries again by itself, instead of stopping and asking you to pick an account.",
       "sourceSha": "58b1a228a0e666804520ebd52d32d24a723a2634",
       "identity": "keep-orchestrators-running-account-check:28118acc9c2c188bd28f6f539047e51bdfb5801d5c96f5ebc0b20fc6d615ee5a"
+    },
+    {
+      "id": "shell-simulators-queue",
+      "digest": "afec6cd9af83ee085e3034a8c9864e291bd3005cc866c6a04bc3f3e14e70f03b",
+      "type": "minor",
+      "summary": "Agents that start a simulator, an emulator or an app build from their shell now go through the same queue as the simulator tools, in any repository. Claude and Codex are given the exact command to run instead. A simulator started this way waits while the machine is at its simulator limit, and shuts down when the agent's tab closes or the agent has been idle for 30 minutes. Simulators you start yourself are left alone. Not available on Windows.",
+      "sourceSha": "c03c900bcaf4bcd7959ca6a9e84ba1c26421c258",
+      "identity": "shell-simulators-queue:afec6cd9af83ee085e3034a8c9864e291bd3005cc866c6a04bc3f3e14e70f03b"
     }
   ],
   "consumedIntentIds": [
