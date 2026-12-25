@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "417f70322d2ba736cab57bea3cc78396f6fac415",
-  "highWaterVersion": "1.742.2",
+  "highWaterVersion": "1.742.3",
   "rows": [
     {
       "schemaVersion": 1,
@@ -147975,6 +147975,51 @@
           "runId": "51804201962",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:417f70322d2ba736cab57bea3cc78396f6fac415",
+      "kind": "main",
+      "sequence": 3376,
+      "sourceSha": "417f70322d2ba736cab57bea3cc78396f6fac415",
+      "sourcePackageVersion": "1.742.1",
+      "version": "1.742.3",
+      "batch": {
+        "intentIds": [
+          "build-opens-first-rows:9bc81796cf7f4072efc635efd60fe0eb33958e027197e98903d26fe3ae81177f",
+          "picked-only-when-named:f279980e022e9c5ba1ab6c3464875ebd3be8c8c3f949272fb69489c2ccbb0629"
+        ],
+        "notesIntentIds": [
+          "build-opens-first-rows:9bc81796cf7f4072efc635efd60fe0eb33958e027197e98903d26fe3ae81177f",
+          "picked-only-when-named:f279980e022e9c5ba1ab6c3464875ebd3be8c8c3f949272fb69489c2ccbb0629"
+        ],
+        "throughSourceSha": "417f70322d2ba736cab57bea3cc78396f6fac415",
+        "previousThroughSourceSha": "3cf8dfd6e62ea16e3c2899a88ea471755443ccd5",
+        "baselineVersion": "1.742.2",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-25T15:25:33.375Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51806686594",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-26T15:25:19.414Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -298939,7 +298984,9 @@
     "private-ready-iphones:c547a3c9fc447c5094bf422264d8411e38078fd0a43878ce284a8e91c3a12f7a",
     "phone-slides-start-first:e5cc1d474b7d979bff15153b1fcdc1b2117da2f141aa5d2ff76da1a783fb8b1b",
     "not-started-notice-is-current:3774b3786321df2b43c7dc57bfa8f0818cd56e9b498cfa12dc6b8386a1a85f10",
-    "one-changed-chat-terminal:c30b074751bc5c40d4c3392a8d2e0617d7b8eeef13675e1f9dbd1ef03db1f014"
+    "one-changed-chat-terminal:c30b074751bc5c40d4c3392a8d2e0617d7b8eeef13675e1f9dbd1ef03db1f014",
+    "build-opens-first-rows:9bc81796cf7f4072efc635efd60fe0eb33958e027197e98903d26fe3ae81177f",
+    "picked-only-when-named:f279980e022e9c5ba1ab6c3464875ebd3be8c8c3f949272fb69489c2ccbb0629"
   ],
-  "consumedThroughSha": "3cf8dfd6e62ea16e3c2899a88ea471755443ccd5"
+  "consumedThroughSha": "417f70322d2ba736cab57bea3cc78396f6fac415"
 }
