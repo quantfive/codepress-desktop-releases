@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "559f939d12da6c064c1685cc693331cd4905abe6",
-  "highWaterVersion": "1.737.2",
+  "highWaterVersion": "1.738.0",
   "rows": [
     {
       "schemaVersion": 1,
@@ -146301,6 +146301,53 @@
           "runId": "51696484280",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:559f939d12da6c064c1685cc693331cd4905abe6",
+      "kind": "main",
+      "sequence": 3346,
+      "sourceSha": "559f939d12da6c064c1685cc693331cd4905abe6",
+      "sourcePackageVersion": "1.737.1",
+      "version": "1.738.0",
+      "batch": {
+        "intentIds": [
+          "scratch-work-without-build-approval:1541943f76ddb2a83b2198a7c46e48e3816cd6efd8c114c48c1e11dac3016dda",
+          "simulator-limit-counts-every-device:96f12163d36e470bf40fb7c1dd18acb824ef9a83f2942e4d820881bbd60eab91",
+          "moved-claude-session-trust:dd9cb348d80dc2d5b0c9ec7dae9eb6005612d1d3882e39d4eacdc59b80af6d7c"
+        ],
+        "notesIntentIds": [
+          "scratch-work-without-build-approval:1541943f76ddb2a83b2198a7c46e48e3816cd6efd8c114c48c1e11dac3016dda",
+          "simulator-limit-counts-every-device:96f12163d36e470bf40fb7c1dd18acb824ef9a83f2942e4d820881bbd60eab91",
+          "moved-claude-session-trust:dd9cb348d80dc2d5b0c9ec7dae9eb6005612d1d3882e39d4eacdc59b80af6d7c"
+        ],
+        "throughSourceSha": "559f939d12da6c064c1685cc693331cd4905abe6",
+        "previousThroughSourceSha": "f5b4ebad28f35c7736507298482d490c7ced92a7",
+        "baselineVersion": "1.737.2",
+        "type": "minor"
+      },
+      "publicationDate": "2026-12-25T01:11:38.244Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51699509534",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-26T01:11:23.837Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -295825,7 +295872,10 @@
     "posts-workflow-terminal:c6e14896138ae77b967a21f52f7b7f9c874d061ad7c76b9379c67c91e50d3d5f",
     "model-profile-form-design-first:27c67256b25a068633e146b36d60f186ed50a1ad4facffe5fcb7e44636278f5f",
     "hooks-after-old-server:956e3cc2e8951e1ee236609b4688983ee48d7b04001f91c2499ad881f082815d",
-    "first-turn-agents-keep-running-terminal:8c32c8ed42977eacfc58f05f60cc35e296c5984d9d2028ecfee70768ef2f7c99"
+    "first-turn-agents-keep-running-terminal:8c32c8ed42977eacfc58f05f60cc35e296c5984d9d2028ecfee70768ef2f7c99",
+    "scratch-work-without-build-approval:1541943f76ddb2a83b2198a7c46e48e3816cd6efd8c114c48c1e11dac3016dda",
+    "simulator-limit-counts-every-device:96f12163d36e470bf40fb7c1dd18acb824ef9a83f2942e4d820881bbd60eab91",
+    "moved-claude-session-trust:dd9cb348d80dc2d5b0c9ec7dae9eb6005612d1d3882e39d4eacdc59b80af6d7c"
   ],
-  "consumedThroughSha": "f5b4ebad28f35c7736507298482d490c7ced92a7"
+  "consumedThroughSha": "559f939d12da6c064c1685cc693331cd4905abe6"
 }
