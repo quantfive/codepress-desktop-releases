@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "25117c32ff0d60d60762493829c28d127900bca7",
+  "cursorSha": "7bfc0c214c1014829e1e0eb3bda4c302b79ef8dd",
   "highWaterVersion": "1.740.0",
   "rows": [
     {
@@ -274275,6 +274275,14 @@
       "sourceSha": "25117c32ff0d60d60762493829c28d127900bca7",
       "sourcePackageVersion": "1.740.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "7bfc0c214c1014829e1e0eb3bda4c302b79ef8dd",
+      "sourcePackageVersion": "1.740.0",
+      "intentIds": [
+        "only-use-the-pool-holds:69fce5ba28951257e05df5c23b432006a469b7c9eb03975b26c9182d0d09e138",
+        "where-a-chat-ran:c693f933bb1a6d557679947ea06faa01737c768d62997fd4e3cd6cd42a237930"
+      ]
     }
   ],
   "intents": [
@@ -295509,6 +295517,22 @@
       "summary": "Glasses: an Orchestrator on your machine can look through your camera only while your phone has that project open. Workers and terminal tabs no longer list the camera tool.",
       "sourceSha": "e8bd0a20f36c2cc870c519b1c97e11e3c7cb89cd",
       "identity": "glasses-own-machine-project:c6c64e9a29a81eb1d71ec30744398c98ccd4ceffd7122bad16469cc5be6751c7"
+    },
+    {
+      "id": "only-use-the-pool-holds",
+      "digest": "69fce5ba28951257e05df5c23b432006a469b7c9eb03975b26c9182d0d09e138",
+      "type": "patch",
+      "summary": "\"Only use the pool\" and \"Local\" now hold in every case. When your organization's computers can't take a chat or an automation, it doesn't start in CodePress cloud, and it says why and what an admin can change. Recent sessions and automation runs in Settings → Computers also name your connected AWS account when a session ran there.",
+      "sourceSha": "7bfc0c214c1014829e1e0eb3bda4c302b79ef8dd",
+      "identity": "only-use-the-pool-holds:69fce5ba28951257e05df5c23b432006a469b7c9eb03975b26c9182d0d09e138"
+    },
+    {
+      "id": "where-a-chat-ran",
+      "digest": "c693f933bb1a6d557679947ea06faa01737c768d62997fd4e3cd6cd42a237930",
+      "type": "patch",
+      "summary": "With Self-hosted runners on, a chat now names the computer that ran it, and says in one line when it ran in CodePress cloud instead and why. A chat your organization's computers couldn't start shows the reason, what an admin can change, and Try again. A reply sent through an automation that couldn't be delivered stays in the chat with the reason. \"Where this runs\" lists the triggers and updates an automation set to Local doesn't get, and a failed automation run shows its own error.",
+      "sourceSha": "7bfc0c214c1014829e1e0eb3bda4c302b79ef8dd",
+      "identity": "where-a-chat-ran:c693f933bb1a6d557679947ea06faa01737c768d62997fd4e3cd6cd42a237930"
     }
   ],
   "consumedIntentIds": [
