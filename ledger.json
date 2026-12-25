@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "13a0e1d3f0ac16b3d79167728193150bb700bba4",
-  "highWaterVersion": "1.738.12",
+  "highWaterVersion": "1.738.13",
   "rows": [
     {
       "schemaVersion": 1,
@@ -147026,6 +147026,49 @@
           "runId": "51740171422",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:13a0e1d3f0ac16b3d79167728193150bb700bba4",
+      "kind": "main",
+      "sequence": 3359,
+      "sourceSha": "13a0e1d3f0ac16b3d79167728193150bb700bba4",
+      "sourcePackageVersion": "1.738.11",
+      "version": "1.738.13",
+      "batch": {
+        "intentIds": [
+          "phone-drawers-shared:a7895ba69b8968cbf7acdc5ce6a6cb654f7ddce2d5632ea44aba944aa2b1caa0"
+        ],
+        "notesIntentIds": [
+          "phone-drawers-shared:a7895ba69b8968cbf7acdc5ce6a6cb654f7ddce2d5632ea44aba944aa2b1caa0"
+        ],
+        "throughSourceSha": "13a0e1d3f0ac16b3d79167728193150bb700bba4",
+        "previousThroughSourceSha": "8847013fae45cbb30e7c8bf0ad27141599f5926e",
+        "baselineVersion": "1.738.12",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-25T06:51:41.976Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51742365399",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-26T06:51:27.980Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -297123,7 +297166,8 @@
     "glasses-live-view-hint:b77734b99ef8ec890352b666fcf8834ff0abfbb77d362592ca25f1fd3489623b",
     "unreadable-service-cleanup-app:c4671829f3774be9dbb89446e9099c7cd91765d61b390a83559b9b564f4bfd98",
     "personal-project-stays-personal-in-cloud:f67e90cd0a02d4ac81cb4dd015465ea03885ac6419424ca039c032df7b367cb7",
-    "closed-phone-drawer-fewer-chats-app:e8adbe854f5b584c46f0d037a336eb2e2017ea77c5945aa779d5c9ea59776690"
+    "closed-phone-drawer-fewer-chats-app:e8adbe854f5b584c46f0d037a336eb2e2017ea77c5945aa779d5c9ea59776690",
+    "phone-drawers-shared:a7895ba69b8968cbf7acdc5ce6a6cb654f7ddce2d5632ea44aba944aa2b1caa0"
   ],
-  "consumedThroughSha": "8847013fae45cbb30e7c8bf0ad27141599f5926e"
+  "consumedThroughSha": "13a0e1d3f0ac16b3d79167728193150bb700bba4"
 }
