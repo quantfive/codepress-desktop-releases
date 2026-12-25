@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "739ff119fae3e18837c1c192c3368145ea36483d",
+  "cursorSha": "49e72729303b72620d84c758647f7b3bc9ddacec",
   "highWaterVersion": "1.739.1",
   "rows": [
     {
@@ -273719,6 +273719,13 @@
       "sourceSha": "739ff119fae3e18837c1c192c3368145ea36483d",
       "sourcePackageVersion": "1.739.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "49e72729303b72620d84c758647f7b3bc9ddacec",
+      "sourcePackageVersion": "1.739.1",
+      "intentIds": [
+        "gpt-live-asks-agent-to-look-app:06d1f581108ea1a48e54af6860574f4ea2e7951b845e77745b75d625967c260f"
+      ]
     }
   ],
   "intents": [
@@ -294881,6 +294888,14 @@
       "summary": "A Claude session or project worker that moves to another machine no longer sometimes starts there with \"Not logged in\". The app could take the new terminal's first prompt for the end of the Claude it was about to start, and remove its sign-in.",
       "sourceSha": "df88ddc505877bbadbbc0ae8357ec833ab72b1c4",
       "identity": "moved-claude-stays-signed-in:d34420dd037e814bb9b6c4088dc9c417d488360673857d885131f165dee34e78"
+    },
+    {
+      "id": "gpt-live-asks-agent-to-look-app",
+      "digest": "06d1f581108ea1a48e54af6860574f4ea2e7951b845e77745b75d625967c260f",
+      "type": "patch",
+      "summary": "Talk calls: when you ask about something in front of you, such as \"what am I holding?\", GPT's voice hands the question to your agent, which can look through your connected glasses' camera while it is on.",
+      "sourceSha": "49e72729303b72620d84c758647f7b3bc9ddacec",
+      "identity": "gpt-live-asks-agent-to-look-app:06d1f581108ea1a48e54af6860574f4ea2e7951b845e77745b75d625967c260f"
     }
   ],
   "consumedIntentIds": [
