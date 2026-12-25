@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "02fbe7a47264196502ba780b02e2626c48a8e5e0",
+  "cursorSha": "5416e3118680d649199b3960a1ead2ba3a26ee75",
   "highWaterVersion": "1.738.12",
   "rows": [
     {
@@ -273339,6 +273339,13 @@
       "sourceSha": "02fbe7a47264196502ba780b02e2626c48a8e5e0",
       "sourcePackageVersion": "1.738.11",
       "intentIds": []
+    },
+    {
+      "sourceSha": "5416e3118680d649199b3960a1ead2ba3a26ee75",
+      "sourcePackageVersion": "1.738.11",
+      "intentIds": [
+        "phone-drawers-shared:a7895ba69b8968cbf7acdc5ce6a6cb654f7ddce2d5632ea44aba944aa2b1caa0"
+      ]
     }
   ],
   "intents": [
@@ -294461,6 +294468,14 @@
       "summary": "In a phone-width window, the closed menu keeps only the chats near where you left the list ready, instead of every loaded chat, so the window has less to hold in memory. The rest are filled in just after the menu opens.",
       "sourceSha": "99f4a9462b7f920af439e1359aa530af6006bb7f",
       "identity": "closed-phone-drawer-fewer-chats-app:e8adbe854f5b584c46f0d037a336eb2e2017ea77c5945aa779d5c9ea59776690"
+    },
+    {
+      "id": "phone-drawers-shared",
+      "digest": "a7895ba69b8968cbf7acdc5ce6a6cb654f7ddce2d5632ea44aba944aa2b1caa0",
+      "type": "patch",
+      "summary": "On a phone, the rest of the bottom drawers (Hand off, the limit and MCP sign-in lists, Accounts on, the sidebar editor, a project's details, Desktop settings) slide in and follow your finger to close. A dialog that opens over a drawer takes taps. A field in a drawer you open from a menu takes typing straight away, such as a collection's name. A collection's Rename and Move to drawers keep their contents while they slide out.",
+      "sourceSha": "5416e3118680d649199b3960a1ead2ba3a26ee75",
+      "identity": "phone-drawers-shared:a7895ba69b8968cbf7acdc5ce6a6cb654f7ddce2d5632ea44aba944aa2b1caa0"
     }
   ],
   "consumedIntentIds": [
