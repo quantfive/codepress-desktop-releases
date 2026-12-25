@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.738.2",
+    "prerelease": true,
+    "published_at": "2026-12-25T02:22:05Z",
+    "body": "See the assets to download this desktop release.\n\nWhen a machine overloads, CodePress App now records what caused it: simulators, app builds, tests, agents, CodePress App itself, the system or something else. Agents can read the current overload and the last ten, so \"what slowed this machine down yesterday?\" has an answer. Records stay on the machine for 14 days and hold process names and counts only.\n\nA background agent finishing just as you send the Orchestrator a message no longer closes its session. Your message is answered first, the agent's result follows, and the other background agents keep running. A result that was still queued when you paused the project now reaches the Orchestrator after Resume instead of being lost.\n\n<!-- terminal-release-run: 51706601811 -->\n<!-- terminal-delivery: {\"key\":\"batch:14b1a47094938e0dc277c5b5a650a6f499b766ee\",\"sourceSha\":\"14b1a47094938e0dc277c5b5a650a6f499b766ee\",\"version\":\"1.738.2\",\"publicationDate\":\"2026-12-25T02:11:05.957Z\",\"releaseId\":\"496835358\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:14b1a47094938e0dc277c5b5a650a6f499b766ee\",\"sourceSha\":\"14b1a47094938e0dc277c5b5a650a6f499b766ee\",\"version\":\"1.738.2\",\"publicationDate\":\"2026-12-25T02:11:05.957Z\",\"releaseId\":\"496835358\",\"releaseCommitSha\":\"32cad211cb45ce0fd5034a8f695b9d36fc4ec69f\"} -->"
+  },
+  {
     "tag_name": "v1.738.1",
     "prerelease": false,
     "published_at": "2026-12-25T01:47:51Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-22T12:00:28Z",
     "body": "See the assets to download this desktop release.\n\nOrchestrator: a project can keep a copy of the workflow it was started with, and takes it along when it moves to another machine or the cloud. Nothing uses it yet.\n\n<!-- terminal-release-run: 51049798021 -->\n<!-- terminal-delivery: {\"key\":\"batch:b3f74225073cd1e74dd86cef68772cf613dcb5e5\",\"sourceSha\":\"b3f74225073cd1e74dd86cef68772cf613dcb5e5\",\"version\":\"1.717.31\",\"publicationDate\":\"2026-12-22T11:49:31.593Z\",\"releaseId\":\"492753119\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:b3f74225073cd1e74dd86cef68772cf613dcb5e5\",\"sourceSha\":\"b3f74225073cd1e74dd86cef68772cf613dcb5e5\",\"version\":\"1.717.31\",\"publicationDate\":\"2026-12-22T11:49:31.593Z\",\"releaseId\":\"492753119\",\"releaseCommitSha\":\"7e5cae78235a58d289ae7011a17838a1c2d74c7b\"} -->"
-  },
-  {
-    "tag_name": "v1.717.30",
-    "prerelease": true,
-    "published_at": "2026-12-22T11:40:19Z",
-    "body": "See the assets to download this desktop release.\n\nAn Orchestrator whose start failed before its agent ran (for example, offline while its model's runtime still had to download) now continues the same conversation the next time it starts, instead of beginning a new one that had lost what was said.\n\n<!-- terminal-release-run: 51045797619 -->\n<!-- terminal-delivery: {\"key\":\"batch:c9f9c40911aef193be959a2954956795333cd698\",\"sourceSha\":\"c9f9c40911aef193be959a2954956795333cd698\",\"version\":\"1.717.30\",\"publicationDate\":\"2026-12-22T11:29:46.489Z\",\"releaseId\":\"492713513\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:c9f9c40911aef193be959a2954956795333cd698\",\"sourceSha\":\"c9f9c40911aef193be959a2954956795333cd698\",\"version\":\"1.717.30\",\"publicationDate\":\"2026-12-22T11:29:46.489Z\",\"releaseId\":\"492713513\",\"releaseCommitSha\":\"a6ecd4f3a6d18e96e3a8e2a653eab79298714a3e\"} -->"
   }
 ]
