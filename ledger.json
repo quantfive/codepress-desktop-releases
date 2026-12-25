@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "f717a2d06729cfe1850ccdd6ef7f83d6f96f3b62",
+  "cursorSha": "047a9a129d177384381ce5b30b4857f156c69fea",
   "highWaterVersion": "1.738.2",
   "rows": [
     {
@@ -272491,6 +272491,23 @@
       "sourceSha": "f717a2d06729cfe1850ccdd6ef7f83d6f96f3b62",
       "sourcePackageVersion": "1.738.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "33fe8a6570bd7cc690caf8a5a7b04216ba3d1eaa",
+      "sourcePackageVersion": "1.738.2",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "c9124fc4e2fe767b27fb498e64f46efea30f7b26",
+      "sourcePackageVersion": "1.738.2",
+      "intentIds": [
+        "phone-canvas-first-tap:efd2fceff54fa9c639c201688a96b2a5120312586ab586079f190d105f894e0c"
+      ]
+    },
+    {
+      "sourceSha": "047a9a129d177384381ce5b30b4857f156c69fea",
+      "sourcePackageVersion": "1.738.2",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -293517,6 +293534,14 @@
       "summary": "A background agent finishing just as you send the Orchestrator a message no longer closes its session. Your message is answered first, the agent's result follows, and the other background agents keep running. A result that was still queued when you paused the project now reaches the Orchestrator after Resume instead of being lost.",
       "sourceSha": "14b1a47094938e0dc277c5b5a650a6f499b766ee",
       "identity": "agent-finishes-as-you-send:640dd793942d6933154923e837ce1577eaa19012c755273dd399ded550480c16"
+    },
+    {
+      "id": "phone-canvas-first-tap",
+      "digest": "efd2fceff54fa9c639c201688a96b2a5120312586ab586079f190d105f894e0c",
+      "type": "patch",
+      "summary": "On a phone's design canvas, a message sent from a design stays sent, the first tap on a design that is slow to open still lands, and the first tap works on a search field's clear button and on an icon in a button. A design you typed in no longer turns white on an iPhone when you tap another. A design that can't be opened says its name and has a Try again button that asks at once.",
+      "sourceSha": "c9124fc4e2fe767b27fb498e64f46efea30f7b26",
+      "identity": "phone-canvas-first-tap:efd2fceff54fa9c639c201688a96b2a5120312586ab586079f190d105f894e0c"
     }
   ],
   "consumedIntentIds": [
