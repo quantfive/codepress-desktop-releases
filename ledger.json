@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "35bf33b415aba5ce5604fc59c32c03fe421de4dd",
-  "highWaterVersion": "1.739.4",
+  "highWaterVersion": "1.739.5",
   "rows": [
     {
       "schemaVersion": 1,
@@ -147413,6 +147413,49 @@
           "runId": "51766220516",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:35bf33b415aba5ce5604fc59c32c03fe421de4dd",
+      "kind": "main",
+      "sequence": 3366,
+      "sourceSha": "35bf33b415aba5ce5604fc59c32c03fe421de4dd",
+      "sourcePackageVersion": "1.739.4",
+      "version": "1.739.5",
+      "batch": {
+        "intentIds": [
+          "moved-session-after-restart:ebda26493a5bcd2d5af3cae7c92e08230c07f6c084e7b285991f9dd53998045e"
+        ],
+        "notesIntentIds": [
+          "moved-session-after-restart:ebda26493a5bcd2d5af3cae7c92e08230c07f6c084e7b285991f9dd53998045e"
+        ],
+        "throughSourceSha": "35bf33b415aba5ce5604fc59c32c03fe421de4dd",
+        "previousThroughSourceSha": "3dd68ac710f6e68e2d29bd8209fe9d8276e9aa72",
+        "baselineVersion": "1.739.4",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-25T10:17:27.739Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51769028163",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-26T10:17:13.962Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -297828,7 +297871,8 @@
     "moved-claude-stays-signed-in:d34420dd037e814bb9b6c4088dc9c417d488360673857d885131f165dee34e78",
     "gpt-live-asks-agent-to-look-app:06d1f581108ea1a48e54af6860574f4ea2e7951b845e77745b75d625967c260f",
     "backup-uploads-less-cpu:68e6b4a58582aa522b4baf8d5a95e467f8f25c7178339f02cd6b6bbe4dec8de3",
-    "choose-reply-voice:3d803fa94633a7f9483f48e00ee06d0a4a741f40f514b23736c9d454276970e9"
+    "choose-reply-voice:3d803fa94633a7f9483f48e00ee06d0a4a741f40f514b23736c9d454276970e9",
+    "moved-session-after-restart:ebda26493a5bcd2d5af3cae7c92e08230c07f6c084e7b285991f9dd53998045e"
   ],
-  "consumedThroughSha": "3dd68ac710f6e68e2d29bd8209fe9d8276e9aa72"
+  "consumedThroughSha": "35bf33b415aba5ce5604fc59c32c03fe421de4dd"
 }
