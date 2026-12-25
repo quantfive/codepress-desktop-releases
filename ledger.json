@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "7d94da065115906ddd842686c279d6dce797d22a",
+  "cursorSha": "2e9565a545777afd255a584490fc229aabe07dd5",
   "highWaterVersion": "1.742.5",
   "rows": [
     {
@@ -275191,6 +275191,13 @@
       "sourceSha": "7d94da065115906ddd842686c279d6dce797d22a",
       "sourcePackageVersion": "1.742.4",
       "intentIds": []
+    },
+    {
+      "sourceSha": "2e9565a545777afd255a584490fc229aabe07dd5",
+      "sourcePackageVersion": "1.742.4",
+      "intentIds": [
+        "voices-try-again:38ec4ce46084a5c00798a68ce5597df4f120d3e8326ae95945da559d89b3aedc"
+      ]
     }
   ],
   "intents": [
@@ -296545,6 +296552,14 @@
       "summary": "Settings → GitHub now says when work from your GitHub account or a GitHub organization can't run on your organization's computers, with a Connect again button that allows it. The button opens CodePress on the web.",
       "sourceSha": "b59832ec7c163bc8db47a078a8506d2da8140f58",
       "identity": "github-connect-again-app:0efd10db50c106ffd4a37636686fd8a891fb0c5654c5d3495ada039d7bc22e99"
+    },
+    {
+      "id": "voices-try-again",
+      "digest": "38ec4ce46084a5c00798a68ce5597df4f120d3e8326ae95945da559d89b3aedc",
+      "type": "patch",
+      "summary": "When the voices in Settings → Preferences can't be loaded, the Voice block now says so and lets you try again instead of disappearing.",
+      "sourceSha": "2e9565a545777afd255a584490fc229aabe07dd5",
+      "identity": "voices-try-again:38ec4ce46084a5c00798a68ce5597df4f120d3e8326ae95945da559d89b3aedc"
     }
   ],
   "consumedIntentIds": [
