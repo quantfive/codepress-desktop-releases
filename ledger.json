@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "5714df78a893d3ceadc4a641b163d40fb12de0b2",
-  "highWaterVersion": "1.740.3",
+  "highWaterVersion": "1.741.0",
   "rows": [
     {
       "schemaVersion": 1,
@@ -147769,6 +147769,49 @@
           "runId": "51789521400",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:5714df78a893d3ceadc4a641b163d40fb12de0b2",
+      "kind": "main",
+      "sequence": 3372,
+      "sourceSha": "5714df78a893d3ceadc4a641b163d40fb12de0b2",
+      "sourcePackageVersion": "1.740.3",
+      "version": "1.741.0",
+      "batch": {
+        "intentIds": [
+          "stuck-auto-project-moves:b31df8474e25c2ad0dd41296ce82d51d81f8edf82e70ea24056148c4a6055753"
+        ],
+        "notesIntentIds": [
+          "stuck-auto-project-moves:b31df8474e25c2ad0dd41296ce82d51d81f8edf82e70ea24056148c4a6055753"
+        ],
+        "throughSourceSha": "5714df78a893d3ceadc4a641b163d40fb12de0b2",
+        "previousThroughSourceSha": "8cfd7b11c76ac3fa35dc17b19e99104f70dfad60",
+        "baselineVersion": "1.740.3",
+        "type": "minor"
+      },
+      "publicationDate": "2026-12-25T13:21:16.239Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51791299367",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-26T13:21:01.433Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -298535,7 +298578,8 @@
     "where-a-chat-ran:c693f933bb1a6d557679947ea06faa01737c768d62997fd4e3cd6cd42a237930",
     "editor-panels-on-shared-drawer:ac23385193b9990fb23297cdf47f1ed73cfa1f5f67bff545ba963bb0865fdb75",
     "hand-off-drawer-x:8207b19bdb1f325553f5b058511d7f42a1f0224e7c1f9b62d9256ff26d3f1e37",
-    "cloud-move-here-words:51c4149584d25f52ec83845fce9db6b9e0a5f594747a0a771f14eebf6f98f1dc"
+    "cloud-move-here-words:51c4149584d25f52ec83845fce9db6b9e0a5f594747a0a771f14eebf6f98f1dc",
+    "stuck-auto-project-moves:b31df8474e25c2ad0dd41296ce82d51d81f8edf82e70ea24056148c4a6055753"
   ],
-  "consumedThroughSha": "8cfd7b11c76ac3fa35dc17b19e99104f70dfad60"
+  "consumedThroughSha": "5714df78a893d3ceadc4a641b163d40fb12de0b2"
 }
