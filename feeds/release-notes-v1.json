@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.739.1",
+    "prerelease": true,
+    "published_at": "2026-12-25T08:17:20Z",
+    "body": "See the assets to download this desktop release.\n\nA Claude session or project worker that moves to another machine no longer sometimes starts there with \"Not logged in\". The app could take the new terminal's first prompt for the end of the Claude it was about to start, and remove its sign-in.\n\n<!-- terminal-release-run: 51752125576 -->\n<!-- terminal-delivery: {\"key\":\"batch:af5351431029f313908f86daad183c2211b572a9\",\"sourceSha\":\"af5351431029f313908f86daad183c2211b572a9\",\"version\":\"1.739.1\",\"publicationDate\":\"2026-12-25T08:04:59.578Z\",\"releaseId\":\"497090789\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:af5351431029f313908f86daad183c2211b572a9\",\"sourceSha\":\"af5351431029f313908f86daad183c2211b572a9\",\"version\":\"1.739.1\",\"publicationDate\":\"2026-12-25T08:04:59.578Z\",\"releaseId\":\"497090789\",\"releaseCommitSha\":\"c92cc2eaa06c140cc8210e1b76616e0dc4758a84\"} -->"
+  },
+  {
     "tag_name": "v1.739.0",
     "prerelease": true,
     "published_at": "2026-12-25T07:55:42Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-22T18:11:53Z",
     "body": "See the assets to download this desktop release.\n\nProjects: the model menu opens on one model and effort, with Design, Orchestrate and Build under it. Each line names the model it runs and follows the one at the top until you give it its own. Your saved profiles are one row of chips.\n\n<!-- terminal-release-run: 51130141479 -->\n<!-- terminal-delivery: {\"key\":\"batch:2711f0a01afe62b0526fc52413dbf47713195e63\",\"sourceSha\":\"2711f0a01afe62b0526fc52413dbf47713195e63\",\"version\":\"1.721.0\",\"publicationDate\":\"2026-12-22T18:01:26.136Z\",\"releaseId\":\"493300160\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:2711f0a01afe62b0526fc52413dbf47713195e63\",\"sourceSha\":\"2711f0a01afe62b0526fc52413dbf47713195e63\",\"version\":\"1.721.0\",\"publicationDate\":\"2026-12-22T18:01:26.136Z\",\"releaseId\":\"493300160\",\"releaseCommitSha\":\"cec399520fbd5b414f9e933c0ce1440b8a41b89e\"} -->"
-  },
-  {
-    "tag_name": "v1.720.1",
-    "prerelease": false,
-    "published_at": "2026-12-22T17:07:34Z",
-    "body": "See the assets to download this desktop release.\n\nA project move that fails after its Orchestrator was stopped now tries once more, then brings the project back to where it was. The thread says why it failed, and the Orchestrator is woken with the reason. If the other machine might already have the project, it stays locked and the thread says so. An Orchestrator that moves its own project is also told when the move fails before it starts.\n\nThe machine capacity runner CodePress App ships now runs the command it was given when it is started through a symlinked folder, instead of exiting at once having run nothing.\n\nMoving a project, chat or session to another machine now names the account the conversation really ran on, so it keeps its prompt cache more often after you switch accounts. An Orchestrator's conversation is also found after an app restart, and restored first when storage clean-up had archived it.\n\n<!-- terminal-release-run: 51115531571 -->\n<!-- terminal-delivery: {\"key\":\"batch:e5d4b036d1936e156e118b69530d13d2076dac1e\",\"sourceSha\":\"e5d4b036d1936e156e118b69530d13d2076dac1e\",\"version\":\"1.720.1\",\"publicationDate\":\"2026-12-22T16:55:12.966Z\",\"releaseId\":\"493210383\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:e5d4b036d1936e156e118b69530d13d2076dac1e\",\"sourceSha\":\"e5d4b036d1936e156e118b69530d13d2076dac1e\",\"version\":\"1.720.1\",\"publicationDate\":\"2026-12-22T16:55:12.966Z\",\"releaseId\":\"493210383\",\"releaseCommitSha\":\"b62007db3cf644e22334b4a2040aaaeae97489d0\"} -->"
   }
 ]
