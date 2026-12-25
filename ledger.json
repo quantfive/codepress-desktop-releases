@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "e5f7ed37fd00473e32120ff1854632820a3e5f1b",
+  "cursorSha": "6bca4f4a5065c6312cac5ef11443705f0382e035",
   "highWaterVersion": "1.745.2",
   "rows": [
     {
@@ -275963,6 +275963,13 @@
       "sourceSha": "e5f7ed37fd00473e32120ff1854632820a3e5f1b",
       "sourcePackageVersion": "1.745.2",
       "intentIds": []
+    },
+    {
+      "sourceSha": "6bca4f4a5065c6312cac5ef11443705f0382e035",
+      "sourcePackageVersion": "1.745.2",
+      "intentIds": [
+        "pool-session-localhost:6e5b1277c5b2cec8be5ee12a33722e5989019c291834cb3278f98f3610e19ab7"
+      ]
     }
   ],
   "intents": [
@@ -297389,6 +297396,14 @@
       "summary": "A folded Scratchpad draft keeps what was typed in it.",
       "sourceSha": "67d29774d0fec79d4dedb03f4267e65180b77d53",
       "identity": "folded-draft-keeps-text:868ad254cb526f55bccd5b0e76a4fa96ab2bfbee6b593f922f6ade7c189411af"
+    },
+    {
+      "id": "pool-session-localhost",
+      "digest": "6e5b1277c5b2cec8be5ee12a33722e5989019c291834cb3278f98f3610e19ab7",
+      "type": "patch",
+      "summary": "Sessions on your organization's own server can now open `http://localhost:3000` and other local addresses by the name `localhost`.",
+      "sourceSha": "6bca4f4a5065c6312cac5ef11443705f0382e035",
+      "identity": "pool-session-localhost:6e5b1277c5b2cec8be5ee12a33722e5989019c291834cb3278f98f3610e19ab7"
     }
   ],
   "consumedIntentIds": [
