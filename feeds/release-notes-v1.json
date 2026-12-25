@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.738.9",
+    "prerelease": true,
+    "published_at": "2026-12-25T05:00:13Z",
+    "body": "See the assets to download this desktop release.\n\nOn a phone-width screen, an App now opens on the App instead of its chat. Open chat in the App's header brings the chat up, with a dot when a question is waiting for you.\n\n<!-- terminal-release-run: 51727149036 -->\n<!-- terminal-delivery: {\"key\":\"batch:597a88e40a6f13cacc133e67d3983165b4eef07e\",\"sourceSha\":\"597a88e40a6f13cacc133e67d3983165b4eef07e\",\"version\":\"1.738.9\",\"publicationDate\":\"2026-12-25T04:49:51.898Z\",\"releaseId\":\"496945775\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:597a88e40a6f13cacc133e67d3983165b4eef07e\",\"sourceSha\":\"597a88e40a6f13cacc133e67d3983165b4eef07e\",\"version\":\"1.738.9\",\"publicationDate\":\"2026-12-25T04:49:51.898Z\",\"releaseId\":\"496945775\",\"releaseCommitSha\":\"5d6d94bd81e42d77c32ee758e0590991379148fe\"} -->"
+  },
+  {
     "tag_name": "v1.738.8",
     "prerelease": true,
     "published_at": "2026-12-25T04:43:21Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-22T14:26:00Z",
     "body": "See the assets to download this desktop release.\n\nA finished Codex worker's tab now closes while Codex is still open in it, also when the worker ran without the shared Codex daemon or that daemon stopped. Codex must be idle at an empty prompt with its last turn ended and nothing else running in the tab; otherwise the tab stays open. Its history, conversation and worktree are kept. Not available on Windows. An empty Codex conversation file no longer keeps finished worker tabs open.\n\nMoving an Orchestrator project to another of your machines now brings along the unpushed work of workers that had already stopped. Each arrives stopped, with its branch and uncommitted files, ready to relaunch there. When that work can't go along, the thread says which machine, folder and branch it is in. It also names unpushed commits a worker left on an earlier branch, and any process the move had to stop for a worker whose tab was closed.\n\n<!-- terminal-release-run: 51079266513 -->\n<!-- terminal-delivery: {\"key\":\"batch:9c08ac2c1e2a2883e3209633babb867152ac0d43\",\"sourceSha\":\"9c08ac2c1e2a2883e3209633babb867152ac0d43\",\"version\":\"1.718.2\",\"publicationDate\":\"2026-12-22T14:15:15.916Z\",\"releaseId\":\"492966489\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:9c08ac2c1e2a2883e3209633babb867152ac0d43\",\"sourceSha\":\"9c08ac2c1e2a2883e3209633babb867152ac0d43\",\"version\":\"1.718.2\",\"publicationDate\":\"2026-12-22T14:15:15.916Z\",\"releaseId\":\"492966489\",\"releaseCommitSha\":\"b52a987f5d96cc908b4cf6498967606b3d515de7\"} -->"
-  },
-  {
-    "tag_name": "v1.718.1",
-    "prerelease": true,
-    "published_at": "2026-12-22T14:05:50Z",
-    "body": "See the assets to download this desktop release.\n\nAn App chat keeps its model chip after the first message: change the models it runs on until you approve the build, and a reopened chat shows the models it is really on. If you change them in another window or app, the chip catches up after the next reply or when you come back to CodePress App.\n\n<!-- terminal-release-run: 51074929290 -->\n<!-- terminal-delivery: {\"key\":\"batch:2c3d8032b1de5ef3e974f84a35a6358b92eb6796\",\"sourceSha\":\"2c3d8032b1de5ef3e974f84a35a6358b92eb6796\",\"version\":\"1.718.1\",\"publicationDate\":\"2026-12-22T13:55:09.065Z\",\"releaseId\":\"492935735\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:2c3d8032b1de5ef3e974f84a35a6358b92eb6796\",\"sourceSha\":\"2c3d8032b1de5ef3e974f84a35a6358b92eb6796\",\"version\":\"1.718.1\",\"publicationDate\":\"2026-12-22T13:55:09.065Z\",\"releaseId\":\"492935735\",\"releaseCommitSha\":\"4b54e28e885eafb707dcdd04426e8b08bc863fd8\"} -->"
   }
 ]
