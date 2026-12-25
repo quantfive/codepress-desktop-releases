@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "4c67ed818b4039cc9975cd4a8e762866c6511a8d",
+  "cursorSha": "3cf8dfd6e62ea16e3c2899a88ea471755443ccd5",
   "highWaterVersion": "1.742.1",
   "rows": [
     {
@@ -274865,6 +274865,13 @@
       "sourceSha": "4c67ed818b4039cc9975cd4a8e762866c6511a8d",
       "sourcePackageVersion": "1.742.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "3cf8dfd6e62ea16e3c2899a88ea471755443ccd5",
+      "sourcePackageVersion": "1.742.1",
+      "intentIds": [
+        "one-changed-chat-terminal:c30b074751bc5c40d4c3392a8d2e0617d7b8eeef13675e1f9dbd1ef03db1f014"
+      ]
     }
   ],
   "intents": [
@@ -296171,6 +296178,14 @@
       "summary": "A chat your organization's computers couldn't start no longer says \"The agent didn't start.\" while it is starting again. When a new chat didn't start and you send something else, its notice stays under the message it is about. \"Keep off\" on \"Where this runs\" keeps its new position right after it saves, so a second click undoes the first.",
       "sourceSha": "465d67d1e7459fb7993127e5c30a46b922cdbcc1",
       "identity": "not-started-notice-is-current:3774b3786321df2b43c7dc57bfa8f0818cd56e9b498cfa12dc6b8386a1a85f10"
+    },
+    {
+      "id": "one-changed-chat-terminal",
+      "digest": "c30b074751bc5c40d4c3392a8d2e0617d7b8eeef13675e1f9dbd1ef03db1f014",
+      "type": "patch",
+      "summary": "With thousands of synced chats, the window does far less work when a chat on another machine changes: it updates that one chat instead of going through all of them.",
+      "sourceSha": "3cf8dfd6e62ea16e3c2899a88ea471755443ccd5",
+      "identity": "one-changed-chat-terminal:c30b074751bc5c40d4c3392a8d2e0617d7b8eeef13675e1f9dbd1ef03db1f014"
     }
   ],
   "consumedIntentIds": [
