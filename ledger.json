@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "dcc18154b39b1cab40a401dae0543422873fc003",
+  "cursorSha": "d5b3f8e1e00c190b23e2856627eb0e3aa792921c",
   "highWaterVersion": "1.739.6",
   "rows": [
     {
@@ -274170,6 +274170,13 @@
       "intentIds": [
         "gemini-models-from-catalog-terminal:1f4600ca9fed2d5c07c65e17d77d5996736071c5574c83d075db74117ccea138"
       ]
+    },
+    {
+      "sourceSha": "d5b3f8e1e00c190b23e2856627eb0e3aa792921c",
+      "sourcePackageVersion": "1.739.5",
+      "intentIds": [
+        "let-go-of-old-tab-lists:514eb2d38e68ad6801839adee8687eec5b688285a3f668b5c58e05fbe762af2d"
+      ]
     }
   ],
   "intents": [
@@ -295388,6 +295395,14 @@
       "summary": "Gemini models released after this version run on the Antigravity CLI with their own effort levels and context window, without an app update. Usage now shows costs for Gemini Helium.",
       "sourceSha": "dcc18154b39b1cab40a401dae0543422873fc003",
       "identity": "gemini-models-from-catalog-terminal:1f4600ca9fed2d5c07c65e17d77d5996736071c5574c83d075db74117ccea138"
+    },
+    {
+      "id": "let-go-of-old-tab-lists",
+      "digest": "514eb2d38e68ad6801839adee8687eec5b688285a3f668b5c58e05fbe762af2d",
+      "type": "patch",
+      "summary": "CodePress App's window no longer keeps old copies of your tab list in memory after reading them, so memory grows more slowly while many tabs are open.",
+      "sourceSha": "d5b3f8e1e00c190b23e2856627eb0e3aa792921c",
+      "identity": "let-go-of-old-tab-lists:514eb2d38e68ad6801839adee8687eec5b688285a3f668b5c58e05fbe762af2d"
     }
   ],
   "consumedIntentIds": [
