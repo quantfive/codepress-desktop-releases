@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "6fdc53a332bc9c82009b267a11aeb77716f54848",
+  "cursorSha": "4d89cf88feceb9e3ed9c17c5667f909da1b644af",
   "highWaterVersion": "1.738.13",
   "rows": [
     {
@@ -273411,6 +273411,13 @@
       "sourceSha": "6fdc53a332bc9c82009b267a11aeb77716f54848",
       "sourcePackageVersion": "1.738.12",
       "intentIds": []
+    },
+    {
+      "sourceSha": "4d89cf88feceb9e3ed9c17c5667f909da1b644af",
+      "sourcePackageVersion": "1.738.12",
+      "intentIds": [
+        "desktop-rerender-counts:c8c5247bf13a04ebb20b089dbf58bacc279782681e4cd5e1921ead3d691987be"
+      ]
     }
   ],
   "intents": [
@@ -294541,6 +294548,14 @@
       "summary": "On a phone, the rest of the bottom drawers (Hand off, the limit and MCP sign-in lists, Accounts on, the sidebar editor, a project's details, Desktop settings) slide in and follow your finger to close. A dialog that opens over a drawer takes taps. A field in a drawer you open from a menu takes typing straight away, such as a collection's name. A collection's Rename and Move to drawers keep their contents while they slide out.",
       "sourceSha": "5416e3118680d649199b3960a1ead2ba3a26ee75",
       "identity": "phone-drawers-shared:a7895ba69b8968cbf7acdc5ce6a6cb654f7ddce2d5632ea44aba944aa2b1caa0"
+    },
+    {
+      "id": "desktop-rerender-counts",
+      "digest": "c8c5247bf13a04ebb20b089dbf58bacc279782681e4cd5e1921ead3d691987be",
+      "type": "patch",
+      "summary": "With telemetry on, CodePress App also counts how often each part of a screen redraws, so we can find and fix what makes it slow. Only numbers and fixed names from our code are sent, never text, file paths or project names.",
+      "sourceSha": "4d89cf88feceb9e3ed9c17c5667f909da1b644af",
+      "identity": "desktop-rerender-counts:c8c5247bf13a04ebb20b089dbf58bacc279782681e4cd5e1921ead3d691987be"
     }
   ],
   "consumedIntentIds": [
