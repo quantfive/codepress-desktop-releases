@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "50647d02cdf656c775b7b95a6d623c838df1c5ba",
+  "cursorSha": "58b1a228a0e666804520ebd52d32d24a723a2634",
   "highWaterVersion": "1.739.5",
   "rows": [
     {
@@ -274072,6 +274072,13 @@
       "sourceSha": "50647d02cdf656c775b7b95a6d623c838df1c5ba",
       "sourcePackageVersion": "1.739.5",
       "intentIds": []
+    },
+    {
+      "sourceSha": "58b1a228a0e666804520ebd52d32d24a723a2634",
+      "sourcePackageVersion": "1.739.5",
+      "intentIds": [
+        "keep-orchestrators-running-account-check:28118acc9c2c188bd28f6f539047e51bdfb5801d5c96f5ebc0b20fc6d615ee5a"
+      ]
     }
   ],
   "intents": [
@@ -295266,6 +295273,14 @@
       "summary": "A session you moved comes back after a computer restart: its tab opens its shell again and resumes the conversation, on the machine it moved to, or on the first machine if the move was cancelled. Ending its shell with `exit` closes the tab. A moved tab that was already stuck without a shell recovers the first time the updated CodePress App starts, unless you had ended it with `exit`: that one stays without a shell until the next computer restart, never resumes the conversation, and can be closed.",
       "sourceSha": "6a4932b6b99ec30ee28dd0e932d40c5c399d4d74",
       "identity": "moved-session-after-restart:ebda26493a5bcd2d5af3cae7c92e08230c07f6c084e7b285991f9dd53998045e"
+    },
+    {
+      "id": "keep-orchestrators-running-account-check",
+      "digest": "28118acc9c2c188bd28f6f539047e51bdfb5801d5c96f5ebc0b20fc6d615ee5a",
+      "type": "patch",
+      "summary": "A background Orchestrator keeps running when this machine is too busy to check the Claude or Codex sign-in. It replies on the account already in use, or keeps your message and tries again by itself, instead of stopping and asking you to pick an account.",
+      "sourceSha": "58b1a228a0e666804520ebd52d32d24a723a2634",
+      "identity": "keep-orchestrators-running-account-check:28118acc9c2c188bd28f6f539047e51bdfb5801d5c96f5ebc0b20fc6d615ee5a"
     }
   ],
   "consumedIntentIds": [
