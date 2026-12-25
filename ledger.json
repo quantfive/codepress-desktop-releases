@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "f5b4ebad28f35c7736507298482d490c7ced92a7",
+  "cursorSha": "b3708bc9a0b90592e3b542a9e1e884ca8d417c4e",
   "highWaterVersion": "1.737.2",
   "rows": [
     {
@@ -272145,6 +272145,18 @@
       "sourceSha": "f5b4ebad28f35c7736507298482d490c7ced92a7",
       "sourcePackageVersion": "1.737.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "7fb7b765ba244246b71245ef469e321cf018bcbb",
+      "sourcePackageVersion": "1.737.0",
+      "intentIds": [
+        "scratch-work-without-build-approval:1541943f76ddb2a83b2198a7c46e48e3816cd6efd8c114c48c1e11dac3016dda"
+      ]
+    },
+    {
+      "sourceSha": "b3708bc9a0b90592e3b542a9e1e884ca8d417c4e",
+      "sourcePackageVersion": "1.737.0",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -293123,6 +293135,14 @@
       "summary": "Orchestrator: background agents that Claude starts in the first turn after CodePress App opens keep running when you send the next message. Before, that message could end them and say the subscription account had changed.",
       "sourceSha": "a835016f067a4d54ce47806f4be6cedcd6a122f5",
       "identity": "first-turn-agents-keep-running-terminal:8c32c8ed42977eacfc58f05f60cc35e296c5984d9d2028ecfee70768ef2f7c99"
+    },
+    {
+      "id": "scratch-work-without-build-approval",
+      "digest": "1541943f76ddb2a83b2198a7c46e48e3816cd6efd8c114c48c1e11dac3016dda",
+      "type": "patch",
+      "summary": "Orchestrator conversations stay conversations: questions, analyses and reports run right away, with their own scratch workers, without asking you to start a build or land the project. Changes to a repository still wait for Start the build.",
+      "sourceSha": "7fb7b765ba244246b71245ef469e321cf018bcbb",
+      "identity": "scratch-work-without-build-approval:1541943f76ddb2a83b2198a7c46e48e3816cd6efd8c114c48c1e11dac3016dda"
     }
   ],
   "consumedIntentIds": [
