@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "559f939d12da6c064c1685cc693331cd4905abe6",
+  "cursorSha": "7eddd0576d1c5049d820e0552b99198bde2da360",
   "highWaterVersion": "1.738.0",
   "rows": [
     {
@@ -272250,6 +272250,18 @@
       "intentIds": [
         "moved-claude-session-trust:dd9cb348d80dc2d5b0c9ec7dae9eb6005612d1d3882e39d4eacdc59b80af6d7c"
       ]
+    },
+    {
+      "sourceSha": "2f7b15560938c2e3c428f5b8e46945b288f619d3",
+      "sourcePackageVersion": "1.737.1",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "7eddd0576d1c5049d820e0552b99198bde2da360",
+      "sourcePackageVersion": "1.737.1",
+      "intentIds": [
+        "zoomed-designs-from-pictures-app:46462a953ee424b1908ee8e6a415cbb4c6ba1bd91c7446e5a838c939db26cf56"
+      ]
     }
   ],
   "intents": [
@@ -293252,6 +293264,14 @@
       "summary": "A Claude session you move to another machine now carries on by itself. It no longer waits there for someone to answer \"Is this a project you created or one you trust?\".",
       "sourceSha": "559f939d12da6c064c1685cc693331cd4905abe6",
       "identity": "moved-claude-session-trust:dd9cb348d80dc2d5b0c9ec7dae9eb6005612d1d3882e39d4eacdc59b80af6d7c"
+    },
+    {
+      "id": "zoomed-designs-from-pictures-app",
+      "digest": "46462a953ee424b1908ee8e6a415cbb4c6ba1bd91c7446e5a838c939db26cf56",
+      "type": "patch",
+      "summary": "Zooming in on designs on a phone uses less memory: only the design in view loads in full, and the ones beside it stay sharp pictures until you move to them or tap them.",
+      "sourceSha": "7eddd0576d1c5049d820e0552b99198bde2da360",
+      "identity": "zoomed-designs-from-pictures-app:46462a953ee424b1908ee8e6a415cbb4c6ba1bd91c7446e5a838c939db26cf56"
     }
   ],
   "consumedIntentIds": [
