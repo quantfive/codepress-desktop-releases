@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "8a797c5563bfba9f45c18d90226be21a39584c80",
+  "cursorSha": "88d730cf1eb69b884795b5fa5c7f8a66a49c2cbb",
   "highWaterVersion": "1.743.1",
   "rows": [
     {
@@ -275469,6 +275469,13 @@
       "sourceSha": "8a797c5563bfba9f45c18d90226be21a39584c80",
       "sourcePackageVersion": "1.743.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "88d730cf1eb69b884795b5fa5c7f8a66a49c2cbb",
+      "sourcePackageVersion": "1.743.0",
+      "intentIds": [
+        "talk-with-any-model-app:edaee1492c94978108ce098adb73e1f147ed619ba6157cfe1b719333d36a6fe2"
+      ]
     }
   ],
   "intents": [
@@ -296847,6 +296854,14 @@
       "summary": "CodePress App redraws the Threads list less often: when a fresh read says the same as what is on screen, the list is usually left as it is. When the log reports a pause in the window, it can now also name the main view's redraw and the measuring of the list's rows.",
       "sourceSha": "5a53bd94d8b5a4364669b60822dd8598562227b3",
       "identity": "quieter-idle-window:078017bb48dce2cb8ce69a083d9d29068b018be5ea4c09f85cde7a89e4c24869"
+    },
+    {
+      "id": "talk-with-any-model-app",
+      "digest": "edaee1492c94978108ce098adb73e1f147ed619ba6157cfe1b719333d36a6fe2",
+      "type": "minor",
+      "summary": "Talk with any model in CodePress App. In your projects, chats and New chat, the voice button's Talk side now works with Claude and every other model, not only GPT: say something, it goes to the agent as a message, and the reply is read to you. Talk hears with the engine you chose for dictation, so with on-device only neither your voice nor the replies leave this machine for speech. One window talks at a time, and Talk and Skydive mode don't run together. A project you start in New chat with an App picked is now started for that App; before, the App you picked was left off without a word. Talk in a Cloud chat now talks to that chat; before, it could start a live call with the GPT project you had open last. The same is fixed in New chat: with a GPT model and another machine or the cloud picked, Talk could call the project you had open before. Changing where it runs, or its model, while the call connects now ends that call. A live call now ends when Home, or a subagent's run, covers the project and its End button, and starts again when you come back, as it does when you switch projects; before, the microphone stayed on with no way to end it from there.",
+      "sourceSha": "88d730cf1eb69b884795b5fa5c7f8a66a49c2cbb",
+      "identity": "talk-with-any-model-app:edaee1492c94978108ce098adb73e1f147ed619ba6157cfe1b719333d36a6fe2"
     }
   ],
   "consumedIntentIds": [
