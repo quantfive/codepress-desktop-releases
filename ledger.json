@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "cf1279e2a8bed4e57c33e160dee43e7931ec2792",
+  "cursorSha": "b7ccb659a187b79ffa6baa953825eb71d381feec",
   "highWaterVersion": "1.738.8",
   "rows": [
     {
@@ -272939,6 +272939,18 @@
       "sourceSha": "cf1279e2a8bed4e57c33e160dee43e7931ec2792",
       "sourcePackageVersion": "1.738.6",
       "intentIds": []
+    },
+    {
+      "sourceSha": "89d75e1bbc0893f42948bb6cb8f294db204b66df",
+      "sourcePackageVersion": "1.738.6",
+      "intentIds": [
+        "phone-app-first:8137bf8dbfda6ff48a088cb63dfbde4065fc8e337addd3bc8080c60532954550"
+      ]
+    },
+    {
+      "sourceSha": "b7ccb659a187b79ffa6baa953825eb71d381feec",
+      "sourcePackageVersion": "1.738.6",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -294021,6 +294033,14 @@
       "summary": "A project you start as Personal on Auto stays Personal when the first machine can't take it. Auto now skips a machine whose CodePress App is too old to keep the choice. New project also no longer opens on a machine Auto picked long ago.",
       "sourceSha": "fa8498559095de6bc3b80aff8a0164787fa68de1",
       "identity": "auto-keeps-personal-pick:456313677d3bb7789f959c02f14d06adb801b099cdbbc7be3a02dfcd3bfa7176"
+    },
+    {
+      "id": "phone-app-first",
+      "digest": "8137bf8dbfda6ff48a088cb63dfbde4065fc8e337addd3bc8080c60532954550",
+      "type": "patch",
+      "summary": "On a phone-width screen, an App now opens on the App instead of its chat. Open chat in the App's header brings the chat up, with a dot when a question is waiting for you.",
+      "sourceSha": "89d75e1bbc0893f42948bb6cb8f294db204b66df",
+      "identity": "phone-app-first:8137bf8dbfda6ff48a088cb63dfbde4065fc8e337addd3bc8080c60532954550"
     }
   ],
   "consumedIntentIds": [
