@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "924f6b5df3f75174f4483220079277933be8eb1d",
+  "cursorSha": "b58bd0e85f35df28556e6a68f8a14df782578e87",
   "highWaterVersion": "1.738.3",
   "rows": [
     {
@@ -272581,6 +272581,13 @@
       "sourceSha": "924f6b5df3f75174f4483220079277933be8eb1d",
       "sourcePackageVersion": "1.738.3",
       "intentIds": []
+    },
+    {
+      "sourceSha": "b58bd0e85f35df28556e6a68f8a14df782578e87",
+      "sourcePackageVersion": "1.738.3",
+      "intentIds": [
+        "cloud-refusal-says-what-helps:b107d0ca4ecd3ff78c3b7693115e3c7138ff2e90a841d6bd3a3150615aa8569c"
+      ]
     }
   ],
   "intents": [
@@ -293615,6 +293622,14 @@
       "summary": "On a phone's design canvas, a message sent from a design stays sent, the first tap on a design that is slow to open still lands, and the first tap works on a search field's clear button and on an icon in a button. A design you typed in no longer turns white on an iPhone when you tap another. A design that can't be opened says its name and has a Try again button that asks at once.",
       "sourceSha": "c9124fc4e2fe767b27fb498e64f46efea30f7b26",
       "identity": "phone-canvas-first-tap:efd2fceff54fa9c639c201688a96b2a5120312586ab586079f190d105f894e0c"
+    },
+    {
+      "id": "cloud-refusal-says-what-helps",
+      "digest": "b107d0ca4ecd3ff78c3b7693115e3c7138ff2e90a841d6bd3a3150615aa8569c",
+      "type": "patch",
+      "summary": "When a chat can't go back to the cloud because it was switched to another provider, Hand off now says to switch it back to Claude instead of telling you to hand it off from its machine.",
+      "sourceSha": "b58bd0e85f35df28556e6a68f8a14df782578e87",
+      "identity": "cloud-refusal-says-what-helps:b107d0ca4ecd3ff78c3b7693115e3c7138ff2e90a841d6bd3a3150615aa8569c"
     }
   ],
   "consumedIntentIds": [
