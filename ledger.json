@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "03decc3d43382d3929fe42fd057aa26fdec35ca9",
+  "cursorSha": "06f8ffdafdf8e1b3174a222c112d96c11d3e9547",
   "highWaterVersion": "1.737.1",
   "rows": [
     {
@@ -272081,6 +272081,18 @@
       "sourceSha": "03decc3d43382d3929fe42fd057aa26fdec35ca9",
       "sourcePackageVersion": "1.737.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "a835016f067a4d54ce47806f4be6cedcd6a122f5",
+      "sourcePackageVersion": "1.737.0",
+      "intentIds": [
+        "first-turn-agents-keep-running-terminal:8c32c8ed42977eacfc58f05f60cc35e296c5984d9d2028ecfee70768ef2f7c99"
+      ]
+    },
+    {
+      "sourceSha": "06f8ffdafdf8e1b3174a222c112d96c11d3e9547",
+      "sourcePackageVersion": "1.737.0",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -293051,6 +293063,14 @@
       "summary": "After an update, agent hooks are brought up to date even when an older background server of the app is still running on the machine. Before, that old server could keep the hooks of its own version in place, and a moved session then lost its prompt cache.",
       "sourceSha": "c6455ea3f647d50d4386d088380aabbcfff734f4",
       "identity": "hooks-after-old-server:956e3cc2e8951e1ee236609b4688983ee48d7b04001f91c2499ad881f082815d"
+    },
+    {
+      "id": "first-turn-agents-keep-running-terminal",
+      "digest": "8c32c8ed42977eacfc58f05f60cc35e296c5984d9d2028ecfee70768ef2f7c99",
+      "type": "patch",
+      "summary": "Orchestrator: background agents that Claude starts in the first turn after CodePress App opens keep running when you send the next message. Before, that message could end them and say the subscription account had changed.",
+      "sourceSha": "a835016f067a4d54ce47806f4be6cedcd6a122f5",
+      "identity": "first-turn-agents-keep-running-terminal:8c32c8ed42977eacfc58f05f60cc35e296c5984d9d2028ecfee70768ef2f7c99"
     }
   ],
   "consumedIntentIds": [
