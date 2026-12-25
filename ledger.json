@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "276932d967052705d88f3af5123cb3ba3f4f6a86",
+  "cursorSha": "daf96180be7aa2b748cfac830438d3161be51546",
   "highWaterVersion": "1.738.5",
   "rows": [
     {
@@ -272744,6 +272744,13 @@
       "sourceSha": "276932d967052705d88f3af5123cb3ba3f4f6a86",
       "sourcePackageVersion": "1.738.5",
       "intentIds": []
+    },
+    {
+      "sourceSha": "daf96180be7aa2b748cfac830438d3161be51546",
+      "sourcePackageVersion": "1.738.5",
+      "intentIds": [
+        "moved-session-limit:5fb28426c36e102b63c2cae85afe4aca978b4af35da945fab2610ca64b8512ac"
+      ]
     }
   ],
   "intents": [
@@ -293802,6 +293809,14 @@
       "summary": "A background agent or command an Orchestrator started now wakes it as soon as it finishes, also while the Orchestrator waits on a wake it scheduled. The scheduled wake stays set. Before, the result waited for that wake, sometimes for hours.",
       "sourceSha": "1a343ed5666760fc51a5f644527618e18da8dd1e",
       "identity": "background-agent-wakes-waiting:f9f6ff7f14c813118b17661cd1a1d1c1672059d88f2f2700a6d43b1eddea1fe8"
+    },
+    {
+      "id": "moved-session-limit",
+      "digest": "5fb28426c36e102b63c2cae85afe4aca978b4af35da945fab2610ca64b8512ac",
+      "type": "patch",
+      "summary": "When a moved Claude session or worker reaches its account's usage limit, you can pick another account, including this machine's own, and the conversation continues. If the switch fails in a session, the choice comes back so you can try again.",
+      "sourceSha": "daf96180be7aa2b748cfac830438d3161be51546",
+      "identity": "moved-session-limit:5fb28426c36e102b63c2cae85afe4aca978b4af35da945fab2610ca64b8512ac"
     }
   ],
   "consumedIntentIds": [
