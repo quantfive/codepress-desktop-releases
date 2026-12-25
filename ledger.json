@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "597a88e40a6f13cacc133e67d3983165b4eef07e",
-  "highWaterVersion": "1.738.8",
+  "highWaterVersion": "1.738.9",
   "rows": [
     {
       "schemaVersion": 1,
@@ -146804,6 +146804,49 @@
           "runId": "51724776421",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:597a88e40a6f13cacc133e67d3983165b4eef07e",
+      "kind": "main",
+      "sequence": 3355,
+      "sourceSha": "597a88e40a6f13cacc133e67d3983165b4eef07e",
+      "sourcePackageVersion": "1.738.7",
+      "version": "1.738.9",
+      "batch": {
+        "intentIds": [
+          "phone-app-first:8137bf8dbfda6ff48a088cb63dfbde4065fc8e337addd3bc8080c60532954550"
+        ],
+        "notesIntentIds": [
+          "phone-app-first:8137bf8dbfda6ff48a088cb63dfbde4065fc8e337addd3bc8080c60532954550"
+        ],
+        "throughSourceSha": "597a88e40a6f13cacc133e67d3983165b4eef07e",
+        "previousThroughSourceSha": "cf1279e2a8bed4e57c33e160dee43e7931ec2792",
+        "baselineVersion": "1.738.8",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-25T04:49:51.898Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51727149036",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-26T04:49:38.268Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -296701,7 +296744,8 @@
     "background-agent-wakes-waiting:f9f6ff7f14c813118b17661cd1a1d1c1672059d88f2f2700a6d43b1eddea1fe8",
     "moved-session-limit:5fb28426c36e102b63c2cae85afe4aca978b4af35da945fab2610ca64b8512ac",
     "cloud-copy-reason-app:f5d991bf09767ec94bc805d21a453be2e516575bc81d2b3ff980c1d16a8d1c69",
-    "auto-keeps-personal-pick:456313677d3bb7789f959c02f14d06adb801b099cdbbc7be3a02dfcd3bfa7176"
+    "auto-keeps-personal-pick:456313677d3bb7789f959c02f14d06adb801b099cdbbc7be3a02dfcd3bfa7176",
+    "phone-app-first:8137bf8dbfda6ff48a088cb63dfbde4065fc8e337addd3bc8080c60532954550"
   ],
-  "consumedThroughSha": "cf1279e2a8bed4e57c33e160dee43e7931ec2792"
+  "consumedThroughSha": "597a88e40a6f13cacc133e67d3983165b4eef07e"
 }
