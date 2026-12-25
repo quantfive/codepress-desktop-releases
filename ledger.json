@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "9e0f500308f05bd58c7df86045a06f61a5e1c140",
+  "cursorSha": "14b1a47094938e0dc277c5b5a650a6f499b766ee",
   "highWaterVersion": "1.738.1",
   "rows": [
     {
@@ -272413,6 +272413,20 @@
       "sourceSha": "9e0f500308f05bd58c7df86045a06f61a5e1c140",
       "sourcePackageVersion": "1.738.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "844312b962878d4cc5211da1edf3c186d680588e",
+      "sourcePackageVersion": "1.738.1",
+      "intentIds": [
+        "record-overload-cause:91e41987e60b53984655addf1408171848a964ea7f937b6aaca69edec6cec67b"
+      ]
+    },
+    {
+      "sourceSha": "14b1a47094938e0dc277c5b5a650a6f499b766ee",
+      "sourcePackageVersion": "1.738.1",
+      "intentIds": [
+        "agent-finishes-as-you-send:640dd793942d6933154923e837ce1577eaa19012c755273dd399ded550480c16"
+      ]
     }
   ],
   "intents": [
@@ -293423,6 +293437,22 @@
       "summary": "Zooming in on designs on a phone uses less memory: only the design in view loads in full, and the ones beside it stay sharp pictures until you move to them or tap them.",
       "sourceSha": "7eddd0576d1c5049d820e0552b99198bde2da360",
       "identity": "zoomed-designs-from-pictures-app:46462a953ee424b1908ee8e6a415cbb4c6ba1bd91c7446e5a838c939db26cf56"
+    },
+    {
+      "id": "record-overload-cause",
+      "digest": "91e41987e60b53984655addf1408171848a964ea7f937b6aaca69edec6cec67b",
+      "type": "patch",
+      "summary": "When a machine overloads, CodePress App now records what caused it: simulators, app builds, tests, agents, CodePress App itself, the system or something else. Agents can read the current overload and the last ten, so \"what slowed this machine down yesterday?\" has an answer. Records stay on the machine for 14 days and hold process names and counts only.",
+      "sourceSha": "844312b962878d4cc5211da1edf3c186d680588e",
+      "identity": "record-overload-cause:91e41987e60b53984655addf1408171848a964ea7f937b6aaca69edec6cec67b"
+    },
+    {
+      "id": "agent-finishes-as-you-send",
+      "digest": "640dd793942d6933154923e837ce1577eaa19012c755273dd399ded550480c16",
+      "type": "patch",
+      "summary": "A background agent finishing just as you send the Orchestrator a message no longer closes its session. Your message is answered first, the agent's result follows, and the other background agents keep running. A result that was still queued when you paused the project now reaches the Orchestrator after Resume instead of being lost.",
+      "sourceSha": "14b1a47094938e0dc277c5b5a650a6f499b766ee",
+      "identity": "agent-finishes-as-you-send:640dd793942d6933154923e837ce1577eaa19012c755273dd399ded550480c16"
     }
   ],
   "consumedIntentIds": [
