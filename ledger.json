@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "784128cb8b04a59a0866362b916dbba14f6960fb",
+  "cursorSha": "e0cb51a8dc8b21f9ce478347b58be2072e671fa2",
   "highWaterVersion": "1.737.2",
   "rows": [
     {
@@ -272185,6 +272185,13 @@
       "sourceSha": "784128cb8b04a59a0866362b916dbba14f6960fb",
       "sourcePackageVersion": "1.737.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "e0cb51a8dc8b21f9ce478347b58be2072e671fa2",
+      "sourcePackageVersion": "1.737.1",
+      "intentIds": [
+        "simulator-limit-counts-every-device:96f12163d36e470bf40fb7c1dd18acb824ef9a83f2942e4d820881bbd60eab91"
+      ]
     }
   ],
   "intents": [
@@ -293171,6 +293178,14 @@
       "summary": "Orchestrator conversations stay conversations: questions, analyses and reports run right away, with their own scratch workers, without asking you to start a build or land the project. Changes to a repository still wait for Start the build.",
       "sourceSha": "7fb7b765ba244246b71245ef469e321cf018bcbb",
       "identity": "scratch-work-without-build-approval:1541943f76ddb2a83b2198a7c46e48e3816cd6efd8c114c48c1e11dac3016dda"
+    },
+    {
+      "id": "simulator-limit-counts-every-device",
+      "digest": "96f12163d36e470bf40fb7c1dd18acb824ef9a83f2942e4d820881bbd60eab91",
+      "type": "minor",
+      "summary": "The limit on simulators running at once now counts every simulator and emulator on your machine, including ones started in a shell or by Xcode. At the limit, an agent's `boot_device` waits for one to close and names the ones in the way, instead of failing. Simulators also start one at a time across all CodePress App windows, and none is ever shut down to make room.",
+      "sourceSha": "e0cb51a8dc8b21f9ce478347b58be2072e671fa2",
+      "identity": "simulator-limit-counts-every-device:96f12163d36e470bf40fb7c1dd18acb824ef9a83f2942e4d820881bbd60eab91"
     }
   ],
   "consumedIntentIds": [
