@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.738.5",
+    "prerelease": true,
+    "published_at": "2026-12-25T03:40:53Z",
+    "body": "See the assets to download this desktop release.\n\nA landed or archived project's thread no longer shows the \"Cleaned up after landing\" message, so it ends with what shipped. Clean up now says what it kept or could not finish, with the reason and the command to remove it.\n\nA background agent or command an Orchestrator started now wakes it as soon as it finishes, also while the Orchestrator waits on a wake it scheduled. The scheduled wake stays set. Before, the result waited for that wake, sometimes for hours.\n\n<!-- terminal-release-run: 51716813023 -->\n<!-- terminal-delivery: {\"key\":\"batch:1a343ed5666760fc51a5f644527618e18da8dd1e\",\"sourceSha\":\"1a343ed5666760fc51a5f644527618e18da8dd1e\",\"version\":\"1.738.5\",\"publicationDate\":\"2026-12-25T03:27:44.814Z\",\"releaseId\":\"496889245\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:1a343ed5666760fc51a5f644527618e18da8dd1e\",\"sourceSha\":\"1a343ed5666760fc51a5f644527618e18da8dd1e\",\"version\":\"1.738.5\",\"publicationDate\":\"2026-12-25T03:27:44.814Z\",\"releaseId\":\"496889245\",\"releaseCommitSha\":\"e8e136414fdbe2f5c1b2b164b3f3289440d5095f\"} -->"
+  },
+  {
     "tag_name": "v1.738.4",
     "prerelease": true,
     "published_at": "2026-12-25T03:15:48Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-22T13:01:41Z",
     "body": "See the assets to download this desktop release.\n\nThe app can read the whole process list again on a machine with thousands of processes. Before, the list could be too long to read: restarting a tab failed, and closing one could leave agents running with nothing in the log. When the list can't be read, the app log now says so.\n\n<!-- terminal-release-run: 51061577246 -->\n<!-- terminal-delivery: {\"key\":\"batch:ae819a484a40ce26c4884b1abe6b8fa8c41f00fa\",\"sourceSha\":\"ae819a484a40ce26c4884b1abe6b8fa8c41f00fa\",\"version\":\"1.717.34\",\"publicationDate\":\"2026-12-22T12:50:27.131Z\",\"releaseId\":\"492840738\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:ae819a484a40ce26c4884b1abe6b8fa8c41f00fa\",\"sourceSha\":\"ae819a484a40ce26c4884b1abe6b8fa8c41f00fa\",\"version\":\"1.717.34\",\"publicationDate\":\"2026-12-22T12:50:27.131Z\",\"releaseId\":\"492840738\",\"releaseCommitSha\":\"646f32dacd44655a5c240f2f4af0203b3084742d\"} -->"
-  },
-  {
-    "tag_name": "v1.717.33",
-    "prerelease": true,
-    "published_at": "2026-12-22T12:46:04Z",
-    "body": "See the assets to download this desktop release.\n\nOn a phone, closing an App's project no longer loses it. The App's header has an Open chat button that brings back the same project and question, with an amber dot while a question waits for you. New chat now opens in the same sheet, and an App whose projects can't be loaded says so and offers Try again.\n\n<!-- terminal-release-run: 51057261031 -->\n<!-- terminal-delivery: {\"key\":\"batch:b60cbfde809e75942333c5141097e049f9a3ea3c\",\"sourceSha\":\"b60cbfde809e75942333c5141097e049f9a3ea3c\",\"version\":\"1.717.33\",\"publicationDate\":\"2026-12-22T12:28:24.704Z\",\"releaseId\":\"492809153\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:b60cbfde809e75942333c5141097e049f9a3ea3c\",\"sourceSha\":\"b60cbfde809e75942333c5141097e049f9a3ea3c\",\"version\":\"1.717.33\",\"publicationDate\":\"2026-12-22T12:28:24.704Z\",\"releaseId\":\"492809153\",\"releaseCommitSha\":\"1b43075ef0c74fcb1017b9c2d62385b45a962379\"} -->"
   }
 ]
