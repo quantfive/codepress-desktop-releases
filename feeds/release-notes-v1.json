@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.737.1",
+    "prerelease": true,
+    "published_at": "2026-12-25T00:37:36Z",
+    "body": "See the assets to download this desktop release.\n\nSettings: the form for a model profile now lists Design first, then Orchestrate and Build, matching the profile's summary.\n\nAfter an update, agent hooks are brought up to date even when an older background server of the app is still running on the machine. Before, that old server could keep the hooks of its own version in place, and a moved session then lost its prompt cache.\n\n<!-- terminal-release-run: 51693507694 -->\n<!-- terminal-delivery: {\"key\":\"batch:da927ffd7e2cff8893ce77d89eda9ede9a4ac641\",\"sourceSha\":\"da927ffd7e2cff8893ce77d89eda9ede9a4ac641\",\"version\":\"1.737.1\",\"publicationDate\":\"2026-12-25T00:25:12.560Z\",\"releaseId\":\"496760280\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:da927ffd7e2cff8893ce77d89eda9ede9a4ac641\",\"sourceSha\":\"da927ffd7e2cff8893ce77d89eda9ede9a4ac641\",\"version\":\"1.737.1\",\"publicationDate\":\"2026-12-25T00:25:12.560Z\",\"releaseId\":\"496760280\",\"releaseCommitSha\":\"0aeeb242978e66c33951d89c2d8a268f237aca7d\"} -->"
+  },
+  {
     "tag_name": "v1.737.0",
     "prerelease": true,
     "published_at": "2026-12-25T00:08:27Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-22T10:01:55Z",
     "body": "See the assets to download this desktop release.\n\nMoving an Orchestrator project to another machine now brings along a worker that commits while the move is starting, and a worker that has to stay behind no longer stops the rest of the project from moving.\n\n<!-- terminal-release-run: 51025798379 -->\n<!-- terminal-delivery: {\"key\":\"batch:b56f2854cbede954e459c4a20135ef1a62e80688\",\"sourceSha\":\"b56f2854cbede954e459c4a20135ef1a62e80688\",\"version\":\"1.717.27\",\"publicationDate\":\"2026-12-22T09:46:59.310Z\",\"releaseId\":\"492579286\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:b56f2854cbede954e459c4a20135ef1a62e80688\",\"sourceSha\":\"b56f2854cbede954e459c4a20135ef1a62e80688\",\"version\":\"1.717.27\",\"publicationDate\":\"2026-12-22T09:46:59.310Z\",\"releaseId\":\"492579286\",\"releaseCommitSha\":\"c366c2efad81b8bf088b57c77c928be615a9f995\"} -->"
-  },
-  {
-    "tag_name": "v1.717.26",
-    "prerelease": true,
-    "published_at": "2026-12-22T09:31:48Z",
-    "body": "See the assets to download this desktop release.\n\nDesigns in the phone app's Terminal tab: when iOS or Android stops the view and it has to reload, the phone app now sends CodePress a short report of what the canvas was drawing: its zoom, how many designs, previews and live designs were open, and whether it was drawn for touch. It helps us find the cause. The report never includes design names or content.\n\nOpening an App from Apps now shows its running project. A project with a question waiting for you comes first, with the chat column open; otherwise the App opens on whichever chat or project was active last. A project shown in the chat column can now be collapsed from its own header, as a chat can.\n\nWhen the window freezes, the local log now says what kind of work blocked it. On macOS, diagnostics can again read the window's memory and CPU, and can show what its main thread was doing.\n\nLong Orchestrator chats stay smoother while a reply streams in: a live update now redraws only the reply that is changing, including in chats that live on another machine.\n\n<!-- terminal-release-run: 51019476817 -->\n<!-- terminal-delivery: {\"key\":\"batch:8b734027b7b1d1c2ea89571e9d1ae16391fc9487\",\"sourceSha\":\"8b734027b7b1d1c2ea89571e9d1ae16391fc9487\",\"version\":\"1.717.26\",\"publicationDate\":\"2026-12-22T09:15:03.934Z\",\"releaseId\":\"492539633\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:8b734027b7b1d1c2ea89571e9d1ae16391fc9487\",\"sourceSha\":\"8b734027b7b1d1c2ea89571e9d1ae16391fc9487\",\"version\":\"1.717.26\",\"publicationDate\":\"2026-12-22T09:15:03.934Z\",\"releaseId\":\"492539633\",\"releaseCommitSha\":\"4b0cfd6df5be9c49f7d4a180bc1b054d09da2703\"} -->"
   }
 ]
