@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "cf1279e2a8bed4e57c33e160dee43e7931ec2792",
-  "highWaterVersion": "1.738.7",
+  "highWaterVersion": "1.738.8",
   "rows": [
     {
       "schemaVersion": 1,
@@ -146749,6 +146749,49 @@
           "runId": "51722449648",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:cf1279e2a8bed4e57c33e160dee43e7931ec2792",
+      "kind": "main",
+      "sequence": 3354,
+      "sourceSha": "cf1279e2a8bed4e57c33e160dee43e7931ec2792",
+      "sourcePackageVersion": "1.738.6",
+      "version": "1.738.8",
+      "batch": {
+        "intentIds": [
+          "auto-keeps-personal-pick:456313677d3bb7789f959c02f14d06adb801b099cdbbc7be3a02dfcd3bfa7176"
+        ],
+        "notesIntentIds": [
+          "auto-keeps-personal-pick:456313677d3bb7789f959c02f14d06adb801b099cdbbc7be3a02dfcd3bfa7176"
+        ],
+        "throughSourceSha": "cf1279e2a8bed4e57c33e160dee43e7931ec2792",
+        "previousThroughSourceSha": "10b8dfdf4b4dd9945faba7d929642b28df8dfa00",
+        "baselineVersion": "1.738.7",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-25T04:32:02.522Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51724776421",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-26T04:31:48.320Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -296610,7 +296653,8 @@
     "no-cleanup-message-after-landing-app:36c2ee994f2568b1c1f74e32a16236a6a17c1b9c7742c4d4efcb408343f54e58",
     "background-agent-wakes-waiting:f9f6ff7f14c813118b17661cd1a1d1c1672059d88f2f2700a6d43b1eddea1fe8",
     "moved-session-limit:5fb28426c36e102b63c2cae85afe4aca978b4af35da945fab2610ca64b8512ac",
-    "cloud-copy-reason-app:f5d991bf09767ec94bc805d21a453be2e516575bc81d2b3ff980c1d16a8d1c69"
+    "cloud-copy-reason-app:f5d991bf09767ec94bc805d21a453be2e516575bc81d2b3ff980c1d16a8d1c69",
+    "auto-keeps-personal-pick:456313677d3bb7789f959c02f14d06adb801b099cdbbc7be3a02dfcd3bfa7176"
   ],
-  "consumedThroughSha": "10b8dfdf4b4dd9945faba7d929642b28df8dfa00"
+  "consumedThroughSha": "cf1279e2a8bed4e57c33e160dee43e7931ec2792"
 }
