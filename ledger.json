@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "e8bd0a20f36c2cc870c519b1c97e11e3c7cb89cd",
-  "highWaterVersion": "1.739.6",
+  "highWaterVersion": "1.740.0",
   "rows": [
     {
       "schemaVersion": 1,
@@ -147523,6 +147523,55 @@
           "runId": "51773628479",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:e8bd0a20f36c2cc870c519b1c97e11e3c7cb89cd",
+      "kind": "main",
+      "sequence": 3368,
+      "sourceSha": "e8bd0a20f36c2cc870c519b1c97e11e3c7cb89cd",
+      "sourcePackageVersion": "1.739.5",
+      "version": "1.740.0",
+      "batch": {
+        "intentIds": [
+          "shell-simulators-queue:afec6cd9af83ee085e3034a8c9864e291bd3005cc866c6a04bc3f3e14e70f03b",
+          "gemini-models-from-catalog-terminal:1f4600ca9fed2d5c07c65e17d77d5996736071c5574c83d075db74117ccea138",
+          "let-go-of-old-tab-lists:514eb2d38e68ad6801839adee8687eec5b688285a3f668b5c58e05fbe762af2d",
+          "glasses-own-machine-project:c6c64e9a29a81eb1d71ec30744398c98ccd4ceffd7122bad16469cc5be6751c7"
+        ],
+        "notesIntentIds": [
+          "shell-simulators-queue:afec6cd9af83ee085e3034a8c9864e291bd3005cc866c6a04bc3f3e14e70f03b",
+          "gemini-models-from-catalog-terminal:1f4600ca9fed2d5c07c65e17d77d5996736071c5574c83d075db74117ccea138",
+          "let-go-of-old-tab-lists:514eb2d38e68ad6801839adee8687eec5b688285a3f668b5c58e05fbe762af2d",
+          "glasses-own-machine-project:c6c64e9a29a81eb1d71ec30744398c98ccd4ceffd7122bad16469cc5be6751c7"
+        ],
+        "throughSourceSha": "e8bd0a20f36c2cc870c519b1c97e11e3c7cb89cd",
+        "previousThroughSourceSha": "58b1a228a0e666804520ebd52d32d24a723a2634",
+        "baselineVersion": "1.739.6",
+        "type": "minor"
+      },
+      "publicationDate": "2026-12-25T11:16:01.068Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51776186355",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-26T11:15:46.831Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -298070,7 +298119,11 @@
     "backup-uploads-less-cpu:68e6b4a58582aa522b4baf8d5a95e467f8f25c7178339f02cd6b6bbe4dec8de3",
     "choose-reply-voice:3d803fa94633a7f9483f48e00ee06d0a4a741f40f514b23736c9d454276970e9",
     "moved-session-after-restart:ebda26493a5bcd2d5af3cae7c92e08230c07f6c084e7b285991f9dd53998045e",
-    "keep-orchestrators-running-account-check:28118acc9c2c188bd28f6f539047e51bdfb5801d5c96f5ebc0b20fc6d615ee5a"
+    "keep-orchestrators-running-account-check:28118acc9c2c188bd28f6f539047e51bdfb5801d5c96f5ebc0b20fc6d615ee5a",
+    "shell-simulators-queue:afec6cd9af83ee085e3034a8c9864e291bd3005cc866c6a04bc3f3e14e70f03b",
+    "gemini-models-from-catalog-terminal:1f4600ca9fed2d5c07c65e17d77d5996736071c5574c83d075db74117ccea138",
+    "let-go-of-old-tab-lists:514eb2d38e68ad6801839adee8687eec5b688285a3f668b5c58e05fbe762af2d",
+    "glasses-own-machine-project:c6c64e9a29a81eb1d71ec30744398c98ccd4ceffd7122bad16469cc5be6751c7"
   ],
-  "consumedThroughSha": "58b1a228a0e666804520ebd52d32d24a723a2634"
+  "consumedThroughSha": "e8bd0a20f36c2cc870c519b1c97e11e3c7cb89cd"
 }
