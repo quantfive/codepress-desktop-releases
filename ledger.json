@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "da927ffd7e2cff8893ce77d89eda9ede9a4ac641",
-  "highWaterVersion": "1.737.0",
+  "highWaterVersion": "1.737.1",
   "rows": [
     {
       "schemaVersion": 1,
@@ -146189,6 +146189,51 @@
           "runId": "51687855175",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:da927ffd7e2cff8893ce77d89eda9ede9a4ac641",
+      "kind": "main",
+      "sequence": 3344,
+      "sourceSha": "da927ffd7e2cff8893ce77d89eda9ede9a4ac641",
+      "sourcePackageVersion": "1.736.3",
+      "version": "1.737.1",
+      "batch": {
+        "intentIds": [
+          "model-profile-form-design-first:27c67256b25a068633e146b36d60f186ed50a1ad4facffe5fcb7e44636278f5f",
+          "hooks-after-old-server:956e3cc2e8951e1ee236609b4688983ee48d7b04001f91c2499ad881f082815d"
+        ],
+        "notesIntentIds": [
+          "model-profile-form-design-first:27c67256b25a068633e146b36d60f186ed50a1ad4facffe5fcb7e44636278f5f",
+          "hooks-after-old-server:956e3cc2e8951e1ee236609b4688983ee48d7b04001f91c2499ad881f082815d"
+        ],
+        "throughSourceSha": "da927ffd7e2cff8893ce77d89eda9ede9a4ac641",
+        "previousThroughSourceSha": "72d68ef5a35255b337db90938b2e34c4a35a7b93",
+        "baselineVersion": "1.737.0",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-25T00:25:12.560Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51693507694",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-26T00:24:58.856Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -295605,7 +295650,9 @@
     "page-browser-time-limit:4c211050f0e25ac64994c6a29c463f060a7a76caf8e09edcb8eee599bf9aae8b",
     "spare-background-agents:29b582942fbed0eb163a2c36cf3b994edc54f733b0c63aaccf8e97ebc522070c",
     "finished-worker-line:1b2088f76561c4fdd0ef924d69d5717c50da220a8e96d82bd04c8da88e8d17cc",
-    "posts-workflow-terminal:c6e14896138ae77b967a21f52f7b7f9c874d061ad7c76b9379c67c91e50d3d5f"
+    "posts-workflow-terminal:c6e14896138ae77b967a21f52f7b7f9c874d061ad7c76b9379c67c91e50d3d5f",
+    "model-profile-form-design-first:27c67256b25a068633e146b36d60f186ed50a1ad4facffe5fcb7e44636278f5f",
+    "hooks-after-old-server:956e3cc2e8951e1ee236609b4688983ee48d7b04001f91c2499ad881f082815d"
   ],
-  "consumedThroughSha": "72d68ef5a35255b337db90938b2e34c4a35a7b93"
+  "consumedThroughSha": "da927ffd7e2cff8893ce77d89eda9ede9a4ac641"
 }
