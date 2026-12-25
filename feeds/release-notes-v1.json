@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.739.0",
+    "prerelease": true,
+    "published_at": "2026-12-25T07:55:42Z",
+    "body": "See the assets to download this desktop release.\n\nOn a busy Mac, agents now use every core while CodePress App stays quick. A high load no longer moves agents to the slow cores, and new agents start one every 2 minutes instead of waiting up to 20. A hot Mac still slows agents down until it has cooled, now together with the commands they are already running. The agent in the tab you have open when it gets hot is not slowed. Tabs you are not watching keep their speed on mains power and move to the slow cores only on battery. Linux and Windows are unchanged.\n\n<!-- terminal-release-run: 51749184767 -->\n<!-- terminal-delivery: {\"key\":\"batch:be367282f4af0435910c93182f08f8a6b71884e5\",\"sourceSha\":\"be367282f4af0435910c93182f08f8a6b71884e5\",\"version\":\"1.739.0\",\"publicationDate\":\"2026-12-25T07:42:12.698Z\",\"releaseId\":\"497073045\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:be367282f4af0435910c93182f08f8a6b71884e5\",\"sourceSha\":\"be367282f4af0435910c93182f08f8a6b71884e5\",\"version\":\"1.739.0\",\"publicationDate\":\"2026-12-25T07:42:12.698Z\",\"releaseId\":\"497073045\",\"releaseCommitSha\":\"f8d15efc25eab32f58c509c988c032f87f340d78\"} -->"
+  },
+  {
     "tag_name": "v1.738.14",
     "prerelease": true,
     "published_at": "2026-12-25T07:31:56Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-22T17:07:34Z",
     "body": "See the assets to download this desktop release.\n\nA project move that fails after its Orchestrator was stopped now tries once more, then brings the project back to where it was. The thread says why it failed, and the Orchestrator is woken with the reason. If the other machine might already have the project, it stays locked and the thread says so. An Orchestrator that moves its own project is also told when the move fails before it starts.\n\nThe machine capacity runner CodePress App ships now runs the command it was given when it is started through a symlinked folder, instead of exiting at once having run nothing.\n\nMoving a project, chat or session to another machine now names the account the conversation really ran on, so it keeps its prompt cache more often after you switch accounts. An Orchestrator's conversation is also found after an app restart, and restored first when storage clean-up had archived it.\n\n<!-- terminal-release-run: 51115531571 -->\n<!-- terminal-delivery: {\"key\":\"batch:e5d4b036d1936e156e118b69530d13d2076dac1e\",\"sourceSha\":\"e5d4b036d1936e156e118b69530d13d2076dac1e\",\"version\":\"1.720.1\",\"publicationDate\":\"2026-12-22T16:55:12.966Z\",\"releaseId\":\"493210383\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:e5d4b036d1936e156e118b69530d13d2076dac1e\",\"sourceSha\":\"e5d4b036d1936e156e118b69530d13d2076dac1e\",\"version\":\"1.720.1\",\"publicationDate\":\"2026-12-22T16:55:12.966Z\",\"releaseId\":\"493210383\",\"releaseCommitSha\":\"b62007db3cf644e22334b4a2040aaaeae97489d0\"} -->"
-  },
-  {
-    "tag_name": "v1.720.0",
-    "prerelease": true,
-    "published_at": "2026-12-22T16:45:23Z",
-    "body": "See the assets to download this desktop release.\n\nOn an iPhone, text in a live canvas page is now drawn at its designed size and no longer grows when the page goes live. This applies to every canvas page and overrides a `-webkit-text-size-adjust` that the page sets on its own `html` or `body`. Typing in a rich text box on a page that is not live yet now works in Safari. On a touch layout, resting a mouse or trackpad pointer on a page makes it live.\n\nNew models arrive without an app update. CodePress App checks the model catalog every minute, and again when you start a model it doesn't know yet. A new Claude or Codex model runs when the app's Claude or Codex runtime is new enough; when it isn't, the app says what to update. Default models, replacements for retired models and usage prices follow the same catalog, and a price you set yourself still wins.\n\n<!-- terminal-release-run: 51110441416 -->\n<!-- terminal-delivery: {\"key\":\"batch:8362a84fadfb1213bba7a50bf9af7176af7e19ac\",\"sourceSha\":\"8362a84fadfb1213bba7a50bf9af7176af7e19ac\",\"version\":\"1.720.0\",\"publicationDate\":\"2026-12-22T16:32:57.274Z\",\"releaseId\":\"493180653\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:8362a84fadfb1213bba7a50bf9af7176af7e19ac\",\"sourceSha\":\"8362a84fadfb1213bba7a50bf9af7176af7e19ac\",\"version\":\"1.720.0\",\"publicationDate\":\"2026-12-22T16:32:57.274Z\",\"releaseId\":\"493180653\",\"releaseCommitSha\":\"127705e8f0f438dc2b33f30bb272e28b81c18c78\"} -->"
   }
 ]
