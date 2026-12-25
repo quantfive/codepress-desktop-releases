@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "b8c84d810924ceec7c5801ca1b8cc2848c2d148e",
+  "cursorSha": "19032c67455b78ebfde2bf9472e93bf737378b2a",
   "highWaterVersion": "1.739.2",
   "rows": [
     {
@@ -273788,6 +273788,18 @@
       "sourceSha": "b8c84d810924ceec7c5801ca1b8cc2848c2d148e",
       "sourcePackageVersion": "1.739.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "13d55cbdbf5dab443359da6ddae7635a62375e2d",
+      "sourcePackageVersion": "1.739.1",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "19032c67455b78ebfde2bf9472e93bf737378b2a",
+      "sourcePackageVersion": "1.739.1",
+      "intentIds": [
+        "backup-uploads-less-cpu:68e6b4a58582aa522b4baf8d5a95e467f8f25c7178339f02cd6b6bbe4dec8de3"
+      ]
     }
   ],
   "intents": [
@@ -294958,6 +294970,14 @@
       "summary": "Talk calls: when you ask about something in front of you, such as \"what am I holding?\", GPT's voice hands the question to your agent, which can look through your connected glasses' camera while it is on.",
       "sourceSha": "49e72729303b72620d84c758647f7b3bc9ddacec",
       "identity": "gpt-live-asks-agent-to-look-app:06d1f581108ea1a48e54af6860574f4ea2e7951b845e77745b75d625967c260f"
+    },
+    {
+      "id": "backup-uploads-less-cpu",
+      "digest": "68e6b4a58582aa522b4baf8d5a95e467f8f25c7178339f02cd6b6bbe4dec8de3",
+      "type": "patch",
+      "summary": "Backing up an agent's work to GitHub uses much less CPU, so more agents can run at once.",
+      "sourceSha": "19032c67455b78ebfde2bf9472e93bf737378b2a",
+      "identity": "backup-uploads-less-cpu:68e6b4a58582aa522b4baf8d5a95e467f8f25c7178339f02cd6b6bbe4dec8de3"
     }
   ],
   "consumedIntentIds": [
