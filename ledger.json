@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "7a88fb55a1427aa9438d10980fd5c270e8eb0417",
-  "highWaterVersion": "1.742.5",
+  "highWaterVersion": "1.742.6",
   "rows": [
     {
       "schemaVersion": 1,
@@ -148142,6 +148142,51 @@
           "runId": "51813176252",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:7a88fb55a1427aa9438d10980fd5c270e8eb0417",
+      "kind": "main",
+      "sequence": 3379,
+      "sourceSha": "7a88fb55a1427aa9438d10980fd5c270e8eb0417",
+      "sourcePackageVersion": "1.742.4",
+      "version": "1.742.6",
+      "batch": {
+        "intentIds": [
+          "github-connect-again-app:0efd10db50c106ffd4a37636686fd8a891fb0c5654c5d3495ada039d7bc22e99",
+          "voices-try-again:38ec4ce46084a5c00798a68ce5597df4f120d3e8326ae95945da559d89b3aedc"
+        ],
+        "notesIntentIds": [
+          "github-connect-again-app:0efd10db50c106ffd4a37636686fd8a891fb0c5654c5d3495ada039d7bc22e99",
+          "voices-try-again:38ec4ce46084a5c00798a68ce5597df4f120d3e8326ae95945da559d89b3aedc"
+        ],
+        "throughSourceSha": "7a88fb55a1427aa9438d10980fd5c270e8eb0417",
+        "previousThroughSourceSha": "9d4f7a74617e9dd013ed5a3f8532eae4b75d1adf",
+        "baselineVersion": "1.742.5",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-25T16:43:14.882Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51816282502",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-26T16:43:01.158Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -299235,7 +299280,9 @@
     "build-opens-first-rows:9bc81796cf7f4072efc635efd60fe0eb33958e027197e98903d26fe3ae81177f",
     "picked-only-when-named:f279980e022e9c5ba1ab6c3464875ebd3be8c8c3f949272fb69489c2ccbb0629",
     "gemini-default-helium:1acf328dc5efd923246f6ea60d537fe07a87863c1cd208961d74b6103bd7f174",
-    "agents-use-ready-iphone-copies:5293864f3c56417d181bfaf326371c9a60f3c4e3a4c1de9c2f5ed1db31d2b7d9"
+    "agents-use-ready-iphone-copies:5293864f3c56417d181bfaf326371c9a60f3c4e3a4c1de9c2f5ed1db31d2b7d9",
+    "github-connect-again-app:0efd10db50c106ffd4a37636686fd8a891fb0c5654c5d3495ada039d7bc22e99",
+    "voices-try-again:38ec4ce46084a5c00798a68ce5597df4f120d3e8326ae95945da559d89b3aedc"
   ],
-  "consumedThroughSha": "9d4f7a74617e9dd013ed5a3f8532eae4b75d1adf"
+  "consumedThroughSha": "7a88fb55a1427aa9438d10980fd5c270e8eb0417"
 }
