@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "b7d52ca5e71fde5207f9a292afaac786323eb232",
+  "cursorSha": "688373a0739b32c5b3f09df3a11a132d727ca33e",
   "highWaterVersion": "1.742.0",
   "rows": [
     {
@@ -274698,6 +274698,13 @@
       "intentIds": [
         "private-ready-iphones:c547a3c9fc447c5094bf422264d8411e38078fd0a43878ce284a8e91c3a12f7a"
       ]
+    },
+    {
+      "sourceSha": "688373a0739b32c5b3f09df3a11a132d727ca33e",
+      "sourcePackageVersion": "1.740.3",
+      "intentIds": [
+        "phone-slides-start-first:e5cc1d474b7d979bff15153b1fcdc1b2117da2f141aa5d2ff76da1a783fb8b1b"
+      ]
     }
   ],
   "intents": [
@@ -295988,6 +295995,14 @@
       "summary": "An agent that asks for an iPhone on a Mac with Xcode now gets its own copy of a simulator that is already set up, so it no longer repeats iOS's first-time setup, and no other agent uses it. The copy and everything in it is deleted when the agent's session ends. CodePress App prepares the simulator once in the background, only after an agent has asked for an iPhone, and stops whenever an agent needs the place. A development or scratch copy of the app prepares none. Your own simulators are never copied or deleted. Not available on Linux or Windows.",
       "sourceSha": "b7d52ca5e71fde5207f9a292afaac786323eb232",
       "identity": "private-ready-iphones:c547a3c9fc447c5094bf422264d8411e38078fd0a43878ce284a8e91c3a12f7a"
+    },
+    {
+      "id": "phone-slides-start-first",
+      "digest": "e5cc1d474b7d979bff15153b1fcdc1b2117da2f141aa5d2ff76da1a783fb8b1b",
+      "type": "patch",
+      "summary": "On a phone, or in a narrow window, the page starts sliding sooner when you open or close the sidebar or Build.",
+      "sourceSha": "688373a0739b32c5b3f09df3a11a132d727ca33e",
+      "identity": "phone-slides-start-first:e5cc1d474b7d979bff15153b1fcdc1b2117da2f141aa5d2ff76da1a783fb8b1b"
     }
   ],
   "consumedIntentIds": [
