@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "047a9a129d177384381ce5b30b4857f156c69fea",
-  "highWaterVersion": "1.738.2",
+  "highWaterVersion": "1.738.3",
   "rows": [
     {
       "schemaVersion": 1,
@@ -146472,6 +146472,49 @@
           "runId": "51706601811",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:047a9a129d177384381ce5b30b4857f156c69fea",
+      "kind": "main",
+      "sequence": 3349,
+      "sourceSha": "047a9a129d177384381ce5b30b4857f156c69fea",
+      "sourcePackageVersion": "1.738.2",
+      "version": "1.738.3",
+      "batch": {
+        "intentIds": [
+          "phone-canvas-first-tap:efd2fceff54fa9c639c201688a96b2a5120312586ab586079f190d105f894e0c"
+        ],
+        "notesIntentIds": [
+          "phone-canvas-first-tap:efd2fceff54fa9c639c201688a96b2a5120312586ab586079f190d105f894e0c"
+        ],
+        "throughSourceSha": "047a9a129d177384381ce5b30b4857f156c69fea",
+        "previousThroughSourceSha": "14b1a47094938e0dc277c5b5a650a6f499b766ee",
+        "baselineVersion": "1.738.2",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-25T02:37:32.237Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51710487086",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-26T02:37:17.612Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -296172,7 +296215,8 @@
     "moved-claude-session-trust:dd9cb348d80dc2d5b0c9ec7dae9eb6005612d1d3882e39d4eacdc59b80af6d7c",
     "zoomed-designs-from-pictures-app:46462a953ee424b1908ee8e6a415cbb4c6ba1bd91c7446e5a838c939db26cf56",
     "record-overload-cause:91e41987e60b53984655addf1408171848a964ea7f937b6aaca69edec6cec67b",
-    "agent-finishes-as-you-send:640dd793942d6933154923e837ce1577eaa19012c755273dd399ded550480c16"
+    "agent-finishes-as-you-send:640dd793942d6933154923e837ce1577eaa19012c755273dd399ded550480c16",
+    "phone-canvas-first-tap:efd2fceff54fa9c639c201688a96b2a5120312586ab586079f190d105f894e0c"
   ],
-  "consumedThroughSha": "14b1a47094938e0dc277c5b5a650a6f499b766ee"
+  "consumedThroughSha": "047a9a129d177384381ce5b30b4857f156c69fea"
 }
