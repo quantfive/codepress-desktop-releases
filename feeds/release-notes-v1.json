@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.740.0",
+    "prerelease": true,
+    "published_at": "2026-12-25T11:34:09Z",
+    "body": "See the assets to download this desktop release.\n\nAgents that start a simulator, an emulator or an app build from their shell now go through the same queue as the simulator tools, in any repository. Claude and Codex are given the exact command to run instead. A simulator started this way waits while the machine is at its simulator limit, and shuts down when the agent's tab closes or the agent has been idle for 30 minutes. Simulators you start yourself are left alone. Not available on Windows.\n\nGemini models released after this version run on the Antigravity CLI with their own effort levels and context window, without an app update. Usage now shows costs for Gemini Helium.\n\nCodePress App's window no longer keeps old copies of your tab list in memory after reading them, so memory grows more slowly while many tabs are open.\n\nGlasses: an Orchestrator on your machine can look through your camera only while your phone has that project open. Workers and terminal tabs no longer list the camera tool.\n\n<!-- terminal-release-run: 51776186355 -->\n<!-- terminal-delivery: {\"key\":\"batch:e8bd0a20f36c2cc870c519b1c97e11e3c7cb89cd\",\"sourceSha\":\"e8bd0a20f36c2cc870c519b1c97e11e3c7cb89cd\",\"version\":\"1.740.0\",\"publicationDate\":\"2026-12-25T11:16:01.068Z\",\"releaseId\":\"497248151\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:e8bd0a20f36c2cc870c519b1c97e11e3c7cb89cd\",\"sourceSha\":\"e8bd0a20f36c2cc870c519b1c97e11e3c7cb89cd\",\"version\":\"1.740.0\",\"publicationDate\":\"2026-12-25T11:16:01.068Z\",\"releaseId\":\"497248151\",\"releaseCommitSha\":\"09f5abdb37d0c4621846bbadb083efcf8ab493a2\"} -->"
+  },
+  {
     "tag_name": "v1.739.6",
     "prerelease": true,
     "published_at": "2026-12-25T11:07:07Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-22T23:09:50Z",
     "body": "See the assets to download this desktop release.\n\nA canvas page keeps what a person typed or chose in it. When the page is used again after another one, its text fields, selects, checkboxes, radio buttons and rich text hold what they held, and the page's scripts hear the same events as from typing. A new publish or a Reset starts the page fresh. On a touch layout with a mouse, resting the mouse on another page makes that one live unless someone is typing in a text field.\n\n<!-- terminal-release-run: 51192281944 -->\n<!-- terminal-delivery: {\"key\":\"batch:cc6b7f68c21a46f4029300bcd98a466138b03840\",\"sourceSha\":\"cc6b7f68c21a46f4029300bcd98a466138b03840\",\"version\":\"1.721.7\",\"publicationDate\":\"2026-12-22T22:59:35.326Z\",\"releaseId\":\"493691013\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:cc6b7f68c21a46f4029300bcd98a466138b03840\",\"sourceSha\":\"cc6b7f68c21a46f4029300bcd98a466138b03840\",\"version\":\"1.721.7\",\"publicationDate\":\"2026-12-22T22:59:35.326Z\",\"releaseId\":\"493691013\",\"releaseCommitSha\":\"0d39b82e0132947e4435e8a784ce399408022a5e\"} -->"
-  },
-  {
-    "tag_name": "v1.721.6",
-    "prerelease": true,
-    "published_at": "2026-12-22T22:49:28Z",
-    "body": "See the assets to download this desktop release.\n\nFiles: a link to a line in a file now always scrolls to that line. Before, the file opened with the cursor on the right line, but the view could stop far above it.\n\n<!-- terminal-release-run: 51187728617 -->\n<!-- terminal-delivery: {\"key\":\"batch:0df057bb5dd98a7c3d8c2c7fe1670786c7ead262\",\"sourceSha\":\"0df057bb5dd98a7c3d8c2c7fe1670786c7ead262\",\"version\":\"1.721.6\",\"publicationDate\":\"2026-12-22T22:35:32.473Z\",\"releaseId\":\"493651088\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:0df057bb5dd98a7c3d8c2c7fe1670786c7ead262\",\"sourceSha\":\"0df057bb5dd98a7c3d8c2c7fe1670786c7ead262\",\"version\":\"1.721.6\",\"publicationDate\":\"2026-12-22T22:35:32.473Z\",\"releaseId\":\"493651088\",\"releaseCommitSha\":\"922162e1ba684f9778ea84bc1d4e7522d469f9aa\"} -->"
   }
 ]
