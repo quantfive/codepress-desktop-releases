@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "bb6a3a3db674a302bc3d5dd4599f81ab40e3c7b1",
-  "highWaterVersion": "1.743.0",
+  "highWaterVersion": "1.743.1",
   "rows": [
     {
       "schemaVersion": 1,
@@ -148259,6 +148259,49 @@
           "runId": "51823562685",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:bb6a3a3db674a302bc3d5dd4599f81ab40e3c7b1",
+      "kind": "main",
+      "sequence": 3381,
+      "sourceSha": "bb6a3a3db674a302bc3d5dd4599f81ab40e3c7b1",
+      "sourcePackageVersion": "1.742.6",
+      "version": "1.743.1",
+      "batch": {
+        "intentIds": [
+          "quieter-idle-window:078017bb48dce2cb8ce69a083d9d29068b018be5ea4c09f85cde7a89e4c24869"
+        ],
+        "notesIntentIds": [
+          "quieter-idle-window:078017bb48dce2cb8ce69a083d9d29068b018be5ea4c09f85cde7a89e4c24869"
+        ],
+        "throughSourceSha": "bb6a3a3db674a302bc3d5dd4599f81ab40e3c7b1",
+        "previousThroughSourceSha": "5f64e8d3712a625631c4e4e8c916523f883f087b",
+        "baselineVersion": "1.743.0",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-25T18:04:33.757Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51826200757",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-26T18:04:19.565Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -299455,7 +299498,8 @@
     "agents-use-ready-iphone-copies:5293864f3c56417d181bfaf326371c9a60f3c4e3a4c1de9c2f5ed1db31d2b7d9",
     "github-connect-again-app:0efd10db50c106ffd4a37636686fd8a891fb0c5654c5d3495ada039d7bc22e99",
     "voices-try-again:38ec4ce46084a5c00798a68ce5597df4f120d3e8326ae95945da559d89b3aedc",
-    "unsaved-preview-edits-stay:096ecd4a9ad80a2676084c6e548618b4056aa2f8a23aa9d211df1cf7aadfdd95"
+    "unsaved-preview-edits-stay:096ecd4a9ad80a2676084c6e548618b4056aa2f8a23aa9d211df1cf7aadfdd95",
+    "quieter-idle-window:078017bb48dce2cb8ce69a083d9d29068b018be5ea4c09f85cde7a89e4c24869"
   ],
-  "consumedThroughSha": "5f64e8d3712a625631c4e4e8c916523f883f087b"
+  "consumedThroughSha": "bb6a3a3db674a302bc3d5dd4599f81ab40e3c7b1"
 }
