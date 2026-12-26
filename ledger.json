@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "6295c4c273f0558ee40e61092f2d5e615822ca25",
-  "highWaterVersion": "1.756.9",
+  "highWaterVersion": "1.756.10",
   "rows": [
     {
       "schemaVersion": 1,
@@ -150757,6 +150757,53 @@
             "at": "2026-12-26T22:59:17.939Z"
           }
         ]
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:6295c4c273f0558ee40e61092f2d5e615822ca25",
+      "kind": "main",
+      "sequence": 3426,
+      "sourceSha": "6295c4c273f0558ee40e61092f2d5e615822ca25",
+      "sourcePackageVersion": "1.756.7",
+      "version": "1.756.10",
+      "batch": {
+        "intentIds": [
+          "keep-ui-review-setting:14155b52fbbb7057e2b0224cdec1643870599ebdd85ac3571fa8eb5384b87cd8",
+          "newest-chat-change-wins:b1985d15e36fade417d9a434ce4a876c241479fb74e388cde0555303e4a56177",
+          "pause-log-names-what-filled-it:8337706a0c5d5bac6a3e662505fedf008e41fb46fc0064f6b6df369fcb3c3073"
+        ],
+        "notesIntentIds": [
+          "keep-ui-review-setting:14155b52fbbb7057e2b0224cdec1643870599ebdd85ac3571fa8eb5384b87cd8",
+          "newest-chat-change-wins:b1985d15e36fade417d9a434ce4a876c241479fb74e388cde0555303e4a56177",
+          "pause-log-names-what-filled-it:8337706a0c5d5bac6a3e662505fedf008e41fb46fc0064f6b6df369fcb3c3073"
+        ],
+        "throughSourceSha": "6295c4c273f0558ee40e61092f2d5e615822ca25",
+        "previousThroughSourceSha": "fa9a928e615adbabb7a07023305e90d2d58e3ca0",
+        "baselineVersion": "1.756.9",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-26T23:00:26.497Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "52021682940",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-27T23:00:09.946Z",
+        "dispatch": null,
+        "failures": []
       },
       "linux": {
         "status": "pending",
@@ -304037,7 +304084,10 @@
     "fresh-threads-after-start:35c01e481ee01fae852a93454ba9643f603fb8d7cd2688d876b76ec87b0dad2f",
     "log-slow-requests-terminal:a359ed8c62e94ce480925b0737eeb99a6a9caa9355b02c133b147833bc07d765",
     "name-every-long-pause:2b63bc66896931049eb285eefbcf65ae3a083b12c99fb3708d93836e1449b660",
-    "reconnect-after-service-restart:e13127ce50a5b0795ac7a867b38ce1917439cf7d0895e334a1c307864a509b3f"
+    "reconnect-after-service-restart:e13127ce50a5b0795ac7a867b38ce1917439cf7d0895e334a1c307864a509b3f",
+    "keep-ui-review-setting:14155b52fbbb7057e2b0224cdec1643870599ebdd85ac3571fa8eb5384b87cd8",
+    "newest-chat-change-wins:b1985d15e36fade417d9a434ce4a876c241479fb74e388cde0555303e4a56177",
+    "pause-log-names-what-filled-it:8337706a0c5d5bac6a3e662505fedf008e41fb46fc0064f6b6df369fcb3c3073"
   ],
-  "consumedThroughSha": "fa9a928e615adbabb7a07023305e90d2d58e3ca0"
+  "consumedThroughSha": "6295c4c273f0558ee40e61092f2d5e615822ca25"
 }
