@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "997a89752b5f667b98d18448267400f6508c7bc7",
-  "highWaterVersion": "1.747.0",
+  "highWaterVersion": "1.748.0",
   "rows": [
     {
       "schemaVersion": 1,
@@ -149043,6 +149043,51 @@
             "at": "2026-12-26T03:29:10.785Z"
           }
         ]
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:997a89752b5f667b98d18448267400f6508c7bc7",
+      "kind": "main",
+      "sequence": 3395,
+      "sourceSha": "997a89752b5f667b98d18448267400f6508c7bc7",
+      "sourcePackageVersion": "1.746.4",
+      "version": "1.748.0",
+      "batch": {
+        "intentIds": [
+          "handed-off-chat-lands-once-terminal:12fe47a697015902f69ca25f5833d40ffb4e462c26a9a59d1e8b68104a2e1410",
+          "talk-page-voice-app:93c5d62aeca9c10acde6e8ac10fb1536d2a62d9dd7d3c49309be767fe30f93a5"
+        ],
+        "notesIntentIds": [
+          "handed-off-chat-lands-once-terminal:12fe47a697015902f69ca25f5833d40ffb4e462c26a9a59d1e8b68104a2e1410",
+          "talk-page-voice-app:93c5d62aeca9c10acde6e8ac10fb1536d2a62d9dd7d3c49309be767fe30f93a5"
+        ],
+        "throughSourceSha": "997a89752b5f667b98d18448267400f6508c7bc7",
+        "previousThroughSourceSha": "483033873f318bac60ab84b50af6d14b185cdbd6",
+        "baselineVersion": "1.747.0",
+        "type": "minor"
+      },
+      "publicationDate": "2026-12-26T03:36:18.866Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51891241324",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-27T03:36:04.015Z",
+        "dispatch": null,
+        "failures": []
       },
       "linux": {
         "status": "pending",
@@ -301058,7 +301103,9 @@
     "hidden-designs-no-large-picture:9edf9919578355ed0e645cbdbcf2b064de4d43a3aaade6b2a8bcd0480aeb415c",
     "glasses-name-a-moment:6532a8d9b21ba54d41eba21477b4d8b1a299e4c497d49a91c8dd0fec6f4c249a",
     "chat-handoff-from-saved-copy:44718cca9f46abd53c0f9c6ba52baf679ef7dd50a0b665e37698b1f3db6eda58",
-    "account-switch-order:405cf486d03819ca45af8115ed07f7632bacaa83539da9f8456b62e2b4109ea1"
+    "account-switch-order:405cf486d03819ca45af8115ed07f7632bacaa83539da9f8456b62e2b4109ea1",
+    "handed-off-chat-lands-once-terminal:12fe47a697015902f69ca25f5833d40ffb4e462c26a9a59d1e8b68104a2e1410",
+    "talk-page-voice-app:93c5d62aeca9c10acde6e8ac10fb1536d2a62d9dd7d3c49309be767fe30f93a5"
   ],
-  "consumedThroughSha": "483033873f318bac60ab84b50af6d14b185cdbd6"
+  "consumedThroughSha": "997a89752b5f667b98d18448267400f6508c7bc7"
 }
