@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "6a993e5db4e1b9838f087e666fb893e869625da8",
+  "cursorSha": "fe695beca76286fb1392871c3bd08c36393139e8",
   "highWaterVersion": "1.749.2",
   "rows": [
     {
@@ -277104,6 +277104,18 @@
       "sourceSha": "6a993e5db4e1b9838f087e666fb893e869625da8",
       "sourcePackageVersion": "1.749.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "14f5aa562e1ff542a6c6aa301e51991339243300",
+      "sourcePackageVersion": "1.749.1",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "fe695beca76286fb1392871c3bd08c36393139e8",
+      "sourcePackageVersion": "1.749.1",
+      "intentIds": [
+        "app-stays-in-the-app-terminal:18d9c8c315150b20b49212501000f968930cfde52d86365eeed0f34dcb67c7f4"
+      ]
     }
   ],
   "intents": [
@@ -298674,6 +298686,14 @@
       "summary": "Settings: buttons, cards and dialogs show the theme's border instead of a black or white outline, and Machines' Auto order has readable buttons. The same outlines are fixed in Apps, Evals, Interactions and the Share, two-factor and handoff dialogs, and the Start preview dialog is readable in light themes. In dark themes the page behind a dialog dims instead of turning grey. Integration cards and the Audit log now fit the Settings window, and Reauthorize, Remove and Delete account have readable labels in light and dark themes.",
       "sourceSha": "ad75b43a3d221da359aa5ad29efca152a5e34ba2",
       "identity": "shared-pages-colors-and-borders:6c5ee546bba95596978b8c79943beb69d12d1ba2104910aca4e00e401ce9d408"
+    },
+    {
+      "id": "app-stays-in-the-app-terminal",
+      "digest": "18d9c8c315150b20b49212501000f968930cfde52d86365eeed0f34dcb67c7f4",
+      "type": "patch",
+      "summary": "Three buttons that used to send you to the website now keep you in the app. Preferences → Notifications shows your push and event switches and your registered devices. A chat a teammate shared with you opens as a chat in the app. Ask an agent in search starts a chat right there with what you typed.",
+      "sourceSha": "fe695beca76286fb1392871c3bd08c36393139e8",
+      "identity": "app-stays-in-the-app-terminal:18d9c8c315150b20b49212501000f968930cfde52d86365eeed0f34dcb67c7f4"
     }
   ],
   "consumedIntentIds": [
