@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "fa9a928e615adbabb7a07023305e90d2d58e3ca0",
-  "highWaterVersion": "1.756.8",
+  "highWaterVersion": "1.756.9",
   "rows": [
     {
       "schemaVersion": 1,
@@ -150703,6 +150703,51 @@
             "at": "2026-12-26T22:33:16.641Z"
           }
         ]
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:fa9a928e615adbabb7a07023305e90d2d58e3ca0",
+      "kind": "main",
+      "sequence": 3425,
+      "sourceSha": "fa9a928e615adbabb7a07023305e90d2d58e3ca0",
+      "sourcePackageVersion": "1.756.7",
+      "version": "1.756.9",
+      "batch": {
+        "intentIds": [
+          "name-every-long-pause:2b63bc66896931049eb285eefbcf65ae3a083b12c99fb3708d93836e1449b660",
+          "reconnect-after-service-restart:e13127ce50a5b0795ac7a867b38ce1917439cf7d0895e334a1c307864a509b3f"
+        ],
+        "notesIntentIds": [
+          "name-every-long-pause:2b63bc66896931049eb285eefbcf65ae3a083b12c99fb3708d93836e1449b660",
+          "reconnect-after-service-restart:e13127ce50a5b0795ac7a867b38ce1917439cf7d0895e334a1c307864a509b3f"
+        ],
+        "throughSourceSha": "fa9a928e615adbabb7a07023305e90d2d58e3ca0",
+        "previousThroughSourceSha": "0a709c619af87e3862d70dcf5959e0b7df056acd",
+        "baselineVersion": "1.756.8",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-26T22:35:41.548Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "52018947649",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-27T22:35:26.502Z",
+        "dispatch": null,
+        "failures": []
       },
       "linux": {
         "status": "pending",
@@ -303916,7 +303961,9 @@
     "shimmers-stay-in-step:ef55ff790e9508db7ab8ec8c91baebfd7fabcdb433fdbd859bd51f839e2b89ad",
     "closed-menu-less-graphics-app:b830b84ef14c1a9ec715399974cd4bd3c36927d23a2428b80ae470885e613dad",
     "fresh-threads-after-start:35c01e481ee01fae852a93454ba9643f603fb8d7cd2688d876b76ec87b0dad2f",
-    "log-slow-requests-terminal:a359ed8c62e94ce480925b0737eeb99a6a9caa9355b02c133b147833bc07d765"
+    "log-slow-requests-terminal:a359ed8c62e94ce480925b0737eeb99a6a9caa9355b02c133b147833bc07d765",
+    "name-every-long-pause:2b63bc66896931049eb285eefbcf65ae3a083b12c99fb3708d93836e1449b660",
+    "reconnect-after-service-restart:e13127ce50a5b0795ac7a867b38ce1917439cf7d0895e334a1c307864a509b3f"
   ],
-  "consumedThroughSha": "0a709c619af87e3862d70dcf5959e0b7df056acd"
+  "consumedThroughSha": "fa9a928e615adbabb7a07023305e90d2d58e3ca0"
 }
