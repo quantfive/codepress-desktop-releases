@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "70951d1b6a5d5b6978aa5b3a419d062e56c6b3cf",
+  "cursorSha": "71391a3581f3ebbdf7d586d869d798f0bc394dd8",
   "highWaterVersion": "1.750.1",
   "rows": [
     {
@@ -277569,6 +277569,13 @@
       "sourceSha": "70951d1b6a5d5b6978aa5b3a419d062e56c6b3cf",
       "sourcePackageVersion": "1.750.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "71391a3581f3ebbdf7d586d869d798f0bc394dd8",
+      "sourcePackageVersion": "1.750.1",
+      "intentIds": [
+        "kimi-every-agent-follows:8e5c485ef377969dc44a3a93f837b39bb037b56f4f94d87823a85aa8977de14a"
+      ]
     }
   ],
   "intents": [
@@ -299179,6 +299186,14 @@
       "summary": "When a plan has screens in several parts of a product, the Orchestrator puts them in sections, one per part. Its canvas shows each part's Today and After together, also in the shared link, and a page you moved stays where you put it.",
       "sourceSha": "a658db19783bfcb5bc83255e2b75a84735204cbc",
       "identity": "plan-sections-orchestrator:e9a3233aa14c10443c8688f57ddb57b060ffebdcabf479b74c69868b82fc8de4"
+    },
+    {
+      "id": "kimi-every-agent-follows",
+      "digest": "8e5c485ef377969dc44a3a93f837b39bb037b56f4f94d87823a85aa8977de14a",
+      "type": "minor",
+      "summary": "With automatic switching on for Kimi, every Kimi agent on this machine now carries on when an account runs out. CodePress App moves the machine to the next account once, and the worker that hit the limit, the other Kimi workers and the Orchestrator's own turn all continue there. The Orchestrator keeps its conversation, and its thread names the account it moved to, whose it is and when it resets. If a new account's sign-in doesn't work, the next one is tried. Automatic switching for Kimi stays off until you turn it on.",
+      "sourceSha": "71391a3581f3ebbdf7d586d869d798f0bc394dd8",
+      "identity": "kimi-every-agent-follows:8e5c485ef377969dc44a3a93f837b39bb037b56f4f94d87823a85aa8977de14a"
     }
   ],
   "consumedIntentIds": [
