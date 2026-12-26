@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "1e044b1d5ab81fe8b11d7a29b873eeb94c28b789",
+  "cursorSha": "d9116777a405e384b994755661d98b004270898f",
   "highWaterVersion": "1.752.1",
   "rows": [
     {
@@ -277915,6 +277915,13 @@
       "sourceSha": "1e044b1d5ab81fe8b11d7a29b873eeb94c28b789",
       "sourcePackageVersion": "1.752.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "d9116777a405e384b994755661d98b004270898f",
+      "sourcePackageVersion": "1.752.1",
+      "intentIds": [
+        "stored-muse-on-machines:09875df92caf38f8f40c2fb7cb97faf382f14dded5636cc88764b2180226faf1"
+      ]
     }
   ],
   "intents": [
@@ -299573,6 +299580,14 @@
       "summary": "Settings: a link to another organization's page, such as Open on a connected workspace, now closes Settings and shows that page instead of loading it out of sight.",
       "sourceSha": "0b374a7b48462b7a95821ff9c770b7c0ad95c36f",
       "identity": "settings-link-to-another-organization:3cb895212c03f36b84e99d1b6067a2f0bb4198bbfd77c246b48b358ba59ed077"
+    },
+    {
+      "id": "stored-muse-on-machines",
+      "digest": "09875df92caf38f8f40c2fb7cb97faf382f14dded5636cc88764b2180226faf1",
+      "type": "minor",
+      "summary": "Run Muse on your machine with a Personal or Team Muse account kept on CodePress. In Settings, under Accounts, choose one for this machine, another machine or all of them, or ask an agent to. The machine gets the account's key and never the sign-in itself, and your own Muse login comes back when you stop using it. If that account is already signed in on the machine, its card says so instead of offering the choice. Not available on Windows, or where Muse keeps its login in the macOS Keychain. The panel that shows Muse or Grok conversations restarting, and the notice that your Muse login changed, are now readable in the dark theme. A Muse or Grok account you choose for a machine is now tried again when CodePress can't hand it over at first.",
+      "sourceSha": "d9116777a405e384b994755661d98b004270898f",
+      "identity": "stored-muse-on-machines:09875df92caf38f8f40c2fb7cb97faf382f14dded5636cc88764b2180226faf1"
     }
   ],
   "consumedIntentIds": [
