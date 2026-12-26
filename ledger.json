@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "3f0aece253f2e6eaad2928a55ea66931522fdc9d",
+  "cursorSha": "fc965980b0c6bcebe72897365a3e042a6f525bcf",
   "highWaterVersion": "1.746.4",
   "rows": [
     {
@@ -276657,6 +276657,13 @@
       "sourceSha": "3f0aece253f2e6eaad2928a55ea66931522fdc9d",
       "sourcePackageVersion": "1.746.4",
       "intentIds": []
+    },
+    {
+      "sourceSha": "fc965980b0c6bcebe72897365a3e042a6f525bcf",
+      "sourcePackageVersion": "1.746.4",
+      "intentIds": [
+        "chat-handoff-from-saved-copy:44718cca9f46abd53c0f9c6ba52baf679ef7dd50a0b665e37698b1f3db6eda58"
+      ]
     }
   ],
   "intents": [
@@ -298171,6 +298178,14 @@
       "summary": "Glasses: when the agent on your machine takes a closer look at something you showed it, it gets that same moment, however long it thought in between.",
       "sourceSha": "208bf7e378c2431dca3178ba2d828f381ed68334",
       "identity": "glasses-name-a-moment:6532a8d9b21ba54d41eba21477b4d8b1a299e4c497d49a91c8dd0fec6f4c249a"
+    },
+    {
+      "id": "chat-handoff-from-saved-copy",
+      "digest": "44718cca9f46abd53c0f9c6ba52baf679ef7dd50a0b665e37698b1f3db6eda58",
+      "type": "patch",
+      "summary": "Hand off works again for a plain Claude cloud chat: it opens on your machine with the conversation it had in the cloud. It brings the newest code along, also when you hand it off while it is working. When the cloud hasn't saved the latest messages or code yet, Hand off says so, and nothing moves.",
+      "sourceSha": "fc965980b0c6bcebe72897365a3e042a6f525bcf",
+      "identity": "chat-handoff-from-saved-copy:44718cca9f46abd53c0f9c6ba52baf679ef7dd50a0b665e37698b1f3db6eda58"
     }
   ],
   "consumedIntentIds": [
