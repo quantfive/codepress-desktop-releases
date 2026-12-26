@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "269cf9ff44a514f722d4e703ab9e810bbbe7e732",
-  "highWaterVersion": "1.749.2",
+  "highWaterVersion": "1.749.3",
   "rows": [
     {
       "schemaVersion": 1,
@@ -149262,6 +149262,49 @@
             "at": "2026-12-26T05:13:06.752Z"
           }
         ]
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:269cf9ff44a514f722d4e703ab9e810bbbe7e732",
+      "kind": "main",
+      "sequence": 3399,
+      "sourceSha": "269cf9ff44a514f722d4e703ab9e810bbbe7e732",
+      "sourcePackageVersion": "1.749.1",
+      "version": "1.749.3",
+      "batch": {
+        "intentIds": [
+          "app-stays-in-the-app-terminal:18d9c8c315150b20b49212501000f968930cfde52d86365eeed0f34dcb67c7f4"
+        ],
+        "notesIntentIds": [
+          "app-stays-in-the-app-terminal:18d9c8c315150b20b49212501000f968930cfde52d86365eeed0f34dcb67c7f4"
+        ],
+        "throughSourceSha": "269cf9ff44a514f722d4e703ab9e810bbbe7e732",
+        "previousThroughSourceSha": "ad75b43a3d221da359aa5ad29efca152a5e34ba2",
+        "baselineVersion": "1.749.2",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-26T05:16:07.974Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51901615638",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-27T05:15:51.994Z",
+        "dispatch": null,
+        "failures": []
       },
       "linux": {
         "status": "pending",
@@ -301412,7 +301455,8 @@
     "talk-page-voice-app:93c5d62aeca9c10acde6e8ac10fb1536d2a62d9dd7d3c49309be767fe30f93a5",
     "team-grok-on-machines:c1f0055a4e566cff376312d5e729d041e22e422e1445736d3ff21d0793318c2d",
     "linked-accounts-app-email-native:a5666719057805e34310637d8e42733fe56c21c8cdff775c79343beb7d88290a",
-    "shared-pages-colors-and-borders:6c5ee546bba95596978b8c79943beb69d12d1ba2104910aca4e00e401ce9d408"
+    "shared-pages-colors-and-borders:6c5ee546bba95596978b8c79943beb69d12d1ba2104910aca4e00e401ce9d408",
+    "app-stays-in-the-app-terminal:18d9c8c315150b20b49212501000f968930cfde52d86365eeed0f34dcb67c7f4"
   ],
-  "consumedThroughSha": "ad75b43a3d221da359aa5ad29efca152a5e34ba2"
+  "consumedThroughSha": "269cf9ff44a514f722d4e703ab9e810bbbe7e732"
 }
