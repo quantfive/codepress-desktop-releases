@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "95cfb049cf4491bef9121f8209322869891cb32d",
-  "highWaterVersion": "1.755.3",
+  "highWaterVersion": "1.756.0",
   "rows": [
     {
       "schemaVersion": 1,
@@ -150192,6 +150192,51 @@
           "runId": "51991175583",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:95cfb049cf4491bef9121f8209322869891cb32d",
+      "kind": "main",
+      "sequence": 3416,
+      "sourceSha": "95cfb049cf4491bef9121f8209322869891cb32d",
+      "sourcePackageVersion": "1.755.2",
+      "version": "1.756.0",
+      "batch": {
+        "intentIds": [
+          "project-move-keeps-placed-pages:90fef9ebc64dc31aa66a04142d80195223019e6b427688beb56d7005174ba17b",
+          "pool-docker-tools:5020396ad7c0d30b29208b0a4e7476f90d3f8acd6086aa7dd38544c38aa1dda8"
+        ],
+        "notesIntentIds": [
+          "project-move-keeps-placed-pages:90fef9ebc64dc31aa66a04142d80195223019e6b427688beb56d7005174ba17b",
+          "pool-docker-tools:5020396ad7c0d30b29208b0a4e7476f90d3f8acd6086aa7dd38544c38aa1dda8"
+        ],
+        "throughSourceSha": "95cfb049cf4491bef9121f8209322869891cb32d",
+        "previousThroughSourceSha": "fb9310d70aa9c3ebe6b1223f6ce8ef8cecb3afbf",
+        "baselineVersion": "1.755.3",
+        "type": "minor"
+      },
+      "publicationDate": "2026-12-26T19:01:37.026Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51993734806",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-27T19:01:20.813Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -303057,7 +303102,9 @@
     "grok-switches-at-a-limit:130ce041004789c737baefc2133ec84cd390348666da305abf22162429350d13",
     "refused-message-stays-in-chat:529dc3a3249c2ff5925e1d969060f74f1b4b95c016d5fdde5052c2f40d55436f",
     "moved-worker-carries-on:e3a2e8a926b9f932c8e857b200e1e7e9ca8992d107016fcf5ff25b615bfdd412",
-    "scrolled-tab-rows-stay-put:0f5646555724c179bb3ef499c1dbb504d14fdc987a2a1833e7e05ea418ba163c"
+    "scrolled-tab-rows-stay-put:0f5646555724c179bb3ef499c1dbb504d14fdc987a2a1833e7e05ea418ba163c",
+    "project-move-keeps-placed-pages:90fef9ebc64dc31aa66a04142d80195223019e6b427688beb56d7005174ba17b",
+    "pool-docker-tools:5020396ad7c0d30b29208b0a4e7476f90d3f8acd6086aa7dd38544c38aa1dda8"
   ],
-  "consumedThroughSha": "fb9310d70aa9c3ebe6b1223f6ce8ef8cecb3afbf"
+  "consumedThroughSha": "95cfb049cf4491bef9121f8209322869891cb32d"
 }
