@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.746.5",
+    "prerelease": true,
+    "published_at": "2026-12-26T02:53:03Z",
+    "body": "See the assets to download this desktop release.\n\nHand off works again for a plain Claude cloud chat: it opens on your machine with the conversation it had in the cloud. It brings the newest code along, also when you hand it off while it is working. When the cloud hasn't saved the latest messages or code yet, Hand off says so, and nothing moves.\n\n<!-- terminal-release-run: 51885313874 -->\n<!-- terminal-delivery: {\"key\":\"batch:fc965980b0c6bcebe72897365a3e042a6f525bcf\",\"sourceSha\":\"fc965980b0c6bcebe72897365a3e042a6f525bcf\",\"version\":\"1.746.5\",\"publicationDate\":\"2026-12-26T02:41:28.263Z\",\"releaseId\":\"497969373\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:fc965980b0c6bcebe72897365a3e042a6f525bcf\",\"sourceSha\":\"fc965980b0c6bcebe72897365a3e042a6f525bcf\",\"version\":\"1.746.5\",\"publicationDate\":\"2026-12-26T02:41:28.263Z\",\"releaseId\":\"497969373\",\"releaseCommitSha\":\"4758b41134b3a89dc7ff7f9e459b586c748fe5d6\"} -->"
+  },
+  {
     "tag_name": "v1.746.4",
     "prerelease": false,
     "published_at": "2026-12-26T01:59:55Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-23T21:12:19Z",
     "body": "See the assets to download this desktop release.\n\nReclaim finished workers' temp folders while the project session remains open, clean up project temp folders when a project is deleted, attribute kept temp folders to their project in Settings → Storage, and stop repeated retry loops on root-owned Docker bind-mount files and worktree path conflicts.\n\nReclaim unused managed CLI runtime versions, oversized disposable browser caches, dead broker generations, excess daemon runtime generations, and large finished agy dump folders during automatic storage cleanup, and report their disk usage in storage metrics. Automatic background pruning for managed CLI runtime versions, browser caches, broker generations, and daemon generations is not available on Windows (disk usage reporting works on macOS, Linux, and Windows).\n\nA Claude Orchestrator that moves to another machine, or reopens after an app restart, within an hour of its last turn now gets the same instructions as before, so its prompt cache is kept. When a move does change them, the project thread says so.\n\n<!-- terminal-release-run: 51437045084 -->\n<!-- terminal-delivery: {\"key\":\"batch:f64d65f2e9d80efd856c3c1084185eff306d1173\",\"sourceSha\":\"f64d65f2e9d80efd856c3c1084185eff306d1173\",\"version\":\"1.730.2\",\"publicationDate\":\"2026-12-23T21:01:45.982Z\",\"releaseId\":\"495230137\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:f64d65f2e9d80efd856c3c1084185eff306d1173\",\"sourceSha\":\"f64d65f2e9d80efd856c3c1084185eff306d1173\",\"version\":\"1.730.2\",\"publicationDate\":\"2026-12-23T21:01:45.982Z\",\"releaseId\":\"495230137\",\"releaseCommitSha\":\"a713da125704cfe424d8a75a079cf0980644cea6\"} -->"
-  },
-  {
-    "tag_name": "v1.730.1",
-    "prerelease": true,
-    "published_at": "2026-12-23T20:43:41Z",
-    "body": "See the assets to download this desktop release.\n\nOn Linux, a teammate's sessions no longer leave a keyring and a D-Bus process running each time a tool such as `gh` looks for a saved login. Your own sessions get the same fix on a machine with no D-Bus session, no display and no saved keyring.\n\nBound CodePress App's Node daemon and Orchestrator host memory with V8 old-space caps, Linux malloc arena caps, and active memory-pressure GC; bound SQLite connection page/temp memory; release idle unviewed agent screen models; and fix unbounded cache/state leaks in TypeScript `.d.ts` resolution, render diagnostics, ephemeral PostgreSQL pools, and cloud chat UI state.\n\n<!-- terminal-release-run: 51431443213 -->\n<!-- terminal-delivery: {\"key\":\"batch:c9b03d52b2941ee569b0d197fd90321e71a1624c\",\"sourceSha\":\"c9b03d52b2941ee569b0d197fd90321e71a1624c\",\"version\":\"1.730.1\",\"publicationDate\":\"2026-12-23T20:32:29.184Z\",\"releaseId\":\"495198286\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:c9b03d52b2941ee569b0d197fd90321e71a1624c\",\"sourceSha\":\"c9b03d52b2941ee569b0d197fd90321e71a1624c\",\"version\":\"1.730.1\",\"publicationDate\":\"2026-12-23T20:32:29.184Z\",\"releaseId\":\"495198286\",\"releaseCommitSha\":\"7c9894c5165996beac25a3c1f446243db352890f\"} -->"
   }
 ]
