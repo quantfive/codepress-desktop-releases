@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "fb9310d70aa9c3ebe6b1223f6ce8ef8cecb3afbf",
+  "cursorSha": "4f9558ac06b66dcd7c6d58b0f17e8b230da3a79d",
   "highWaterVersion": "1.755.3",
   "rows": [
     {
@@ -278573,6 +278573,13 @@
       "intentIds": [
         "scrolled-tab-rows-stay-put:0f5646555724c179bb3ef499c1dbb504d14fdc987a2a1833e7e05ea418ba163c"
       ]
+    },
+    {
+      "sourceSha": "4f9558ac06b66dcd7c6d58b0f17e8b230da3a79d",
+      "sourcePackageVersion": "1.755.2",
+      "intentIds": [
+        "project-move-keeps-placed-pages:90fef9ebc64dc31aa66a04142d80195223019e6b427688beb56d7005174ba17b"
+      ]
     }
   ],
   "intents": [
@@ -300295,6 +300302,14 @@
       "summary": "A row of filters or tabs that you scroll sideways right after it opens now stays where you put it, unless its tabs change size.",
       "sourceSha": "fb9310d70aa9c3ebe6b1223f6ce8ef8cecb3afbf",
       "identity": "scrolled-tab-rows-stay-put:0f5646555724c179bb3ef499c1dbb504d14fdc987a2a1833e7e05ea418ba163c"
+    },
+    {
+      "id": "project-move-keeps-placed-pages",
+      "digest": "90fef9ebc64dc31aa66a04142d80195223019e6b427688beb56d7005174ba17b",
+      "type": "patch",
+      "summary": "A plan page you dragged stays where you put it when its project moves to another machine or to the cloud. When the other machine's CodePress App is too old to take the project, the message now says to update it there.",
+      "sourceSha": "4f9558ac06b66dcd7c6d58b0f17e8b230da3a79d",
+      "identity": "project-move-keeps-placed-pages:90fef9ebc64dc31aa66a04142d80195223019e6b427688beb56d7005174ba17b"
     }
   ],
   "consumedIntentIds": [
