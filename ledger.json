@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "cd6b872035d4e9c167f33f2ae9411c3a76193462",
+  "cursorSha": "01a81ef706931cbdb3ecc755e99aa741234b5e38",
   "highWaterVersion": "1.754.1",
   "rows": [
     {
@@ -278268,6 +278268,13 @@
       "sourceSha": "cd6b872035d4e9c167f33f2ae9411c3a76193462",
       "sourcePackageVersion": "1.754.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "01a81ef706931cbdb3ecc755e99aa741234b5e38",
+      "sourcePackageVersion": "1.754.1",
+      "intentIds": [
+        "grok-switches-at-a-limit:130ce041004789c737baefc2133ec84cd390348666da305abf22162429350d13"
+      ]
     }
   ],
   "intents": [
@@ -299958,6 +299965,14 @@
       "summary": "Click a design on the canvas and go straight on: with a mouse, a design that is not interactive yet becomes so as soon as its page looks finished, without waiting for the rest of it to load. A design you clicked and typed in no longer keeps a dark frame around it.",
       "sourceSha": "8d9ec1a1c63f0e3f1c23927e999cd7744bb13b0f",
       "identity": "plan-canvas-first-input:3915e16a409a098db0e8d0c00e963410cc5a87fb07285b5c4267c8a1cca29347"
+    },
+    {
+      "id": "grok-switches-at-a-limit",
+      "digest": "130ce041004789c737baefc2133ec84cd390348666da305abf22162429350d13",
+      "type": "minor",
+      "summary": "When a Grok account reaches its usage limit, CodePress App now moves this machine to another of your Grok accounts, or a Team one, and the worker or Orchestrator carries on there. It is on by default; turn it off in Agents → Accounts → Usage limits, where xAI's terms on switching are shown.",
+      "sourceSha": "01a81ef706931cbdb3ecc755e99aa741234b5e38",
+      "identity": "grok-switches-at-a-limit:130ce041004789c737baefc2133ec84cd390348666da305abf22162429350d13"
     }
   ],
   "consumedIntentIds": [
