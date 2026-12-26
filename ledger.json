@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "06dccf0d57aca9aac545bd50e512ce1e6905cfd6",
+  "cursorSha": "39c599b601164ce4efef67f6df4299ed0ff0c14e",
   "highWaterVersion": "1.753.1",
   "rows": [
     {
@@ -278064,6 +278064,13 @@
       "sourceSha": "06dccf0d57aca9aac545bd50e512ce1e6905cfd6",
       "sourcePackageVersion": "1.753.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "39c599b601164ce4efef67f6df4299ed0ff0c14e",
+      "sourcePackageVersion": "1.753.1",
+      "intentIds": [
+        "gemini-switches-at-limit:f249bb5e2e76e780aa88d15d36eb68f27ac7cd3d3b241b91d618ebd53b85efb5"
+      ]
     }
   ],
   "intents": [
@@ -299738,6 +299745,14 @@
       "summary": "A cloud chat message that took more than a minute to be confirmed no longer keeps its \"Couldn't confirm this message\" notice once it has arrived.",
       "sourceSha": "8c4e978aee972ba327b00543771bc54b6d1d6aef",
       "identity": "late-confirmation-clears-notice:f5c6614f5dcdc11b902a35dde6aff5526c8ecb616c1b89577f384fce026a13fc"
+    },
+    {
+      "id": "gemini-switches-at-limit",
+      "digest": "f249bb5e2e76e780aa88d15d36eb68f27ac7cd3d3b241b91d618ebd53b85efb5",
+      "type": "minor",
+      "summary": "When a Google account runs out of Gemini quota, CodePress App now moves this machine to another of your Google accounts, and the worker or Orchestrator carries on its conversation there. It is on by default; turn it off under Agent accounts → Usage limits. Agents on an API key never move. Not available on Windows, where an agent waits for its limit to reset as before. With \"Relaunch workers on the new account\" off, Kimi and Gemini agents no longer switch accounts, and \"Resume when the limit resets\" alone decides whether they run again after the reset.",
+      "sourceSha": "39c599b601164ce4efef67f6df4299ed0ff0c14e",
+      "identity": "gemini-switches-at-limit:f249bb5e2e76e780aa88d15d36eb68f27ac7cd3d3b241b91d618ebd53b85efb5"
     }
   ],
   "consumedIntentIds": [
