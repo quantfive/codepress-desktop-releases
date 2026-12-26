@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.749.5",
+    "prerelease": true,
+    "published_at": "2026-12-26T06:16:40Z",
+    "body": "See the assets to download this desktop release.\n\nSettings → Billing & usage → Capacity is now drawn by CodePress App instead of an embedded web page, and fits the Settings window. A first reservation's checkout opens in your browser, and the page shows the reservation confirming when you come back.\n\n<!-- terminal-release-run: 51906770410 -->\n<!-- terminal-delivery: {\"key\":\"batch:88185a7581feb893da4fc990c8931a87126fe8d0\",\"sourceSha\":\"88185a7581feb893da4fc990c8931a87126fe8d0\",\"version\":\"1.749.5\",\"publicationDate\":\"2026-12-26T06:05:56.316Z\",\"releaseId\":\"498103279\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:88185a7581feb893da4fc990c8931a87126fe8d0\",\"sourceSha\":\"88185a7581feb893da4fc990c8931a87126fe8d0\",\"version\":\"1.749.5\",\"publicationDate\":\"2026-12-26T06:05:56.316Z\",\"releaseId\":\"498103279\",\"releaseCommitSha\":\"c0d694746a660c95d51e385295c3931fb75b3204\"} -->"
+  },
+  {
     "tag_name": "v1.749.4",
     "prerelease": true,
     "published_at": "2026-12-26T05:51:41Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-24T00:20:19Z",
     "body": "See the assets to download this desktop release.\n\nSettings: where your organization has custom steps on, Agents → Orchestrator lists your workflows and opens each one to edit. Change its steps, who does them, when it asks you and which skills and models it uses, then save. Describe how you work to get a first draft, or start from Software or a blank one, and ask for a change in your own words. You can duplicate a workflow, delete it, or make it the default for new projects. The project menu links here with New workflow and Edit workflows.\n\n<!-- terminal-release-run: 51470059102 -->\n<!-- terminal-delivery: {\"key\":\"batch:f8eed5ff8cd4381f0655b989907e1c7d0d67cfe1\",\"sourceSha\":\"f8eed5ff8cd4381f0655b989907e1c7d0d67cfe1\",\"version\":\"1.732.0\",\"publicationDate\":\"2026-12-24T00:09:11.748Z\",\"releaseId\":\"495411931\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:f8eed5ff8cd4381f0655b989907e1c7d0d67cfe1\",\"sourceSha\":\"f8eed5ff8cd4381f0655b989907e1c7d0d67cfe1\",\"version\":\"1.732.0\",\"publicationDate\":\"2026-12-24T00:09:11.748Z\",\"releaseId\":\"495411931\",\"releaseCommitSha\":\"1ba9d3c470df2fefff3f5d81bb391c5a34dd0787\"} -->"
-  },
-  {
-    "tag_name": "v1.731.1",
-    "prerelease": false,
-    "published_at": "2026-12-23T23:48:19Z",
-    "body": "See the assets to download this desktop release.\n\nReclaim old stopped CodePress-owned Docker containers (`docker rm -v`, freeing their attached anonymous volumes) inside the Docker storage janitor target, respecting `maxAgeDays`, `lowDisk` 24-hour grace, oldest-first ordering before the per-run cap, and active Docker builds or deploys, and surface unowned dangling anonymous 64-character hex Docker volumes in Kept as manual-only (`docker volume prune`).\n\nAdd one-click \"Remove all unused…\" bulk removal (with inline confirmation, live safety re-checks, and MCP parity via `remove_unused_terminal_storage_kept`) and root-owned `sudo rm -rf` copy buttons to Settings → Storage → Kept, and replace the opaque runtime row in Settings → Storage with per-category CodePress App data rows including an inline \"Clear cache\" action (`clear_terminal_browser_cache`).\n\n<!-- terminal-release-run: 51464718020 -->\n<!-- terminal-delivery: {\"key\":\"batch:ee2c43abf8013578256048ad90ab79e81a771a78\",\"sourceSha\":\"ee2c43abf8013578256048ad90ab79e81a771a78\",\"version\":\"1.731.1\",\"publicationDate\":\"2026-12-23T23:35:35.899Z\",\"releaseId\":\"495385043\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:ee2c43abf8013578256048ad90ab79e81a771a78\",\"sourceSha\":\"ee2c43abf8013578256048ad90ab79e81a771a78\",\"version\":\"1.731.1\",\"publicationDate\":\"2026-12-23T23:35:35.899Z\",\"releaseId\":\"495385043\",\"releaseCommitSha\":\"5b66ece7b7abc4bf29506b41032eda0c1fd96bd6\"} -->"
   }
 ]
