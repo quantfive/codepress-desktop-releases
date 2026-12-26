@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.755.1",
+    "prerelease": true,
+    "published_at": "2026-12-26T17:42:23Z",
+    "body": "See the assets to download this desktop release.\n\nA message that is refused in an open chat now stays there, marked \"Not sent\" with the reason. Send again sends it with its files, and Remove takes it away. It is still there after a reload, and anything you typed since is left alone.\n\n<!-- terminal-release-run: 51982986972 -->\n<!-- terminal-delivery: {\"key\":\"batch:2824c782c4565df9ce6d12328ca7dd4e0c95d581\",\"sourceSha\":\"2824c782c4565df9ce6d12328ca7dd4e0c95d581\",\"version\":\"1.755.1\",\"publicationDate\":\"2026-12-26T17:32:35.492Z\",\"releaseId\":\"498679635\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:2824c782c4565df9ce6d12328ca7dd4e0c95d581\",\"sourceSha\":\"2824c782c4565df9ce6d12328ca7dd4e0c95d581\",\"version\":\"1.755.1\",\"publicationDate\":\"2026-12-26T17:32:35.492Z\",\"releaseId\":\"498679635\",\"releaseCommitSha\":\"241d3d283b3d3bc258dc47c67e1232855cd5f56a\"} -->"
+  },
+  {
     "tag_name": "v1.755.0",
     "prerelease": true,
     "published_at": "2026-12-26T17:16:39Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-24T08:36:12Z",
     "body": "See the assets to download this desktop release.\n\nOpening a machine in a browser now lets you sign in there. GitHub, Google and Apple open in the same tab instead of answering \"Server not ready\", and signing in through CodePress keeps your account when machine rules are on. In another machine's window, a Sign in with CodePress button replaces the provider buttons that couldn't finish there, and email sign-in stays.\n\nCodePress App uses much less of your computer while agents work. Before and after every tool call, an agent now starts one small process for the app instead of dozens. The first Codex tab you open after updating asks you once to review the changed hooks.\n\nOn a Mac, agents moved to the slow cores while it was busy or hot always come back, even after CodePress App restarts, updates or crashes.\n\n<!-- terminal-release-run: 51544420573 -->\n<!-- terminal-delivery: {\"key\":\"batch:b663939a26e1a0c78b3d62d77e78c6d692866d68\",\"sourceSha\":\"b663939a26e1a0c78b3d62d77e78c6d692866d68\",\"version\":\"1.733.1\",\"publicationDate\":\"2026-12-24T08:22:38.485Z\",\"releaseId\":\"495824496\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:b663939a26e1a0c78b3d62d77e78c6d692866d68\",\"sourceSha\":\"b663939a26e1a0c78b3d62d77e78c6d692866d68\",\"version\":\"1.733.1\",\"publicationDate\":\"2026-12-24T08:22:38.485Z\",\"releaseId\":\"495824496\",\"releaseCommitSha\":\"cdefbe332f360ee37d3687c070dde93d66bc5c2a\"} -->"
-  },
-  {
-    "tag_name": "v1.733.0",
-    "prerelease": true,
-    "published_at": "2026-12-24T08:12:43Z",
-    "body": "See the assets to download this desktop release.\n\nThe ⋯ menu on an Orchestrator thread now has Find in thread. On the website and phone, where threads had no search before, it opens the same find bar CodePress App has, and so does Ctrl+F or ⌘F on the website.\n\nOn a phone, find no longer leaves a match in the first message hidden behind its own bar, and the first tap on Previous, Next or Close no longer gets lost while the keyboard is up.\n\nWhere the Details panel covers part of the thread, opening find closes it, so the match is never hidden underneath. Details stays open if you have typed something there and not saved it.\n\nIn the find bar, Enter on Previous or Close now presses that button.\n\nWorkers are now told about processes they left running, and when memory runs low the Orchestrators whose projects use the most of it are told what is using it. These messages do not stop anything. An idle worker with a new leftover process keeps running up to about ten minutes longer, so that it can be told.\n\n<!-- terminal-release-run: 51540970541 -->\n<!-- terminal-delivery: {\"key\":\"batch:c2a59adc8ff1b9d76807d151bc790c6d9e57a2af\",\"sourceSha\":\"c2a59adc8ff1b9d76807d151bc790c6d9e57a2af\",\"version\":\"1.733.0\",\"publicationDate\":\"2026-12-24T08:00:50.610Z\",\"releaseId\":\"495802815\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:c2a59adc8ff1b9d76807d151bc790c6d9e57a2af\",\"sourceSha\":\"c2a59adc8ff1b9d76807d151bc790c6d9e57a2af\",\"version\":\"1.733.0\",\"publicationDate\":\"2026-12-24T08:00:50.610Z\",\"releaseId\":\"495802815\",\"releaseCommitSha\":\"e29feb876ac69eeab4ae041b49fae1ad7efa1a42\"} -->"
   }
 ]
