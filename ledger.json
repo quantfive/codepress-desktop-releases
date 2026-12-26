@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "ef58768644e25bad941440be45ffdc3f1cea2ab1",
+  "cursorSha": "d11c4b653803041e5b927d541d1cf5b5a6f84fe0",
   "highWaterVersion": "1.756.0",
   "rows": [
     {
@@ -278676,6 +278676,13 @@
       "sourceSha": "ef58768644e25bad941440be45ffdc3f1cea2ab1",
       "sourcePackageVersion": "1.755.3",
       "intentIds": []
+    },
+    {
+      "sourceSha": "d11c4b653803041e5b927d541d1cf5b5a6f84fe0",
+      "sourcePackageVersion": "1.755.3",
+      "intentIds": [
+        "codex-fetch-on-switch:ba6f706d105b03bda99a533ab9a62164e7c6c480cc32afdf02097f37ea1ce430"
+      ]
     }
   ],
   "intents": [
@@ -300422,6 +300429,14 @@
       "summary": "A plan with many designs fills the window sooner when you open it.",
       "sourceSha": "9102a382f97368626ff21b6bf9d5caa9b8fc4d3a",
       "identity": "plan-canvas-many-designs-open:d46e4394f284b109fb9fd51e6f323a918bf87e03895fba49f6fb75e37d177d87"
+    },
+    {
+      "id": "codex-fetch-on-switch",
+      "digest": "ba6f706d105b03bda99a533ab9a62164e7c6c480cc32afdf02097f37ea1ce430",
+      "type": "patch",
+      "summary": "Codex can now switch to any of your available accounts at a usage limit, as Claude does. When the account it needs isn't on this machine, CodePress App fetches it from CodePress. An account you paused, or one still at its limit, isn't fetched back.",
+      "sourceSha": "d11c4b653803041e5b927d541d1cf5b5a6f84fe0",
+      "identity": "codex-fetch-on-switch:ba6f706d105b03bda99a533ab9a62164e7c6c480cc32afdf02097f37ea1ce430"
     }
   ],
   "consumedIntentIds": [
