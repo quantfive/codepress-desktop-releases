@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "6c54295b2d82c042b97bbeb34edec4c7bd200d6f",
-  "highWaterVersion": "1.756.0",
+  "highWaterVersion": "1.756.1",
   "rows": [
     {
       "schemaVersion": 1,
@@ -150249,6 +150249,51 @@
           "runId": "51993734806",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:6c54295b2d82c042b97bbeb34edec4c7bd200d6f",
+      "kind": "main",
+      "sequence": 3417,
+      "sourceSha": "6c54295b2d82c042b97bbeb34edec4c7bd200d6f",
+      "sourcePackageVersion": "1.755.3",
+      "version": "1.756.1",
+      "batch": {
+        "intentIds": [
+          "plan-canvas-many-designs-open:d46e4394f284b109fb9fd51e6f323a918bf87e03895fba49f6fb75e37d177d87",
+          "codex-fetch-on-switch:ba6f706d105b03bda99a533ab9a62164e7c6c480cc32afdf02097f37ea1ce430"
+        ],
+        "notesIntentIds": [
+          "plan-canvas-many-designs-open:d46e4394f284b109fb9fd51e6f323a918bf87e03895fba49f6fb75e37d177d87",
+          "codex-fetch-on-switch:ba6f706d105b03bda99a533ab9a62164e7c6c480cc32afdf02097f37ea1ce430"
+        ],
+        "throughSourceSha": "6c54295b2d82c042b97bbeb34edec4c7bd200d6f",
+        "previousThroughSourceSha": "95cfb049cf4491bef9121f8209322869891cb32d",
+        "baselineVersion": "1.756.0",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-26T19:20:52.975Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51996034825",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-27T19:20:37.296Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -303166,7 +303211,9 @@
     "moved-worker-carries-on:e3a2e8a926b9f932c8e857b200e1e7e9ca8992d107016fcf5ff25b615bfdd412",
     "scrolled-tab-rows-stay-put:0f5646555724c179bb3ef499c1dbb504d14fdc987a2a1833e7e05ea418ba163c",
     "project-move-keeps-placed-pages:90fef9ebc64dc31aa66a04142d80195223019e6b427688beb56d7005174ba17b",
-    "pool-docker-tools:5020396ad7c0d30b29208b0a4e7476f90d3f8acd6086aa7dd38544c38aa1dda8"
+    "pool-docker-tools:5020396ad7c0d30b29208b0a4e7476f90d3f8acd6086aa7dd38544c38aa1dda8",
+    "plan-canvas-many-designs-open:d46e4394f284b109fb9fd51e6f323a918bf87e03895fba49f6fb75e37d177d87",
+    "codex-fetch-on-switch:ba6f706d105b03bda99a533ab9a62164e7c6c480cc32afdf02097f37ea1ce430"
   ],
-  "consumedThroughSha": "95cfb049cf4491bef9121f8209322869891cb32d"
+  "consumedThroughSha": "6c54295b2d82c042b97bbeb34edec4c7bd200d6f"
 }
