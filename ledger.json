@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "483033873f318bac60ab84b50af6d14b185cdbd6",
+  "cursorSha": "74e9c699ce7cf23c89b3415408e226b6c5475f14",
   "highWaterVersion": "1.747.0",
   "rows": [
     {
@@ -276785,6 +276785,13 @@
       "sourceSha": "483033873f318bac60ab84b50af6d14b185cdbd6",
       "sourcePackageVersion": "1.746.4",
       "intentIds": []
+    },
+    {
+      "sourceSha": "74e9c699ce7cf23c89b3415408e226b6c5475f14",
+      "sourcePackageVersion": "1.746.4",
+      "intentIds": [
+        "handed-off-chat-lands-once-terminal:12fe47a697015902f69ca25f5833d40ffb4e462c26a9a59d1e8b68104a2e1410"
+      ]
     }
   ],
   "intents": [
@@ -298315,6 +298322,14 @@
       "summary": "You can now choose which account CodePress App switches to at a usage limit. Agent accounts → Usage limits has a new \"Which account to switch to\": My accounts first (the default) uses your Local and Personal accounts before Team ones, and Soonest to reset uses whichever account resets first. For Claude, both now count accounts that aren't on this machine yet. The message in the thread names the account it moved to, whose it is and when it resets.",
       "sourceSha": "0177c104dd141b2c0b7fae53d56f625fc8bf044e",
       "identity": "account-switch-order:405cf486d03819ca45af8115ed07f7632bacaa83539da9f8456b62e2b4109ea1"
+    },
+    {
+      "id": "handed-off-chat-lands-once-terminal",
+      "digest": "12fe47a697015902f69ca25f5833d40ffb4e462c26a9a59d1e8b68104a2e1410",
+      "type": "patch",
+      "summary": "Handing a cloud chat to a machine where Claude can't start no longer opens a new tab and worktree every 10 minutes. CodePress App lands the chat once and says how to go on in its tab.",
+      "sourceSha": "74e9c699ce7cf23c89b3415408e226b6c5475f14",
+      "identity": "handed-off-chat-lands-once-terminal:12fe47a697015902f69ca25f5833d40ffb4e462c26a9a59d1e8b68104a2e1410"
     }
   ],
   "consumedIntentIds": [
