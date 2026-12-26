@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "fc965980b0c6bcebe72897365a3e042a6f525bcf",
-  "highWaterVersion": "1.746.4",
+  "highWaterVersion": "1.746.5",
   "rows": [
     {
       "schemaVersion": 1,
@@ -148946,6 +148946,49 @@
           "runId": "51882027647",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:fc965980b0c6bcebe72897365a3e042a6f525bcf",
+      "kind": "main",
+      "sequence": 3393,
+      "sourceSha": "fc965980b0c6bcebe72897365a3e042a6f525bcf",
+      "sourcePackageVersion": "1.746.4",
+      "version": "1.746.5",
+      "batch": {
+        "intentIds": [
+          "chat-handoff-from-saved-copy:44718cca9f46abd53c0f9c6ba52baf679ef7dd50a0b665e37698b1f3db6eda58"
+        ],
+        "notesIntentIds": [
+          "chat-handoff-from-saved-copy:44718cca9f46abd53c0f9c6ba52baf679ef7dd50a0b665e37698b1f3db6eda58"
+        ],
+        "throughSourceSha": "fc965980b0c6bcebe72897365a3e042a6f525bcf",
+        "previousThroughSourceSha": "86fbf09aa92acde1bb48d75251a82e0a198c0739",
+        "baselineVersion": "1.746.4",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-26T02:41:28.263Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51885313874",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-27T02:41:14.010Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -300877,7 +300920,8 @@
     "reply-arrives-in-hidden-tab:cd55e006919cce9ffc76c43e9abb8a77a9e84243ee5778b01db09ed6f32deac0",
     "canvas-sections-terminal:c747d26c7cb4557ca9963089384026aba6569539711c41a2bd7a3326777a3914",
     "hidden-designs-no-large-picture:9edf9919578355ed0e645cbdbcf2b064de4d43a3aaade6b2a8bcd0480aeb415c",
-    "glasses-name-a-moment:6532a8d9b21ba54d41eba21477b4d8b1a299e4c497d49a91c8dd0fec6f4c249a"
+    "glasses-name-a-moment:6532a8d9b21ba54d41eba21477b4d8b1a299e4c497d49a91c8dd0fec6f4c249a",
+    "chat-handoff-from-saved-copy:44718cca9f46abd53c0f9c6ba52baf679ef7dd50a0b665e37698b1f3db6eda58"
   ],
-  "consumedThroughSha": "86fbf09aa92acde1bb48d75251a82e0a198c0739"
+  "consumedThroughSha": "fc965980b0c6bcebe72897365a3e042a6f525bcf"
 }
