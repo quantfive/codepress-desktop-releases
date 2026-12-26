@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "b09df2ac3bb3b678b5f97bc01bba72b65041fd91",
-  "highWaterVersion": "1.752.0",
+  "highWaterVersion": "1.752.1",
   "rows": [
     {
       "schemaVersion": 1,
@@ -149695,6 +149695,51 @@
           "runId": "51921089786",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:b09df2ac3bb3b678b5f97bc01bba72b65041fd91",
+      "kind": "main",
+      "sequence": 3407,
+      "sourceSha": "b09df2ac3bb3b678b5f97bc01bba72b65041fd91",
+      "sourcePackageVersion": "1.752.0",
+      "version": "1.752.1",
+      "batch": {
+        "intentIds": [
+          "refused-words-kept:f5d610c96f3bca5a6eaae17d7e9f84fdf507bab6458903fb985e5eaa6a0db538",
+          "settings-link-to-another-organization:3cb895212c03f36b84e99d1b6067a2f0bb4198bbfd77c246b48b358ba59ed077"
+        ],
+        "notesIntentIds": [
+          "refused-words-kept:f5d610c96f3bca5a6eaae17d7e9f84fdf507bab6458903fb985e5eaa6a0db538",
+          "settings-link-to-another-organization:3cb895212c03f36b84e99d1b6067a2f0bb4198bbfd77c246b48b358ba59ed077"
+        ],
+        "throughSourceSha": "b09df2ac3bb3b678b5f97bc01bba72b65041fd91",
+        "previousThroughSourceSha": "4bdf78207c76c768f2510306b733dbc174a18ab9",
+        "baselineVersion": "1.752.0",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-26T08:49:12.176Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51923925679",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-27T08:48:57.664Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -302185,7 +302230,9 @@
     "kimi-every-agent-follows:8e5c485ef377969dc44a3a93f837b39bb037b56f4f94d87823a85aa8977de14a",
     "glasses-video-in-chat-terminal:4ceb4663bc7376e39044a542d6b702c826722284ec38c55574321d59b0d4eed0",
     "plan-page-person-placement-read:3e9071ba8823878cf917adf105df3551eefa66fe9b6051e59625e92402bb4e13",
-    "subscriptions-switch-list:4abe1d3d6adca9ec86abca97fd7efc7ba0a6a2df5392bcaa06c0d2161e63b31c"
+    "subscriptions-switch-list:4abe1d3d6adca9ec86abca97fd7efc7ba0a6a2df5392bcaa06c0d2161e63b31c",
+    "refused-words-kept:f5d610c96f3bca5a6eaae17d7e9f84fdf507bab6458903fb985e5eaa6a0db538",
+    "settings-link-to-another-organization:3cb895212c03f36b84e99d1b6067a2f0bb4198bbfd77c246b48b358ba59ed077"
   ],
-  "consumedThroughSha": "4bdf78207c76c768f2510306b733dbc174a18ab9"
+  "consumedThroughSha": "b09df2ac3bb3b678b5f97bc01bba72b65041fd91"
 }
