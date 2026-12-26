@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.747.0",
+    "prerelease": true,
+    "published_at": "2026-12-26T03:22:42Z",
+    "body": "See the assets to download this desktop release.\n\nYou can now choose which account CodePress App switches to at a usage limit. Agent accounts → Usage limits has a new \"Which account to switch to\": My accounts first (the default) uses your Local and Personal accounts before Team ones, and Soonest to reset uses whichever account resets first. For Claude, both now count accounts that aren't on this machine yet. The message in the thread names the account it moved to, whose it is and when it resets.\n\n<!-- terminal-release-run: 51888509340 -->\n<!-- terminal-delivery: {\"key\":\"batch:483033873f318bac60ab84b50af6d14b185cdbd6\",\"sourceSha\":\"483033873f318bac60ab84b50af6d14b185cdbd6\",\"version\":\"1.747.0\",\"publicationDate\":\"2026-12-26T03:11:08.727Z\",\"releaseId\":\"497988976\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:483033873f318bac60ab84b50af6d14b185cdbd6\",\"sourceSha\":\"483033873f318bac60ab84b50af6d14b185cdbd6\",\"version\":\"1.747.0\",\"publicationDate\":\"2026-12-26T03:11:08.727Z\",\"releaseId\":\"497988976\",\"releaseCommitSha\":\"72e895cae178b37f95552941d98998e60049925f\"} -->"
+  },
+  {
     "tag_name": "v1.746.5",
     "prerelease": true,
     "published_at": "2026-12-26T02:53:03Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-23T21:34:35Z",
     "body": "See the assets to download this desktop release.\n\nRaise the POSIX open-file soft limit at CodePress App and PTY broker startup, close idle scrollback file handles, consolidate and cap directory file watchers with stat-polling fallback on exhaustion, monitor temp-volume space and inode pressure, and safely clean up stale unheld Playwright browser profile directories.\n\n<!-- terminal-release-run: 51441287281 -->\n<!-- terminal-delivery: {\"key\":\"batch:dca93146cce7e37fd43811e29bac62ae37072f3f\",\"sourceSha\":\"dca93146cce7e37fd43811e29bac62ae37072f3f\",\"version\":\"1.730.3\",\"publicationDate\":\"2026-12-23T21:24:01.480Z\",\"releaseId\":\"495254858\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:dca93146cce7e37fd43811e29bac62ae37072f3f\",\"sourceSha\":\"dca93146cce7e37fd43811e29bac62ae37072f3f\",\"version\":\"1.730.3\",\"publicationDate\":\"2026-12-23T21:24:01.480Z\",\"releaseId\":\"495254858\",\"releaseCommitSha\":\"9b3fc305032953e5e4525a17f95f821506cca155\"} -->"
-  },
-  {
-    "tag_name": "v1.730.2",
-    "prerelease": true,
-    "published_at": "2026-12-23T21:12:19Z",
-    "body": "See the assets to download this desktop release.\n\nReclaim finished workers' temp folders while the project session remains open, clean up project temp folders when a project is deleted, attribute kept temp folders to their project in Settings → Storage, and stop repeated retry loops on root-owned Docker bind-mount files and worktree path conflicts.\n\nReclaim unused managed CLI runtime versions, oversized disposable browser caches, dead broker generations, excess daemon runtime generations, and large finished agy dump folders during automatic storage cleanup, and report their disk usage in storage metrics. Automatic background pruning for managed CLI runtime versions, browser caches, broker generations, and daemon generations is not available on Windows (disk usage reporting works on macOS, Linux, and Windows).\n\nA Claude Orchestrator that moves to another machine, or reopens after an app restart, within an hour of its last turn now gets the same instructions as before, so its prompt cache is kept. When a move does change them, the project thread says so.\n\n<!-- terminal-release-run: 51437045084 -->\n<!-- terminal-delivery: {\"key\":\"batch:f64d65f2e9d80efd856c3c1084185eff306d1173\",\"sourceSha\":\"f64d65f2e9d80efd856c3c1084185eff306d1173\",\"version\":\"1.730.2\",\"publicationDate\":\"2026-12-23T21:01:45.982Z\",\"releaseId\":\"495230137\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:f64d65f2e9d80efd856c3c1084185eff306d1173\",\"sourceSha\":\"f64d65f2e9d80efd856c3c1084185eff306d1173\",\"version\":\"1.730.2\",\"publicationDate\":\"2026-12-23T21:01:45.982Z\",\"releaseId\":\"495230137\",\"releaseCommitSha\":\"a713da125704cfe424d8a75a079cf0980644cea6\"} -->"
   }
 ]
