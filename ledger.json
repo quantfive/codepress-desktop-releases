@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "fabc34825f74b401a6ec77f9bf52e5e7ca0e995d",
+  "cursorSha": "0f85906a9ebb91c680d674bee5f53e8782613b6a",
   "highWaterVersion": "1.756.3",
   "rows": [
     {
@@ -278924,6 +278924,13 @@
       "sourceSha": "fabc34825f74b401a6ec77f9bf52e5e7ca0e995d",
       "sourcePackageVersion": "1.756.2",
       "intentIds": []
+    },
+    {
+      "sourceSha": "0f85906a9ebb91c680d674bee5f53e8782613b6a",
+      "sourcePackageVersion": "1.756.2",
+      "intentIds": [
+        "close-only-the-asked-window:458f707d1260e6a009143603d6146a2a87cc80bcf115a5077bb6eb6bcf4858ac"
+      ]
     }
   ],
   "intents": [
@@ -300694,6 +300701,14 @@
       "summary": "An App chat's Designs canvas now holds several pages: the plan first, then each screen at its own size, grouped by section. A revised page updates in place instead of adding another copy, and the pages stay on the canvas after you press Approve & build.",
       "sourceSha": "ced5ec787591500047329838346a54b5dac3dfc6",
       "identity": "app-chat-design-canvas-pages-terminal:c5ae00f8817855428d8f1f1d1841cbe6cb2cd2c583fdd8b2e7ec6aee931bdc84"
+    },
+    {
+      "id": "close-only-the-asked-window",
+      "digest": "458f707d1260e6a009143603d6146a2a87cc80bcf115a5077bb6eb6bcf4858ac",
+      "type": "patch",
+      "summary": "With two CodePress App windows open, closing one leaves the other open. A voice call now ends only when its own window closes or hides, not when another window does.",
+      "sourceSha": "0f85906a9ebb91c680d674bee5f53e8782613b6a",
+      "identity": "close-only-the-asked-window:458f707d1260e6a009143603d6146a2a87cc80bcf115a5077bb6eb6bcf4858ac"
     }
   ],
   "consumedIntentIds": [
