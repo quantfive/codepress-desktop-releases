@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "60ecf8e214f9472f2561426159d9a8c847ae8331",
-  "highWaterVersion": "1.748.0",
+  "highWaterVersion": "1.749.0",
   "rows": [
     {
       "schemaVersion": 1,
@@ -149091,6 +149091,49 @@
           "runId": "51891241324",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:60ecf8e214f9472f2561426159d9a8c847ae8331",
+      "kind": "main",
+      "sequence": 3396,
+      "sourceSha": "60ecf8e214f9472f2561426159d9a8c847ae8331",
+      "sourcePackageVersion": "1.748.0",
+      "version": "1.749.0",
+      "batch": {
+        "intentIds": [
+          "team-grok-on-machines:c1f0055a4e566cff376312d5e729d041e22e422e1445736d3ff21d0793318c2d"
+        ],
+        "notesIntentIds": [
+          "team-grok-on-machines:c1f0055a4e566cff376312d5e729d041e22e422e1445736d3ff21d0793318c2d"
+        ],
+        "throughSourceSha": "60ecf8e214f9472f2561426159d9a8c847ae8331",
+        "previousThroughSourceSha": "997a89752b5f667b98d18448267400f6508c7bc7",
+        "baselineVersion": "1.748.0",
+        "type": "minor"
+      },
+      "publicationDate": "2026-12-26T04:00:36.807Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51893690597",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-27T04:00:21.488Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -301129,7 +301172,8 @@
     "chat-handoff-from-saved-copy:44718cca9f46abd53c0f9c6ba52baf679ef7dd50a0b665e37698b1f3db6eda58",
     "account-switch-order:405cf486d03819ca45af8115ed07f7632bacaa83539da9f8456b62e2b4109ea1",
     "handed-off-chat-lands-once-terminal:12fe47a697015902f69ca25f5833d40ffb4e462c26a9a59d1e8b68104a2e1410",
-    "talk-page-voice-app:93c5d62aeca9c10acde6e8ac10fb1536d2a62d9dd7d3c49309be767fe30f93a5"
+    "talk-page-voice-app:93c5d62aeca9c10acde6e8ac10fb1536d2a62d9dd7d3c49309be767fe30f93a5",
+    "team-grok-on-machines:c1f0055a4e566cff376312d5e729d041e22e422e1445736d3ff21d0793318c2d"
   ],
-  "consumedThroughSha": "997a89752b5f667b98d18448267400f6508c7bc7"
+  "consumedThroughSha": "60ecf8e214f9472f2561426159d9a8c847ae8331"
 }
