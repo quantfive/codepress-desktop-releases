@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "a934f707e7826d199ccfebe9f149323fa077caf8",
+  "cursorSha": "ddd5e0d520d248f9cb43ebde1bfc627c0286a0d6",
   "highWaterVersion": "1.755.3",
   "rows": [
     {
@@ -278585,6 +278585,13 @@
       "sourceSha": "a934f707e7826d199ccfebe9f149323fa077caf8",
       "sourcePackageVersion": "1.755.2",
       "intentIds": []
+    },
+    {
+      "sourceSha": "ddd5e0d520d248f9cb43ebde1bfc627c0286a0d6",
+      "sourcePackageVersion": "1.755.2",
+      "intentIds": [
+        "pool-docker-tools:5020396ad7c0d30b29208b0a4e7476f90d3f8acd6086aa7dd38544c38aa1dda8"
+      ]
     }
   ],
   "intents": [
@@ -300315,6 +300322,14 @@
       "summary": "A plan page you dragged stays where you put it when its project moves to another machine or to the cloud. When the other machine's CodePress App is too old to take the project, the message now says to update it there.",
       "sourceSha": "4f9558ac06b66dcd7c6d58b0f17e8b230da3a79d",
       "identity": "project-move-keeps-placed-pages:90fef9ebc64dc31aa66a04142d80195223019e6b427688beb56d7005174ba17b"
+    },
+    {
+      "id": "pool-docker-tools",
+      "digest": "5020396ad7c0d30b29208b0a4e7476f90d3f8acd6086aa7dd38544c38aa1dda8",
+      "type": "minor",
+      "summary": "A Linux server in your organization's pool runs chats that need Docker: the agent builds and runs containers inside that chat's own virtual machine, apart from the server and from other chats. Update CodePress App on the server to turn this on. Not available on macOS or Windows, which cannot be pool servers for chats.",
+      "sourceSha": "ddd5e0d520d248f9cb43ebde1bfc627c0286a0d6",
+      "identity": "pool-docker-tools:5020396ad7c0d30b29208b0a4e7476f90d3f8acd6086aa7dd38544c38aa1dda8"
     }
   ],
   "consumedIntentIds": [
