@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "a658db19783bfcb5bc83255e2b75a84735204cbc",
-  "highWaterVersion": "1.750.0",
+  "highWaterVersion": "1.750.1",
   "rows": [
     {
       "schemaVersion": 1,
@@ -149489,6 +149489,49 @@
           "runId": "51912746830",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:a658db19783bfcb5bc83255e2b75a84735204cbc",
+      "kind": "main",
+      "sequence": 3403,
+      "sourceSha": "a658db19783bfcb5bc83255e2b75a84735204cbc",
+      "sourcePackageVersion": "1.750.0",
+      "version": "1.750.1",
+      "batch": {
+        "intentIds": [
+          "plan-sections-orchestrator:e9a3233aa14c10443c8688f57ddb57b060ffebdcabf479b74c69868b82fc8de4"
+        ],
+        "notesIntentIds": [
+          "plan-sections-orchestrator:e9a3233aa14c10443c8688f57ddb57b060ffebdcabf479b74c69868b82fc8de4"
+        ],
+        "throughSourceSha": "a658db19783bfcb5bc83255e2b75a84735204cbc",
+        "previousThroughSourceSha": "1686e6c3a07637928f2676874f68d255f45d29ae",
+        "baselineVersion": "1.750.0",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-26T07:07:05.091Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "51912867430",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-27T07:06:49.724Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -301811,7 +301854,8 @@
     "app-stays-in-the-app-terminal:18d9c8c315150b20b49212501000f968930cfde52d86365eeed0f34dcb67c7f4",
     "phone-live-view-battery:6da81a3644e6dd6d09aa06d62cfe37d4a699197175aad577c43f06e7260e3a9d",
     "capacity-in-codepress-app:e8608a79ac247f3fa5901a9beea07a2a44329b6d5e3b796797ebc0fc8a147d93",
-    "app-draws-billing:872f992e0bdbb642c574fe2acdb58d299081d54be04a85e4c063d1458cd88a86"
+    "app-draws-billing:872f992e0bdbb642c574fe2acdb58d299081d54be04a85e4c063d1458cd88a86",
+    "plan-sections-orchestrator:e9a3233aa14c10443c8688f57ddb57b060ffebdcabf479b74c69868b82fc8de4"
   ],
-  "consumedThroughSha": "1686e6c3a07637928f2676874f68d255f45d29ae"
+  "consumedThroughSha": "a658db19783bfcb5bc83255e2b75a84735204cbc"
 }
