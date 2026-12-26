@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.755.2",
+    "prerelease": true,
+    "published_at": "2026-12-26T18:18:40Z",
+    "body": "See the assets to download this desktop release.\n\nAfter a usage limit, a Codex or Claude worker moved to another account picks its work back up by itself, and its Orchestrator is told plainly when it does not. This works without the CodePress App sync hook too, and the worker keeps its conversation. Without that hook, some workers still aren't moved, and their Orchestrator is told so: Codex workers on Windows, or wherever Codex runs outside the shared daemon; workers on pooled accounts; and Claude workers started by an earlier version, until they are next started or woken. A limited Codex account is held until the reset date Codex gives.\n\n<!-- terminal-release-run: 51987159920 -->\n<!-- terminal-delivery: {\"key\":\"batch:53f515df33e18434e5100b795a434e85d6c909bd\",\"sourceSha\":\"53f515df33e18434e5100b795a434e85d6c909bd\",\"version\":\"1.755.2\",\"publicationDate\":\"2026-12-26T18:07:12.044Z\",\"releaseId\":\"498710884\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:53f515df33e18434e5100b795a434e85d6c909bd\",\"sourceSha\":\"53f515df33e18434e5100b795a434e85d6c909bd\",\"version\":\"1.755.2\",\"publicationDate\":\"2026-12-26T18:07:12.044Z\",\"releaseId\":\"498710884\",\"releaseCommitSha\":\"2e8599038266e93dd8982af9e910d0086295ba86\"} -->"
+  },
+  {
     "tag_name": "v1.755.1",
     "prerelease": false,
     "published_at": "2026-12-26T17:42:23Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-24T09:02:52Z",
     "body": "See the assets to download this desktop release.\n\nMoving a project to a busy machine is faster: the project is sent once, and the move continues as soon as the other machine has imported it. Resume here now works while the other machine is still importing.\n\nClicking Apps no longer reopens an App that has its own link in the sidebar. It opens Apps where you left it. Leaving some Apps, such as one linked to a page on codepress.dev, also takes one click now instead of two.\n\n<!-- terminal-release-run: 51549050710 -->\n<!-- terminal-delivery: {\"key\":\"batch:b6b6c0f3395172a540846ab318019bd4add0ea0b\",\"sourceSha\":\"b6b6c0f3395172a540846ab318019bd4add0ea0b\",\"version\":\"1.733.2\",\"publicationDate\":\"2026-12-24T08:51:23.282Z\",\"releaseId\":\"495854451\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:b6b6c0f3395172a540846ab318019bd4add0ea0b\",\"sourceSha\":\"b6b6c0f3395172a540846ab318019bd4add0ea0b\",\"version\":\"1.733.2\",\"publicationDate\":\"2026-12-24T08:51:23.282Z\",\"releaseId\":\"495854451\",\"releaseCommitSha\":\"14cd8ff1c2fff971598488a10be8f772dd2af66f\"} -->"
-  },
-  {
-    "tag_name": "v1.733.1",
-    "prerelease": true,
-    "published_at": "2026-12-24T08:36:12Z",
-    "body": "See the assets to download this desktop release.\n\nOpening a machine in a browser now lets you sign in there. GitHub, Google and Apple open in the same tab instead of answering \"Server not ready\", and signing in through CodePress keeps your account when machine rules are on. In another machine's window, a Sign in with CodePress button replaces the provider buttons that couldn't finish there, and email sign-in stays.\n\nCodePress App uses much less of your computer while agents work. Before and after every tool call, an agent now starts one small process for the app instead of dozens. The first Codex tab you open after updating asks you once to review the changed hooks.\n\nOn a Mac, agents moved to the slow cores while it was busy or hot always come back, even after CodePress App restarts, updates or crashes.\n\n<!-- terminal-release-run: 51544420573 -->\n<!-- terminal-delivery: {\"key\":\"batch:b663939a26e1a0c78b3d62d77e78c6d692866d68\",\"sourceSha\":\"b663939a26e1a0c78b3d62d77e78c6d692866d68\",\"version\":\"1.733.1\",\"publicationDate\":\"2026-12-24T08:22:38.485Z\",\"releaseId\":\"495824496\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:b663939a26e1a0c78b3d62d77e78c6d692866d68\",\"sourceSha\":\"b663939a26e1a0c78b3d62d77e78c6d692866d68\",\"version\":\"1.733.1\",\"publicationDate\":\"2026-12-24T08:22:38.485Z\",\"releaseId\":\"495824496\",\"releaseCommitSha\":\"cdefbe332f360ee37d3687c070dde93d66bc5c2a\"} -->"
   }
 ]
