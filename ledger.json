@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "6b16a03bc29bac7ae199f268a4877b024eb5a254",
+  "cursorSha": "75eb7cd7ed3ebada8e8640328321cfabb42c44ee",
   "highWaterVersion": "1.756.9",
   "rows": [
     {
@@ -279408,6 +279408,13 @@
       "sourceSha": "6b16a03bc29bac7ae199f268a4877b024eb5a254",
       "sourcePackageVersion": "1.756.7",
       "intentIds": []
+    },
+    {
+      "sourceSha": "75eb7cd7ed3ebada8e8640328321cfabb42c44ee",
+      "sourcePackageVersion": "1.756.7",
+      "intentIds": [
+        "pause-log-names-what-filled-it:8337706a0c5d5bac6a3e662505fedf008e41fb46fc0064f6b6df369fcb3c3073"
+      ]
     }
   ],
   "intents": [
@@ -301274,6 +301281,14 @@
       "summary": "Threads list: a deleted chat or an older chat name no longer comes back when an answer arrives late, a rename from another machine also changes the open chat's title, and a landed project you unarchive is listed once.",
       "sourceSha": "c287bc7d3ada808de393919746e682d25c2c6c84",
       "identity": "newest-chat-change-wins:b1985d15e36fade417d9a434ce4a876c241479fb74e388cde0555303e4a56177"
+    },
+    {
+      "id": "pause-log-names-what-filled-it",
+      "digest": "8337706a0c5d5bac6a3e662505fedf008e41fb46fc0064f6b6df369fcb3c3073",
+      "type": "patch",
+      "summary": "When CodePress App's window pauses for over a second, its log now describes the longest pause of that minute and says how much of it each kind of work took.",
+      "sourceSha": "75eb7cd7ed3ebada8e8640328321cfabb42c44ee",
+      "identity": "pause-log-names-what-filled-it:8337706a0c5d5bac6a3e662505fedf008e41fb46fc0064f6b6df369fcb3c3073"
     }
   ],
   "consumedIntentIds": [
