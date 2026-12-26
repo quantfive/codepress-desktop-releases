@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "3abcde29374f90cd855401ec24bd22ff0202def7",
+  "cursorSha": "ced5ec787591500047329838346a54b5dac3dfc6",
   "highWaterVersion": "1.756.2",
   "rows": [
     {
@@ -278852,6 +278852,13 @@
       "sourceSha": "3abcde29374f90cd855401ec24bd22ff0202def7",
       "sourcePackageVersion": "1.756.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "ced5ec787591500047329838346a54b5dac3dfc6",
+      "sourcePackageVersion": "1.756.1",
+      "intentIds": [
+        "app-chat-design-canvas-pages-terminal:c5ae00f8817855428d8f1f1d1841cbe6cb2cd2c583fdd8b2e7ec6aee931bdc84"
+      ]
     }
   ],
   "intents": [
@@ -300614,6 +300621,14 @@
       "summary": "The port icon of a running server no longer disappears while the machine is too busy to finish checking for open ports.",
       "sourceSha": "7a49e965d031377df3fe1653ba3301c9bb012afe",
       "identity": "port-icon-unfinished-scan:30bf8c96503d831a1696a5f4416f3904167bb95f6df05dab5f2fc56c897bffa9"
+    },
+    {
+      "id": "app-chat-design-canvas-pages-terminal",
+      "digest": "c5ae00f8817855428d8f1f1d1841cbe6cb2cd2c583fdd8b2e7ec6aee931bdc84",
+      "type": "patch",
+      "summary": "An App chat's Designs canvas now holds several pages: the plan first, then each screen at its own size, grouped by section. A revised page updates in place instead of adding another copy, and the pages stay on the canvas after you press Approve & build.",
+      "sourceSha": "ced5ec787591500047329838346a54b5dac3dfc6",
+      "identity": "app-chat-design-canvas-pages-terminal:c5ae00f8817855428d8f1f1d1841cbe6cb2cd2c583fdd8b2e7ec6aee931bdc84"
     }
   ],
   "consumedIntentIds": [
