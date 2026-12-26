@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.756.0",
+    "prerelease": true,
+    "published_at": "2026-12-26T19:14:02Z",
+    "body": "See the assets to download this desktop release.\n\nA plan page you dragged stays where you put it when its project moves to another machine or to the cloud. When the other machine's CodePress App is too old to take the project, the message now says to update it there.\n\nA Linux server in your organization's pool runs chats that need Docker: the agent builds and runs containers inside that chat's own virtual machine, apart from the server and from other chats. Update CodePress App on the server to turn this on. Not available on macOS or Windows, which cannot be pool servers for chats.\n\n<!-- terminal-release-run: 51993734806 -->\n<!-- terminal-delivery: {\"key\":\"batch:95cfb049cf4491bef9121f8209322869891cb32d\",\"sourceSha\":\"95cfb049cf4491bef9121f8209322869891cb32d\",\"version\":\"1.756.0\",\"publicationDate\":\"2026-12-26T19:01:37.026Z\",\"releaseId\":\"498757577\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:95cfb049cf4491bef9121f8209322869891cb32d\",\"sourceSha\":\"95cfb049cf4491bef9121f8209322869891cb32d\",\"version\":\"1.756.0\",\"publicationDate\":\"2026-12-26T19:01:37.026Z\",\"releaseId\":\"498757577\",\"releaseCommitSha\":\"ab87aff7607df96feaac328e6c24b7ea3d133728\"} -->"
+  },
+  {
     "tag_name": "v1.755.3",
     "prerelease": true,
     "published_at": "2026-12-26T18:52:24Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-24T09:53:52Z",
     "body": "See the assets to download this desktop release.\n\nMoving an Orchestrator project is faster when the other machine already has the repository: workers are restored from its checkout instead of a new download from GitHub, and that copy starts while the move is still being prepared. The log shows how long each restore step took and why a failed attempt was tried again.\n\nAuto now picks a machine that can run the work. Machines signed out of the project's agent, at that agent's usage limit, overloaded, or short of memory come after the ones that are ready, and the Runs on menu says why each one was passed over. When none is ready, Auto names the best one and says its workers will wait.\n\n<!-- terminal-release-run: 51557735512 -->\n<!-- terminal-delivery: {\"key\":\"batch:be2b3bfa36bafda8d250a0c85d1e2c0fe26fffa6\",\"sourceSha\":\"be2b3bfa36bafda8d250a0c85d1e2c0fe26fffa6\",\"version\":\"1.734.0\",\"publicationDate\":\"2026-12-24T09:41:52.383Z\",\"releaseId\":\"495908440\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:be2b3bfa36bafda8d250a0c85d1e2c0fe26fffa6\",\"sourceSha\":\"be2b3bfa36bafda8d250a0c85d1e2c0fe26fffa6\",\"version\":\"1.734.0\",\"publicationDate\":\"2026-12-24T09:41:52.383Z\",\"releaseId\":\"495908440\",\"releaseCommitSha\":\"6d1efbd6b0885391ac8cc31a3a406cbb3e1676b9\"} -->"
-  },
-  {
-    "tag_name": "v1.733.3",
-    "prerelease": true,
-    "published_at": "2026-12-24T09:27:57Z",
-    "body": "See the assets to download this desktop release.\n\nOn phones, a tapped picture grows out of its thumbnail and shrinks back when closed. Swipe it down to close.\n\nOn a phone or touch screen, switching a project's tabs now slides the page the same way the tab highlight moves. Designs stays still, and nothing moves when reduced motion is on.\n\nWhen usage telemetry is on, the app now also counts two problems it could not see before: text typed in a design that is not there when you come back to its page, and a linked line in a file that opens off screen. A linked line that is on screen is no longer counted as covered. Only the count is sent, never the text, the file or the line.\n\n<!-- terminal-release-run: 51553501524 -->\n<!-- terminal-delivery: {\"key\":\"batch:c825ddfdbfaec3546280318da205769b3d995862\",\"sourceSha\":\"c825ddfdbfaec3546280318da205769b3d995862\",\"version\":\"1.733.3\",\"publicationDate\":\"2026-12-24T09:16:39.205Z\",\"releaseId\":\"495881361\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:c825ddfdbfaec3546280318da205769b3d995862\",\"sourceSha\":\"c825ddfdbfaec3546280318da205769b3d995862\",\"version\":\"1.733.3\",\"publicationDate\":\"2026-12-24T09:16:39.205Z\",\"releaseId\":\"495881361\",\"releaseCommitSha\":\"9b0a12f76327bd7f8111179e2334ab8bb0cca7f8\"} -->"
   }
 ]
