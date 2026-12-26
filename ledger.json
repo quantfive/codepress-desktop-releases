@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "4bdf78207c76c768f2510306b733dbc174a18ab9",
+  "cursorSha": "a1c5f3af31094f4334f6a4e605798cebf4148e64",
   "highWaterVersion": "1.752.0",
   "rows": [
     {
@@ -277778,6 +277778,18 @@
       "intentIds": [
         "subscriptions-switch-list:4abe1d3d6adca9ec86abca97fd7efc7ba0a6a2df5392bcaa06c0d2161e63b31c"
       ]
+    },
+    {
+      "sourceSha": "8600f7c7ed0eb9823746f228b6bc830fe92a3449",
+      "sourcePackageVersion": "1.751.0",
+      "intentIds": [
+        "refused-words-kept:f5d610c96f3bca5a6eaae17d7e9f84fdf507bab6458903fb985e5eaa6a0db538"
+      ]
+    },
+    {
+      "sourceSha": "a1c5f3af31094f4334f6a4e605798cebf4148e64",
+      "sourcePackageVersion": "1.751.1",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -299420,6 +299432,14 @@
       "summary": "Kimi now switches accounts by itself at a usage limit, like Claude and Codex, unless you turned it off. Agent accounts → Usage limits shows them in one short list, \"Subscriptions that switch by themselves\", with a switch for each. A switch you turned off stays off. Changing different switches on two machines at nearly the same time now keeps both changes.",
       "sourceSha": "4bdf78207c76c768f2510306b733dbc174a18ab9",
       "identity": "subscriptions-switch-list:4abe1d3d6adca9ec86abca97fd7efc7ba0a6a2df5392bcaa06c0d2161e63b31c"
+    },
+    {
+      "id": "refused-words-kept",
+      "digest": "f5d610c96f3bca5a6eaae17d7e9f84fdf507bab6458903fb985e5eaa6a0db538",
+      "type": "patch",
+      "summary": "New chat keeps every message that was refused, in order. A start that got no answer says so beside its words until you edit or send them.",
+      "sourceSha": "8600f7c7ed0eb9823746f228b6bc830fe92a3449",
+      "identity": "refused-words-kept:f5d610c96f3bca5a6eaae17d7e9f84fdf507bab6458903fb985e5eaa6a0db538"
     }
   ],
   "consumedIntentIds": [
