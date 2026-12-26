@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "0a709c619af87e3862d70dcf5959e0b7df056acd",
-  "highWaterVersion": "1.756.7",
+  "highWaterVersion": "1.756.8",
   "rows": [
     {
       "schemaVersion": 1,
@@ -150642,6 +150642,49 @@
           "runId": "52013410899",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:0a709c619af87e3862d70dcf5959e0b7df056acd",
+      "kind": "main",
+      "sequence": 3424,
+      "sourceSha": "0a709c619af87e3862d70dcf5959e0b7df056acd",
+      "sourcePackageVersion": "1.756.6",
+      "version": "1.756.8",
+      "batch": {
+        "intentIds": [
+          "log-slow-requests-terminal:a359ed8c62e94ce480925b0737eeb99a6a9caa9355b02c133b147833bc07d765"
+        ],
+        "notesIntentIds": [
+          "log-slow-requests-terminal:a359ed8c62e94ce480925b0737eeb99a6a9caa9355b02c133b147833bc07d765"
+        ],
+        "throughSourceSha": "0a709c619af87e3862d70dcf5959e0b7df056acd",
+        "previousThroughSourceSha": "4e3931707f8e00042e80e6ae11fd6fa9e86753dd",
+        "baselineVersion": "1.756.7",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-26T22:09:27.127Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "52015833366",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-27T22:09:11.418Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -303800,7 +303843,8 @@
     "visible-row-menu-focus-ring:26b92e8457f817f47a39c25d1edf4f230d9c3982dfaeb9e85161777c66e20dcb",
     "shimmers-stay-in-step:ef55ff790e9508db7ab8ec8c91baebfd7fabcdb433fdbd859bd51f839e2b89ad",
     "closed-menu-less-graphics-app:b830b84ef14c1a9ec715399974cd4bd3c36927d23a2428b80ae470885e613dad",
-    "fresh-threads-after-start:35c01e481ee01fae852a93454ba9643f603fb8d7cd2688d876b76ec87b0dad2f"
+    "fresh-threads-after-start:35c01e481ee01fae852a93454ba9643f603fb8d7cd2688d876b76ec87b0dad2f",
+    "log-slow-requests-terminal:a359ed8c62e94ce480925b0737eeb99a6a9caa9355b02c133b147833bc07d765"
   ],
-  "consumedThroughSha": "4e3931707f8e00042e80e6ae11fd6fa9e86753dd"
+  "consumedThroughSha": "0a709c619af87e3862d70dcf5959e0b7df056acd"
 }
