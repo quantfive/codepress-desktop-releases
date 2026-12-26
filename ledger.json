@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "41242883777b26ddea2512bbf50a994bd5d534b6",
+  "cursorSha": "df49a9fec35d1f42e2dd2994e93e01f32bc761ac",
   "highWaterVersion": "1.746.2",
   "rows": [
     {
@@ -276454,6 +276454,13 @@
       "sourceSha": "41242883777b26ddea2512bbf50a994bd5d534b6",
       "sourcePackageVersion": "1.746.2",
       "intentIds": []
+    },
+    {
+      "sourceSha": "df49a9fec35d1f42e2dd2994e93e01f32bc761ac",
+      "sourcePackageVersion": "1.746.2",
+      "intentIds": [
+        "canvas-sections-terminal:c747d26c7cb4557ca9963089384026aba6569539711c41a2bd7a3326777a3914"
+      ]
     }
   ],
   "intents": [
@@ -297944,6 +297951,14 @@
       "summary": "A reply keeps arriving when you switch to another tab or window in the middle of it, so Talk reads it to the end.",
       "sourceSha": "68c680414e8fc27548c34572393f178b990d0fea",
       "identity": "reply-arrives-in-hidden-tab:cd55e006919cce9ffc76c43e9abb8a77a9e84243ee5778b01db09ed6f32deac0"
+    },
+    {
+      "id": "canvas-sections-terminal",
+      "digest": "c747d26c7cb4557ca9963089384026aba6569539711c41a2bd7a3326777a3914",
+      "type": "patch",
+      "summary": "Pages of a plan can be grouped into sections: the canvas draws each one in a labelled block beside the plan, and the Pages menu lists its pages under it. Press a section's name to see all of it. While a page is edited, the end of the canvas scrolls clear of the edit bar.",
+      "sourceSha": "df49a9fec35d1f42e2dd2994e93e01f32bc761ac",
+      "identity": "canvas-sections-terminal:c747d26c7cb4557ca9963089384026aba6569539711c41a2bd7a3326777a3914"
     }
   ],
   "consumedIntentIds": [
