@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "fc965980b0c6bcebe72897365a3e042a6f525bcf",
+  "cursorSha": "0177c104dd141b2c0b7fae53d56f625fc8bf044e",
   "highWaterVersion": "1.746.5",
   "rows": [
     {
@@ -276711,6 +276711,13 @@
       "intentIds": [
         "chat-handoff-from-saved-copy:44718cca9f46abd53c0f9c6ba52baf679ef7dd50a0b665e37698b1f3db6eda58"
       ]
+    },
+    {
+      "sourceSha": "0177c104dd141b2c0b7fae53d56f625fc8bf044e",
+      "sourcePackageVersion": "1.746.4",
+      "intentIds": [
+        "account-switch-order:405cf486d03819ca45af8115ed07f7632bacaa83539da9f8456b62e2b4109ea1"
+      ]
     }
   ],
   "intents": [
@@ -298233,6 +298240,14 @@
       "summary": "Hand off works again for a plain Claude cloud chat: it opens on your machine with the conversation it had in the cloud. It brings the newest code along, also when you hand it off while it is working. When the cloud hasn't saved the latest messages or code yet, Hand off says so, and nothing moves.",
       "sourceSha": "fc965980b0c6bcebe72897365a3e042a6f525bcf",
       "identity": "chat-handoff-from-saved-copy:44718cca9f46abd53c0f9c6ba52baf679ef7dd50a0b665e37698b1f3db6eda58"
+    },
+    {
+      "id": "account-switch-order",
+      "digest": "405cf486d03819ca45af8115ed07f7632bacaa83539da9f8456b62e2b4109ea1",
+      "type": "minor",
+      "summary": "You can now choose which account CodePress App switches to at a usage limit. Agent accounts → Usage limits has a new \"Which account to switch to\": My accounts first (the default) uses your Local and Personal accounts before Team ones, and Soonest to reset uses whichever account resets first. For Claude, both now count accounts that aren't on this machine yet. The message in the thread names the account it moved to, whose it is and when it resets.",
+      "sourceSha": "0177c104dd141b2c0b7fae53d56f625fc8bf044e",
+      "identity": "account-switch-order:405cf486d03819ca45af8115ed07f7632bacaa83539da9f8456b62e2b4109ea1"
     }
   ],
   "consumedIntentIds": [
