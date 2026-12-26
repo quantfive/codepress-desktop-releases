@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "677cf5719d1d7271eb614f749947ad231a4f43d8",
+  "cursorSha": "3b7a9e5b81bff1dd536b69018189c7ee97aba086",
   "highWaterVersion": "1.756.9",
   "rows": [
     {
@@ -279389,6 +279389,13 @@
       "sourceSha": "677cf5719d1d7271eb614f749947ad231a4f43d8",
       "sourcePackageVersion": "1.756.7",
       "intentIds": []
+    },
+    {
+      "sourceSha": "3b7a9e5b81bff1dd536b69018189c7ee97aba086",
+      "sourcePackageVersion": "1.756.7",
+      "intentIds": [
+        "keep-ui-review-setting:14155b52fbbb7057e2b0224cdec1643870599ebdd85ac3571fa8eb5384b87cd8"
+      ]
     }
   ],
   "intents": [
@@ -301239,6 +301246,14 @@
       "summary": "An open window reconnects by itself after the background service restarts on another port.",
       "sourceSha": "06525ce901edf325f8c4db5cf77a88ad9d1c5d57",
       "identity": "reconnect-after-service-restart:e13127ce50a5b0795ac7a867b38ce1917439cf7d0895e334a1c307864a509b3f"
+    },
+    {
+      "id": "keep-ui-review-setting",
+      "digest": "14155b52fbbb7057e2b0224cdec1643870599ebdd85ac3571fa8eb5384b87cd8",
+      "type": "patch",
+      "summary": "A development copy of CodePress App, or a start with nobody signed in, no longer clears this machine's saved Software Factory settings, and the app refreshes them as soon as it starts. When this machine does not have the UI/UX review setting, `codepress factory` says so and names the next step instead of saying it is off.",
+      "sourceSha": "3b7a9e5b81bff1dd536b69018189c7ee97aba086",
+      "identity": "keep-ui-review-setting:14155b52fbbb7057e2b0224cdec1643870599ebdd85ac3571fa8eb5384b87cd8"
     }
   ],
   "consumedIntentIds": [
