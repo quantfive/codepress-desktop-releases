@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "bf8cf4a799f1e2a5e89dc7f41a76fe7a14842b71",
+  "cursorSha": "0a709c619af87e3862d70dcf5959e0b7df056acd",
   "highWaterVersion": "1.756.7",
   "rows": [
     {
@@ -279229,6 +279229,13 @@
       "sourceSha": "bf8cf4a799f1e2a5e89dc7f41a76fe7a14842b71",
       "sourcePackageVersion": "1.756.6",
       "intentIds": []
+    },
+    {
+      "sourceSha": "0a709c619af87e3862d70dcf5959e0b7df056acd",
+      "sourcePackageVersion": "1.756.6",
+      "intentIds": [
+        "log-slow-requests-terminal:a359ed8c62e94ce480925b0737eeb99a6a9caa9355b02c133b147833bc07d765"
+      ]
     }
   ],
   "intents": [
@@ -301055,6 +301062,14 @@
       "summary": "Threads: fresh chats now show sooner after CodePress App starts or updates. Changes arriving from your other machines no longer interrupt the list's first load.",
       "sourceSha": "98a5163e3175c91635d8681b980dff9fea19a6ad",
       "identity": "fresh-threads-after-start:35c01e481ee01fae852a93454ba9643f603fb8d7cd2688d876b76ec87b0dad2f"
+    },
+    {
+      "id": "log-slow-requests-terminal",
+      "digest": "a359ed8c62e94ce480925b0737eeb99a6a9caa9355b02c133b147833bc07d765",
+      "type": "patch",
+      "summary": "The background service's log now has a line for each request it answers slowly, naming the route and where the time went. The lines hold no paths, IDs or keys. Routes that wait on purpose are left out.",
+      "sourceSha": "0a709c619af87e3862d70dcf5959e0b7df056acd",
+      "identity": "log-slow-requests-terminal:a359ed8c62e94ce480925b0737eeb99a6a9caa9355b02c133b147833bc07d765"
     }
   ],
   "consumedIntentIds": [
