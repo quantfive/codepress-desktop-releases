@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "e61ec2c1e3686e59a9ff562f9df32612364103ec",
+  "cursorSha": "06525ce901edf325f8c4db5cf77a88ad9d1c5d57",
   "highWaterVersion": "1.756.8",
   "rows": [
     {
@@ -279313,6 +279313,13 @@
       "sourceSha": "e61ec2c1e3686e59a9ff562f9df32612364103ec",
       "sourcePackageVersion": "1.756.7",
       "intentIds": []
+    },
+    {
+      "sourceSha": "06525ce901edf325f8c4db5cf77a88ad9d1c5d57",
+      "sourcePackageVersion": "1.756.7",
+      "intentIds": [
+        "reconnect-after-service-restart:e13127ce50a5b0795ac7a867b38ce1917439cf7d0895e334a1c307864a509b3f"
+      ]
     }
   ],
   "intents": [
@@ -301155,6 +301162,14 @@
       "summary": "When the background service pauses for a moment, its log now says why: which operation ran, memory clean-up, a wait for a database lock, or starting a program. Time your machine spent asleep is logged as sleep, not as a pause.",
       "sourceSha": "051ce294532a1262dde7e8a55b5374e235afaf37",
       "identity": "name-every-long-pause:2b63bc66896931049eb285eefbcf65ae3a083b12c99fb3708d93836e1449b660"
+    },
+    {
+      "id": "reconnect-after-service-restart",
+      "digest": "e13127ce50a5b0795ac7a867b38ce1917439cf7d0895e334a1c307864a509b3f",
+      "type": "patch",
+      "summary": "An open window reconnects by itself after the background service restarts on another port.",
+      "sourceSha": "06525ce901edf325f8c4db5cf77a88ad9d1c5d57",
+      "identity": "reconnect-after-service-restart:e13127ce50a5b0795ac7a867b38ce1917439cf7d0895e334a1c307864a509b3f"
     }
   ],
   "consumedIntentIds": [
