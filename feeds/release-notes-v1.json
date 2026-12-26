@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.749.2",
+    "prerelease": true,
+    "published_at": "2026-12-26T05:07:19Z",
+    "body": "See the assets to download this desktop release.\n\nSettings: buttons, cards and dialogs show the theme's border instead of a black or white outline, and Machines' Auto order has readable buttons. The same outlines are fixed in Apps, Evals, Interactions and the Share, two-factor and handoff dialogs, and the Start preview dialog is readable in light themes. In dark themes the page behind a dialog dims instead of turning grey. Integration cards and the Audit log now fit the Settings window, and Reauthorize, Remove and Delete account have readable labels in light and dark themes.\n\n<!-- terminal-release-run: 51899520245 -->\n<!-- terminal-delivery: {\"key\":\"batch:ad75b43a3d221da359aa5ad29efca152a5e34ba2\",\"sourceSha\":\"ad75b43a3d221da359aa5ad29efca152a5e34ba2\",\"version\":\"1.749.2\",\"publicationDate\":\"2026-12-26T04:56:11.368Z\",\"releaseId\":\"498058343\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:ad75b43a3d221da359aa5ad29efca152a5e34ba2\",\"sourceSha\":\"ad75b43a3d221da359aa5ad29efca152a5e34ba2\",\"version\":\"1.749.2\",\"publicationDate\":\"2026-12-26T04:56:11.368Z\",\"releaseId\":\"498058343\",\"releaseCommitSha\":\"67363720f4ccbea2cb5baa8b45057bba9e1b48ea\"} -->"
+  },
+  {
     "tag_name": "v1.749.1",
     "prerelease": true,
     "published_at": "2026-12-26T04:40:14Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-23T23:07:01Z",
     "body": "See the assets to download this desktop release.\n\nOn Linux, CodePress App now notices a memory limit set on it, such as a container's, and holds new workers before that limit is reached instead of measuring the whole machine.\n\n<!-- terminal-release-run: 51458049443 -->\n<!-- terminal-delivery: {\"key\":\"batch:1858d77438cb03bb68dfd5be9c8c94c5d62c6f87\",\"sourceSha\":\"1858d77438cb03bb68dfd5be9c8c94c5d62c6f87\",\"version\":\"1.730.7\",\"publicationDate\":\"2026-12-23T22:56:54.124Z\",\"releaseId\":\"495347633\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:1858d77438cb03bb68dfd5be9c8c94c5d62c6f87\",\"sourceSha\":\"1858d77438cb03bb68dfd5be9c8c94c5d62c6f87\",\"version\":\"1.730.7\",\"publicationDate\":\"2026-12-23T22:56:54.124Z\",\"releaseId\":\"495347633\",\"releaseCommitSha\":\"4ced28f022df74bf1cf827e458c63d5ea64e6952\"} -->"
-  },
-  {
-    "tag_name": "v1.730.6",
-    "prerelease": true,
-    "published_at": "2026-12-23T22:43:09Z",
-    "body": "See the assets to download this desktop release.\n\nFix four CodePress App storage cleanup issues on this machine: pass `-w` to `lsof` in `probeClaimedPath` so benign Linux Docker/FUSE mount-stat warnings no longer block cleanup (while preserving fail-closed behavior on macOS, Linux, and Windows where `lsof` is unavailable); step down `cargoCache` target-slot pruning ages when over budget even outside low disk, suppress misleading `\"tool unavailable\"` Kept entries on stable Cargo, and note when remaining registry/git overage requires nightly Cargo (`-Zgc`) to prune; surface older sibling `pnpm` store versions (`store/v<N>` with a lower version than the active store) in Kept without auto-deleting them; and sweep stale, unheld CodePress-owned `<cache>/codepress-qa/*` and `<cache>/codepress-ghostty-contracts/*` folders on macOS and Linux (not available on Windows, where `lsof` holder probing is unavailable so the sweep fails closed as a safe no-op).\n\n<!-- terminal-release-run: 51453865813 -->\n<!-- terminal-delivery: {\"key\":\"batch:731edd9d54ae9652bbbf96b61e2ea50f90cc1328\",\"sourceSha\":\"731edd9d54ae9652bbbf96b61e2ea50f90cc1328\",\"version\":\"1.730.6\",\"publicationDate\":\"2026-12-23T22:32:12.966Z\",\"releaseId\":\"495324694\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:731edd9d54ae9652bbbf96b61e2ea50f90cc1328\",\"sourceSha\":\"731edd9d54ae9652bbbf96b61e2ea50f90cc1328\",\"version\":\"1.730.6\",\"publicationDate\":\"2026-12-23T22:32:12.966Z\",\"releaseId\":\"495324694\",\"releaseCommitSha\":\"84b91d013e88693b08404820bf0d7b314cd0cc94\"} -->"
   }
 ]
