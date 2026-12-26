@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "269cf9ff44a514f722d4e703ab9e810bbbe7e732",
+  "cursorSha": "760480c6e6d2210a0e70ac28df92d6eb87b73132",
   "highWaterVersion": "1.749.3",
   "rows": [
     {
@@ -277183,6 +277183,13 @@
       "sourceSha": "269cf9ff44a514f722d4e703ab9e810bbbe7e732",
       "sourcePackageVersion": "1.749.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "760480c6e6d2210a0e70ac28df92d6eb87b73132",
+      "sourcePackageVersion": "1.749.1",
+      "intentIds": [
+        "phone-live-view-battery:6da81a3644e6dd6d09aa06d62cfe37d4a699197175aad577c43f06e7260e3a9d"
+      ]
     }
   ],
   "intents": [
@@ -298761,6 +298768,14 @@
       "summary": "Three buttons that used to send you to the website now keep you in the app. Preferences → Notifications shows your push and event switches and your registered devices. A chat a teammate shared with you opens as a chat in the app. Ask an agent in search starts a chat right there with what you typed.",
       "sourceSha": "fe695beca76286fb1392871c3bd08c36393139e8",
       "identity": "app-stays-in-the-app-terminal:18d9c8c315150b20b49212501000f968930cfde52d86365eeed0f34dcb67c7f4"
+    },
+    {
+      "id": "phone-live-view-battery",
+      "digest": "6da81a3644e6dd6d09aa06d62cfe37d4a699197175aad577c43f06e7260e3a9d",
+      "type": "patch",
+      "summary": "A machine's live view uses less phone battery. Desktop video stops as soon as you leave its screen on the phone, and comes back when you return unless you pressed Disconnect. An open terminal or Orchestrator page sends and receives fewer messages. Typing, scrolling and desktop windows work as before.",
+      "sourceSha": "760480c6e6d2210a0e70ac28df92d6eb87b73132",
+      "identity": "phone-live-view-battery:6da81a3644e6dd6d09aa06d62cfe37d4a699197175aad577c43f06e7260e3a9d"
     }
   ],
   "consumedIntentIds": [
