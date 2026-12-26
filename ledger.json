@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "30fd157947a349e8bec8e526dd687b5a6a242f39",
+  "cursorSha": "051ce294532a1262dde7e8a55b5374e235afaf37",
   "highWaterVersion": "1.756.8",
   "rows": [
     {
@@ -279301,6 +279301,13 @@
       "sourceSha": "30fd157947a349e8bec8e526dd687b5a6a242f39",
       "sourcePackageVersion": "1.756.7",
       "intentIds": []
+    },
+    {
+      "sourceSha": "051ce294532a1262dde7e8a55b5374e235afaf37",
+      "sourcePackageVersion": "1.756.7",
+      "intentIds": [
+        "name-every-long-pause:2b63bc66896931049eb285eefbcf65ae3a083b12c99fb3708d93836e1449b660"
+      ]
     }
   ],
   "intents": [
@@ -301135,6 +301142,14 @@
       "summary": "The background service's log now has a line for each request it answers slowly, naming the route and where the time went. The lines hold no paths, IDs or keys. Routes that wait on purpose are left out.",
       "sourceSha": "0a709c619af87e3862d70dcf5959e0b7df056acd",
       "identity": "log-slow-requests-terminal:a359ed8c62e94ce480925b0737eeb99a6a9caa9355b02c133b147833bc07d765"
+    },
+    {
+      "id": "name-every-long-pause",
+      "digest": "2b63bc66896931049eb285eefbcf65ae3a083b12c99fb3708d93836e1449b660",
+      "type": "patch",
+      "summary": "When the background service pauses for a moment, its log now says why: which operation ran, memory clean-up, a wait for a database lock, or starting a program. Time your machine spent asleep is logged as sleep, not as a pause.",
+      "sourceSha": "051ce294532a1262dde7e8a55b5374e235afaf37",
+      "identity": "name-every-long-pause:2b63bc66896931049eb285eefbcf65ae3a083b12c99fb3708d93836e1449b660"
     }
   ],
   "consumedIntentIds": [
