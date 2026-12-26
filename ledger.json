@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "d02443cc47ed4d0019132c0f3a88b78a70a7f533",
+  "cursorSha": "04747881b8fe41dc1850c6862cea70cf1892bb75",
   "highWaterVersion": "1.756.11",
   "rows": [
     {
@@ -279575,6 +279575,18 @@
       "sourceSha": "d02443cc47ed4d0019132c0f3a88b78a70a7f533",
       "sourcePackageVersion": "1.756.10",
       "intentIds": []
+    },
+    {
+      "sourceSha": "7fe3cb3cb0c766bc3c0de852baa256c413079417",
+      "sourcePackageVersion": "1.756.11",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "04747881b8fe41dc1850c6862cea70cf1892bb75",
+      "sourcePackageVersion": "1.756.11",
+      "intentIds": [
+        "refused-answer-notice-stays:267a796d4b46d557688802fb354a30f938255a84e6500121ffdf4e7936da4513"
+      ]
     }
   ],
   "intents": [
@@ -301465,6 +301477,14 @@
       "summary": "A video of what your glasses saw while you said something now also shows in a Cloud project, under your message, and on a teammate's page of the project. The wearer and the project's owner can delete it for everyone. An agent can look at any moment of a saved video later, also when your phone is no longer connected.",
       "sourceSha": "5d637fa32dd6c116d8c1de71d936a10267a2cd81",
       "identity": "project-glasses-video-terminal:abadd5d787b931c8ea83b6282b84ab5af399f94b7dc75c2597c21f412d721807"
+    },
+    {
+      "id": "refused-answer-notice-stays",
+      "digest": "267a796d4b46d557688802fb354a30f938255a84e6500121ffdf4e7936da4513",
+      "type": "patch",
+      "summary": "When an answer or a Resume does not go through, the message saying so is still there after you look at another chat. It goes once you try again, the question is settled or the project resumes. A refused answer in the thread also goes once your next message in that chat is sent.",
+      "sourceSha": "04747881b8fe41dc1850c6862cea70cf1892bb75",
+      "identity": "refused-answer-notice-stays:267a796d4b46d557688802fb354a30f938255a84e6500121ffdf4e7936da4513"
     }
   ],
   "consumedIntentIds": [
