@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "3be3ce1b7a5745811804bc4ea9d33cc74f1d6349",
+  "cursorSha": "54e8c4a37accd4da0d411d547c5ac59a7ddd0a22",
   "highWaterVersion": "1.756.12",
   "rows": [
     {
@@ -279649,6 +279649,13 @@
       "sourceSha": "3be3ce1b7a5745811804bc4ea9d33cc74f1d6349",
       "sourcePackageVersion": "1.756.11",
       "intentIds": []
+    },
+    {
+      "sourceSha": "54e8c4a37accd4da0d411d547c5ac59a7ddd0a22",
+      "sourcePackageVersion": "1.756.11",
+      "intentIds": [
+        "threads-list-own-line:a117813d419db9ccbfa53770ae6764be07ce9e0c3e540bb9c9a3b3e8f85a72cf"
+      ]
     }
   ],
   "intents": [
@@ -301547,6 +301554,14 @@
       "summary": "When an answer or a Resume does not go through, the message saying so is still there after you look at another chat. It goes once you try again, the question is settled or the project resumes. A refused answer in the thread also goes once your next message in that chat is sent.",
       "sourceSha": "04747881b8fe41dc1850c6862cea70cf1892bb75",
       "identity": "refused-answer-notice-stays:267a796d4b46d557688802fb354a30f938255a84e6500121ffdf4e7936da4513"
+    },
+    {
+      "id": "threads-list-own-line",
+      "digest": "a117813d419db9ccbfa53770ae6764be07ce9e0c3e540bb9c9a3b3e8f85a72cf",
+      "type": "patch",
+      "summary": "After an update, the Threads list no longer waits behind the app's other requests before it loads.",
+      "sourceSha": "54e8c4a37accd4da0d411d547c5ac59a7ddd0a22",
+      "identity": "threads-list-own-line:a117813d419db9ccbfa53770ae6764be07ce9e0c3e540bb9c9a3b3e8f85a72cf"
     }
   ],
   "consumedIntentIds": [
