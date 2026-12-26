@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "44a53a62dbbdae0da398a4b43be8e7e1399e7e5d",
+  "cursorSha": "fa38f05d337617755ae4dab4976ef7128b4a0017",
   "highWaterVersion": "1.749.4",
   "rows": [
     {
@@ -277300,6 +277300,13 @@
       "sourceSha": "44a53a62dbbdae0da398a4b43be8e7e1399e7e5d",
       "sourcePackageVersion": "1.749.3",
       "intentIds": []
+    },
+    {
+      "sourceSha": "fa38f05d337617755ae4dab4976ef7128b4a0017",
+      "sourcePackageVersion": "1.749.3",
+      "intentIds": [
+        "capacity-in-codepress-app:e8608a79ac247f3fa5901a9beea07a2a44329b6d5e3b796797ebc0fc8a147d93"
+      ]
     }
   ],
   "intents": [
@@ -298886,6 +298893,14 @@
       "summary": "A machine's live view uses less phone battery. Desktop video stops as soon as you leave its screen on the phone, and comes back when you return unless you pressed Disconnect. An open terminal or Orchestrator page sends and receives fewer messages. Typing, scrolling and desktop windows work as before.",
       "sourceSha": "760480c6e6d2210a0e70ac28df92d6eb87b73132",
       "identity": "phone-live-view-battery:6da81a3644e6dd6d09aa06d62cfe37d4a699197175aad577c43f06e7260e3a9d"
+    },
+    {
+      "id": "capacity-in-codepress-app",
+      "digest": "e8608a79ac247f3fa5901a9beea07a2a44329b6d5e3b796797ebc0fc8a147d93",
+      "type": "patch",
+      "summary": "Settings → Billing & usage → Capacity is now drawn by CodePress App instead of an embedded web page, and fits the Settings window. A first reservation's checkout opens in your browser, and the page shows the reservation confirming when you come back.",
+      "sourceSha": "fa38f05d337617755ae4dab4976ef7128b4a0017",
+      "identity": "capacity-in-codepress-app:e8608a79ac247f3fa5901a9beea07a2a44329b6d5e3b796797ebc0fc8a147d93"
     }
   ],
   "consumedIntentIds": [
