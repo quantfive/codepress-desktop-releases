@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "079d8c621c6a3d8c710e79e323f59ba2391096b5",
-  "highWaterVersion": "1.756.5",
+  "highWaterVersion": "1.756.6",
   "rows": [
     {
       "schemaVersion": 1,
@@ -150530,6 +150530,51 @@
           "runId": "52008761889",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:079d8c621c6a3d8c710e79e323f59ba2391096b5",
+      "kind": "main",
+      "sequence": 3422,
+      "sourceSha": "079d8c621c6a3d8c710e79e323f59ba2391096b5",
+      "sourcePackageVersion": "1.756.4",
+      "version": "1.756.6",
+      "batch": {
+        "intentIds": [
+          "shimmers-stay-in-step:ef55ff790e9508db7ab8ec8c91baebfd7fabcdb433fdbd859bd51f839e2b89ad",
+          "closed-menu-less-graphics-app:b830b84ef14c1a9ec715399974cd4bd3c36927d23a2428b80ae470885e613dad"
+        ],
+        "notesIntentIds": [
+          "shimmers-stay-in-step:ef55ff790e9508db7ab8ec8c91baebfd7fabcdb433fdbd859bd51f839e2b89ad",
+          "closed-menu-less-graphics-app:b830b84ef14c1a9ec715399974cd4bd3c36927d23a2428b80ae470885e613dad"
+        ],
+        "throughSourceSha": "079d8c621c6a3d8c710e79e323f59ba2391096b5",
+        "previousThroughSourceSha": "a7243a67b5886d444cd255d4f21ae4e73d7ede52",
+        "baselineVersion": "1.756.5",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-26T21:27:47.055Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "52011018715",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-27T21:27:31.773Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -303640,7 +303685,9 @@
     "close-only-the-asked-window:458f707d1260e6a009143603d6146a2a87cc80bcf115a5077bb6eb6bcf4858ac",
     "dock-explanation-shows-more:8499df986c194ae11203f82d6ca9d138b5357286f19478461b7c41d6901302fc",
     "settings-window-interactions-screen:a8dc9846b19b813851517b7bf54dd0a2a555aa47b1f86842d628b96215fd1083",
-    "visible-row-menu-focus-ring:26b92e8457f817f47a39c25d1edf4f230d9c3982dfaeb9e85161777c66e20dcb"
+    "visible-row-menu-focus-ring:26b92e8457f817f47a39c25d1edf4f230d9c3982dfaeb9e85161777c66e20dcb",
+    "shimmers-stay-in-step:ef55ff790e9508db7ab8ec8c91baebfd7fabcdb433fdbd859bd51f839e2b89ad",
+    "closed-menu-less-graphics-app:b830b84ef14c1a9ec715399974cd4bd3c36927d23a2428b80ae470885e613dad"
   ],
-  "consumedThroughSha": "a7243a67b5886d444cd255d4f21ae4e73d7ede52"
+  "consumedThroughSha": "079d8c621c6a3d8c710e79e323f59ba2391096b5"
 }
