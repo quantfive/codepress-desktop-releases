@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "19fd71a53b355a183783b619a22ea20032f60a8b",
+  "cursorSha": "0ffe4891b74f0097ca442813fba3799d4871fca5",
   "highWaterVersion": "1.756.10",
   "rows": [
     {
@@ -279486,6 +279486,18 @@
       "sourceSha": "19fd71a53b355a183783b619a22ea20032f60a8b",
       "sourcePackageVersion": "1.756.7",
       "intentIds": []
+    },
+    {
+      "sourceSha": "7e7efd2ebd768252efac81e121c2c398c2abcbe9",
+      "sourcePackageVersion": "1.756.7",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "0ffe4891b74f0097ca442813fba3799d4871fca5",
+      "sourcePackageVersion": "1.756.7",
+      "intentIds": [
+        "storage-measuring-budget:f38e6b56788bd8e910e13b8ebbe10ae3698e60597f08e27785b66febf1fe8057"
+      ]
     }
   ],
   "intents": [
@@ -301360,6 +301372,14 @@
       "summary": "When CodePress App's window pauses for over a second, its log now describes the longest pause of that minute and says how much of it each kind of work took.",
       "sourceSha": "75eb7cd7ed3ebada8e8640328321cfabb42c44ee",
       "identity": "pause-log-names-what-filled-it:8337706a0c5d5bac6a3e662505fedf008e41fb46fc0064f6b6df369fcb3c3073"
+    },
+    {
+      "id": "storage-measuring-budget",
+      "digest": "f38e6b56788bd8e910e13b8ebbe10ae3698e60597f08e27785b66febf1fe8057",
+      "type": "patch",
+      "summary": "Measuring folder sizes for Settings → Storage now uses at most 2% of one processor core in the background, however many project folders there are. Opening the page refreshes old sizes at full speed and shows them as they arrive.",
+      "sourceSha": "0ffe4891b74f0097ca442813fba3799d4871fca5",
+      "identity": "storage-measuring-budget:f38e6b56788bd8e910e13b8ebbe10ae3698e60597f08e27785b66febf1fe8057"
     }
   ],
   "consumedIntentIds": [
