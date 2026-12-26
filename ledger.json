@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "87b6a6af13deded8b81588f1b3c41e2d2b5ec60c",
+  "cursorSha": "20afd9a9174ae9f9bcb148ba0fb5ed8f79e2cdce",
   "highWaterVersion": "1.756.4",
   "rows": [
     {
@@ -278991,6 +278991,20 @@
       "sourceSha": "87b6a6af13deded8b81588f1b3c41e2d2b5ec60c",
       "sourcePackageVersion": "1.756.3",
       "intentIds": []
+    },
+    {
+      "sourceSha": "ddbb354d47601ce355da096ce04d342171bc2989",
+      "sourcePackageVersion": "1.756.3",
+      "intentIds": [
+        "dock-explanation-shows-more:8499df986c194ae11203f82d6ca9d138b5357286f19478461b7c41d6901302fc"
+      ]
+    },
+    {
+      "sourceSha": "20afd9a9174ae9f9bcb148ba0fb5ed8f79e2cdce",
+      "sourcePackageVersion": "1.756.3",
+      "intentIds": [
+        "settings-window-interactions-screen:a8dc9846b19b813851517b7bf54dd0a2a555aa47b1f86842d628b96215fd1083"
+      ]
     }
   ],
   "intents": [
@@ -300769,6 +300783,22 @@
       "summary": "With two CodePress App windows open, closing one leaves the other open. A voice call now ends only when its own window closes or hides, not when another window does.",
       "sourceSha": "0f85906a9ebb91c680d674bee5f53e8782613b6a",
       "identity": "close-only-the-asked-window:458f707d1260e6a009143603d6146a2a87cc80bcf115a5077bb6eb6bcf4858ac"
+    },
+    {
+      "id": "dock-explanation-shows-more",
+      "digest": "8499df986c194ae11203f82d6ca9d138b5357286f19478461b7c41d6901302fc",
+      "type": "patch",
+      "summary": "Orchestrator: in a small window, an opened explanation of a question now leaves room for the answers under it. While part of the explanation is hidden below, its edge fades and \"Scroll for more\" shows under it.",
+      "sourceSha": "ddbb354d47601ce355da096ce04d342171bc2989",
+      "identity": "dock-explanation-shows-more:8499df986c194ae11203f82d6ca9d138b5357286f19478461b7c41d6901302fc"
+    },
+    {
+      "id": "settings-window-interactions-screen",
+      "digest": "a8dc9846b19b813851517b7bf54dd0a2a555aa47b1f86842d628b96215fd1083",
+      "type": "patch",
+      "summary": "Interactions now records which page is open: Apps, an App's page, Automations, Media, Interactions, Artifacts and Evals, and each section of the Settings window, such as Members & teams or Integrations. Problems found on those pages are filed against the right page instead of the screen behind them.",
+      "sourceSha": "20afd9a9174ae9f9bcb148ba0fb5ed8f79e2cdce",
+      "identity": "settings-window-interactions-screen:a8dc9846b19b813851517b7bf54dd0a2a555aa47b1f86842d628b96215fd1083"
     }
   ],
   "consumedIntentIds": [
