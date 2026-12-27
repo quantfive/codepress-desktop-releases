@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "89a938ab2a82314b63fc79941714b9abf138c605",
-  "highWaterVersion": "1.756.13",
+  "highWaterVersion": "1.756.14",
   "rows": [
     {
       "schemaVersion": 1,
@@ -150992,6 +150992,49 @@
           "runId": "52031156603",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:89a938ab2a82314b63fc79941714b9abf138c605",
+      "kind": "main",
+      "sequence": 3430,
+      "sourceSha": "89a938ab2a82314b63fc79941714b9abf138c605",
+      "sourcePackageVersion": "1.756.13",
+      "version": "1.756.14",
+      "batch": {
+        "intentIds": [
+          "github-stats-refill-worker:69a59ceb951115b6654dd02afd047956cf44bbeb8cae134e1e9ffb7beb8a4f01"
+        ],
+        "notesIntentIds": [
+          "github-stats-refill-worker:69a59ceb951115b6654dd02afd047956cf44bbeb8cae134e1e9ffb7beb8a4f01"
+        ],
+        "throughSourceSha": "89a938ab2a82314b63fc79941714b9abf138c605",
+        "previousThroughSourceSha": "e2adbf5058e75beba7d7a4568293c104f97aa6a7",
+        "baselineVersion": "1.756.13",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-27T00:30:41.460Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "52031661297",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-28T00:30:24.452Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -304433,7 +304476,8 @@
     "project-glasses-video-terminal:abadd5d787b931c8ea83b6282b84ab5af399f94b7dc75c2597c21f412d721807",
     "refused-answer-notice-stays:267a796d4b46d557688802fb354a30f938255a84e6500121ffdf4e7936da4513",
     "threads-list-own-line:a117813d419db9ccbfa53770ae6764be07ce9e0c3e540bb9c9a3b3e8f85a72cf",
-    "keep-reading-place-long-chats:ddcbf54fb4847f692cf925fe280f6cf45ef9ac51a478b3666e47892a6e7ae7ac"
+    "keep-reading-place-long-chats:ddcbf54fb4847f692cf925fe280f6cf45ef9ac51a478b3666e47892a6e7ae7ac",
+    "github-stats-refill-worker:69a59ceb951115b6654dd02afd047956cf44bbeb8cae134e1e9ffb7beb8a4f01"
   ],
-  "consumedThroughSha": "e2adbf5058e75beba7d7a4568293c104f97aa6a7"
+  "consumedThroughSha": "89a938ab2a82314b63fc79941714b9abf138c605"
 }
