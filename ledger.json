@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "ce011af52b7c3865be8babb7e0d1ef1ec77b28ba",
+  "cursorSha": "50d39c1b090832dbc4b3c057a251f1978c4ddbeb",
   "highWaterVersion": "1.760.2",
   "rows": [
     {
@@ -281407,6 +281407,13 @@
       "sourceSha": "ce011af52b7c3865be8babb7e0d1ef1ec77b28ba",
       "sourcePackageVersion": "1.760.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "50d39c1b090832dbc4b3c057a251f1978c4ddbeb",
+      "sourcePackageVersion": "1.760.1",
+      "intentIds": [
+        "server-runner-image-gone:2105fe96f39c3c0a16ff54846f421c7d49839636fe5be8fa2611b2bb8b9830c0"
+      ]
     }
   ],
   "intents": [
@@ -303521,6 +303528,14 @@
       "summary": "Agents on your machine can read a Figma file and get image links for its layers, once Figma is connected. Settings now shows Figma as usable by local agents.",
       "sourceSha": "dc463ff5cdf0516fea921e5aa944236ac8394454",
       "identity": "machines-read-figma:09a990449d704b4fc9b73a30dba951fe5a479951eb2b92414ecc1c67018310a6"
+    },
+    {
+      "id": "server-runner-image-gone",
+      "digest": "2105fe96f39c3c0a16ff54846f421c7d49839636fe5be8fa2611b2bb8b9830c0",
+      "type": "patch",
+      "summary": "A Linux server that joined a runner pool keeps taking sessions after the runner image it joined with was deleted from the registry: it checks the current release's image and changes to it. Its status and log now say which image could not be downloaded, and why.",
+      "sourceSha": "50d39c1b090832dbc4b3c057a251f1978c4ddbeb",
+      "identity": "server-runner-image-gone:2105fe96f39c3c0a16ff54846f421c7d49839636fe5be8fa2611b2bb8b9830c0"
     }
   ],
   "consumedIntentIds": [
