@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "040596f0640ebbf2486a04fb3a661f069b59de04",
-  "highWaterVersion": "1.759.6",
+  "highWaterVersion": "1.759.7",
   "rows": [
     {
       "schemaVersion": 1,
@@ -151809,6 +151809,49 @@
           "runId": "52094080285",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:040596f0640ebbf2486a04fb3a661f069b59de04",
+      "kind": "main",
+      "sequence": 3445,
+      "sourceSha": "040596f0640ebbf2486a04fb3a661f069b59de04",
+      "sourcePackageVersion": "1.759.6",
+      "version": "1.759.7",
+      "batch": {
+        "intentIds": [
+          "machines-read-microsoft-365:66928eb98c07ba76c8ccf8f65fd2c8aecfb28d01c255ee4bcac890030db73830"
+        ],
+        "notesIntentIds": [
+          "machines-read-microsoft-365:66928eb98c07ba76c8ccf8f65fd2c8aecfb28d01c255ee4bcac890030db73830"
+        ],
+        "throughSourceSha": "040596f0640ebbf2486a04fb3a661f069b59de04",
+        "previousThroughSourceSha": "fa6e6e3ea7d83f9c0012035a4a56ee2c4162f8bf",
+        "baselineVersion": "1.759.6",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-27T10:55:36.255Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "52097824852",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-28T10:55:19.576Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -305782,7 +305825,8 @@
     "integration-search-by-words:a103f12d111a667223d8a4cbc9fcad3e26f5a92c9c7064a4935839de47b6401a",
     "pool-dead-start-proof:a56932dd19ceb5af955cf8e6cd20420b826558c70020b947f14f2428d1f14dc5",
     "worker-move-thread-note:33bee70045b81acf8126b6d16b847d399f571057e636dbaf9b95f34a19c72d31",
-    "build-needs-unfinished-work:548caeb4e4e5de26530c5e9934a9a82a79a4bde8c5614250d9e3442025814bd8"
+    "build-needs-unfinished-work:548caeb4e4e5de26530c5e9934a9a82a79a4bde8c5614250d9e3442025814bd8",
+    "machines-read-microsoft-365:66928eb98c07ba76c8ccf8f65fd2c8aecfb28d01c255ee4bcac890030db73830"
   ],
-  "consumedThroughSha": "fa6e6e3ea7d83f9c0012035a4a56ee2c4162f8bf"
+  "consumedThroughSha": "040596f0640ebbf2486a04fb3a661f069b59de04"
 }
