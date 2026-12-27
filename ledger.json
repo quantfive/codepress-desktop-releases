@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "fa6e6e3ea7d83f9c0012035a4a56ee2c4162f8bf",
-  "highWaterVersion": "1.759.5",
+  "highWaterVersion": "1.759.6",
   "rows": [
     {
       "schemaVersion": 1,
@@ -151754,6 +151754,49 @@
           "runId": "52089108187",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:fa6e6e3ea7d83f9c0012035a4a56ee2c4162f8bf",
+      "kind": "main",
+      "sequence": 3444,
+      "sourceSha": "fa6e6e3ea7d83f9c0012035a4a56ee2c4162f8bf",
+      "sourcePackageVersion": "1.759.5",
+      "version": "1.759.6",
+      "batch": {
+        "intentIds": [
+          "build-needs-unfinished-work:548caeb4e4e5de26530c5e9934a9a82a79a4bde8c5614250d9e3442025814bd8"
+        ],
+        "notesIntentIds": [
+          "build-needs-unfinished-work:548caeb4e4e5de26530c5e9934a9a82a79a4bde8c5614250d9e3442025814bd8"
+        ],
+        "throughSourceSha": "fa6e6e3ea7d83f9c0012035a4a56ee2c4162f8bf",
+        "previousThroughSourceSha": "a1c096c57d252e855333aa7cad0307b8f33ccddb",
+        "baselineVersion": "1.759.5",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-27T09:57:21.399Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "52091234054",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-28T09:57:04.924Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -305671,7 +305714,8 @@
     "broken-integration-address:946ff767b701571768050c62e43ca2214342361476680352dc82e568ade730f5",
     "integration-search-by-words:a103f12d111a667223d8a4cbc9fcad3e26f5a92c9c7064a4935839de47b6401a",
     "pool-dead-start-proof:a56932dd19ceb5af955cf8e6cd20420b826558c70020b947f14f2428d1f14dc5",
-    "worker-move-thread-note:33bee70045b81acf8126b6d16b847d399f571057e636dbaf9b95f34a19c72d31"
+    "worker-move-thread-note:33bee70045b81acf8126b6d16b847d399f571057e636dbaf9b95f34a19c72d31",
+    "build-needs-unfinished-work:548caeb4e4e5de26530c5e9934a9a82a79a4bde8c5614250d9e3442025814bd8"
   ],
-  "consumedThroughSha": "a1c096c57d252e855333aa7cad0307b8f33ccddb"
+  "consumedThroughSha": "fa6e6e3ea7d83f9c0012035a4a56ee2c4162f8bf"
 }
