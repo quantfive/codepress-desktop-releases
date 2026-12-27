@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "5c4f6c4559f06f969ee5cfe62dc79d9b2c1ff4d3",
-  "highWaterVersion": "1.759.0",
+  "highWaterVersion": "1.759.1",
   "rows": [
     {
       "schemaVersion": 1,
@@ -151467,6 +151467,49 @@
           "runId": "52071679792",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:5c4f6c4559f06f969ee5cfe62dc79d9b2c1ff4d3",
+      "kind": "main",
+      "sequence": 3439,
+      "sourceSha": "5c4f6c4559f06f969ee5cfe62dc79d9b2c1ff4d3",
+      "sourcePackageVersion": "1.759.0",
+      "version": "1.759.1",
+      "batch": {
+        "intentIds": [
+          "deleted-chats-leave-at-once:7abf04bda994d89fcb9f6112b62789599535f6cf1a8c7c8694c1e25871d234b5"
+        ],
+        "notesIntentIds": [
+          "deleted-chats-leave-at-once:7abf04bda994d89fcb9f6112b62789599535f6cf1a8c7c8694c1e25871d234b5"
+        ],
+        "throughSourceSha": "5c4f6c4559f06f969ee5cfe62dc79d9b2c1ff4d3",
+        "previousThroughSourceSha": "86d1d6cf5e192b65c47f380f5b2719d6493ee7b5",
+        "baselineVersion": "1.759.0",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-27T07:20:42.479Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "52074207210",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-28T07:20:26.002Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -305216,7 +305259,8 @@
     "stale-bar-beside-threads:71c6b0a1b6f779274acad6fa3a228e9f8a85d6e58040035c971e74f230fa9958",
     "muse-switches-at-a-limit:185460acde31ac57977200061109e0e3ae3f88f8757f824b9e7c8b302cd7235f",
     "glasses-video-own-machine:ac2743b3326d008e31d56c73add86f9860e0180749873d160404779f4508aee2",
-    "app-private-browser:1bca1bd0a92b3ce518253858c26c367e625ee8977d6f12cb72b281e18b4d89c6"
+    "app-private-browser:1bca1bd0a92b3ce518253858c26c367e625ee8977d6f12cb72b281e18b4d89c6",
+    "deleted-chats-leave-at-once:7abf04bda994d89fcb9f6112b62789599535f6cf1a8c7c8694c1e25871d234b5"
   ],
-  "consumedThroughSha": "86d1d6cf5e192b65c47f380f5b2719d6493ee7b5"
+  "consumedThroughSha": "5c4f6c4559f06f969ee5cfe62dc79d9b2c1ff4d3"
 }
