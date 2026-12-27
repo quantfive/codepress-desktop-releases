@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "36daf2e5a45cba7c56a401f8e17939474bf063bd",
-  "highWaterVersion": "1.759.2",
+  "highWaterVersion": "1.759.3",
   "rows": [
     {
       "schemaVersion": 1,
@@ -151580,6 +151580,49 @@
             "at": "2026-12-27T08:16:39.136Z"
           }
         ]
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:36daf2e5a45cba7c56a401f8e17939474bf063bd",
+      "kind": "main",
+      "sequence": 3441,
+      "sourceSha": "36daf2e5a45cba7c56a401f8e17939474bf063bd",
+      "sourcePackageVersion": "1.759.0",
+      "version": "1.759.3",
+      "batch": {
+        "intentIds": [
+          "broken-integration-address:946ff767b701571768050c62e43ca2214342361476680352dc82e568ade730f5"
+        ],
+        "notesIntentIds": [
+          "broken-integration-address:946ff767b701571768050c62e43ca2214342361476680352dc82e568ade730f5"
+        ],
+        "throughSourceSha": "36daf2e5a45cba7c56a401f8e17939474bf063bd",
+        "previousThroughSourceSha": "6d7a102cfece839892b0ff17be7015ac59feda36",
+        "baselineVersion": "1.759.2",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-27T08:22:36.303Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "52080786328",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-28T08:22:19.825Z",
+        "dispatch": null,
+        "failures": []
       },
       "linux": {
         "status": "pending",
@@ -305370,7 +305413,8 @@
     "glasses-video-own-machine:ac2743b3326d008e31d56c73add86f9860e0180749873d160404779f4508aee2",
     "app-private-browser:1bca1bd0a92b3ce518253858c26c367e625ee8977d6f12cb72b281e18b4d89c6",
     "deleted-chats-leave-at-once:7abf04bda994d89fcb9f6112b62789599535f6cf1a8c7c8694c1e25871d234b5",
-    "slow-disk-no-long-pauses:0d5466dd8288e8748b6dafe3b71719584e2352daf530f90c6b904af55a09a7bb"
+    "slow-disk-no-long-pauses:0d5466dd8288e8748b6dafe3b71719584e2352daf530f90c6b904af55a09a7bb",
+    "broken-integration-address:946ff767b701571768050c62e43ca2214342361476680352dc82e568ade730f5"
   ],
-  "consumedThroughSha": "6d7a102cfece839892b0ff17be7015ac59feda36"
+  "consumedThroughSha": "36daf2e5a45cba7c56a401f8e17939474bf063bd"
 }
