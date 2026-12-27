@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "06ab06aeed4e191d99378a8ab0b9becc5b34bd5e",
-  "highWaterVersion": "1.757.0",
+  "highWaterVersion": "1.757.1",
   "rows": [
     {
       "schemaVersion": 1,
@@ -151253,6 +151253,49 @@
           "runId": "52041485539",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:06ab06aeed4e191d99378a8ab0b9becc5b34bd5e",
+      "kind": "main",
+      "sequence": 3435,
+      "sourceSha": "06ab06aeed4e191d99378a8ab0b9becc5b34bd5e",
+      "sourcePackageVersion": "1.757.0",
+      "version": "1.757.1",
+      "batch": {
+        "intentIds": [
+          "stale-bar-beside-threads:71c6b0a1b6f779274acad6fa3a228e9f8a85d6e58040035c971e74f230fa9958"
+        ],
+        "notesIntentIds": [
+          "stale-bar-beside-threads:71c6b0a1b6f779274acad6fa3a228e9f8a85d6e58040035c971e74f230fa9958"
+        ],
+        "throughSourceSha": "06ab06aeed4e191d99378a8ab0b9becc5b34bd5e",
+        "previousThroughSourceSha": "4c963090b6ce214603b4eb88c487e666b40e0b39",
+        "baselineVersion": "1.757.0",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-27T02:22:38.531Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "52043719133",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-28T02:22:22.159Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -304848,7 +304891,8 @@
     "idle-agent-host-background:06015f541d5d8a01e2c2ae7f82910a48da522f784e95648de6558b5f9e3cb34d",
     "threads-stay-through-outage:557d199e46497b50dcfe8e0b5649ed6bfd994fe4f509ad65c5c9a268e83e7036",
     "plan-canvas-press-through-swap:c1e5f05fb980a7adff93aacf96b09b581840127ce9188ba86d179722020beeae",
-    "app-build-ask-stays-in-reach:3e341e152080e895537cf6750ac03502d057731207e3e52cc85e4c4c9de408c6"
+    "app-build-ask-stays-in-reach:3e341e152080e895537cf6750ac03502d057731207e3e52cc85e4c4c9de408c6",
+    "stale-bar-beside-threads:71c6b0a1b6f779274acad6fa3a228e9f8a85d6e58040035c971e74f230fa9958"
   ],
-  "consumedThroughSha": "4c963090b6ce214603b4eb88c487e666b40e0b39"
+  "consumedThroughSha": "06ab06aeed4e191d99378a8ab0b9becc5b34bd5e"
 }
