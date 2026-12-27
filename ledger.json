@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "fd527f29a8376340e9dc8fcc1d0b8b8a0548c4ac",
+  "cursorSha": "e8ee144cca9098791d6fe6976aa0cd42b8e1f136",
   "highWaterVersion": "1.756.16",
   "rows": [
     {
@@ -279988,6 +279988,13 @@
       "sourceSha": "fd527f29a8376340e9dc8fcc1d0b8b8a0548c4ac",
       "sourcePackageVersion": "1.756.16",
       "intentIds": []
+    },
+    {
+      "sourceSha": "e8ee144cca9098791d6fe6976aa0cd42b8e1f136",
+      "sourcePackageVersion": "1.756.16",
+      "intentIds": [
+        "plan-canvas-press-through-swap:c1e5f05fb980a7adff93aacf96b09b581840127ce9188ba86d179722020beeae"
+      ]
     }
   ],
   "intents": [
@@ -301934,6 +301941,14 @@
       "summary": "Threads: chats already in the list stay there, marked offline, when CodePress stops answering for a while. The list updates by itself once CodePress answers again, and a reload during the outage shows the last list instead of an empty one.",
       "sourceSha": "6754c76f45cb27f0c0df54de31cfc59c834a9031",
       "identity": "threads-stay-through-outage:557d199e46497b50dcfe8e0b5649ed6bfd994fe4f509ad65c5c9a268e83e7036"
+    },
+    {
+      "id": "plan-canvas-press-through-swap",
+      "digest": "c1e5f05fb980a7adff93aacf96b09b581840127ce9188ba86d179722020beeae",
+      "type": "patch",
+      "summary": "A button in a design is pressed the first time you click it, also while the canvas is still drawing the other designs.",
+      "sourceSha": "e8ee144cca9098791d6fe6976aa0cd42b8e1f136",
+      "identity": "plan-canvas-press-through-swap:c1e5f05fb980a7adff93aacf96b09b581840127ce9188ba86d179722020beeae"
     }
   ],
   "consumedIntentIds": [
