@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "9c40979fd38edf245079d286aad7f6262602df34",
+  "cursorSha": "3bb178fad0aa990cc361df0a4c3af3f35f8bd531",
   "highWaterVersion": "1.761.2",
   "rows": [
     {
@@ -282029,6 +282029,13 @@
       "sourceSha": "9c40979fd38edf245079d286aad7f6262602df34",
       "sourcePackageVersion": "1.761.2",
       "intentIds": []
+    },
+    {
+      "sourceSha": "3bb178fad0aa990cc361df0a4c3af3f35f8bd531",
+      "sourcePackageVersion": "1.761.2",
+      "intentIds": [
+        "spoken-questions-with-choices:0f85828d7b5a85978155ea8b6c3f824e798c50becd9b3a8b97b619ca7567406c"
+      ]
     }
   ],
   "intents": [
@@ -304199,6 +304206,14 @@
       "summary": "A plan with many designs fills the window sooner and from the middle outwards, and a zoom or a pan begun just after opening it is smoother. While the canvas moves, the designs on screen are drawn before any outside it.",
       "sourceSha": "3add51cacf996a2fff7d515e396d5f3f8c1351a6",
       "identity": "plan-canvas-many-designs-sooner:903269e62c0fb968f1d2c4aeefb4a8a7f6a3a1fb2f143bd1f8c486bbc3799228"
+    },
+    {
+      "id": "spoken-questions-with-choices",
+      "digest": "0f85828d7b5a85978155ea8b6c3f824e798c50becd9b3a8b97b619ca7567406c",
+      "type": "patch",
+      "summary": "Talk reads a question from an agent or the Orchestrator with its choices. Words you began to say before the question was on screen are sent as a message, not as its answer.",
+      "sourceSha": "3bb178fad0aa990cc361df0a4c3af3f35f8bd531",
+      "identity": "spoken-questions-with-choices:0f85828d7b5a85978155ea8b6c3f824e798c50becd9b3a8b97b619ca7567406c"
     }
   ],
   "consumedIntentIds": [
