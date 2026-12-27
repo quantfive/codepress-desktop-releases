@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "18964104c2b2d7c8baf6b39dbb8d7606f636c4d8",
+  "cursorSha": "f928f89b478784192d98849a7e8fe69d360c3c21",
   "highWaterVersion": "1.760.6",
   "rows": [
     {
@@ -281808,6 +281808,13 @@
       "sourceSha": "18964104c2b2d7c8baf6b39dbb8d7606f636c4d8",
       "sourcePackageVersion": "1.760.6",
       "intentIds": []
+    },
+    {
+      "sourceSha": "f928f89b478784192d98849a7e8fe69d360c3c21",
+      "sourcePackageVersion": "1.760.6",
+      "intentIds": [
+        "pool-private-network:3b7c2185c9c55f23347275c441e1243a755f0c38636803c39e3d01484223b94c"
+      ]
     }
   ],
   "intents": [
@@ -303954,6 +303961,14 @@
       "summary": "Talk sends what you said sooner after you stop speaking: the time it takes to write down your words now counts toward the pause it waits for.",
       "sourceSha": "badf291383bf196864a555d70b4e716ac583bf31",
       "identity": "talk-shorter-wait:66c75ddf507b0dff234535ee875d8f112c93d0eba17a2d153ca2b0f213d0bf2f"
+    },
+    {
+      "id": "pool-private-network",
+      "digest": "3b7c2185c9c55f23347275c441e1243a755f0c38636803c39e3d01484223b94c",
+      "type": "minor",
+      "summary": "Owners and admins can let work on your organization's own servers reach chosen internal addresses, such as a database or a package registry. List an address and port in Settings → Computers → Runner pool, under Private network access. Everything else on your network stays blocked. Update your servers first: an older server takes no work while the list has entries.",
+      "sourceSha": "f928f89b478784192d98849a7e8fe69d360c3c21",
+      "identity": "pool-private-network:3b7c2185c9c55f23347275c441e1243a755f0c38636803c39e3d01484223b94c"
     }
   ],
   "consumedIntentIds": [
