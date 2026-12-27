@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "b9729d15f1d46042b6a85726505ace62d4a3973d",
+  "cursorSha": "6754c76f45cb27f0c0df54de31cfc59c834a9031",
   "highWaterVersion": "1.756.15",
   "rows": [
     {
@@ -279921,6 +279921,13 @@
       "sourceSha": "b9729d15f1d46042b6a85726505ace62d4a3973d",
       "sourcePackageVersion": "1.756.15",
       "intentIds": []
+    },
+    {
+      "sourceSha": "6754c76f45cb27f0c0df54de31cfc59c834a9031",
+      "sourcePackageVersion": "1.756.15",
+      "intentIds": [
+        "threads-stay-through-outage:557d199e46497b50dcfe8e0b5649ed6bfd994fe4f509ad65c5c9a268e83e7036"
+      ]
     }
   ],
   "intents": [
@@ -301859,6 +301866,14 @@
       "summary": "A machine connected as an agent host but running nothing no longer keeps a staging environment awake.",
       "sourceSha": "232901327c403509ba1cd1057ee16a29fe9a7484",
       "identity": "idle-agent-host-background:06015f541d5d8a01e2c2ae7f82910a48da522f784e95648de6558b5f9e3cb34d"
+    },
+    {
+      "id": "threads-stay-through-outage",
+      "digest": "557d199e46497b50dcfe8e0b5649ed6bfd994fe4f509ad65c5c9a268e83e7036",
+      "type": "patch",
+      "summary": "Threads: chats already in the list stay there, marked offline, when CodePress stops answering for a while. The list updates by itself once CodePress answers again, and a reload during the outage shows the last list instead of an empty one.",
+      "sourceSha": "6754c76f45cb27f0c0df54de31cfc59c834a9031",
+      "identity": "threads-stay-through-outage:557d199e46497b50dcfe8e0b5649ed6bfd994fe4f509ad65c5c9a268e83e7036"
     }
   ],
   "consumedIntentIds": [
