@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "24e21b0477e7412937a81592d0da5a20a443c02b",
-  "highWaterVersion": "1.759.7",
+  "highWaterVersion": "1.759.8",
   "rows": [
     {
       "schemaVersion": 1,
@@ -151854,6 +151854,49 @@
             "at": "2026-12-27T11:14:15.424Z"
           }
         ]
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:24e21b0477e7412937a81592d0da5a20a443c02b",
+      "kind": "main",
+      "sequence": 3446,
+      "sourceSha": "24e21b0477e7412937a81592d0da5a20a443c02b",
+      "sourcePackageVersion": "1.759.6",
+      "version": "1.759.8",
+      "batch": {
+        "intentIds": [
+          "provider-error-reason:87a56541c7ab8b4855693377a1c4d734b5f0fc300451bc4bd09f0d229bf9c5fa"
+        ],
+        "notesIntentIds": [
+          "provider-error-reason:87a56541c7ab8b4855693377a1c4d734b5f0fc300451bc4bd09f0d229bf9c5fa"
+        ],
+        "throughSourceSha": "24e21b0477e7412937a81592d0da5a20a443c02b",
+        "previousThroughSourceSha": "040596f0640ebbf2486a04fb3a661f069b59de04",
+        "baselineVersion": "1.759.7",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-27T11:15:54.400Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "52100068353",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-28T11:15:38.350Z",
+        "dispatch": null,
+        "failures": []
       },
       "linux": {
         "status": "pending",
@@ -305860,7 +305903,8 @@
     "pool-dead-start-proof:a56932dd19ceb5af955cf8e6cd20420b826558c70020b947f14f2428d1f14dc5",
     "worker-move-thread-note:33bee70045b81acf8126b6d16b847d399f571057e636dbaf9b95f34a19c72d31",
     "build-needs-unfinished-work:548caeb4e4e5de26530c5e9934a9a82a79a4bde8c5614250d9e3442025814bd8",
-    "machines-read-microsoft-365:66928eb98c07ba76c8ccf8f65fd2c8aecfb28d01c255ee4bcac890030db73830"
+    "machines-read-microsoft-365:66928eb98c07ba76c8ccf8f65fd2c8aecfb28d01c255ee4bcac890030db73830",
+    "provider-error-reason:87a56541c7ab8b4855693377a1c4d734b5f0fc300451bc4bd09f0d229bf9c5fa"
   ],
-  "consumedThroughSha": "040596f0640ebbf2486a04fb3a661f069b59de04"
+  "consumedThroughSha": "24e21b0477e7412937a81592d0da5a20a443c02b"
 }
