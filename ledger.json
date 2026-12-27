@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "27d5bb59a5ddf98f9c37edad9433e81c3a556011",
+  "cursorSha": "badf291383bf196864a555d70b4e716ac583bf31",
   "highWaterVersion": "1.760.5",
   "rows": [
     {
@@ -281736,6 +281736,13 @@
       "sourceSha": "27d5bb59a5ddf98f9c37edad9433e81c3a556011",
       "sourcePackageVersion": "1.760.5",
       "intentIds": []
+    },
+    {
+      "sourceSha": "badf291383bf196864a555d70b4e716ac583bf31",
+      "sourcePackageVersion": "1.760.5",
+      "intentIds": [
+        "talk-shorter-wait:66c75ddf507b0dff234535ee875d8f112c93d0eba17a2d153ca2b0f213d0bf2f"
+      ]
     }
   ],
   "intents": [
@@ -303874,6 +303881,14 @@
       "summary": "Groundwork for the private Mac desktop, which is not offered yet: CodePress App inside that desktop can be reached by the machine that hosts it without anyone signing in there. Nothing changes in an ordinary installation.",
       "sourceSha": "94989882b5e272916733af037162f4c41a7e2a9c",
       "identity": "private-mac-desktop-guest-mode:cd30999a683adb9ba0fadf2d7be30e5f88d18c7fb40c5607da5696ef6b8e20fa"
+    },
+    {
+      "id": "talk-shorter-wait",
+      "digest": "66c75ddf507b0dff234535ee875d8f112c93d0eba17a2d153ca2b0f213d0bf2f",
+      "type": "patch",
+      "summary": "Talk sends what you said sooner after you stop speaking: the time it takes to write down your words now counts toward the pause it waits for.",
+      "sourceSha": "badf291383bf196864a555d70b4e716ac583bf31",
+      "identity": "talk-shorter-wait:66c75ddf507b0dff234535ee875d8f112c93d0eba17a2d153ca2b0f213d0bf2f"
     }
   ],
   "consumedIntentIds": [
