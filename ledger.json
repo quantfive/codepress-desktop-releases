@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "86d1d6cf5e192b65c47f380f5b2719d6493ee7b5",
-  "highWaterVersion": "1.758.1",
+  "highWaterVersion": "1.759.0",
   "rows": [
     {
       "schemaVersion": 1,
@@ -151421,6 +151421,49 @@
             "at": "2026-12-27T06:23:10.263Z"
           }
         ]
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:86d1d6cf5e192b65c47f380f5b2719d6493ee7b5",
+      "kind": "main",
+      "sequence": 3438,
+      "sourceSha": "86d1d6cf5e192b65c47f380f5b2719d6493ee7b5",
+      "sourcePackageVersion": "1.757.1",
+      "version": "1.759.0",
+      "batch": {
+        "intentIds": [
+          "app-private-browser:1bca1bd0a92b3ce518253858c26c367e625ee8977d6f12cb72b281e18b4d89c6"
+        ],
+        "notesIntentIds": [
+          "app-private-browser:1bca1bd0a92b3ce518253858c26c367e625ee8977d6f12cb72b281e18b4d89c6"
+        ],
+        "throughSourceSha": "86d1d6cf5e192b65c47f380f5b2719d6493ee7b5",
+        "previousThroughSourceSha": "f440947df5311225b0e9e16dc7238abe9547e4f8",
+        "baselineVersion": "1.758.1",
+        "type": "minor"
+      },
+      "publicationDate": "2026-12-27T06:56:16.486Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "52071679792",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-28T06:56:00.535Z",
+        "dispatch": null,
+        "failures": []
       },
       "linux": {
         "status": "pending",
@@ -305143,7 +305186,8 @@
     "app-build-ask-stays-in-reach:3e341e152080e895537cf6750ac03502d057731207e3e52cc85e4c4c9de408c6",
     "stale-bar-beside-threads:71c6b0a1b6f779274acad6fa3a228e9f8a85d6e58040035c971e74f230fa9958",
     "muse-switches-at-a-limit:185460acde31ac57977200061109e0e3ae3f88f8757f824b9e7c8b302cd7235f",
-    "glasses-video-own-machine:ac2743b3326d008e31d56c73add86f9860e0180749873d160404779f4508aee2"
+    "glasses-video-own-machine:ac2743b3326d008e31d56c73add86f9860e0180749873d160404779f4508aee2",
+    "app-private-browser:1bca1bd0a92b3ce518253858c26c367e625ee8977d6f12cb72b281e18b4d89c6"
   ],
-  "consumedThroughSha": "f440947df5311225b0e9e16dc7238abe9547e4f8"
+  "consumedThroughSha": "86d1d6cf5e192b65c47f380f5b2719d6493ee7b5"
 }
