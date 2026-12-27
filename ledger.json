@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "cdfd3b93653c7fa45cdb1b6e82c869977c1cd73f",
+  "cursorSha": "48e758f495980442b55de778d01c647e7a511bf1",
   "highWaterVersion": "1.757.1",
   "rows": [
     {
@@ -280209,6 +280209,13 @@
       "sourceSha": "cdfd3b93653c7fa45cdb1b6e82c869977c1cd73f",
       "sourcePackageVersion": "1.757.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "48e758f495980442b55de778d01c647e7a511bf1",
+      "sourcePackageVersion": "1.757.1",
+      "intentIds": [
+        "muse-switches-at-a-limit:185460acde31ac57977200061109e0e3ae3f88f8757f824b9e7c8b302cd7235f"
+      ]
     }
   ],
   "intents": [
@@ -302179,6 +302186,14 @@
       "summary": "Threads: an open row menu no longer moves when the \"Can't refresh right now\" bar appears or goes away. The bar is now above the open thread instead of above the whole list.",
       "sourceSha": "d2ede43636aa7fbf1a8f61c9ed1e6e89e1507238",
       "identity": "stale-bar-beside-threads:71c6b0a1b6f779274acad6fa3a228e9f8a85d6e58040035c971e74f230fa9958"
+    },
+    {
+      "id": "muse-switches-at-a-limit",
+      "digest": "185460acde31ac57977200061109e0e3ae3f88f8757f824b9e7c8b302cd7235f",
+      "type": "minor",
+      "summary": "When a Muse account reaches its usage limit, CodePress App now moves this machine to another of your Muse accounts, or a Team one, and the worker or Orchestrator carries on there. A command it left running in the background stops when it moves. It is on by default; turn it off in Agents → Accounts → Usage limits, where Meta's terms on switching are shown.\n\nThe onboarding Accounts step now says that Gemini, Grok and Muse accounts you add to CodePress in Settings can run on your other machines too.",
+      "sourceSha": "48e758f495980442b55de778d01c647e7a511bf1",
+      "identity": "muse-switches-at-a-limit:185460acde31ac57977200061109e0e3ae3f88f8757f824b9e7c8b302cd7235f"
     }
   ],
   "consumedIntentIds": [
