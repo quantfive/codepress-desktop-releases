@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "040596f0640ebbf2486a04fb3a661f069b59de04",
+  "cursorSha": "23d7e9774c54ed7bd0d374468accc43f8750f9b4",
   "highWaterVersion": "1.759.7",
   "rows": [
     {
@@ -281013,6 +281013,13 @@
       "intentIds": [
         "machines-read-microsoft-365:66928eb98c07ba76c8ccf8f65fd2c8aecfb28d01c255ee4bcac890030db73830"
       ]
+    },
+    {
+      "sourceSha": "23d7e9774c54ed7bd0d374468accc43f8750f9b4",
+      "sourcePackageVersion": "1.759.6",
+      "intentIds": [
+        "provider-error-reason:87a56541c7ab8b4855693377a1c4d734b5f0fc300451bc4bd09f0d229bf9c5fa"
+      ]
     }
   ],
   "intents": [
@@ -303071,6 +303078,14 @@
       "summary": "Agents on your machine can read your Outlook mail, calendar, Teams messages, contacts and tasks, and find your files by search, once Microsoft 365 is connected. Settings now shows Microsoft 365 as usable by local agents.",
       "sourceSha": "040596f0640ebbf2486a04fb3a661f069b59de04",
       "identity": "machines-read-microsoft-365:66928eb98c07ba76c8ccf8f65fd2c8aecfb28d01c255ee4bcac890030db73830"
+    },
+    {
+      "id": "provider-error-reason",
+      "digest": "87a56541c7ab8b4855693377a1c4d734b5f0fc300451bc4bd09f0d229bf9c5fa",
+      "type": "patch",
+      "summary": "When a connected integration refuses a call, agents now see the provider's reason, marked as untrusted, instead of only that the call failed.",
+      "sourceSha": "23d7e9774c54ed7bd0d374468accc43f8750f9b4",
+      "identity": "provider-error-reason:87a56541c7ab8b4855693377a1c4d734b5f0fc300451bc4bd09f0d229bf9c5fa"
     }
   ],
   "consumedIntentIds": [
