@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "36daf2e5a45cba7c56a401f8e17939474bf063bd",
+  "cursorSha": "979f937117b865439822001675ac4b6a58af48cf",
   "highWaterVersion": "1.759.3",
   "rows": [
     {
@@ -280646,6 +280646,13 @@
       "intentIds": [
         "broken-integration-address:946ff767b701571768050c62e43ca2214342361476680352dc82e568ade730f5"
       ]
+    },
+    {
+      "sourceSha": "979f937117b865439822001675ac4b6a58af48cf",
+      "sourcePackageVersion": "1.759.0",
+      "intentIds": [
+        "integration-search-by-words:a103f12d111a667223d8a4cbc9fcad3e26f5a92c9c7064a4935839de47b6401a"
+      ]
     }
   ],
   "intents": [
@@ -302664,6 +302671,14 @@
       "summary": "Settings no longer calls an integration usable when its stored address is not a web address. It now shows Broken address.",
       "sourceSha": "36daf2e5a45cba7c56a401f8e17939474bf063bd",
       "identity": "broken-integration-address:946ff767b701571768050c62e43ca2214342361476680352dc82e568ade730f5"
+    },
+    {
+      "id": "integration-search-by-words",
+      "digest": "a103f12d111a667223d8a4cbc9fcad3e26f5a92c9c7064a4935839de47b6401a",
+      "type": "patch",
+      "summary": "Agents now find a connected integration's tool by ordinary words, such as \"vercel list projects\", when a script searches from your machine. The closest match comes first instead of being cut off behind loosely related CodePress tools.",
+      "sourceSha": "979f937117b865439822001675ac4b6a58af48cf",
+      "identity": "integration-search-by-words:a103f12d111a667223d8a4cbc9fcad3e26f5a92c9c7064a4935839de47b6401a"
     }
   ],
   "consumedIntentIds": [
