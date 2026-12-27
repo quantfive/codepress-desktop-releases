@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "436ca21094fe9da45ed15bad6807404435c8b5cd",
+  "cursorSha": "d2ede43636aa7fbf1a8f61c9ed1e6e89e1507238",
   "highWaterVersion": "1.757.0",
   "rows": [
     {
@@ -280119,6 +280119,13 @@
       "sourceSha": "436ca21094fe9da45ed15bad6807404435c8b5cd",
       "sourcePackageVersion": "1.756.17",
       "intentIds": []
+    },
+    {
+      "sourceSha": "d2ede43636aa7fbf1a8f61c9ed1e6e89e1507238",
+      "sourcePackageVersion": "1.756.17",
+      "intentIds": [
+        "stale-bar-beside-threads:71c6b0a1b6f779274acad6fa3a228e9f8a85d6e58040035c971e74f230fa9958"
+      ]
     }
   ],
   "intents": [
@@ -302081,6 +302088,14 @@
       "summary": "In an App's chat, a design waiting for your approval now stays right above the message box. Approve & build, Ask for changes and Open design stay in reach as the chat goes on, and the arrow folds them to one line. Questions from the agent wait there too.",
       "sourceSha": "db0e088994b0c501da910dce861c992d200a15ab",
       "identity": "app-build-ask-stays-in-reach:3e341e152080e895537cf6750ac03502d057731207e3e52cc85e4c4c9de408c6"
+    },
+    {
+      "id": "stale-bar-beside-threads",
+      "digest": "71c6b0a1b6f779274acad6fa3a228e9f8a85d6e58040035c971e74f230fa9958",
+      "type": "patch",
+      "summary": "Threads: an open row menu no longer moves when the \"Can't refresh right now\" bar appears or goes away. The bar is now above the open thread instead of above the whole list.",
+      "sourceSha": "d2ede43636aa7fbf1a8f61c9ed1e6e89e1507238",
+      "identity": "stale-bar-beside-threads:71c6b0a1b6f779274acad6fa3a228e9f8a85d6e58040035c971e74f230fa9958"
     }
   ],
   "consumedIntentIds": [
