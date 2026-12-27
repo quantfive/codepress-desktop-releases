@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "b15e12be373044364153d3818c84d40ed99e502b",
+  "cursorSha": "36daf2e5a45cba7c56a401f8e17939474bf063bd",
   "highWaterVersion": "1.759.2",
   "rows": [
     {
@@ -280587,6 +280587,13 @@
       "sourceSha": "b15e12be373044364153d3818c84d40ed99e502b",
       "sourcePackageVersion": "1.759.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "36daf2e5a45cba7c56a401f8e17939474bf063bd",
+      "sourcePackageVersion": "1.759.0",
+      "intentIds": [
+        "broken-integration-address:946ff767b701571768050c62e43ca2214342361476680352dc82e568ade730f5"
+      ]
     }
   ],
   "intents": [
@@ -302597,6 +302604,14 @@
       "summary": "CodePress App no longer freezes for several seconds when your machine is short of memory or its disk is slow. Your Threads list stays on screen and catches up by itself, and messaging another Orchestrator or merging a pull request no longer reads through your whole history first.",
       "sourceSha": "6d7a102cfece839892b0ff17be7015ac59feda36",
       "identity": "slow-disk-no-long-pauses:0d5466dd8288e8748b6dafe3b71719584e2352daf530f90c6b904af55a09a7bb"
+    },
+    {
+      "id": "broken-integration-address",
+      "digest": "946ff767b701571768050c62e43ca2214342361476680352dc82e568ade730f5",
+      "type": "patch",
+      "summary": "Settings no longer calls an integration usable when its stored address is not a web address. It now shows Broken address.",
+      "sourceSha": "36daf2e5a45cba7c56a401f8e17939474bf063bd",
+      "identity": "broken-integration-address:946ff767b701571768050c62e43ca2214342361476680352dc82e568ade730f5"
     }
   ],
   "consumedIntentIds": [
