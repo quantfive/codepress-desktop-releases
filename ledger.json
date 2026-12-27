@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "5f5712c3c126c7e62fc904f08a058f525b754d55",
+  "cursorSha": "040596f0640ebbf2486a04fb3a661f069b59de04",
   "highWaterVersion": "1.759.6",
   "rows": [
     {
@@ -280959,6 +280959,13 @@
       "sourceSha": "5f5712c3c126c7e62fc904f08a058f525b754d55",
       "sourcePackageVersion": "1.759.6",
       "intentIds": []
+    },
+    {
+      "sourceSha": "040596f0640ebbf2486a04fb3a661f069b59de04",
+      "sourcePackageVersion": "1.759.6",
+      "intentIds": [
+        "machines-read-microsoft-365:66928eb98c07ba76c8ccf8f65fd2c8aecfb28d01c255ee4bcac890030db73830"
+      ]
     }
   ],
   "intents": [
@@ -303009,6 +303016,14 @@
       "summary": "Start build now appears only while a project has unfinished work to build, and the Orchestrator lands a project or asks you to land it only after its build started. You can still land any project yourself with **Land project…** in its menu. This applies to projects in CodePress App on all your machines and to cloud projects.",
       "sourceSha": "fa6e6e3ea7d83f9c0012035a4a56ee2c4162f8bf",
       "identity": "build-needs-unfinished-work:548caeb4e4e5de26530c5e9934a9a82a79a4bde8c5614250d9e3442025814bd8"
+    },
+    {
+      "id": "machines-read-microsoft-365",
+      "digest": "66928eb98c07ba76c8ccf8f65fd2c8aecfb28d01c255ee4bcac890030db73830",
+      "type": "patch",
+      "summary": "Agents on your machine can read your Outlook mail, calendar, Teams messages, contacts and tasks, and find your files by search, once Microsoft 365 is connected. Settings now shows Microsoft 365 as usable by local agents.",
+      "sourceSha": "040596f0640ebbf2486a04fb3a661f069b59de04",
+      "identity": "machines-read-microsoft-365:66928eb98c07ba76c8ccf8f65fd2c8aecfb28d01c255ee4bcac890030db73830"
     }
   ],
   "consumedIntentIds": [
