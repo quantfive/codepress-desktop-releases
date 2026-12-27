@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "4c963090b6ce214603b4eb88c487e666b40e0b39",
-  "highWaterVersion": "1.756.17",
+  "highWaterVersion": "1.757.0",
   "rows": [
     {
       "schemaVersion": 1,
@@ -151198,6 +151198,49 @@
           "runId": "52039375169",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:4c963090b6ce214603b4eb88c487e666b40e0b39",
+      "kind": "main",
+      "sequence": 3434,
+      "sourceSha": "4c963090b6ce214603b4eb88c487e666b40e0b39",
+      "sourcePackageVersion": "1.756.17",
+      "version": "1.757.0",
+      "batch": {
+        "intentIds": [
+          "app-build-ask-stays-in-reach:3e341e152080e895537cf6750ac03502d057731207e3e52cc85e4c4c9de408c6"
+        ],
+        "notesIntentIds": [
+          "app-build-ask-stays-in-reach:3e341e152080e895537cf6750ac03502d057731207e3e52cc85e4c4c9de408c6"
+        ],
+        "throughSourceSha": "4c963090b6ce214603b4eb88c487e666b40e0b39",
+        "previousThroughSourceSha": "e8ee144cca9098791d6fe6976aa0cd42b8e1f136",
+        "baselineVersion": "1.756.17",
+        "type": "minor"
+      },
+      "publicationDate": "2026-12-27T02:01:55.088Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "52041485539",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-28T02:01:39.781Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -304767,7 +304810,8 @@
     "quiet-rows-let-go:957b3e22261f10c0c5044d69e75179d136f7a563b52cc092f05f22e4c9956dcc",
     "idle-agent-host-background:06015f541d5d8a01e2c2ae7f82910a48da522f784e95648de6558b5f9e3cb34d",
     "threads-stay-through-outage:557d199e46497b50dcfe8e0b5649ed6bfd994fe4f509ad65c5c9a268e83e7036",
-    "plan-canvas-press-through-swap:c1e5f05fb980a7adff93aacf96b09b581840127ce9188ba86d179722020beeae"
+    "plan-canvas-press-through-swap:c1e5f05fb980a7adff93aacf96b09b581840127ce9188ba86d179722020beeae",
+    "app-build-ask-stays-in-reach:3e341e152080e895537cf6750ac03502d057731207e3e52cc85e4c4c9de408c6"
   ],
-  "consumedThroughSha": "e8ee144cca9098791d6fe6976aa0cd42b8e1f136"
+  "consumedThroughSha": "4c963090b6ce214603b4eb88c487e666b40e0b39"
 }
