@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "3c996616897fc693c35a1268b830ecbeda906d6a",
+  "cursorSha": "89a938ab2a82314b63fc79941714b9abf138c605",
   "highWaterVersion": "1.756.13",
   "rows": [
     {
@@ -279763,6 +279763,13 @@
       "sourceSha": "3c996616897fc693c35a1268b830ecbeda906d6a",
       "sourcePackageVersion": "1.756.13",
       "intentIds": []
+    },
+    {
+      "sourceSha": "89a938ab2a82314b63fc79941714b9abf138c605",
+      "sourcePackageVersion": "1.756.13",
+      "intentIds": [
+        "github-stats-refill-worker:69a59ceb951115b6654dd02afd047956cf44bbeb8cae134e1e9ffb7beb8a4f01"
+      ]
     }
   ],
   "intents": [
@@ -301677,6 +301684,14 @@
       "summary": "In a busy chat on another machine, the message you scrolled up to read stays where it is while new ones arrive. A chat you come back to opens where you left it, or at the newest message when that place is no longer loaded.",
       "sourceSha": "e2adbf5058e75beba7d7a4568293c104f97aa6a7",
       "identity": "keep-reading-place-long-chats:ddcbf54fb4847f692cf925fe280f6cf45ef9ac51a478b3666e47892a6e7ae7ac"
+    },
+    {
+      "id": "github-stats-refill-worker",
+      "digest": "69a59ceb951115b6654dd02afd047956cf44bbeb8cae134e1e9ffb7beb8a4f01",
+      "type": "patch",
+      "summary": "GitHub Stats: refilling the local copy no longer freezes CodePress App for several seconds.",
+      "sourceSha": "89a938ab2a82314b63fc79941714b9abf138c605",
+      "identity": "github-stats-refill-worker:69a59ceb951115b6654dd02afd047956cf44bbeb8cae134e1e9ffb7beb8a4f01"
     }
   ],
   "consumedIntentIds": [
