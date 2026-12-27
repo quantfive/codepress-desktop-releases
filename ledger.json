@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "2f03fa602e3708de9e3cb6209034ccaf15d31508",
+  "cursorSha": "0069a50755bb37a495578a6534797f5b86ea9447",
   "highWaterVersion": "1.759.3",
   "rows": [
     {
@@ -280668,6 +280668,13 @@
       "sourceSha": "2f03fa602e3708de9e3cb6209034ccaf15d31508",
       "sourcePackageVersion": "1.759.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "0069a50755bb37a495578a6534797f5b86ea9447",
+      "sourcePackageVersion": "1.759.0",
+      "intentIds": [
+        "pool-dead-start-proof:a56932dd19ceb5af955cf8e6cd20420b826558c70020b947f14f2428d1f14dc5"
+      ]
     }
   ],
   "intents": [
@@ -302694,6 +302701,14 @@
       "summary": "Agents now find a connected integration's tool by ordinary words, such as \"vercel list projects\", when a script searches from your machine. The closest match comes first instead of being cut off behind loosely related CodePress tools.",
       "sourceSha": "979f937117b865439822001675ac4b6a58af48cf",
       "identity": "integration-search-by-words:a103f12d111a667223d8a4cbc9fcad3e26f5a92c9c7064a4935839de47b6401a"
+    },
+    {
+      "id": "pool-dead-start-proof",
+      "digest": "a56932dd19ceb5af955cf8e6cd20420b826558c70020b947f14f2428d1f14dc5",
+      "type": "patch",
+      "summary": "A runner pool server keeps its full session start when a release changes the runner image, and withdraws it only for an image that failed to start. It says so at once, also while it checks itself again. After a failed check it checks itself again once it is idle, also when no session comes.",
+      "sourceSha": "0069a50755bb37a495578a6534797f5b86ea9447",
+      "identity": "pool-dead-start-proof:a56932dd19ceb5af955cf8e6cd20420b826558c70020b947f14f2428d1f14dc5"
     }
   ],
   "consumedIntentIds": [
