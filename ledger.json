@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "83a196b4789f164b77afde1212aa3e9a3f8af79e",
+  "cursorSha": "a5290bcce9f14bf98272a6d73c08d3cdd534d0d3",
   "highWaterVersion": "1.760.3",
   "rows": [
     {
@@ -281512,6 +281512,13 @@
       "sourceSha": "83a196b4789f164b77afde1212aa3e9a3f8af79e",
       "sourcePackageVersion": "1.760.3",
       "intentIds": []
+    },
+    {
+      "sourceSha": "a5290bcce9f14bf98272a6d73c08d3cdd534d0d3",
+      "sourcePackageVersion": "1.760.3",
+      "intentIds": [
+        "private-mac-desktop-lifecycle:2c769e3dc8b175a41c60abcb75c8ac8e713b33ed8b18b7be58693785ca1f6c83"
+      ]
     }
   ],
   "intents": [
@@ -303634,6 +303641,14 @@
       "summary": "A Linux server that joined a runner pool keeps taking sessions after the runner image it joined with was deleted from the registry: it checks the current release's image and changes to it. Its status and log now say which image could not be downloaded, and why.",
       "sourceSha": "50d39c1b090832dbc4b3c057a251f1978c4ddbeb",
       "identity": "server-runner-image-gone:2105fe96f39c3c0a16ff54846f421c7d49839636fe5be8fa2611b2bb8b9830c0"
+    },
+    {
+      "id": "private-mac-desktop-lifecycle",
+      "digest": "2c769e3dc8b175a41c60abcb75c8ac8e713b33ed8b18b7be58693785ca1f6c83",
+      "type": "patch",
+      "summary": "Groundwork for a private Mac desktop that agents can use on their own. It is not offered yet, and nothing in the app changes.",
+      "sourceSha": "a5290bcce9f14bf98272a6d73c08d3cdd534d0d3",
+      "identity": "private-mac-desktop-lifecycle:2c769e3dc8b175a41c60abcb75c8ac8e713b33ed8b18b7be58693785ca1f6c83"
     }
   ],
   "consumedIntentIds": [
