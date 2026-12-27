@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "94989882b5e272916733af037162f4c41a7e2a9c",
-  "highWaterVersion": "1.760.4",
+  "highWaterVersion": "1.760.5",
   "rows": [
     {
       "schemaVersion": 1,
@@ -152194,6 +152194,49 @@
           "runId": "52131663447",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:94989882b5e272916733af037162f4c41a7e2a9c",
+      "kind": "main",
+      "sequence": 3452,
+      "sourceSha": "94989882b5e272916733af037162f4c41a7e2a9c",
+      "sourcePackageVersion": "1.760.4",
+      "version": "1.760.5",
+      "batch": {
+        "intentIds": [
+          "private-mac-desktop-guest-mode:cd30999a683adb9ba0fadf2d7be30e5f88d18c7fb40c5607da5696ef6b8e20fa"
+        ],
+        "notesIntentIds": [
+          "private-mac-desktop-guest-mode:cd30999a683adb9ba0fadf2d7be30e5f88d18c7fb40c5607da5696ef6b8e20fa"
+        ],
+        "throughSourceSha": "94989882b5e272916733af037162f4c41a7e2a9c",
+        "previousThroughSourceSha": "a5290bcce9f14bf98272a6d73c08d3cdd534d0d3",
+        "baselineVersion": "1.760.4",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-27T17:39:14.085Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "52146309199",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-28T17:38:56.609Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -306572,7 +306615,8 @@
     "stopped-start-viewer-app:8d067af8155cc87f62144c284696ec5329e96d1f487049e0070dd5850eb5293b",
     "machines-read-figma:09a990449d704b4fc9b73a30dba951fe5a479951eb2b92414ecc1c67018310a6",
     "server-runner-image-gone:2105fe96f39c3c0a16ff54846f421c7d49839636fe5be8fa2611b2bb8b9830c0",
-    "private-mac-desktop-lifecycle:2c769e3dc8b175a41c60abcb75c8ac8e713b33ed8b18b7be58693785ca1f6c83"
+    "private-mac-desktop-lifecycle:2c769e3dc8b175a41c60abcb75c8ac8e713b33ed8b18b7be58693785ca1f6c83",
+    "private-mac-desktop-guest-mode:cd30999a683adb9ba0fadf2d7be30e5f88d18c7fb40c5607da5696ef6b8e20fa"
   ],
-  "consumedThroughSha": "a5290bcce9f14bf98272a6d73c08d3cdd534d0d3"
+  "consumedThroughSha": "94989882b5e272916733af037162f4c41a7e2a9c"
 }
