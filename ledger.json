@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "b93f214937e74338fb6223c8df31964264abf992",
+  "cursorSha": "232901327c403509ba1cd1057ee16a29fe9a7484",
   "highWaterVersion": "1.756.14",
   "rows": [
     {
@@ -279829,6 +279829,13 @@
       "sourceSha": "b93f214937e74338fb6223c8df31964264abf992",
       "sourcePackageVersion": "1.756.13",
       "intentIds": []
+    },
+    {
+      "sourceSha": "232901327c403509ba1cd1057ee16a29fe9a7484",
+      "sourcePackageVersion": "1.756.13",
+      "intentIds": [
+        "idle-agent-host-background:06015f541d5d8a01e2c2ae7f82910a48da522f784e95648de6558b5f9e3cb34d"
+      ]
     }
   ],
   "intents": [
@@ -301759,6 +301766,14 @@
       "summary": "CodePress App holds less memory after hours of use: rows in Threads that have not changed no longer keep older copies of the chat list, and New chat and Home make less garbage each time a chat updates.",
       "sourceSha": "db871536d5a45c6e52cb97a810e05bf29b0a8173",
       "identity": "quiet-rows-let-go:957b3e22261f10c0c5044d69e75179d136f7a563b52cc092f05f22e4c9956dcc"
+    },
+    {
+      "id": "idle-agent-host-background",
+      "digest": "06015f541d5d8a01e2c2ae7f82910a48da522f784e95648de6558b5f9e3cb34d",
+      "type": "patch",
+      "summary": "A machine connected as an agent host but running nothing no longer keeps a staging environment awake.",
+      "sourceSha": "232901327c403509ba1cd1057ee16a29fe9a7484",
+      "identity": "idle-agent-host-background:06015f541d5d8a01e2c2ae7f82910a48da522f784e95648de6558b5f9e3cb34d"
     }
   ],
   "consumedIntentIds": [
