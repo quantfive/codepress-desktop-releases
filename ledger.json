@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "907e0ef3e8ad0aa863b007279abcd0afeceb1b7d",
-  "highWaterVersion": "1.760.0",
+  "highWaterVersion": "1.760.1",
   "rows": [
     {
       "schemaVersion": 1,
@@ -151974,6 +151974,49 @@
           "runId": "52113942501",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:907e0ef3e8ad0aa863b007279abcd0afeceb1b7d",
+      "kind": "main",
+      "sequence": 3448,
+      "sourceSha": "907e0ef3e8ad0aa863b007279abcd0afeceb1b7d",
+      "sourcePackageVersion": "1.760.0",
+      "version": "1.760.1",
+      "batch": {
+        "intentIds": [
+          "stopped-start-viewer-app:8d067af8155cc87f62144c284696ec5329e96d1f487049e0070dd5850eb5293b"
+        ],
+        "notesIntentIds": [
+          "stopped-start-viewer-app:8d067af8155cc87f62144c284696ec5329e96d1f487049e0070dd5850eb5293b"
+        ],
+        "throughSourceSha": "907e0ef3e8ad0aa863b007279abcd0afeceb1b7d",
+        "previousThroughSourceSha": "c606050e10fda33dbc70940ed076161a3e490088",
+        "baselineVersion": "1.760.0",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-27T13:18:44.268Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "52114251991",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-28T13:18:26.062Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -306138,7 +306181,8 @@
     "app-browser-tab:5856f2047719d8b425b436e44a3f8791184cb24defb43a232ab90a6f192b50cb",
     "shared-macos-guest-count:17d28e45cbf55579e3a3bc121ff19f348843cecbed8ab0b6a82fc52182ff9efa",
     "phone-question-reading:cd96c5aa0086cabd28652192cc03cdf4ca627e08a5ad042462c9790fb07b94e1",
-    "chats-stay-on-offline-start:721fe9a19980e7ae4f2709f976489297978c34b9e1d9d986b70d6b4d2f931339"
+    "chats-stay-on-offline-start:721fe9a19980e7ae4f2709f976489297978c34b9e1d9d986b70d6b4d2f931339",
+    "stopped-start-viewer-app:8d067af8155cc87f62144c284696ec5329e96d1f487049e0070dd5850eb5293b"
   ],
-  "consumedThroughSha": "c606050e10fda33dbc70940ed076161a3e490088"
+  "consumedThroughSha": "907e0ef3e8ad0aa863b007279abcd0afeceb1b7d"
 }
