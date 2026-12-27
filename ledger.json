@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "a1c096c57d252e855333aa7cad0307b8f33ccddb",
-  "highWaterVersion": "1.759.4",
+  "highWaterVersion": "1.759.5",
   "rows": [
     {
       "schemaVersion": 1,
@@ -151683,6 +151683,49 @@
           "runId": "52083253116",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:a1c096c57d252e855333aa7cad0307b8f33ccddb",
+      "kind": "main",
+      "sequence": 3443,
+      "sourceSha": "a1c096c57d252e855333aa7cad0307b8f33ccddb",
+      "sourcePackageVersion": "1.759.3",
+      "version": "1.759.5",
+      "batch": {
+        "intentIds": [
+          "worker-move-thread-note:33bee70045b81acf8126b6d16b847d399f571057e636dbaf9b95f34a19c72d31"
+        ],
+        "notesIntentIds": [
+          "worker-move-thread-note:33bee70045b81acf8126b6d16b847d399f571057e636dbaf9b95f34a19c72d31"
+        ],
+        "throughSourceSha": "a1c096c57d252e855333aa7cad0307b8f33ccddb",
+        "previousThroughSourceSha": "85e28529c8aaddc915269b031cf855553f991b17",
+        "baselineVersion": "1.759.4",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-27T09:09:53.368Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "52085932362",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-28T09:09:35.692Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -305567,7 +305610,8 @@
     "slow-disk-no-long-pauses:0d5466dd8288e8748b6dafe3b71719584e2352daf530f90c6b904af55a09a7bb",
     "broken-integration-address:946ff767b701571768050c62e43ca2214342361476680352dc82e568ade730f5",
     "integration-search-by-words:a103f12d111a667223d8a4cbc9fcad3e26f5a92c9c7064a4935839de47b6401a",
-    "pool-dead-start-proof:a56932dd19ceb5af955cf8e6cd20420b826558c70020b947f14f2428d1f14dc5"
+    "pool-dead-start-proof:a56932dd19ceb5af955cf8e6cd20420b826558c70020b947f14f2428d1f14dc5",
+    "worker-move-thread-note:33bee70045b81acf8126b6d16b847d399f571057e636dbaf9b95f34a19c72d31"
   ],
-  "consumedThroughSha": "85e28529c8aaddc915269b031cf855553f991b17"
+  "consumedThroughSha": "a1c096c57d252e855333aa7cad0307b8f33ccddb"
 }
