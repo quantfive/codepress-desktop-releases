@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.760.3",
+    "prerelease": true,
+    "published_at": "2026-12-27T14:17:27Z",
+    "body": "See the assets to download this desktop release.\n\nA Linux server that joined a runner pool keeps taking sessions after the runner image it joined with was deleted from the registry: it checks the current release's image and changes to it. Its status and log now say which image could not be downloaded, and why.\n\n<!-- terminal-release-run: 52119820904 -->\n<!-- terminal-delivery: {\"key\":\"batch:50d39c1b090832dbc4b3c057a251f1978c4ddbeb\",\"sourceSha\":\"50d39c1b090832dbc4b3c057a251f1978c4ddbeb\",\"version\":\"1.760.3\",\"publicationDate\":\"2026-12-27T14:05:03.997Z\",\"releaseId\":\"499619954\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:50d39c1b090832dbc4b3c057a251f1978c4ddbeb\",\"sourceSha\":\"50d39c1b090832dbc4b3c057a251f1978c4ddbeb\",\"version\":\"1.760.3\",\"publicationDate\":\"2026-12-27T14:05:03.997Z\",\"releaseId\":\"499619954\",\"releaseCommitSha\":\"f9589b971090f4ef3464e9c45b5d038a37713711\"} -->"
+  },
+  {
     "tag_name": "v1.760.2",
     "prerelease": true,
     "published_at": "2026-12-27T13:53:26Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-25T03:40:53Z",
     "body": "See the assets to download this desktop release.\n\nA landed or archived project's thread no longer shows the \"Cleaned up after landing\" message, so it ends with what shipped. Clean up now says what it kept or could not finish, with the reason and the command to remove it.\n\nA background agent or command an Orchestrator started now wakes it as soon as it finishes, also while the Orchestrator waits on a wake it scheduled. The scheduled wake stays set. Before, the result waited for that wake, sometimes for hours.\n\n<!-- terminal-release-run: 51716813023 -->\n<!-- terminal-delivery: {\"key\":\"batch:1a343ed5666760fc51a5f644527618e18da8dd1e\",\"sourceSha\":\"1a343ed5666760fc51a5f644527618e18da8dd1e\",\"version\":\"1.738.5\",\"publicationDate\":\"2026-12-25T03:27:44.814Z\",\"releaseId\":\"496889245\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:1a343ed5666760fc51a5f644527618e18da8dd1e\",\"sourceSha\":\"1a343ed5666760fc51a5f644527618e18da8dd1e\",\"version\":\"1.738.5\",\"publicationDate\":\"2026-12-25T03:27:44.814Z\",\"releaseId\":\"496889245\",\"releaseCommitSha\":\"e8e136414fdbe2f5c1b2b164b3f3289440d5095f\"} -->"
-  },
-  {
-    "tag_name": "v1.738.4",
-    "prerelease": true,
-    "published_at": "2026-12-25T03:15:48Z",
-    "body": "See the assets to download this desktop release.\n\nWhen a chat can't go back to the cloud because it was switched to another provider, Hand off now says to switch it back to Claude instead of telling you to hand it off from its machine.\n\n<!-- terminal-release-run: 51714032908 -->\n<!-- terminal-delivery: {\"key\":\"batch:b58bd0e85f35df28556e6a68f8a14df782578e87\",\"sourceSha\":\"b58bd0e85f35df28556e6a68f8a14df782578e87\",\"version\":\"1.738.4\",\"publicationDate\":\"2026-12-25T03:05:14.071Z\",\"releaseId\":\"496873512\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:b58bd0e85f35df28556e6a68f8a14df782578e87\",\"sourceSha\":\"b58bd0e85f35df28556e6a68f8a14df782578e87\",\"version\":\"1.738.4\",\"publicationDate\":\"2026-12-25T03:05:14.071Z\",\"releaseId\":\"496873512\",\"releaseCommitSha\":\"4054a06f9f1a5c4f44a0ef5016c29006cb76154d\"} -->"
   }
 ]
