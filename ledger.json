@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "7a264ff048acef70a8de74e113c7cc11c6ee1d47",
+  "cursorSha": "6d7a102cfece839892b0ff17be7015ac59feda36",
   "highWaterVersion": "1.759.1",
   "rows": [
     {
@@ -280528,6 +280528,13 @@
       "sourceSha": "7a264ff048acef70a8de74e113c7cc11c6ee1d47",
       "sourcePackageVersion": "1.759.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "6d7a102cfece839892b0ff17be7015ac59feda36",
+      "sourcePackageVersion": "1.759.0",
+      "intentIds": [
+        "slow-disk-no-long-pauses:0d5466dd8288e8748b6dafe3b71719584e2352daf530f90c6b904af55a09a7bb"
+      ]
     }
   ],
   "intents": [
@@ -302530,6 +302537,14 @@
       "summary": "A chat you delete leaves the Threads list at once, under Pinned too, even while the list is slow to refresh. If a chat from another machine is deleted while you have it open, it now says \"This chat is no longer available.\" Anything you had typed but not sent stays there to copy.",
       "sourceSha": "f0d3224b3235d51e24687e00f3ee7a76762ae940",
       "identity": "deleted-chats-leave-at-once:7abf04bda994d89fcb9f6112b62789599535f6cf1a8c7c8694c1e25871d234b5"
+    },
+    {
+      "id": "slow-disk-no-long-pauses",
+      "digest": "0d5466dd8288e8748b6dafe3b71719584e2352daf530f90c6b904af55a09a7bb",
+      "type": "patch",
+      "summary": "CodePress App no longer freezes for several seconds when your machine is short of memory or its disk is slow. Your Threads list stays on screen and catches up by itself, and messaging another Orchestrator or merging a pull request no longer reads through your whole history first.",
+      "sourceSha": "6d7a102cfece839892b0ff17be7015ac59feda36",
+      "identity": "slow-disk-no-long-pauses:0d5466dd8288e8748b6dafe3b71719584e2352daf530f90c6b904af55a09a7bb"
     }
   ],
   "consumedIntentIds": [
