@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "e4c87c4b66e9eb265435e54fe4ea88bff810fa54",
+  "cursorSha": "fa6e6e3ea7d83f9c0012035a4a56ee2c4162f8bf",
   "highWaterVersion": "1.759.5",
   "rows": [
     {
@@ -280857,6 +280857,13 @@
       "sourceSha": "e4c87c4b66e9eb265435e54fe4ea88bff810fa54",
       "sourcePackageVersion": "1.759.5",
       "intentIds": []
+    },
+    {
+      "sourceSha": "fa6e6e3ea7d83f9c0012035a4a56ee2c4162f8bf",
+      "sourcePackageVersion": "1.759.5",
+      "intentIds": [
+        "build-needs-unfinished-work:548caeb4e4e5de26530c5e9934a9a82a79a4bde8c5614250d9e3442025814bd8"
+      ]
     }
   ],
   "intents": [
@@ -302899,6 +302906,14 @@
       "summary": "When a worker reaches a usage limit and CodePress App moves it to another account, the project's thread now says so: which account it left, which it moved to, whose that is and when it resets. It also says when the worker had to start in a new session, and when no account could take over. This works for Claude, Codex, Gemini, Grok, Kimi and Muse.",
       "sourceSha": "7594602b2fe9d350caefec01da92784100b90d2c",
       "identity": "worker-move-thread-note:33bee70045b81acf8126b6d16b847d399f571057e636dbaf9b95f34a19c72d31"
+    },
+    {
+      "id": "build-needs-unfinished-work",
+      "digest": "548caeb4e4e5de26530c5e9934a9a82a79a4bde8c5614250d9e3442025814bd8",
+      "type": "patch",
+      "summary": "Start build now appears only while a project has unfinished work to build, and the Orchestrator lands a project or asks you to land it only after its build started. You can still land any project yourself with **Land project…** in its menu. This applies to projects in CodePress App on all your machines and to cloud projects.",
+      "sourceSha": "fa6e6e3ea7d83f9c0012035a4a56ee2c4162f8bf",
+      "identity": "build-needs-unfinished-work:548caeb4e4e5de26530c5e9934a9a82a79a4bde8c5614250d9e3442025814bd8"
     }
   ],
   "consumedIntentIds": [
