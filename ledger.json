@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "158c036acb43c63925d944ad315b5b4a729b32f4",
+  "cursorSha": "c1dd7bc4e3892168d959f998e2bda00db09b45cc",
   "highWaterVersion": "1.761.4",
   "rows": [
     {
@@ -282160,6 +282160,13 @@
       "sourceSha": "158c036acb43c63925d944ad315b5b4a729b32f4",
       "sourcePackageVersion": "1.761.3",
       "intentIds": []
+    },
+    {
+      "sourceSha": "c1dd7bc4e3892168d959f998e2bda00db09b45cc",
+      "sourcePackageVersion": "1.761.3",
+      "intentIds": [
+        "one-shared-tab-helper-terminal:a488092df7d98531b5a91eb03180bff352477df16a009982fc178c85e0e6f4fb"
+      ]
     }
   ],
   "intents": [
@@ -304346,6 +304353,14 @@
       "summary": "On a Mac without Apple's command line developer tools, CodePress App no longer makes the \"Install Command Line Developer Tools\" window open by itself. Git features start working once the tools are installed, without a restart. The bundled computer-use driver no longer checks its maker for new versions.",
       "sourceSha": "257dc6462e5df993b6ec5d99d4039ecf15757216",
       "identity": "fresh-mac-stays-quiet:54bdd44a8780faec3a2901ea36ea951f12a5da410ceda97306a70a7c78b9c3ee"
+    },
+    {
+      "id": "one-shared-tab-helper-terminal",
+      "digest": "a488092df7d98531b5a91eb03180bff352477df16a009982fc178c85e0e6f4fb",
+      "type": "patch",
+      "summary": "macOS no longer asks for the same screen access again after each CodePress App update. It asks once more after this update, and then remembers the answer.",
+      "sourceSha": "c1dd7bc4e3892168d959f998e2bda00db09b45cc",
+      "identity": "one-shared-tab-helper-terminal:a488092df7d98531b5a91eb03180bff352477df16a009982fc178c85e0e6f4fb"
     }
   ],
   "consumedIntentIds": [
