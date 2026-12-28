@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "203d665a1f02bfa3d68d8ad1a41a0d4f91e2bc38",
+  "cursorSha": "e330e50e400cf209cf7f6391cc6ecaffe6b19671",
   "highWaterVersion": "1.764.2",
   "rows": [
     {
@@ -282694,6 +282694,13 @@
       "sourceSha": "203d665a1f02bfa3d68d8ad1a41a0d4f91e2bc38",
       "sourcePackageVersion": "1.764.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "e330e50e400cf209cf7f6391cc6ecaffe6b19671",
+      "sourcePackageVersion": "1.764.1",
+      "intentIds": [
+        "failed-start-frees-its-slot:c1a47a03d408ccce52f6204d8fdd57524360fa98100d3ebf8f37d798b531557f"
+      ]
     }
   ],
   "intents": [
@@ -304936,6 +304943,14 @@
       "summary": "Talk reads a workflow step's question aloud in a Cloud project too, and the Orchestrator's reply when you ask for changes by voice.",
       "sourceSha": "5c3bc79f2e01d7b552263ed239570f3233cd57ed",
       "identity": "talk-cloud-workflow-questions:89724821bd33a56bcc85a3580b1c69d0ac9c8193b6666af30527cc9d4e970e40"
+    },
+    {
+      "id": "failed-start-frees-its-slot",
+      "digest": "c1a47a03d408ccce52f6204d8fdd57524360fa98100d3ebf8f37d798b531557f",
+      "type": "patch",
+      "summary": "A session that fails to start on an organization's own Linux server now gives its place back by itself, without a reboot. A session whose VM stops answering is ended, and the server's own checks no longer give up on one that is only slow.",
+      "sourceSha": "e330e50e400cf209cf7f6391cc6ecaffe6b19671",
+      "identity": "failed-start-frees-its-slot:c1a47a03d408ccce52f6204d8fdd57524360fa98100d3ebf8f37d798b531557f"
     }
   ],
   "consumedIntentIds": [
