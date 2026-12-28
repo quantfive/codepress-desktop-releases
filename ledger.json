@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "d3deecf3391241137406303e1d9417b4ece60994",
+  "cursorSha": "97d1b6122e718079e2d9030e13b71fcaf3332afe",
   "highWaterVersion": "1.768.6",
   "rows": [
     {
@@ -283926,6 +283926,13 @@
       "sourceSha": "d3deecf3391241137406303e1d9417b4ece60994",
       "sourcePackageVersion": "1.768.4",
       "intentIds": []
+    },
+    {
+      "sourceSha": "97d1b6122e718079e2d9030e13b71fcaf3332afe",
+      "sourcePackageVersion": "1.768.4",
+      "intentIds": [
+        "agents-tab-app-chat-model-menu:40911c0ddc172de66a9eef0ac3bf898b12f0d64b91204c91de617232b11414ba"
+      ]
     }
   ],
   "intents": [
@@ -306304,6 +306311,14 @@
       "summary": "Designs on the canvas are drawn at the size of the screen they were made for. A desktop or phone screen given only a width is no longer cut to a thin strip or stretched when you zoom out, and a screen composed from the design kit keeps its own width in a narrow pane.",
       "sourceSha": "22ec2badda5b5247454cae471bd267dea3119361",
       "identity": "plan-canvas-accurate-screen-sizes:233bcafa9b7b5f314f4100aadb438e9409dae98fd0105269c2e75f35ab7409aa"
+    },
+    {
+      "id": "agents-tab-app-chat-model-menu",
+      "digest": "40911c0ddc172de66a9eef0ac3bf898b12f0d64b91204c91de617232b11414ba",
+      "type": "patch",
+      "summary": "An App chat opened in the Agents tab now shows the same model menu as in the App tab — with your presets, Design, Orchestrate, and Build picks — and saves changes to the chat's App orchestration models so Approve & build starts the project on the model shown.",
+      "sourceSha": "97d1b6122e718079e2d9030e13b71fcaf3332afe",
+      "identity": "agents-tab-app-chat-model-menu:40911c0ddc172de66a9eef0ac3bf898b12f0d64b91204c91de617232b11414ba"
     }
   ],
   "consumedIntentIds": [
