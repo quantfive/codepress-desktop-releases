@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "642ec9a28abcd24a0e6062516c17146f1bf390e9",
+  "cursorSha": "22ec2badda5b5247454cae471bd267dea3119361",
   "highWaterVersion": "1.768.5",
   "rows": [
     {
@@ -283862,6 +283862,13 @@
       "sourceSha": "642ec9a28abcd24a0e6062516c17146f1bf390e9",
       "sourcePackageVersion": "1.768.4",
       "intentIds": []
+    },
+    {
+      "sourceSha": "22ec2badda5b5247454cae471bd267dea3119361",
+      "sourcePackageVersion": "1.768.4",
+      "intentIds": [
+        "plan-canvas-accurate-screen-sizes:233bcafa9b7b5f314f4100aadb438e9409dae98fd0105269c2e75f35ab7409aa"
+      ]
     }
   ],
   "intents": [
@@ -306232,6 +306239,14 @@
       "summary": "New App chats on Auto now start on a machine that can draw designs on the canvas, or in Cloud, instead of on a machine running an older CodePress App. Update and restart CodePress App on your other machines so Auto can use them for App chats again. You can still pick any machine yourself.",
       "sourceSha": "48bc888b702cba774c4fd2ee2996b524c1d9800f",
       "identity": "app-chat-auto-design-canvas:3483f25bfd8d6993cfbe4cb4a60d6a962b774dbf619c1ce6d46ab5f06318eb55"
+    },
+    {
+      "id": "plan-canvas-accurate-screen-sizes",
+      "digest": "233bcafa9b7b5f314f4100aadb438e9409dae98fd0105269c2e75f35ab7409aa",
+      "type": "patch",
+      "summary": "Designs on the canvas are drawn at the size of the screen they were made for. A desktop or phone screen given only a width is no longer cut to a thin strip or stretched when you zoom out, and a screen composed from the design kit keeps its own width in a narrow pane.",
+      "sourceSha": "22ec2badda5b5247454cae471bd267dea3119361",
+      "identity": "plan-canvas-accurate-screen-sizes:233bcafa9b7b5f314f4100aadb438e9409dae98fd0105269c2e75f35ab7409aa"
     }
   ],
   "consumedIntentIds": [
