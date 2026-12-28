@@ -153793,7 +153793,7 @@
       "publicationDate": "2026-12-28T21:43:49.144Z",
       "releaseId": null,
       "mac": {
-        "status": "running",
+        "status": "failed",
         "generation": 1,
         "owner": {
           "ownerId": "terminal-macos-delivery",
@@ -153804,9 +153804,14 @@
         "dispatch": {
           "intentId": "same-run:26f5d1311dedabf850a4d9989003c50f2a79afd355e9363b92ff9664f60a883f",
           "runId": "52391680138",
-          "terminal": false
+          "terminal": true
         },
-        "failures": []
+        "failures": [
+          {
+            "code": "run_failed",
+            "at": "2026-12-28T22:08:09.235Z"
+          }
+        ]
       },
       "linux": {
         "status": "pending",
