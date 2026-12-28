@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "dfafcb74d7fbf96bced9c7d73f41bf0b90db9ee3",
+  "cursorSha": "409a365cda331b4654ce51c16ec8ccac3ce87a2f",
   "highWaterVersion": "1.763.1",
   "rows": [
     {
@@ -282478,6 +282478,13 @@
       "sourceSha": "dfafcb74d7fbf96bced9c7d73f41bf0b90db9ee3",
       "sourcePackageVersion": "1.763.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "409a365cda331b4654ce51c16ec8ccac3ce87a2f",
+      "sourcePackageVersion": "1.763.1",
+      "intentIds": [
+        "private-mac-desktop-tab:f318c8ea3db6c016685d11a5e410ea5c5cc1c3416e8d6c263bd17dac3f8f146d"
+      ]
     }
   ],
   "intents": [
@@ -304696,6 +304703,14 @@
       "summary": "Talk handles the questions of a workflow step in a project on your own machine: one that is out of tries says that it waits for a tap on the screen, and when you ask for changes by voice, the Orchestrator's reply is read aloud.",
       "sourceSha": "9280b5effcbf1aed0ed8cbf1ee5016535fde2bb3",
       "identity": "talk-workflow-questions:5d1905b018b86c9dda7ce9b4dd80a3e480092f937d37d98d8dda6bf542af1f7b"
+    },
+    {
+      "id": "private-mac-desktop-tab",
+      "digest": "f318c8ea3db6c016685d11a5e410ea5c5cc1c3416e8d6c263bd17dac3f8f146d",
+      "type": "minor",
+      "summary": "The private Mac desktop, for CodePress's own organization only for now: set it up in Settings → Local agents, then watch it or take control in a conversation's Private Mac tab. Agents cannot use it yet. Nothing changes for other accounts.",
+      "sourceSha": "409a365cda331b4654ce51c16ec8ccac3ce87a2f",
+      "identity": "private-mac-desktop-tab:f318c8ea3db6c016685d11a5e410ea5c5cc1c3416e8d6c263bd17dac3f8f146d"
     }
   ],
   "consumedIntentIds": [
