@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "28ceda9a659a51f4265c0a266e7c251b274de56e",
+  "cursorSha": "3f00f76c52e5b54d34071cf0025b8bcd91634a06",
   "highWaterVersion": "1.768.1",
   "rows": [
     {
@@ -283551,6 +283551,13 @@
       "sourceSha": "28ceda9a659a51f4265c0a266e7c251b274de56e",
       "sourcePackageVersion": "1.768.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "3f00f76c52e5b54d34071cf0025b8bcd91634a06",
+      "sourcePackageVersion": "1.768.0",
+      "intentIds": [
+        "desktop-yes-belongs-to-the-agent:d2391dd68f57ede6277b52246e8ace7591968cfa7cc82151691296e929c92715"
+      ]
     }
   ],
   "intents": [
@@ -305881,6 +305888,14 @@
       "summary": "When an App chat proposes a design without any mockups, its Designs tab now opens on an Overview page with the proposal's steps and brief, beside Technical. Published design pages replace it as soon as they arrive.",
       "sourceSha": "2a6e742fb4f65d4cf0db94eda72803f00dd62924",
       "identity": "app-chat-proposal-overview-terminal:862af060d6cb3968124e7d86108b37b31e0b6b3825a6776947b468f101f7835c"
+    },
+    {
+      "id": "desktop-yes-belongs-to-the-agent",
+      "digest": "d2391dd68f57ede6277b52246e8ace7591968cfa7cc82151691296e929c92715",
+      "type": "patch",
+      "summary": "When you let an agent use your own desktop, only that agent gets it, and it ends when the agent ends. An agent started later in the same tab has to ask you itself.",
+      "sourceSha": "3f00f76c52e5b54d34071cf0025b8bcd91634a06",
+      "identity": "desktop-yes-belongs-to-the-agent:d2391dd68f57ede6277b52246e8ace7591968cfa7cc82151691296e929c92715"
     }
   ],
   "consumedIntentIds": [
