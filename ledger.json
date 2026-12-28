@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "62b361afc198ed3a6309f32dfe954044e0bfce0f",
+  "cursorSha": "47f6d665b7ef27b722d36112f869ea41677761e1",
   "highWaterVersion": "1.767.2",
   "rows": [
     {
@@ -283405,6 +283405,13 @@
       "sourceSha": "62b361afc198ed3a6309f32dfe954044e0bfce0f",
       "sourcePackageVersion": "1.767.2",
       "intentIds": []
+    },
+    {
+      "sourceSha": "47f6d665b7ef27b722d36112f869ea41677761e1",
+      "sourcePackageVersion": "1.767.2",
+      "intentIds": [
+        "copy-files-private-mac-desktop:a4197ee11067bc1bd447fea23fd4f63ec558d4cd283721c2827fb11486c3cf2d"
+      ]
     }
   ],
   "intents": [
@@ -305719,6 +305726,14 @@
       "summary": "Private Mac desktop: agents now keep working while you watch them in the Private Mac tab. They wait only while you have control, and taking or giving back control no longer interrupts the picture.",
       "sourceSha": "2d54e5e310cc5572f528c5f3164449edf9bf155f",
       "identity": "private-mac-watch-agents-work:368665fd3573f0408f4442a13570215013476f2c4ec56b3d4fd86b04c4309132"
+    },
+    {
+      "id": "copy-files-private-mac-desktop",
+      "digest": "a4197ee11067bc1bd447fea23fd4f63ec558d4cd283721c2827fb11486c3cf2d",
+      "type": "minor",
+      "summary": "Private Mac desktop: an agent can now copy a file it needs into the private desktop and bring its result back out to this machine. It names each file, an existing file is replaced only when the agent asks for that, and files of up to 100 MB fit.",
+      "sourceSha": "47f6d665b7ef27b722d36112f869ea41677761e1",
+      "identity": "copy-files-private-mac-desktop:a4197ee11067bc1bd447fea23fd4f63ec558d4cd283721c2827fb11486c3cf2d"
     }
   ],
   "consumedIntentIds": [
