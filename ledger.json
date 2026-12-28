@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "d84b234088ee4255c34f0a90aa813191b39eedf4",
+  "cursorSha": "8e3ec999b889279fd786851865d62feff448ab6b",
   "highWaterVersion": "1.761.5",
   "rows": [
     {
@@ -282250,6 +282250,13 @@
       "sourceSha": "d84b234088ee4255c34f0a90aa813191b39eedf4",
       "sourcePackageVersion": "1.761.5",
       "intentIds": []
+    },
+    {
+      "sourceSha": "8e3ec999b889279fd786851865d62feff448ab6b",
+      "sourcePackageVersion": "1.761.5",
+      "intentIds": [
+        "integration-sign-in-through-this-machine:4ba83f08875265c75a442c726ddc02e4ca0e0d929779ebcb3349484ccbab7fe4"
+      ]
     }
   ],
   "intents": [
@@ -304444,6 +304451,14 @@
       "summary": "macOS no longer asks for the same screen access again after each CodePress App update. It asks once more after this update, and then remembers the answer.",
       "sourceSha": "c1dd7bc4e3892168d959f998e2bda00db09b45cc",
       "identity": "one-shared-tab-helper-terminal:a488092df7d98531b5a91eb03180bff352477df16a009982fc178c85e0e6f4fb"
+    },
+    {
+      "id": "integration-sign-in-through-this-machine",
+      "digest": "4ba83f08875265c75a442c726ddc02e4ca0e0d929779ebcb3349484ccbab7fe4",
+      "type": "minor",
+      "summary": "Connect integrations whose provider refuses to send you back to CodePress on the web, such as Intercom, Canva or Square. Choose Connect as usual, or ask an agent to connect one: the sign-in opens in your browser and CodePress App on this machine receives the answer. The connection is saved to your organization like any other.",
+      "sourceSha": "8e3ec999b889279fd786851865d62feff448ab6b",
+      "identity": "integration-sign-in-through-this-machine:4ba83f08875265c75a442c726ddc02e4ca0e0d929779ebcb3349484ccbab7fe4"
     }
   ],
   "consumedIntentIds": [
