@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "1bbbb27895cce519bfd03ebcadd3be3e73275728",
-  "highWaterVersion": "1.764.3",
+  "highWaterVersion": "1.764.4",
   "rows": [
     {
       "schemaVersion": 1,
@@ -153006,6 +153006,49 @@
             "at": "2026-12-28T04:29:45.483Z"
           }
         ]
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:1bbbb27895cce519bfd03ebcadd3be3e73275728",
+      "kind": "main",
+      "sequence": 3467,
+      "sourceSha": "1bbbb27895cce519bfd03ebcadd3be3e73275728",
+      "sourcePackageVersion": "1.764.1",
+      "version": "1.764.4",
+      "batch": {
+        "intentIds": [
+          "keychain-test-home:e7b7fd8167672fa1b404c68063a5fc6844c9da9ae500018fb969cf9fdeb326f3"
+        ],
+        "notesIntentIds": [
+          "keychain-test-home:e7b7fd8167672fa1b404c68063a5fc6844c9da9ae500018fb969cf9fdeb326f3"
+        ],
+        "throughSourceSha": "1bbbb27895cce519bfd03ebcadd3be3e73275728",
+        "previousThroughSourceSha": "3e4a01e0c0167f7f8ac55c0516005a83c3eb2e2f",
+        "baselineVersion": "1.764.3",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-28T04:31:44.239Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "52224598483",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-29T04:31:22.353Z",
+        "dispatch": null,
+        "failures": []
       },
       "linux": {
         "status": "pending",
@@ -307811,7 +307854,8 @@
     "private-mac-desktop-tab:f318c8ea3db6c016685d11a5e410ea5c5cc1c3416e8d6c263bd17dac3f8f146d",
     "pool-server-slow-start:adcb6a1018d59ac06001f2faf673441bb3e5b2826c1d46d935d53f9eb732f71f",
     "talk-cloud-workflow-questions:89724821bd33a56bcc85a3580b1c69d0ac9c8193b6666af30527cc9d4e970e40",
-    "failed-start-frees-its-slot:c1a47a03d408ccce52f6204d8fdd57524360fa98100d3ebf8f37d798b531557f"
+    "failed-start-frees-its-slot:c1a47a03d408ccce52f6204d8fdd57524360fa98100d3ebf8f37d798b531557f",
+    "keychain-test-home:e7b7fd8167672fa1b404c68063a5fc6844c9da9ae500018fb969cf9fdeb326f3"
   ],
-  "consumedThroughSha": "3e4a01e0c0167f7f8ac55c0516005a83c3eb2e2f"
+  "consumedThroughSha": "1bbbb27895cce519bfd03ebcadd3be3e73275728"
 }
