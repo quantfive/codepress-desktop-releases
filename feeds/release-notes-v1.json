@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.768.7",
+    "prerelease": true,
+    "published_at": "2026-12-28T22:21:58Z",
+    "body": "See the assets to download this desktop release.\n\nAn App chat opened in the Agents tab now shows the same model menu as in the App tab — with your presets, Design, Orchestrate, and Build picks — and saves changes to the chat's App orchestration models so Approve & build starts the project on the model shown.\n\n<!-- terminal-release-run: 52396030513 -->\n<!-- terminal-delivery: {\"key\":\"batch:465eebbc221806c0114f2726b07101261b37a0bb\",\"sourceSha\":\"465eebbc221806c0114f2726b07101261b37a0bb\",\"version\":\"1.768.7\",\"publicationDate\":\"2026-12-28T22:09:46.497Z\",\"releaseId\":\"501543533\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:465eebbc221806c0114f2726b07101261b37a0bb\",\"sourceSha\":\"465eebbc221806c0114f2726b07101261b37a0bb\",\"version\":\"1.768.7\",\"publicationDate\":\"2026-12-28T22:09:46.497Z\",\"releaseId\":\"501543533\",\"releaseCommitSha\":\"6ead05b22cff85481f4d4f809eeb4974cecd7d3a\"} -->"
+  },
+  {
     "tag_name": "v1.768.6",
     "prerelease": true,
     "published_at": "2026-12-28T21:59:56Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-25T19:01:02Z",
     "body": "See the assets to download this desktop release.\n\nSettings → Computers now offers version 1.2.0 of the module that runs agents in your AWS account. Its servers free disk space on their own, so a long-running server is less likely to fill up. The update is optional.\n\nLinux servers in your own runner pool now start agent sessions the way CodePress cloud does. The agent runs apart from the session's credentials, finds the browser that comes with the runner, and can download the other agents it needs. A server that is already in the pool gets this after you update the app on it, leave the pool and join it again. Until then it keeps running Claude sessions, and Settings shows a note on it.\n\n<!-- terminal-release-run: 51831511785 -->\n<!-- terminal-delivery: {\"key\":\"batch:e0bc550643acc2989334c2506d9b84a6d4c63357\",\"sourceSha\":\"e0bc550643acc2989334c2506d9b84a6d4c63357\",\"version\":\"1.745.0\",\"publicationDate\":\"2026-12-25T18:47:56.133Z\",\"releaseId\":\"497623329\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:e0bc550643acc2989334c2506d9b84a6d4c63357\",\"sourceSha\":\"e0bc550643acc2989334c2506d9b84a6d4c63357\",\"version\":\"1.745.0\",\"publicationDate\":\"2026-12-25T18:47:56.133Z\",\"releaseId\":\"497623329\",\"releaseCommitSha\":\"c5e687bf7de18d7594066fe6f10e10592d0b2a3e\"} -->"
-  },
-  {
-    "tag_name": "v1.744.0",
-    "prerelease": true,
-    "published_at": "2026-12-25T18:36:38Z",
-    "body": "See the assets to download this desktop release.\n\nTalk with any model in CodePress App. In your projects, chats and New chat, the voice button's Talk side now works with Claude and every other model, not only GPT: say something, it goes to the agent as a message, and the reply is read to you. Talk hears with the engine you chose for dictation, so with on-device only neither your voice nor the replies leave this machine for speech. One window talks at a time, and Talk and Skydive mode don't run together. A project you start in New chat with an App picked is now started for that App; before, the App you picked was left off without a word. Talk in a Cloud chat now talks to that chat; before, it could start a live call with the GPT project you had open last. The same is fixed in New chat: with a GPT model and another machine or the cloud picked, Talk could call the project you had open before. Changing where it runs, or its model, while the call connects now ends that call. A live call now ends when Home, or a subagent's run, covers the project and its End button, and starts again when you come back, as it does when you switch projects; before, the microphone stayed on with no way to end it from there.\n\nHanding a cloud session to a machine in the second after it answers, while the cloud is still saving its code, no longer tells you to wait for its next turn. It now says to try again in a moment.\n\n<!-- terminal-release-run: 51828394543 -->\n<!-- terminal-delivery: {\"key\":\"batch:a2495c7ff3862b3edd3a0c7a2c599852a596578e\",\"sourceSha\":\"a2495c7ff3862b3edd3a0c7a2c599852a596578e\",\"version\":\"1.744.0\",\"publicationDate\":\"2026-12-25T18:22:42.393Z\",\"releaseId\":\"497603372\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:a2495c7ff3862b3edd3a0c7a2c599852a596578e\",\"sourceSha\":\"a2495c7ff3862b3edd3a0c7a2c599852a596578e\",\"version\":\"1.744.0\",\"publicationDate\":\"2026-12-25T18:22:42.393Z\",\"releaseId\":\"497603372\",\"releaseCommitSha\":\"1aa45ae880e3e24106ed99a3f3ba66527a6759cb\"} -->"
   }
 ]
