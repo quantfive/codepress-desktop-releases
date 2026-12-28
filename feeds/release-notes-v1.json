@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.763.0",
+    "prerelease": true,
+    "published_at": "2026-12-28T01:28:51Z",
+    "body": "See the assets to download this desktop release.\n\nAn organization's own Linux server on arm64 now runs a repository's recipe image, with its database and cache, inside the session's VM. When it can't, the session starts on the standard image and says why. A server also keeps a passed Docker check when it reconnects, so other sessions no longer wait for it.\n\n<!-- terminal-release-run: 52200870846 -->\n<!-- terminal-delivery: {\"key\":\"batch:8770b45cfd9c22c9becafdef375a87e9c4954ae6\",\"sourceSha\":\"8770b45cfd9c22c9becafdef375a87e9c4954ae6\",\"version\":\"1.763.0\",\"publicationDate\":\"2026-12-28T01:16:43.553Z\",\"releaseId\":\"500205122\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:8770b45cfd9c22c9becafdef375a87e9c4954ae6\",\"sourceSha\":\"8770b45cfd9c22c9becafdef375a87e9c4954ae6\",\"version\":\"1.763.0\",\"publicationDate\":\"2026-12-28T01:16:43.553Z\",\"releaseId\":\"500205122\",\"releaseCommitSha\":\"cc6757c5ed89d0dcf250237161cd488f03f24dbb\"} -->"
+  },
+  {
     "tag_name": "v1.762.0",
     "prerelease": false,
     "published_at": "2026-12-28T00:47:58Z",
@@ -592,11 +598,5 @@
     "prerelease": false,
     "published_at": "2026-12-25T08:17:20Z",
     "body": "See the assets to download this desktop release.\n\nA Claude session or project worker that moves to another machine no longer sometimes starts there with \"Not logged in\". The app could take the new terminal's first prompt for the end of the Claude it was about to start, and remove its sign-in.\n\n<!-- terminal-release-run: 51752125576 -->\n<!-- terminal-delivery: {\"key\":\"batch:af5351431029f313908f86daad183c2211b572a9\",\"sourceSha\":\"af5351431029f313908f86daad183c2211b572a9\",\"version\":\"1.739.1\",\"publicationDate\":\"2026-12-25T08:04:59.578Z\",\"releaseId\":\"497090789\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:af5351431029f313908f86daad183c2211b572a9\",\"sourceSha\":\"af5351431029f313908f86daad183c2211b572a9\",\"version\":\"1.739.1\",\"publicationDate\":\"2026-12-25T08:04:59.578Z\",\"releaseId\":\"497090789\",\"releaseCommitSha\":\"c92cc2eaa06c140cc8210e1b76616e0dc4758a84\"} -->"
-  },
-  {
-    "tag_name": "v1.739.0",
-    "prerelease": true,
-    "published_at": "2026-12-25T07:55:42Z",
-    "body": "See the assets to download this desktop release.\n\nOn a busy Mac, agents now use every core while CodePress App stays quick. A high load no longer moves agents to the slow cores, and new agents start one every 2 minutes instead of waiting up to 20. A hot Mac still slows agents down until it has cooled, now together with the commands they are already running. The agent in the tab you have open when it gets hot is not slowed. Tabs you are not watching keep their speed on mains power and move to the slow cores only on battery. Linux and Windows are unchanged.\n\n<!-- terminal-release-run: 51749184767 -->\n<!-- terminal-delivery: {\"key\":\"batch:be367282f4af0435910c93182f08f8a6b71884e5\",\"sourceSha\":\"be367282f4af0435910c93182f08f8a6b71884e5\",\"version\":\"1.739.0\",\"publicationDate\":\"2026-12-25T07:42:12.698Z\",\"releaseId\":\"497073045\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:be367282f4af0435910c93182f08f8a6b71884e5\",\"sourceSha\":\"be367282f4af0435910c93182f08f8a6b71884e5\",\"version\":\"1.739.0\",\"publicationDate\":\"2026-12-25T07:42:12.698Z\",\"releaseId\":\"497073045\",\"releaseCommitSha\":\"f8d15efc25eab32f58c509c988c032f87f340d78\"} -->"
   }
 ]
