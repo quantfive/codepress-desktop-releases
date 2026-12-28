@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "3e4a01e0c0167f7f8ac55c0516005a83c3eb2e2f",
+  "cursorSha": "1bbbb27895cce519bfd03ebcadd3be3e73275728",
   "highWaterVersion": "1.764.3",
   "rows": [
     {
@@ -282763,6 +282763,13 @@
       "sourceSha": "3e4a01e0c0167f7f8ac55c0516005a83c3eb2e2f",
       "sourcePackageVersion": "1.764.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "1bbbb27895cce519bfd03ebcadd3be3e73275728",
+      "sourcePackageVersion": "1.764.1",
+      "intentIds": [
+        "keychain-test-home:e7b7fd8167672fa1b404c68063a5fc6844c9da9ae500018fb969cf9fdeb326f3"
+      ]
     }
   ],
   "intents": [
@@ -305013,6 +305020,14 @@
       "summary": "A session that fails to start on an organization's own Linux server now gives its place back by itself, without a reboot. A session whose VM stops answering is ended, and the server's own checks no longer give up on one that is only slow.",
       "sourceSha": "e330e50e400cf209cf7f6391cc6ecaffe6b19671",
       "identity": "failed-start-frees-its-slot:c1a47a03d408ccce52f6204d8fdd57524360fa98100d3ebf8f37d798b531557f"
+    },
+    {
+      "id": "keychain-test-home",
+      "digest": "e7b7fd8167672fa1b404c68063a5fc6844c9da9ae500018fb969cf9fdeb326f3",
+      "type": "patch",
+      "summary": "CodePress App no longer saves a Claude login to the macOS keychain when it runs under a home folder that is not the account's own. Such a run keeps the login in that folder's `.claude/.credentials.json`, so macOS does not show \"Keychain Not Found\".",
+      "sourceSha": "1bbbb27895cce519bfd03ebcadd3be3e73275728",
+      "identity": "keychain-test-home:e7b7fd8167672fa1b404c68063a5fc6844c9da9ae500018fb969cf9fdeb326f3"
     }
   ],
   "consumedIntentIds": [
