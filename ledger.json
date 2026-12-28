@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "08832f903a427b18c30a47dff01ab54b11cf15e6",
+  "cursorSha": "13cb334aaf07bcf36ff6012547af5998807fa087",
   "highWaterVersion": "1.768.10",
   "rows": [
     {
@@ -284265,6 +284265,13 @@
       "sourceSha": "08832f903a427b18c30a47dff01ab54b11cf15e6",
       "sourcePackageVersion": "1.768.9",
       "intentIds": []
+    },
+    {
+      "sourceSha": "13cb334aaf07bcf36ff6012547af5998807fa087",
+      "sourcePackageVersion": "1.768.9",
+      "intentIds": [
+        "phone-filter-drawer:28347903d792bd47fba579cae648b6b45aebb1865d1fe7a58d8378704259abef"
+      ]
     }
   ],
   "intents": [
@@ -306683,6 +306690,14 @@
       "summary": "When a pull request merges, the Warnings kept on its project are now always the ones CodePress's newest review still lists. Another bot's later review no longer hides them, and when GitHub cannot return every review, Warnings that were already fixed are no longer recorded as open.",
       "sourceSha": "8b916503dfb5e05ead26ef702f3b6b6250976d8a",
       "identity": "right-review-warnings-at-merge:210e1cab18d29b548b90426253dc93d3c4abe5884cfca5bd0b2a77199b06b82f"
+    },
+    {
+      "id": "phone-filter-drawer",
+      "digest": "28347903d792bd47fba579cae648b6b45aebb1865d1fe7a58d8378704259abef",
+      "type": "patch",
+      "summary": "On a phone, the chat list's Filter button now opens a compact drawer from the bottom of the screen instead of a menu that covered it. Search every filter at once, or tap the magnifier on a section to search just that one.",
+      "sourceSha": "13cb334aaf07bcf36ff6012547af5998807fa087",
+      "identity": "phone-filter-drawer:28347903d792bd47fba579cae648b6b45aebb1865d1fe7a58d8378704259abef"
     }
   ],
   "consumedIntentIds": [
