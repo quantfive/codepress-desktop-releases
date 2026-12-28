@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "da09f178b80f5ad79b1c1ed93b1b6ec3e8636689",
-  "highWaterVersion": "1.765.0",
+  "highWaterVersion": "1.766.0",
   "rows": [
     {
       "schemaVersion": 1,
@@ -153224,6 +153224,49 @@
           "runId": "52302007240",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:da09f178b80f5ad79b1c1ed93b1b6ec3e8636689",
+      "kind": "main",
+      "sequence": 3471,
+      "sourceSha": "da09f178b80f5ad79b1c1ed93b1b6ec3e8636689",
+      "sourcePackageVersion": "1.765.0",
+      "version": "1.766.0",
+      "batch": {
+        "intentIds": [
+          "agents-work-in-private-mac-desktop:3273b2827be5bae96a4fb5b66bc87ba894e42cb15e10a5bbcb7daa34741882b9"
+        ],
+        "notesIntentIds": [
+          "agents-work-in-private-mac-desktop:3273b2827be5bae96a4fb5b66bc87ba894e42cb15e10a5bbcb7daa34741882b9"
+        ],
+        "throughSourceSha": "da09f178b80f5ad79b1c1ed93b1b6ec3e8636689",
+        "previousThroughSourceSha": "b6a34c019885f2d1f25d24077713fc9160e5eeff",
+        "baselineVersion": "1.765.0",
+        "type": "minor"
+      },
+      "publicationDate": "2026-12-28T14:36:32.944Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "52316526816",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-29T14:36:12.550Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -308176,7 +308219,8 @@
     "keychain-test-home:e7b7fd8167672fa1b404c68063a5fc6844c9da9ae500018fb969cf9fdeb326f3",
     "failed-recipe-returns-disk:f640360c4b6d63b77069a2d98bae1af050cc480e7d7c8799da0ceeb15450629d",
     "talk-buttons-in-view:e79712d5af2b131e3ef27572060a76e54559fdb69388f812209f3c9fb0bbda1d",
-    "talk-gpt-live-choice:9ea1d77efbf5f6ccac62e0dcc400a277980240e7a5ed0f5498e9be4f2e5d277a"
+    "talk-gpt-live-choice:9ea1d77efbf5f6ccac62e0dcc400a277980240e7a5ed0f5498e9be4f2e5d277a",
+    "agents-work-in-private-mac-desktop:3273b2827be5bae96a4fb5b66bc87ba894e42cb15e10a5bbcb7daa34741882b9"
   ],
-  "consumedThroughSha": "b6a34c019885f2d1f25d24077713fc9160e5eeff"
+  "consumedThroughSha": "da09f178b80f5ad79b1c1ed93b1b6ec3e8636689"
 }
