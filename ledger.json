@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "4649cb0cbe33f9abf697ccde9fb97aeb3d3a929f",
+  "cursorSha": "2a6e742fb4f65d4cf0db94eda72803f00dd62924",
   "highWaterVersion": "1.768.0",
   "rows": [
     {
@@ -283492,6 +283492,13 @@
       "sourceSha": "4649cb0cbe33f9abf697ccde9fb97aeb3d3a929f",
       "sourcePackageVersion": "1.768.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "2a6e742fb4f65d4cf0db94eda72803f00dd62924",
+      "sourcePackageVersion": "1.768.0",
+      "intentIds": [
+        "app-chat-proposal-overview-terminal:862af060d6cb3968124e7d86108b37b31e0b6b3825a6776947b468f101f7835c"
+      ]
     }
   ],
   "intents": [
@@ -305814,6 +305821,14 @@
       "summary": "Private Mac desktop: an agent can now copy a file it needs into the private desktop and bring its result back out to this machine. It names each file, an existing file is replaced only when the agent asks for that, and files of up to 100 MB fit.",
       "sourceSha": "47f6d665b7ef27b722d36112f869ea41677761e1",
       "identity": "copy-files-private-mac-desktop:a4197ee11067bc1bd447fea23fd4f63ec558d4cd283721c2827fb11486c3cf2d"
+    },
+    {
+      "id": "app-chat-proposal-overview-terminal",
+      "digest": "862af060d6cb3968124e7d86108b37b31e0b6b3825a6776947b468f101f7835c",
+      "type": "patch",
+      "summary": "When an App chat proposes a design without any mockups, its Designs tab now opens on an Overview page with the proposal's steps and brief, beside Technical. Published design pages replace it as soon as they arrive.",
+      "sourceSha": "2a6e742fb4f65d4cf0db94eda72803f00dd62924",
+      "identity": "app-chat-proposal-overview-terminal:862af060d6cb3968124e7d86108b37b31e0b6b3825a6776947b468f101f7835c"
     }
   ],
   "consumedIntentIds": [
