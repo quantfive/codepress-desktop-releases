@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "dc2c82a530a48a2709b81c4ba088a4f6933655dd",
+  "cursorSha": "44cc3c996027aa7a0e5025084d5c12a1028f73eb",
   "highWaterVersion": "1.768.8",
   "rows": [
     {
@@ -284114,6 +284114,13 @@
       "sourceSha": "dc2c82a530a48a2709b81c4ba088a4f6933655dd",
       "sourcePackageVersion": "1.768.8",
       "intentIds": []
+    },
+    {
+      "sourceSha": "44cc3c996027aa7a0e5025084d5c12a1028f73eb",
+      "sourcePackageVersion": "1.768.8",
+      "intentIds": [
+        "review-warnings-stay-on-record:82dc63dac5637046006696cadcefcc4ea8a98935a7fbc8d8c0b86f460056f35c"
+      ]
     }
   ],
   "intents": [
@@ -306516,6 +306523,14 @@
       "summary": "Your own Linux servers take a new session as soon as an earlier one has ended, and one busy session no longer makes a server with room count as full.",
       "sourceSha": "d64820252e739f33954bd100d0137f9455daa33c",
       "identity": "server-room-after-session:78013bbff41b3375580f95eb200a6b3c4d8deb8fb4447a01071494175ccfbc1d"
+    },
+    {
+      "id": "review-warnings-stay-on-record",
+      "digest": "82dc63dac5637046006696cadcefcc4ea8a98935a7fbc8d8c0b86f460056f35c",
+      "type": "patch",
+      "summary": "Orchestrator: when a pull request merges with a code review Warning still open, the Warning joins the problems the Orchestrator suggests as follow-ups when the project lands. The Orchestrator also reads a long review's findings first, instead of only its opening paragraphs.",
+      "sourceSha": "44cc3c996027aa7a0e5025084d5c12a1028f73eb",
+      "identity": "review-warnings-stay-on-record:82dc63dac5637046006696cadcefcc4ea8a98935a7fbc8d8c0b86f460056f35c"
     }
   ],
   "consumedIntentIds": [
