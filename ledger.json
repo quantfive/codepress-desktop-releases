@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "0a55d0a5943b2cd5f5a2c30178295cb416e73ecc",
+  "cursorSha": "44f453b931cd5fc82879ac78fceb6f780b169187",
   "highWaterVersion": "1.764.0",
   "rows": [
     {
@@ -282563,6 +282563,13 @@
       "sourceSha": "0a55d0a5943b2cd5f5a2c30178295cb416e73ecc",
       "sourcePackageVersion": "1.764.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "44f453b931cd5fc82879ac78fceb6f780b169187",
+      "sourcePackageVersion": "1.764.0",
+      "intentIds": [
+        "pool-server-slow-start:adcb6a1018d59ac06001f2faf673441bb3e5b2826c1d46d935d53f9eb732f71f"
+      ]
     }
   ],
   "intents": [
@@ -304789,6 +304796,14 @@
       "summary": "The private Mac desktop, for CodePress's own organization only for now: set it up in Settings → Local agents, then watch it or take control in a conversation's Private Mac tab. Agents cannot use it yet. Nothing changes for other accounts.",
       "sourceSha": "409a365cda331b4654ce51c16ec8ccac3ce87a2f",
       "identity": "private-mac-desktop-tab:f318c8ea3db6c016685d11a5e410ea5c5cc1c3416e8d6c263bd17dac3f8f146d"
+    },
+    {
+      "id": "pool-server-slow-start",
+      "digest": "adcb6a1018d59ac06001f2faf673441bb3e5b2826c1d46d935d53f9eb732f71f",
+      "type": "patch",
+      "summary": "A slow server in your organization's pool now keeps its full agent sandbox: its self-check gives a slow start up to 150 seconds instead of 60.",
+      "sourceSha": "44f453b931cd5fc82879ac78fceb6f780b169187",
+      "identity": "pool-server-slow-start:adcb6a1018d59ac06001f2faf673441bb3e5b2826c1d46d935d53f9eb732f71f"
     }
   ],
   "consumedIntentIds": [
