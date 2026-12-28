@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "abe89588ed731bda24c56db030969bcf2c4d744f",
-  "highWaterVersion": "1.768.9",
+  "highWaterVersion": "1.768.10",
   "rows": [
     {
       "schemaVersion": 1,
@@ -153970,6 +153970,49 @@
           "runId": "52404399568",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:abe89588ed731bda24c56db030969bcf2c4d744f",
+      "kind": "main",
+      "sequence": 3485,
+      "sourceSha": "abe89588ed731bda24c56db030969bcf2c4d744f",
+      "sourcePackageVersion": "1.768.8",
+      "version": "1.768.10",
+      "batch": {
+        "intentIds": [
+          "right-review-warnings-at-merge:210e1cab18d29b548b90426253dc93d3c4abe5884cfca5bd0b2a77199b06b82f"
+        ],
+        "notesIntentIds": [
+          "right-review-warnings-at-merge:210e1cab18d29b548b90426253dc93d3c4abe5884cfca5bd0b2a77199b06b82f"
+        ],
+        "throughSourceSha": "abe89588ed731bda24c56db030969bcf2c4d744f",
+        "previousThroughSourceSha": "44cc3c996027aa7a0e5025084d5c12a1028f73eb",
+        "baselineVersion": "1.768.9",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-28T23:25:31.053Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "52407852207",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-29T23:25:11.610Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -309406,7 +309449,8 @@
     "agents-tab-app-chat-model-menu:40911c0ddc172de66a9eef0ac3bf898b12f0d64b91204c91de617232b11414ba",
     "mobile-app-chat-full-page-app:10fc8726fe4aa70183ae31a9881126e165949ba3999790344e73ffcae9294169",
     "server-room-after-session:78013bbff41b3375580f95eb200a6b3c4d8deb8fb4447a01071494175ccfbc1d",
-    "review-warnings-stay-on-record:82dc63dac5637046006696cadcefcc4ea8a98935a7fbc8d8c0b86f460056f35c"
+    "review-warnings-stay-on-record:82dc63dac5637046006696cadcefcc4ea8a98935a7fbc8d8c0b86f460056f35c",
+    "right-review-warnings-at-merge:210e1cab18d29b548b90426253dc93d3c4abe5884cfca5bd0b2a77199b06b82f"
   ],
-  "consumedThroughSha": "44cc3c996027aa7a0e5025084d5c12a1028f73eb"
+  "consumedThroughSha": "abe89588ed731bda24c56db030969bcf2c4d744f"
 }
