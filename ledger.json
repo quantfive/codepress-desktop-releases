@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "44f453b931cd5fc82879ac78fceb6f780b169187",
-  "highWaterVersion": "1.764.0",
+  "highWaterVersion": "1.764.1",
   "rows": [
     {
       "schemaVersion": 1,
@@ -152854,6 +152854,49 @@
           "runId": "52209231844",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:44f453b931cd5fc82879ac78fceb6f780b169187",
+      "kind": "main",
+      "sequence": 3464,
+      "sourceSha": "44f453b931cd5fc82879ac78fceb6f780b169187",
+      "sourcePackageVersion": "1.764.0",
+      "version": "1.764.1",
+      "batch": {
+        "intentIds": [
+          "pool-server-slow-start:adcb6a1018d59ac06001f2faf673441bb3e5b2826c1d46d935d53f9eb732f71f"
+        ],
+        "notesIntentIds": [
+          "pool-server-slow-start:adcb6a1018d59ac06001f2faf673441bb3e5b2826c1d46d935d53f9eb732f71f"
+        ],
+        "throughSourceSha": "44f453b931cd5fc82879ac78fceb6f780b169187",
+        "previousThroughSourceSha": "409a365cda331b4654ce51c16ec8ccac3ce87a2f",
+        "baselineVersion": "1.764.0",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-28T03:17:06.436Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "52215509042",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-29T03:16:47.758Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -307584,7 +307627,8 @@
     "integration-sign-in-through-this-machine:4ba83f08875265c75a442c726ddc02e4ca0e0d929779ebcb3349484ccbab7fe4",
     "pool-server-recipes:f33624f7b10121998c4401c692bfac2e25b86e1f1890e9339d29b8fafee8d6f5",
     "talk-workflow-questions:5d1905b018b86c9dda7ce9b4dd80a3e480092f937d37d98d8dda6bf542af1f7b",
-    "private-mac-desktop-tab:f318c8ea3db6c016685d11a5e410ea5c5cc1c3416e8d6c263bd17dac3f8f146d"
+    "private-mac-desktop-tab:f318c8ea3db6c016685d11a5e410ea5c5cc1c3416e8d6c263bd17dac3f8f146d",
+    "pool-server-slow-start:adcb6a1018d59ac06001f2faf673441bb3e5b2826c1d46d935d53f9eb732f71f"
   ],
-  "consumedThroughSha": "409a365cda331b4654ce51c16ec8ccac3ce87a2f"
+  "consumedThroughSha": "44f453b931cd5fc82879ac78fceb6f780b169187"
 }
