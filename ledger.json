@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "36dec94a9fc45268a49a408c9359c0fe23e6c51a",
+  "cursorSha": "48bc888b702cba774c4fd2ee2996b524c1d9800f",
   "highWaterVersion": "1.768.4",
   "rows": [
     {
@@ -283783,6 +283783,13 @@
       "sourceSha": "36dec94a9fc45268a49a408c9359c0fe23e6c51a",
       "sourcePackageVersion": "1.768.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "48bc888b702cba774c4fd2ee2996b524c1d9800f",
+      "sourcePackageVersion": "1.768.1",
+      "intentIds": [
+        "app-chat-auto-design-canvas:3483f25bfd8d6993cfbe4cb4a60d6a962b774dbf619c1ce6d46ab5f06318eb55"
+      ]
     }
   ],
   "intents": [
@@ -306145,6 +306152,14 @@
       "summary": "With telemetry on, CodePress App reports a chat that still shows Running and Stop after its turn ended, so it can be found and fixed. No message text or chat ID is sent.",
       "sourceSha": "169e86bc91d81fd7a81732b831706a7e57418065",
       "identity": "stuck-running-finding-terminal:63787d0da825efbe410f575cd4a45a34c4d45d5970926fb3b930ff679b761bf8"
+    },
+    {
+      "id": "app-chat-auto-design-canvas",
+      "digest": "3483f25bfd8d6993cfbe4cb4a60d6a962b774dbf619c1ce6d46ab5f06318eb55",
+      "type": "patch",
+      "summary": "New App chats on Auto now start on a machine that can draw designs on the canvas, or in Cloud, instead of on a machine running an older CodePress App. Update and restart CodePress App on your other machines so Auto can use them for App chats again. You can still pick any machine yourself.",
+      "sourceSha": "48bc888b702cba774c4fd2ee2996b524c1d9800f",
+      "identity": "app-chat-auto-design-canvas:3483f25bfd8d6993cfbe4cb4a60d6a962b774dbf619c1ce6d46ab5f06318eb55"
     }
   ],
   "consumedIntentIds": [
