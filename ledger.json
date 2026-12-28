@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "b6a34c019885f2d1f25d24077713fc9160e5eeff",
-  "highWaterVersion": "1.764.6",
+  "highWaterVersion": "1.765.0",
   "rows": [
     {
       "schemaVersion": 1,
@@ -153162,6 +153162,49 @@
             "at": "2026-12-28T07:44:34.713Z"
           }
         ]
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:b6a34c019885f2d1f25d24077713fc9160e5eeff",
+      "kind": "main",
+      "sequence": 3470,
+      "sourceSha": "b6a34c019885f2d1f25d24077713fc9160e5eeff",
+      "sourcePackageVersion": "1.764.1",
+      "version": "1.765.0",
+      "batch": {
+        "intentIds": [
+          "talk-gpt-live-choice:9ea1d77efbf5f6ccac62e0dcc400a277980240e7a5ed0f5498e9be4f2e5d277a"
+        ],
+        "notesIntentIds": [
+          "talk-gpt-live-choice:9ea1d77efbf5f6ccac62e0dcc400a277980240e7a5ed0f5498e9be4f2e5d277a"
+        ],
+        "throughSourceSha": "b6a34c019885f2d1f25d24077713fc9160e5eeff",
+        "previousThroughSourceSha": "3d009f2e9df4971a2a254c31ff9273e179df4d27",
+        "baselineVersion": "1.764.6",
+        "type": "minor"
+      },
+      "publicationDate": "2026-12-28T12:53:51.486Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "52298884555",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-29T12:53:31.332Z",
+        "dispatch": null,
+        "failures": []
       },
       "linux": {
         "status": "pending",
@@ -308100,7 +308143,8 @@
     "failed-start-frees-its-slot:c1a47a03d408ccce52f6204d8fdd57524360fa98100d3ebf8f37d798b531557f",
     "keychain-test-home:e7b7fd8167672fa1b404c68063a5fc6844c9da9ae500018fb969cf9fdeb326f3",
     "failed-recipe-returns-disk:f640360c4b6d63b77069a2d98bae1af050cc480e7d7c8799da0ceeb15450629d",
-    "talk-buttons-in-view:e79712d5af2b131e3ef27572060a76e54559fdb69388f812209f3c9fb0bbda1d"
+    "talk-buttons-in-view:e79712d5af2b131e3ef27572060a76e54559fdb69388f812209f3c9fb0bbda1d",
+    "talk-gpt-live-choice:9ea1d77efbf5f6ccac62e0dcc400a277980240e7a5ed0f5498e9be4f2e5d277a"
   ],
-  "consumedThroughSha": "3d009f2e9df4971a2a254c31ff9273e179df4d27"
+  "consumedThroughSha": "b6a34c019885f2d1f25d24077713fc9160e5eeff"
 }
