@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "4745ec5c10d4f91efff64bd4f48210d9a586591b",
+  "cursorSha": "8770b45cfd9c22c9becafdef375a87e9c4954ae6",
   "highWaterVersion": "1.762.0",
   "rows": [
     {
@@ -282337,6 +282337,13 @@
       "sourceSha": "4745ec5c10d4f91efff64bd4f48210d9a586591b",
       "sourcePackageVersion": "1.762.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "8770b45cfd9c22c9becafdef375a87e9c4954ae6",
+      "sourcePackageVersion": "1.762.0",
+      "intentIds": [
+        "pool-server-recipes:f33624f7b10121998c4401c692bfac2e25b86e1f1890e9339d29b8fafee8d6f5"
+      ]
     }
   ],
   "intents": [
@@ -304539,6 +304546,14 @@
       "summary": "Connect integrations whose provider refuses to send you back to CodePress on the web, such as Intercom, Canva or Square. Choose Connect as usual, or ask an agent to connect one: the sign-in opens in your browser and CodePress App on this machine receives the answer. The connection is saved to your organization like any other.",
       "sourceSha": "8e3ec999b889279fd786851865d62feff448ab6b",
       "identity": "integration-sign-in-through-this-machine:4ba83f08875265c75a442c726ddc02e4ca0e0d929779ebcb3349484ccbab7fe4"
+    },
+    {
+      "id": "pool-server-recipes",
+      "digest": "f33624f7b10121998c4401c692bfac2e25b86e1f1890e9339d29b8fafee8d6f5",
+      "type": "minor",
+      "summary": "An organization's own Linux server on arm64 now runs a repository's recipe image, with its database and cache, inside the session's VM. When it can't, the session starts on the standard image and says why. A server also keeps a passed Docker check when it reconnects, so other sessions no longer wait for it.",
+      "sourceSha": "8770b45cfd9c22c9becafdef375a87e9c4954ae6",
+      "identity": "pool-server-recipes:f33624f7b10121998c4401c692bfac2e25b86e1f1890e9339d29b8fafee8d6f5"
     }
   ],
   "consumedIntentIds": [
