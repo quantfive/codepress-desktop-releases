@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "47f6d665b7ef27b722d36112f869ea41677761e1",
-  "highWaterVersion": "1.767.2",
+  "highWaterVersion": "1.768.0",
   "rows": [
     {
       "schemaVersion": 1,
@@ -153444,6 +153444,49 @@
           "runId": "52352290683",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:47f6d665b7ef27b722d36112f869ea41677761e1",
+      "kind": "main",
+      "sequence": 3475,
+      "sourceSha": "47f6d665b7ef27b722d36112f869ea41677761e1",
+      "sourcePackageVersion": "1.767.2",
+      "version": "1.768.0",
+      "batch": {
+        "intentIds": [
+          "copy-files-private-mac-desktop:a4197ee11067bc1bd447fea23fd4f63ec558d4cd283721c2827fb11486c3cf2d"
+        ],
+        "notesIntentIds": [
+          "copy-files-private-mac-desktop:a4197ee11067bc1bd447fea23fd4f63ec558d4cd283721c2827fb11486c3cf2d"
+        ],
+        "throughSourceSha": "47f6d665b7ef27b722d36112f869ea41677761e1",
+        "previousThroughSourceSha": "efaf4aca0d98d1c289767d94377d7909e8e20152",
+        "baselineVersion": "1.767.2",
+        "type": "minor"
+      },
+      "publicationDate": "2026-12-28T17:58:48.400Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "52352698903",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-29T17:58:31.141Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -308525,7 +308568,8 @@
     "agents-work-in-private-mac-desktop:3273b2827be5bae96a4fb5b66bc87ba894e42cb15e10a5bbcb7daa34741882b9",
     "talk-gpt-live-in-chats:d385756436a44e8422f22306bb2d197ff3edd014752ef254cfbe33fccaa822a0",
     "focus-window-asks-nothing:01788969b36c82322a65ce50984cd154ceb22ab51ff942409bf2d8cb698e2bdb",
-    "private-mac-watch-agents-work:368665fd3573f0408f4442a13570215013476f2c4ec56b3d4fd86b04c4309132"
+    "private-mac-watch-agents-work:368665fd3573f0408f4442a13570215013476f2c4ec56b3d4fd86b04c4309132",
+    "copy-files-private-mac-desktop:a4197ee11067bc1bd447fea23fd4f63ec558d4cd283721c2827fb11486c3cf2d"
   ],
-  "consumedThroughSha": "efaf4aca0d98d1c289767d94377d7909e8e20152"
+  "consumedThroughSha": "47f6d665b7ef27b722d36112f869ea41677761e1"
 }
