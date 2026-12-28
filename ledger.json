@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "9060da60113e541a91ab935ff9bc7b0ab864f66e",
+  "cursorSha": "6acb46950117add3804a9e78b18b8a89c4af71dc",
   "highWaterVersion": "1.768.2",
   "rows": [
     {
@@ -283638,6 +283638,13 @@
       "sourceSha": "9060da60113e541a91ab935ff9bc7b0ab864f66e",
       "sourcePackageVersion": "1.768.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "6acb46950117add3804a9e78b18b8a89c4af71dc",
+      "sourcePackageVersion": "1.768.1",
+      "intentIds": [
+        "new-app-chat-presets-and-design:124a6c1790547858028515d1716a04c825ab42a181c8fdc7380e14994963cb8d"
+      ]
     }
   ],
   "intents": [
@@ -305976,6 +305983,14 @@
       "summary": "When you let an agent use your own desktop, only that agent gets it, and it ends when the agent ends. An agent started later in the same tab has to ask you itself.",
       "sourceSha": "3f00f76c52e5b54d34071cf0025b8bcd91634a06",
       "identity": "desktop-yes-belongs-to-the-agent:d2391dd68f57ede6277b52246e8ace7591968cfa7cc82151691296e929c92715"
+    },
+    {
+      "id": "new-app-chat-presets-and-design",
+      "digest": "124a6c1790547858028515d1716a04c825ab42a181c8fdc7380e14994963cb8d",
+      "type": "patch",
+      "summary": "New App chat: the model menu now shows your saved model presets and a Design line alongside Orchestrate and Build, starting the project on the Design model you chose (when supported by the target) and saving picks as defaults.",
+      "sourceSha": "6acb46950117add3804a9e78b18b8a89c4af71dc",
+      "identity": "new-app-chat-presets-and-design:124a6c1790547858028515d1716a04c825ab42a181c8fdc7380e14994963cb8d"
     }
   ],
   "consumedIntentIds": [
