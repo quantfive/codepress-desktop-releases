@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "9512eb3c93df6808f624e2f138686db673c38b51",
+  "cursorSha": "e5f5a8191d95e51de664c527b85485bcb80fa0d1",
   "highWaterVersion": "1.769.3",
   "rows": [
     {
@@ -284732,6 +284732,13 @@
       "sourceSha": "9512eb3c93df6808f624e2f138686db673c38b51",
       "sourcePackageVersion": "1.769.2",
       "intentIds": []
+    },
+    {
+      "sourceSha": "e5f5a8191d95e51de664c527b85485bcb80fa0d1",
+      "sourcePackageVersion": "1.769.2",
+      "intentIds": [
+        "personal-custom-agent-workflows-app:1e46240a332e25d94c29ea13a229a1c9ec6e9374437d18389c2965d02d23fd65"
+      ]
     }
   ],
   "intents": [
@@ -307198,6 +307205,14 @@
       "summary": "When an Orchestrator, or an agent it starts, runs a command that starts a simulator or an app build, the command now waits its turn in this machine's queue, as it does in a tab. Not available on Windows.",
       "sourceSha": "cf977f3808a00b613f301db7b8d187bb842e621c",
       "identity": "orchestrator-simulator-queue:178c3a564fe18b2879dbd1d37ee312aa9c093f0eff18305ed2241054b899031f"
+    },
+    {
+      "id": "personal-custom-agent-workflows-app",
+      "digest": "1e46240a332e25d94c29ea13a229a1c9ec6e9374437d18389c2965d02d23fd65",
+      "type": "patch",
+      "summary": "Feature Flags has a new personal switch, \"Custom agent workflows\". Turn it on to build your own Orchestrator workflows and start projects on them, without changing anything for your teammates.",
+      "sourceSha": "e5f5a8191d95e51de664c527b85485bcb80fa0d1",
+      "identity": "personal-custom-agent-workflows-app:1e46240a332e25d94c29ea13a229a1c9ec6e9374437d18389c2965d02d23fd65"
     }
   ],
   "consumedIntentIds": [
