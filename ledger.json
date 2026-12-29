@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "227f74b8cc8cd3c10a49d36eeab9fcf758402c0f",
-  "highWaterVersion": "1.770.2",
+  "highWaterVersion": "1.770.3",
   "rows": [
     {
       "schemaVersion": 1,
@@ -154701,6 +154701,49 @@
           "runId": "52480130028",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:227f74b8cc8cd3c10a49d36eeab9fcf758402c0f",
+      "kind": "main",
+      "sequence": 3498,
+      "sourceSha": "227f74b8cc8cd3c10a49d36eeab9fcf758402c0f",
+      "sourcePackageVersion": "1.770.2",
+      "version": "1.770.3",
+      "batch": {
+        "intentIds": [
+          "grok-muse-orchestrator-folders:acc6f4e0a04d3307540f70d0fef77aa781f2f9cfa01930384de577c29c5221fe"
+        ],
+        "notesIntentIds": [
+          "grok-muse-orchestrator-folders:acc6f4e0a04d3307540f70d0fef77aa781f2f9cfa01930384de577c29c5221fe"
+        ],
+        "throughSourceSha": "227f74b8cc8cd3c10a49d36eeab9fcf758402c0f",
+        "previousThroughSourceSha": "d3b5815c026782cb4236f1adb6c08c39ab4f8f60",
+        "baselineVersion": "1.770.2",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-29T09:27:20.419Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "52490665418",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-30T09:26:59.481Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -310647,7 +310690,8 @@
     "workflow-planning-steps-app:e0112308a7c4289cfccc09d71592c93a37a0022c6d0b6ea1fb5cd4003b8f0670",
     "workflow-block-builder:b53947f519a4e5cd5ea4181d1c97042e137f5143112c2a96917b814e1f2b5c28",
     "store-build-facts:fc4efdf43ebaacf9c856d3fba43c78c0576cd83d5010597129d2dbfb9f10093b",
-    "server-removes-old-session-images:132d325ab0654d69df92ebffcbfc9d573d9e6a76f1f748247e18f318fa96cbaf"
+    "server-removes-old-session-images:132d325ab0654d69df92ebffcbfc9d573d9e6a76f1f748247e18f318fa96cbaf",
+    "grok-muse-orchestrator-folders:acc6f4e0a04d3307540f70d0fef77aa781f2f9cfa01930384de577c29c5221fe"
   ],
-  "consumedThroughSha": "d3b5815c026782cb4236f1adb6c08c39ab4f8f60"
+  "consumedThroughSha": "227f74b8cc8cd3c10a49d36eeab9fcf758402c0f"
 }
