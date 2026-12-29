@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "dd15c24b89fba1ba7434b4a98f8806486644d6e9",
-  "highWaterVersion": "1.772.3",
+  "highWaterVersion": "1.772.4",
   "rows": [
     {
       "schemaVersion": 1,
@@ -155091,6 +155091,49 @@
           "runId": "52517452669",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:dd15c24b89fba1ba7434b4a98f8806486644d6e9",
+      "kind": "main",
+      "sequence": 3505,
+      "sourceSha": "dd15c24b89fba1ba7434b4a98f8806486644d6e9",
+      "sourcePackageVersion": "1.772.3",
+      "version": "1.772.4",
+      "batch": {
+        "intentIds": [
+          "say-why-model-usage-is-missing:1efeb2176d8d6de8170aaa34485e25a8c73a3a65b16a118fe4c1317007c24157"
+        ],
+        "notesIntentIds": [
+          "say-why-model-usage-is-missing:1efeb2176d8d6de8170aaa34485e25a8c73a3a65b16a118fe4c1317007c24157"
+        ],
+        "throughSourceSha": "dd15c24b89fba1ba7434b4a98f8806486644d6e9",
+        "previousThroughSourceSha": "53aeb4539930f4c9198901b81c4c314cfcdb789c",
+        "baselineVersion": "1.772.3",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-29T13:34:26.755Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "52531570968",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-30T13:34:06.490Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -311289,7 +311332,8 @@
     "app-project-header-handoff:c869f88f6a1ecc89389e6e82a8a57aee046d79e60a6929f97e49620c21966f2c",
     "recipe-starts-installed-server:a7e0937bee574dc85e3bc8b4c810344f810beb18211810b23f4a5edb71a279cd",
     "quiet-auto-machine-checks-terminal:4496b59ecd3e39ef59841f9540b8d1fd70a14e6f51f980999809879361ea6d68",
-    "plan-canvas-late-content:093e790744388aa0f870708a807e61aac69e286f5c0917681e805f518216c143"
+    "plan-canvas-late-content:093e790744388aa0f870708a807e61aac69e286f5c0917681e805f518216c143",
+    "say-why-model-usage-is-missing:1efeb2176d8d6de8170aaa34485e25a8c73a3a65b16a118fe4c1317007c24157"
   ],
-  "consumedThroughSha": "53aeb4539930f4c9198901b81c4c314cfcdb789c"
+  "consumedThroughSha": "dd15c24b89fba1ba7434b4a98f8806486644d6e9"
 }
