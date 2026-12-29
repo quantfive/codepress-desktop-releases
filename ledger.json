@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "1875e16add477c69773809f188fd303ba066e959",
+  "cursorSha": "dd15c24b89fba1ba7434b4a98f8806486644d6e9",
   "highWaterVersion": "1.772.3",
   "rows": [
     {
@@ -285881,6 +285881,13 @@
       "sourceSha": "1875e16add477c69773809f188fd303ba066e959",
       "sourcePackageVersion": "1.772.3",
       "intentIds": []
+    },
+    {
+      "sourceSha": "dd15c24b89fba1ba7434b4a98f8806486644d6e9",
+      "sourcePackageVersion": "1.772.3",
+      "intentIds": [
+        "say-why-model-usage-is-missing:1efeb2176d8d6de8170aaa34485e25a8c73a3a65b16a118fe4c1317007c24157"
+      ]
     }
   ],
   "intents": [
@@ -308451,6 +308458,14 @@
       "summary": "A design that shows a loading state first and fills in its content a few seconds later now rests with that content on the canvas, instead of staying on \"Loading\" until you point at it.",
       "sourceSha": "04927ffed2140001fe0dfbf7ce2c95ad9e91dfab",
       "identity": "plan-canvas-late-content:093e790744388aa0f870708a807e61aac69e286f5c0917681e805f518216c143"
+    },
+    {
+      "id": "say-why-model-usage-is-missing",
+      "digest": "1efeb2176d8d6de8170aaa34485e25a8c73a3a65b16a118fe4c1317007c24157",
+      "type": "patch",
+      "summary": "When Claude or Codex runs with no connected account in use, because none is connected, yours is paused or the machine uses another sign-in, the model chip now shows an empty circle, and its hover card and model menu say why there is no usage and how to get it. After you keep a machine's own sign-in, Settings → Agent accounts names the sign-in your agents use. The \"login changed\" banner is readable again in light and dark.",
+      "sourceSha": "dd15c24b89fba1ba7434b4a98f8806486644d6e9",
+      "identity": "say-why-model-usage-is-missing:1efeb2176d8d6de8170aaa34485e25a8c73a3a65b16a118fe4c1317007c24157"
     }
   ],
   "consumedIntentIds": [
