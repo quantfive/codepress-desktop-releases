@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "77c7bc803bfe8e9f395ee0896023ad505ee28c0b",
-  "highWaterVersion": "1.773.1",
+  "highWaterVersion": "1.773.2",
   "rows": [
     {
       "schemaVersion": 1,
@@ -155311,6 +155311,49 @@
           "runId": "52594321799",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:77c7bc803bfe8e9f395ee0896023ad505ee28c0b",
+      "kind": "main",
+      "sequence": 3509,
+      "sourceSha": "77c7bc803bfe8e9f395ee0896023ad505ee28c0b",
+      "sourcePackageVersion": "1.773.1",
+      "version": "1.773.2",
+      "batch": {
+        "intentIds": [
+          "quiet-account-settings-sync-terminal:585f72aa796c42acd7bb2911b4dc6e00d002e0e4fd54f3d9250c3d3d2b252467"
+        ],
+        "notesIntentIds": [
+          "quiet-account-settings-sync-terminal:585f72aa796c42acd7bb2911b4dc6e00d002e0e4fd54f3d9250c3d3d2b252467"
+        ],
+        "throughSourceSha": "77c7bc803bfe8e9f395ee0896023ad505ee28c0b",
+        "previousThroughSourceSha": "43078f90955f3bb02f670ed423a6a65527116976",
+        "baselineVersion": "1.773.1",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-29T19:45:05.472Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "52599265165",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-30T19:44:44.740Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -311773,7 +311816,8 @@
     "say-why-model-usage-is-missing:1efeb2176d8d6de8170aaa34485e25a8c73a3a65b16a118fe4c1317007c24157",
     "self-hosted-server-enabled-again:65e1e4816abec7176440a79abfe81f7586e8fbec6004f0abb23bbe41521e5190",
     "app-stores-guide-terminal:d80b424774fbf479a30105e333278beafdb7b06ec77cb6a9afb56b538369cb0b",
-    "app-id-change-guide-terminal:c1eafd9a64e43bf8a0e5c57e6f3e999a076ee72a615e4a77407505a07cb796e2"
+    "app-id-change-guide-terminal:c1eafd9a64e43bf8a0e5c57e6f3e999a076ee72a615e4a77407505a07cb796e2",
+    "quiet-account-settings-sync-terminal:585f72aa796c42acd7bb2911b4dc6e00d002e0e4fd54f3d9250c3d3d2b252467"
   ],
-  "consumedThroughSha": "43078f90955f3bb02f670ed423a6a65527116976"
+  "consumedThroughSha": "77c7bc803bfe8e9f395ee0896023ad505ee28c0b"
 }
