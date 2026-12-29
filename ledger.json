@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "e219132ffe4e84b4a9102cfaddbb9323895ef26e",
+  "cursorSha": "43078f90955f3bb02f670ed423a6a65527116976",
   "highWaterVersion": "1.773.0",
   "rows": [
     {
@@ -286222,6 +286222,13 @@
       "sourceSha": "e219132ffe4e84b4a9102cfaddbb9323895ef26e",
       "sourcePackageVersion": "1.773.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "43078f90955f3bb02f670ed423a6a65527116976",
+      "sourcePackageVersion": "1.773.0",
+      "intentIds": [
+        "app-id-change-guide-terminal:c1eafd9a64e43bf8a0e5c57e6f3e999a076ee72a615e4a77407505a07cb796e2"
+      ]
     }
   ],
   "intents": [
@@ -308816,6 +308823,14 @@
       "summary": "Publish a mobile App from its page: \"App stores\" in the Publish menu opens a guide for iPhone and Android with the steps, what is done and what is next, and starts the build in a chat on the machine you choose.",
       "sourceSha": "9a4e5c563ea88abb940326d46b06c8a284196374",
       "identity": "app-stores-guide-terminal:d80b424774fbf479a30105e333278beafdb7b06ec77cb6a9afb56b538369cb0b"
+    },
+    {
+      "id": "app-id-change-guide-terminal",
+      "digest": "c1eafd9a64e43bf8a0e5c57e6f3e999a076ee72a615e4a77407505a07cb796e2",
+      "type": "patch",
+      "summary": "After you change a mobile App's app ID, the App stores guide shows the new ID's own progress, and an Android ID change has a link back to its chat.",
+      "sourceSha": "43078f90955f3bb02f670ed423a6a65527116976",
+      "identity": "app-id-change-guide-terminal:c1eafd9a64e43bf8a0e5c57e6f3e999a076ee72a615e4a77407505a07cb796e2"
     }
   ],
   "consumedIntentIds": [
