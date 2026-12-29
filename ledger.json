@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "227f74b8cc8cd3c10a49d36eeab9fcf758402c0f",
+  "cursorSha": "1628fba0e25d5096efa5813275ae1796d3576312",
   "highWaterVersion": "1.770.3",
   "rows": [
     {
@@ -285356,6 +285356,13 @@
       "intentIds": [
         "grok-muse-orchestrator-folders:acc6f4e0a04d3307540f70d0fef77aa781f2f9cfa01930384de577c29c5221fe"
       ]
+    },
+    {
+      "sourceSha": "1628fba0e25d5096efa5813275ae1796d3576312",
+      "sourcePackageVersion": "1.770.2",
+      "intentIds": [
+        "grok-config-one-simulator-entry:95220eece540f436dc709ecb12894e84ea296d1018985c98bb8161a877e478c7"
+      ]
     }
   ],
   "intents": [
@@ -307878,6 +307885,14 @@
       "summary": "Grok and Muse Spark Orchestrators start again on projects that have a repository.",
       "sourceSha": "227f74b8cc8cd3c10a49d36eeab9fcf758402c0f",
       "identity": "grok-muse-orchestrator-folders:acc6f4e0a04d3307540f70d0fef77aa781f2f9cfa01930384de577c29c5221fe"
+    },
+    {
+      "id": "grok-config-one-simulator-entry",
+      "digest": "95220eece540f436dc709ecb12894e84ea296d1018985c98bb8161a877e478c7",
+      "type": "patch",
+      "summary": "CodePress App no longer breaks Grok's config file. After Grok saved its settings, CodePress App could list its simulator tools twice, and Grok then failed to start with a \"duplicate key\" error. A file already broken this way is repaired the next time CodePress App starts, and removing CodePress App's tools no longer leaves a part behind that stops Codex.",
+      "sourceSha": "1628fba0e25d5096efa5813275ae1796d3576312",
+      "identity": "grok-config-one-simulator-entry:95220eece540f436dc709ecb12894e84ea296d1018985c98bb8161a877e478c7"
     }
   ],
   "consumedIntentIds": [
