@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "e1ba7732e1f5ea68b74139bcbb3dd4b746e11f6f",
+  "cursorSha": "643b11f95ca8139e58dc2591907a26092a922dab",
   "highWaterVersion": "1.769.5",
   "rows": [
     {
@@ -284899,6 +284899,13 @@
       "sourceSha": "e1ba7732e1f5ea68b74139bcbb3dd4b746e11f6f",
       "sourcePackageVersion": "1.769.5",
       "intentIds": []
+    },
+    {
+      "sourceSha": "643b11f95ca8139e58dc2591907a26092a922dab",
+      "sourcePackageVersion": "1.769.5",
+      "intentIds": [
+        "workflow-planning-steps-app:e0112308a7c4289cfccc09d71592c93a37a0022c6d0b6ea1fb5cd4003b8f0670"
+      ]
     }
   ],
   "intents": [
@@ -307381,6 +307388,14 @@
       "summary": "Model usage stays on screen when a check fails or a week resets. A failed look at Gemini's sign-in keeps the last number, and a Claude or Codex week that just reset shows 0% with its reset time.",
       "sourceSha": "e309df3cd9eeb980263072c322c2f17e42486ff8",
       "identity": "steady-usage-readings:97a5178a6d7e13fc9f5f6d3f3da91802fbe6b9b241b9b78218470b01a62a10b5"
+    },
+    {
+      "id": "workflow-planning-steps-app",
+      "digest": "e0112308a7c4289cfccc09d71592c93a37a0022c6d0b6ea1fb5cd4003b8f0670",
+      "type": "patch",
+      "summary": "When you build your own Orchestrator workflow, Add a step now offers UI design and Synthesize plan.",
+      "sourceSha": "643b11f95ca8139e58dc2591907a26092a922dab",
+      "identity": "workflow-planning-steps-app:e0112308a7c4289cfccc09d71592c93a37a0022c6d0b6ea1fb5cd4003b8f0670"
     }
   ],
   "consumedIntentIds": [
