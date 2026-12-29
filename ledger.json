@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "f1b4e07d1475da6bb5ac1516c323caa7de04e5f5",
+  "cursorSha": "e309df3cd9eeb980263072c322c2f17e42486ff8",
   "highWaterVersion": "1.769.4",
   "rows": [
     {
@@ -284827,6 +284827,13 @@
       "sourceSha": "f1b4e07d1475da6bb5ac1516c323caa7de04e5f5",
       "sourcePackageVersion": "1.769.4",
       "intentIds": []
+    },
+    {
+      "sourceSha": "e309df3cd9eeb980263072c322c2f17e42486ff8",
+      "sourcePackageVersion": "1.769.4",
+      "intentIds": [
+        "steady-usage-readings:97a5178a6d7e13fc9f5f6d3f3da91802fbe6b9b241b9b78218470b01a62a10b5"
+      ]
     }
   ],
   "intents": [
@@ -307301,6 +307308,14 @@
       "summary": "Feature Flags has a new personal switch, \"Custom agent workflows\". Turn it on to build your own Orchestrator workflows and start projects on them, without changing anything for your teammates.",
       "sourceSha": "e5f5a8191d95e51de664c527b85485bcb80fa0d1",
       "identity": "personal-custom-agent-workflows-app:1e46240a332e25d94c29ea13a229a1c9ec6e9374437d18389c2965d02d23fd65"
+    },
+    {
+      "id": "steady-usage-readings",
+      "digest": "97a5178a6d7e13fc9f5f6d3f3da91802fbe6b9b241b9b78218470b01a62a10b5",
+      "type": "patch",
+      "summary": "Model usage stays on screen when a check fails or a week resets. A failed look at Gemini's sign-in keeps the last number, and a Claude or Codex week that just reset shows 0% with its reset time.",
+      "sourceSha": "e309df3cd9eeb980263072c322c2f17e42486ff8",
+      "identity": "steady-usage-readings:97a5178a6d7e13fc9f5f6d3f3da91802fbe6b9b241b9b78218470b01a62a10b5"
     }
   ],
   "consumedIntentIds": [
