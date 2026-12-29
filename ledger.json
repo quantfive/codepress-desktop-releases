@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "95f8acbfff4f6acc9f34b328c92a8ae1d2bcee58",
+  "cursorSha": "cf61cf06c250224ccc90716101af236148938a8e",
   "highWaterVersion": "1.772.2",
   "rows": [
     {
@@ -285733,6 +285733,18 @@
       "sourceSha": "95f8acbfff4f6acc9f34b328c92a8ae1d2bcee58",
       "sourcePackageVersion": "1.772.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "04927ffed2140001fe0dfbf7ce2c95ad9e91dfab",
+      "sourcePackageVersion": "1.772.1",
+      "intentIds": [
+        "plan-canvas-late-content:093e790744388aa0f870708a807e61aac69e286f5c0917681e805f518216c143"
+      ]
+    },
+    {
+      "sourceSha": "cf61cf06c250224ccc90716101af236148938a8e",
+      "sourcePackageVersion": "1.772.1",
+      "intentIds": []
     }
   ],
   "intents": [
@@ -308295,6 +308307,14 @@
       "summary": "\"Runs on: Auto\" can stay up to date without asking your other machines every 30 seconds. CodePress turns this on gradually. Starting a project still checks each machine live.",
       "sourceSha": "2e7ca506e40fb6e1dfa5bc53e54c259133de07fd",
       "identity": "quiet-auto-machine-checks-terminal:4496b59ecd3e39ef59841f9540b8d1fd70a14e6f51f980999809879361ea6d68"
+    },
+    {
+      "id": "plan-canvas-late-content",
+      "digest": "093e790744388aa0f870708a807e61aac69e286f5c0917681e805f518216c143",
+      "type": "patch",
+      "summary": "A design that shows a loading state first and fills in its content a few seconds later now rests with that content on the canvas, instead of staying on \"Loading\" until you point at it.",
+      "sourceSha": "04927ffed2140001fe0dfbf7ce2c95ad9e91dfab",
+      "identity": "plan-canvas-late-content:093e790744388aa0f870708a807e61aac69e286f5c0917681e805f518216c143"
     }
   ],
   "consumedIntentIds": [
