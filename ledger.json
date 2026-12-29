@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "cdfc3714ad6af6676226a8c286f747e0eb821527",
-  "highWaterVersion": "1.769.6",
+  "highWaterVersion": "1.770.0",
   "rows": [
     {
       "schemaVersion": 1,
@@ -154536,6 +154536,49 @@
           "runId": "52459472271",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:cdfc3714ad6af6676226a8c286f747e0eb821527",
+      "kind": "main",
+      "sequence": 3495,
+      "sourceSha": "cdfc3714ad6af6676226a8c286f747e0eb821527",
+      "sourcePackageVersion": "1.769.6",
+      "version": "1.770.0",
+      "batch": {
+        "intentIds": [
+          "workflow-block-builder:b53947f519a4e5cd5ea4181d1c97042e137f5143112c2a96917b814e1f2b5c28"
+        ],
+        "notesIntentIds": [
+          "workflow-block-builder:b53947f519a4e5cd5ea4181d1c97042e137f5143112c2a96917b814e1f2b5c28"
+        ],
+        "throughSourceSha": "cdfc3714ad6af6676226a8c286f747e0eb821527",
+        "previousThroughSourceSha": "643b11f95ca8139e58dc2591907a26092a922dab",
+        "baselineVersion": "1.769.6",
+        "type": "minor"
+      },
+      "publicationDate": "2026-12-29T06:59:44.794Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "52468716535",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-30T06:59:23.664Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -310354,7 +310397,8 @@
     "orchestrator-simulator-queue:178c3a564fe18b2879dbd1d37ee312aa9c093f0eff18305ed2241054b899031f",
     "personal-custom-agent-workflows-app:1e46240a332e25d94c29ea13a229a1c9ec6e9374437d18389c2965d02d23fd65",
     "steady-usage-readings:97a5178a6d7e13fc9f5f6d3f3da91802fbe6b9b241b9b78218470b01a62a10b5",
-    "workflow-planning-steps-app:e0112308a7c4289cfccc09d71592c93a37a0022c6d0b6ea1fb5cd4003b8f0670"
+    "workflow-planning-steps-app:e0112308a7c4289cfccc09d71592c93a37a0022c6d0b6ea1fb5cd4003b8f0670",
+    "workflow-block-builder:b53947f519a4e5cd5ea4181d1c97042e137f5143112c2a96917b814e1f2b5c28"
   ],
-  "consumedThroughSha": "643b11f95ca8139e58dc2591907a26092a922dab"
+  "consumedThroughSha": "cdfc3714ad6af6676226a8c286f747e0eb821527"
 }
