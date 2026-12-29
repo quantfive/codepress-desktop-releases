@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "cf977f3808a00b613f301db7b8d187bb842e621c",
-  "highWaterVersion": "1.769.2",
+  "highWaterVersion": "1.769.3",
   "rows": [
     {
       "schemaVersion": 1,
@@ -154316,6 +154316,49 @@
           "runId": "52431050034",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:cf977f3808a00b613f301db7b8d187bb842e621c",
+      "kind": "main",
+      "sequence": 3491,
+      "sourceSha": "cf977f3808a00b613f301db7b8d187bb842e621c",
+      "sourcePackageVersion": "1.769.2",
+      "version": "1.769.3",
+      "batch": {
+        "intentIds": [
+          "orchestrator-simulator-queue:178c3a564fe18b2879dbd1d37ee312aa9c093f0eff18305ed2241054b899031f"
+        ],
+        "notesIntentIds": [
+          "orchestrator-simulator-queue:178c3a564fe18b2879dbd1d37ee312aa9c093f0eff18305ed2241054b899031f"
+        ],
+        "throughSourceSha": "cf977f3808a00b613f301db7b8d187bb842e621c",
+        "previousThroughSourceSha": "dda5d0c550651042d4171198ed966dc5329f27aa",
+        "baselineVersion": "1.769.2",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-29T03:11:26.855Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "52438732323",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-30T03:11:06.354Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -309955,7 +309998,8 @@
     "capacity-runner-path-after-updates:4298d91a357183edd97ed69e6be7a37e78efdb5a5a0e563e8e9ba31a5089eba0",
     "publish-iphone-app-from-mac:0b6a84123009d6dc23fdefbeae3edef9c7fd562dea410b09ef5e645d7f818480",
     "duo-app-chat-fold:5ffc3f3c36d63fec4037cc576f66e52f006bd0d048912f69c97469cde08c795e",
-    "plan-canvas-smoother-pan:8a79e250e4d0b3a2ae6fbe6071b47c4fc102b9d6deaf9bf1a6db71f099848e63"
+    "plan-canvas-smoother-pan:8a79e250e4d0b3a2ae6fbe6071b47c4fc102b9d6deaf9bf1a6db71f099848e63",
+    "orchestrator-simulator-queue:178c3a564fe18b2879dbd1d37ee312aa9c093f0eff18305ed2241054b899031f"
   ],
-  "consumedThroughSha": "dda5d0c550651042d4171198ed966dc5329f27aa"
+  "consumedThroughSha": "cf977f3808a00b613f301db7b8d187bb842e621c"
 }
