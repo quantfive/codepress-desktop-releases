@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "e309df3cd9eeb980263072c322c2f17e42486ff8",
-  "highWaterVersion": "1.769.4",
+  "highWaterVersion": "1.769.5",
   "rows": [
     {
       "schemaVersion": 1,
@@ -154426,6 +154426,49 @@
           "runId": "52443769050",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:e309df3cd9eeb980263072c322c2f17e42486ff8",
+      "kind": "main",
+      "sequence": 3493,
+      "sourceSha": "e309df3cd9eeb980263072c322c2f17e42486ff8",
+      "sourcePackageVersion": "1.769.4",
+      "version": "1.769.5",
+      "batch": {
+        "intentIds": [
+          "steady-usage-readings:97a5178a6d7e13fc9f5f6d3f3da91802fbe6b9b241b9b78218470b01a62a10b5"
+        ],
+        "notesIntentIds": [
+          "steady-usage-readings:97a5178a6d7e13fc9f5f6d3f3da91802fbe6b9b241b9b78218470b01a62a10b5"
+        ],
+        "throughSourceSha": "e309df3cd9eeb980263072c322c2f17e42486ff8",
+        "previousThroughSourceSha": "375356ac6c005919ebabbe2d0bb9deed8fc06d98",
+        "baselineVersion": "1.769.4",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-29T04:21:22.228Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "52447840407",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-30T04:21:03.311Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -310127,7 +310170,8 @@
     "duo-app-chat-fold:5ffc3f3c36d63fec4037cc576f66e52f006bd0d048912f69c97469cde08c795e",
     "plan-canvas-smoother-pan:8a79e250e4d0b3a2ae6fbe6071b47c4fc102b9d6deaf9bf1a6db71f099848e63",
     "orchestrator-simulator-queue:178c3a564fe18b2879dbd1d37ee312aa9c093f0eff18305ed2241054b899031f",
-    "personal-custom-agent-workflows-app:1e46240a332e25d94c29ea13a229a1c9ec6e9374437d18389c2965d02d23fd65"
+    "personal-custom-agent-workflows-app:1e46240a332e25d94c29ea13a229a1c9ec6e9374437d18389c2965d02d23fd65",
+    "steady-usage-readings:97a5178a6d7e13fc9f5f6d3f3da91802fbe6b9b241b9b78218470b01a62a10b5"
   ],
-  "consumedThroughSha": "375356ac6c005919ebabbe2d0bb9deed8fc06d98"
+  "consumedThroughSha": "e309df3cd9eeb980263072c322c2f17e42486ff8"
 }
