@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "f916ee01ca1c7a0e5b144734aca5b2fec25ac028",
+  "cursorSha": "2e7ca506e40fb6e1dfa5bc53e54c259133de07fd",
   "highWaterVersion": "1.772.1",
   "rows": [
     {
@@ -285656,6 +285656,18 @@
       "sourceSha": "f916ee01ca1c7a0e5b144734aca5b2fec25ac028",
       "sourcePackageVersion": "1.771.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "304c544a6e863f2c60930c015908a21138206a22",
+      "sourcePackageVersion": "1.772.0",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "2e7ca506e40fb6e1dfa5bc53e54c259133de07fd",
+      "sourcePackageVersion": "1.772.0",
+      "intentIds": [
+        "quiet-auto-machine-checks-terminal:4496b59ecd3e39ef59841f9540b8d1fd70a14e6f51f980999809879361ea6d68"
+      ]
     }
   ],
   "intents": [
@@ -308210,6 +308222,14 @@
       "summary": "A session on your own Linux server now starts its repository's own Docker setup (recipe). On a server installed the normal way it always fell back to the standard image.",
       "sourceSha": "53a43955bdf4ee65d3b4cbd943a055460ac92bf4",
       "identity": "recipe-starts-installed-server:a7e0937bee574dc85e3bc8b4c810344f810beb18211810b23f4a5edb71a279cd"
+    },
+    {
+      "id": "quiet-auto-machine-checks-terminal",
+      "digest": "4496b59ecd3e39ef59841f9540b8d1fd70a14e6f51f980999809879361ea6d68",
+      "type": "patch",
+      "summary": "\"Runs on: Auto\" can stay up to date without asking your other machines every 30 seconds. CodePress turns this on gradually. Starting a project still checks each machine live.",
+      "sourceSha": "2e7ca506e40fb6e1dfa5bc53e54c259133de07fd",
+      "identity": "quiet-auto-machine-checks-terminal:4496b59ecd3e39ef59841f9540b8d1fd70a14e6f51f980999809879361ea6d68"
     }
   ],
   "consumedIntentIds": [
