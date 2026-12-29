@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "f1b6140a673cc7df826e1528641966df7e5d54a0",
+  "cursorSha": "aa61526fa78658c9790801786d4753805e1bf67c",
   "highWaterVersion": "1.768.11",
   "rows": [
     {
@@ -284365,6 +284365,18 @@
       "sourceSha": "f1b6140a673cc7df826e1528641966df7e5d54a0",
       "sourcePackageVersion": "1.768.11",
       "intentIds": []
+    },
+    {
+      "sourceSha": "e4871cc301d5dfb5a70824f358ae253dc46d0c57",
+      "sourcePackageVersion": "1.768.11",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "aa61526fa78658c9790801786d4753805e1bf67c",
+      "sourcePackageVersion": "1.768.11",
+      "intentIds": [
+        "capacity-runner-path-after-updates:4298d91a357183edd97ed69e6be7a37e78efdb5a5a0e563e8e9ba31a5089eba0"
+      ]
     }
   ],
   "intents": [
@@ -306791,6 +306803,14 @@
       "summary": "On a phone, the chat list's Filter button now opens a compact drawer from the bottom of the screen instead of a menu that covered it. Search every filter at once, or tap the magnifier on a section to search just that one.",
       "sourceSha": "13cb334aaf07bcf36ff6012547af5998807fa087",
       "identity": "phone-filter-drawer:28347903d792bd47fba579cae648b6b45aebb1865d1fe7a58d8378704259abef"
+    },
+    {
+      "id": "capacity-runner-path-after-updates",
+      "digest": "4298d91a357183edd97ed69e6be7a37e78efdb5a5a0e563e8e9ba31a5089eba0",
+      "type": "patch",
+      "summary": "Agents in tabs that stay open across updates, and Orchestrators, now keep to this machine's shared queue and simulator limit when they start a simulator or an app build. Before, an update could silently let them skip both.",
+      "sourceSha": "aa61526fa78658c9790801786d4753805e1bf67c",
+      "identity": "capacity-runner-path-after-updates:4298d91a357183edd97ed69e6be7a37e78efdb5a5a0e563e8e9ba31a5089eba0"
     }
   ],
   "consumedIntentIds": [
