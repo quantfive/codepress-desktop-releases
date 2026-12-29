@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "eab858299604fa4c61871baa0459442cd6132f12",
+  "cursorSha": "77c7bc803bfe8e9f395ee0896023ad505ee28c0b",
   "highWaterVersion": "1.773.1",
   "rows": [
     {
@@ -286329,6 +286329,13 @@
       "sourceSha": "eab858299604fa4c61871baa0459442cd6132f12",
       "sourcePackageVersion": "1.773.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "77c7bc803bfe8e9f395ee0896023ad505ee28c0b",
+      "sourcePackageVersion": "1.773.1",
+      "intentIds": [
+        "quiet-account-settings-sync-terminal:585f72aa796c42acd7bb2911b4dc6e00d002e0e4fd54f3d9250c3d3d2b252467"
+      ]
     }
   ],
   "intents": [
@@ -308931,6 +308938,14 @@
       "summary": "After you change a mobile App's app ID, the App stores guide shows the new ID's own progress, and an Android ID change has a link back to its chat.",
       "sourceSha": "43078f90955f3bb02f670ed423a6a65527116976",
       "identity": "app-id-change-guide-terminal:c1eafd9a64e43bf8a0e5c57e6f3e999a076ee72a615e4a77407505a07cb796e2"
+    },
+    {
+      "id": "quiet-account-settings-sync-terminal",
+      "digest": "585f72aa796c42acd7bb2911b4dc6e00d002e0e4fd54f3d9250c3d3d2b252467",
+      "type": "patch",
+      "summary": "Behind a rollout switch that is off: the app no longer resends or rereads accounts and settings that have not changed. Changes and revoked accounts still arrive as quickly as before.",
+      "sourceSha": "77c7bc803bfe8e9f395ee0896023ad505ee28c0b",
+      "identity": "quiet-account-settings-sync-terminal:585f72aa796c42acd7bb2911b4dc6e00d002e0e4fd54f3d9250c3d3d2b252467"
     }
   ],
   "consumedIntentIds": [
