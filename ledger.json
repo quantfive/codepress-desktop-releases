@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "a3069f2188cdf66606e98eeb388b2038d937da1b",
+  "cursorSha": "031dfdce07c799f5ce03a0a0f7e7793fc44d1490",
   "highWaterVersion": "1.776.1",
   "rows": [
     {
@@ -287798,6 +287798,13 @@
       "sourceSha": "a3069f2188cdf66606e98eeb388b2038d937da1b",
       "sourcePackageVersion": "1.776.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "031dfdce07c799f5ce03a0a0f7e7793fc44d1490",
+      "sourcePackageVersion": "1.776.0",
+      "intentIds": [
+        "kept-chat-files-right-folder:cecf5c07d72fd9dac1452ca87cc7abc891757548ad57d268461a5d462f67a71d"
+      ]
     }
   ],
   "intents": [
@@ -310504,6 +310511,14 @@
       "summary": "The app can keep your machine list, run targets and message checks up to date with far fewer requests, and its hidden windows stop refreshing lists nobody is looking at. CodePress turns this on gradually.",
       "sourceSha": "4619ccff0f17491bbafe893642342f05e5744666",
       "identity": "quieter-machine-lists-terminal:4bc812b791b99667c072fc0acf9e669f4ac9be852c247a0d7c6a39f012d28591"
+    },
+    {
+      "id": "kept-chat-files-right-folder",
+      "digest": "cecf5c07d72fd9dac1452ca87cc7abc891757548ad57d268461a5d462f67a71d",
+      "type": "patch",
+      "summary": "On an organization's own server, the files made or uploaded in a chat without a repository are there again when the chat continues on that server. They were kept in a folder the agent did not use. Update the server to get this.",
+      "sourceSha": "031dfdce07c799f5ce03a0a0f7e7793fc44d1490",
+      "identity": "kept-chat-files-right-folder:cecf5c07d72fd9dac1452ca87cc7abc891757548ad57d268461a5d462f67a71d"
     }
   ],
   "consumedIntentIds": [
