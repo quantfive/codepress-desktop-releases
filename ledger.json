@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "101f6eb58d582d1ef51a42d095b6e16585a106b0",
+  "cursorSha": "128dc6dd72b3b31f6dcd09739843d991f476cffa",
   "highWaterVersion": "1.773.4",
   "rows": [
     {
@@ -286685,6 +286685,13 @@
       "sourceSha": "101f6eb58d582d1ef51a42d095b6e16585a106b0",
       "sourcePackageVersion": "1.773.4",
       "intentIds": []
+    },
+    {
+      "sourceSha": "128dc6dd72b3b31f6dcd09739843d991f476cffa",
+      "sourcePackageVersion": "1.773.4",
+      "intentIds": [
+        "message-for-one-person-line-terminal:30b463bb66a8db39ee392d2bcf94e3540840481799b57d6a4d1a2487f253ae59"
+      ]
     }
   ],
   "intents": [
@@ -309311,6 +309318,14 @@
       "summary": "The component browser opens a design kit's components faster: it downloads the kit's stylesheet once instead of once per component.",
       "sourceSha": "979a3f896e26b8887654c3fa6ad57390f5fcf3fc",
       "identity": "component-browser-shared-stylesheet:5bdb514d76fdfbf147b1fba600865b2029adacb3f2cfe8448e57680cb859b0a0"
+    },
+    {
+      "id": "message-for-one-person-line-terminal",
+      "digest": "30b463bb66a8db39ee392d2bcf94e3540840481799b57d6a4d1a2487f253ae59",
+      "type": "patch",
+      "summary": "A message left for one person now stands on its own line in a chat or Orchestrator thread, instead of being folded away with the tool steps around it. A long one opens with a click to show all of it.",
+      "sourceSha": "128dc6dd72b3b31f6dcd09739843d991f476cffa",
+      "identity": "message-for-one-person-line-terminal:30b463bb66a8db39ee392d2bcf94e3540840481799b57d6a4d1a2487f253ae59"
     }
   ],
   "consumedIntentIds": [
