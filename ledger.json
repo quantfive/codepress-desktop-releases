@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "3c33ba34a3fae054c85c793788da8c8450b40a5e",
+  "cursorSha": "c6899ea21ae9af417394356b3e314101a35bdb33",
   "highWaterVersion": "1.775.3",
   "rows": [
     {
@@ -287619,6 +287619,13 @@
       "sourceSha": "3c33ba34a3fae054c85c793788da8c8450b40a5e",
       "sourcePackageVersion": "1.775.3",
       "intentIds": []
+    },
+    {
+      "sourceSha": "c6899ea21ae9af417394356b3e314101a35bdb33",
+      "sourcePackageVersion": "1.775.3",
+      "intentIds": [
+        "workers-message-each-other:14d17e8699049a67837536d89be3946772ef239fcb72c6bc836f93a9c3752dd4"
+      ]
     }
   ],
   "intents": [
@@ -310309,6 +310316,14 @@
       "summary": "The Design Kit canvas in CodePress App no longer leaves a screen blank when the App's local server doesn't answer. For kits that store shared fonts and images once, the screen opens from its own address after 3 seconds. Kits stored today open as before.",
       "sourceSha": "6a9cf9e46bfe3b6136569c9d0c637bf66763a1fc",
       "identity": "design-canvas-server-never-answers:cd9c083b33aeafd31641fc486afb03fbd5c441b0d338560ae3c7f0e17a3f2fd7"
+    },
+    {
+      "id": "workers-message-each-other",
+      "digest": "14d17e8699049a67837536d89be3946772ef239fcb72c6bc836f93a9c3752dd4",
+      "type": "minor",
+      "summary": "Agents working on the same Orchestrator project on your machine can now see who their teammates are and message each other directly about shared work. Their messages show on each agent's page, the Orchestrator can read them, and it now decides more changes by itself and asks you only when the result would be really different.",
+      "sourceSha": "c6899ea21ae9af417394356b3e314101a35bdb33",
+      "identity": "workers-message-each-other:14d17e8699049a67837536d89be3946772ef239fcb72c6bc836f93a9c3752dd4"
     }
   ],
   "consumedIntentIds": [
