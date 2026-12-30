@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "031dfdce07c799f5ce03a0a0f7e7793fc44d1490",
-  "highWaterVersion": "1.776.1",
+  "highWaterVersion": "1.776.2",
   "rows": [
     {
       "schemaVersion": 1,
@@ -156029,6 +156029,49 @@
           "runId": "52746142956",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:031dfdce07c799f5ce03a0a0f7e7793fc44d1490",
+      "kind": "main",
+      "sequence": 3522,
+      "sourceSha": "031dfdce07c799f5ce03a0a0f7e7793fc44d1490",
+      "sourcePackageVersion": "1.776.0",
+      "version": "1.776.2",
+      "batch": {
+        "intentIds": [
+          "kept-chat-files-right-folder:cecf5c07d72fd9dac1452ca87cc7abc891757548ad57d268461a5d462f67a71d"
+        ],
+        "notesIntentIds": [
+          "kept-chat-files-right-folder:cecf5c07d72fd9dac1452ca87cc7abc891757548ad57d268461a5d462f67a71d"
+        ],
+        "throughSourceSha": "031dfdce07c799f5ce03a0a0f7e7793fc44d1490",
+        "previousThroughSourceSha": "4619ccff0f17491bbafe893642342f05e5744666",
+        "baselineVersion": "1.776.1",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-30T12:10:34.058Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "52746844248",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-31T12:10:14.351Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -313359,7 +313402,8 @@
     "design-canvas-reads-storage-app:ffc0ea36c70ad337216c0a1f7fcd593ceceb8ac7b2e9b035496ee7e124c182af",
     "design-canvas-server-never-answers:cd9c083b33aeafd31641fc486afb03fbd5c441b0d338560ae3c7f0e17a3f2fd7",
     "workers-message-each-other:14d17e8699049a67837536d89be3946772ef239fcb72c6bc836f93a9c3752dd4",
-    "quieter-machine-lists-terminal:4bc812b791b99667c072fc0acf9e669f4ac9be852c247a0d7c6a39f012d28591"
+    "quieter-machine-lists-terminal:4bc812b791b99667c072fc0acf9e669f4ac9be852c247a0d7c6a39f012d28591",
+    "kept-chat-files-right-folder:cecf5c07d72fd9dac1452ca87cc7abc891757548ad57d268461a5d462f67a71d"
   ],
-  "consumedThroughSha": "4619ccff0f17491bbafe893642342f05e5744666"
+  "consumedThroughSha": "031dfdce07c799f5ce03a0a0f7e7793fc44d1490"
 }
