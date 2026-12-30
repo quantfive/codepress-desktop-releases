@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "4619ccff0f17491bbafe893642342f05e5744666",
-  "highWaterVersion": "1.776.0",
+  "highWaterVersion": "1.776.1",
   "rows": [
     {
       "schemaVersion": 1,
@@ -155974,6 +155974,49 @@
           "runId": "52739202236",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:4619ccff0f17491bbafe893642342f05e5744666",
+      "kind": "main",
+      "sequence": 3521,
+      "sourceSha": "4619ccff0f17491bbafe893642342f05e5744666",
+      "sourcePackageVersion": "1.776.0",
+      "version": "1.776.1",
+      "batch": {
+        "intentIds": [
+          "quieter-machine-lists-terminal:4bc812b791b99667c072fc0acf9e669f4ac9be852c247a0d7c6a39f012d28591"
+        ],
+        "notesIntentIds": [
+          "quieter-machine-lists-terminal:4bc812b791b99667c072fc0acf9e669f4ac9be852c247a0d7c6a39f012d28591"
+        ],
+        "throughSourceSha": "4619ccff0f17491bbafe893642342f05e5744666",
+        "previousThroughSourceSha": "c6899ea21ae9af417394356b3e314101a35bdb33",
+        "baselineVersion": "1.776.0",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-30T11:46:02.111Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "52743014180",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-31T11:45:42.007Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -313283,7 +313326,8 @@
     "message-for-one-person-at-once-terminal:32e8ee2e55c7edf1ea7a8be5a4df3784c03e039a19436cb4a025c481177ea1c7",
     "design-canvas-reads-storage-app:ffc0ea36c70ad337216c0a1f7fcd593ceceb8ac7b2e9b035496ee7e124c182af",
     "design-canvas-server-never-answers:cd9c083b33aeafd31641fc486afb03fbd5c441b0d338560ae3c7f0e17a3f2fd7",
-    "workers-message-each-other:14d17e8699049a67837536d89be3946772ef239fcb72c6bc836f93a9c3752dd4"
+    "workers-message-each-other:14d17e8699049a67837536d89be3946772ef239fcb72c6bc836f93a9c3752dd4",
+    "quieter-machine-lists-terminal:4bc812b791b99667c072fc0acf9e669f4ac9be852c247a0d7c6a39f012d28591"
   ],
-  "consumedThroughSha": "c6899ea21ae9af417394356b3e314101a35bdb33"
+  "consumedThroughSha": "4619ccff0f17491bbafe893642342f05e5744666"
 }
