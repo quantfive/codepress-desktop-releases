@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "f7a542c1cb711c86f7d0708da1a2b4d7cf7fe8d7",
-  "highWaterVersion": "1.776.3",
+  "highWaterVersion": "1.776.4",
   "rows": [
     {
       "schemaVersion": 1,
@@ -156139,6 +156139,49 @@
           "runId": "52777405011",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:f7a542c1cb711c86f7d0708da1a2b4d7cf7fe8d7",
+      "kind": "main",
+      "sequence": 3524,
+      "sourceSha": "f7a542c1cb711c86f7d0708da1a2b4d7cf7fe8d7",
+      "sourcePackageVersion": "1.776.3",
+      "version": "1.776.4",
+      "batch": {
+        "intentIds": [
+          "own-agent-messages-orchestrator:8c6ce9c63abf64128ce5b093aa4c932c063290e2934c6b371d5ae0726118d12f"
+        ],
+        "notesIntentIds": [
+          "own-agent-messages-orchestrator:8c6ce9c63abf64128ce5b093aa4c932c063290e2934c6b371d5ae0726118d12f"
+        ],
+        "throughSourceSha": "f7a542c1cb711c86f7d0708da1a2b4d7cf7fe8d7",
+        "previousThroughSourceSha": "dd3b353114475ea62d42346de6e7d3e430adf2f7",
+        "baselineVersion": "1.776.3",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-30T22:54:47.107Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "52856902632",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-31T22:54:27.268Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -313616,7 +313659,8 @@
     "workers-message-each-other:14d17e8699049a67837536d89be3946772ef239fcb72c6bc836f93a9c3752dd4",
     "quieter-machine-lists-terminal:4bc812b791b99667c072fc0acf9e669f4ac9be852c247a0d7c6a39f012d28591",
     "kept-chat-files-right-folder:cecf5c07d72fd9dac1452ca87cc7abc891757548ad57d268461a5d462f67a71d",
-    "chat-files-notice-terminal:11f7e9d8966de9f889244530922e7075b0acf4e2b3ef68d6baf6308ef2cd9c75"
+    "chat-files-notice-terminal:11f7e9d8966de9f889244530922e7075b0acf4e2b3ef68d6baf6308ef2cd9c75",
+    "own-agent-messages-orchestrator:8c6ce9c63abf64128ce5b093aa4c932c063290e2934c6b371d5ae0726118d12f"
   ],
-  "consumedThroughSha": "dd3b353114475ea62d42346de6e7d3e430adf2f7"
+  "consumedThroughSha": "f7a542c1cb711c86f7d0708da1a2b4d7cf7fe8d7"
 }
