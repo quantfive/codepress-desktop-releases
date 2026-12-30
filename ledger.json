@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "0405ec222e86c2f084f77b0c749843d5af5bdc04",
-  "highWaterVersion": "1.773.5",
+  "highWaterVersion": "1.773.6",
   "rows": [
     {
       "schemaVersion": 1,
@@ -155520,6 +155520,49 @@
           "runId": "52641720382",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:0405ec222e86c2f084f77b0c749843d5af5bdc04",
+      "kind": "main",
+      "sequence": 3513,
+      "sourceSha": "0405ec222e86c2f084f77b0c749843d5af5bdc04",
+      "sourcePackageVersion": "1.773.5",
+      "version": "1.773.6",
+      "batch": {
+        "intentIds": [
+          "busy-html-post-comes-back:fb6177635f687f44bbdca034e4cadbb93f3dc82fb2312062a663376cf6efedf9"
+        ],
+        "notesIntentIds": [
+          "busy-html-post-comes-back:fb6177635f687f44bbdca034e4cadbb93f3dc82fb2312062a663376cf6efedf9"
+        ],
+        "throughSourceSha": "0405ec222e86c2f084f77b0c749843d5af5bdc04",
+        "previousThroughSourceSha": "128dc6dd72b3b31f6dcd09739843d991f476cffa",
+        "baselineVersion": "1.773.5",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-30T00:23:02.631Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "52644990800",
+          "attempt": 1
+        },
+        "leaseUntil": "2026-12-31T00:22:43.679Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -312264,7 +312307,8 @@
     "quiet-account-settings-sync-terminal:585f72aa796c42acd7bb2911b4dc6e00d002e0e4fd54f3d9250c3d3d2b252467",
     "phone-drawers-open-at-once:d177c1497012d23733f6f5842a864e4aebaabe811247fcb1497ccbea4a117f53",
     "component-browser-shared-stylesheet:5bdb514d76fdfbf147b1fba600865b2029adacb3f2cfe8448e57680cb859b0a0",
-    "message-for-one-person-line-terminal:30b463bb66a8db39ee392d2bcf94e3540840481799b57d6a4d1a2487f253ae59"
+    "message-for-one-person-line-terminal:30b463bb66a8db39ee392d2bcf94e3540840481799b57d6a4d1a2487f253ae59",
+    "busy-html-post-comes-back:fb6177635f687f44bbdca034e4cadbb93f3dc82fb2312062a663376cf6efedf9"
   ],
-  "consumedThroughSha": "128dc6dd72b3b31f6dcd09739843d991f476cffa"
+  "consumedThroughSha": "0405ec222e86c2f084f77b0c749843d5af5bdc04"
 }
