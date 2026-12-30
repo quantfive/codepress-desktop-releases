@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "466c281b292556366f1594762781479c22144b3a",
+  "cursorSha": "6d6ff78f39bcb395043a7c0e622accb86e1b00eb",
   "highWaterVersion": "1.773.5",
   "rows": [
     {
@@ -286774,6 +286774,13 @@
       "sourceSha": "466c281b292556366f1594762781479c22144b3a",
       "sourcePackageVersion": "1.773.4",
       "intentIds": []
+    },
+    {
+      "sourceSha": "6d6ff78f39bcb395043a7c0e622accb86e1b00eb",
+      "sourcePackageVersion": "1.773.4",
+      "intentIds": [
+        "busy-html-post-comes-back:fb6177635f687f44bbdca034e4cadbb93f3dc82fb2312062a663376cf6efedf9"
+      ]
     }
   ],
   "intents": [
@@ -309408,6 +309415,14 @@
       "summary": "A message left for one person now stands on its own line in a chat or Orchestrator thread, instead of being folded away with the tool steps around it. A long one opens with a click to show all of it.",
       "sourceSha": "128dc6dd72b3b31f6dcd09739843d991f476cffa",
       "identity": "message-for-one-person-line-terminal:30b463bb66a8db39ee392d2bcf94e3540840481799b57d6a4d1a2487f253ae59"
+    },
+    {
+      "id": "busy-html-post-comes-back",
+      "digest": "fb6177635f687f44bbdca034e4cadbb93f3dc82fb2312062a663376cf6efedf9",
+      "type": "patch",
+      "summary": "A post with its own layout no longer turns into plain text when it is slow for a moment. It is hidden briefly and comes back as you left it.",
+      "sourceSha": "6d6ff78f39bcb395043a7c0e622accb86e1b00eb",
+      "identity": "busy-html-post-comes-back:fb6177635f687f44bbdca034e4cadbb93f3dc82fb2312062a663376cf6efedf9"
     }
   ],
   "consumedIntentIds": [
