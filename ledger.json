@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "259ad5acbaef92bbe6b7182b8aad8c22d1d35fec",
+  "cursorSha": "1bc2257258c1f731b2292e280ccfd543190e6974",
   "highWaterVersion": "1.774.0",
   "rows": [
     {
@@ -287136,6 +287136,13 @@
       "sourceSha": "259ad5acbaef92bbe6b7182b8aad8c22d1d35fec",
       "sourcePackageVersion": "1.774.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "1bc2257258c1f731b2292e280ccfd543190e6974",
+      "sourcePackageVersion": "1.774.0",
+      "intentIds": [
+        "self-hosted-server-keeps-chat-files:8ed6462ae502bfe5abbd26a8fc2a106184d5f4108670fa512570333d568e981c"
+      ]
     }
   ],
   "intents": [
@@ -309794,6 +309801,14 @@
       "summary": "You can publish a mobile App without a Mac or any machine of your own: the App stores guide now also builds it in your own Expo account. Every mobile App has the guide in its Publish menu.",
       "sourceSha": "f13ba6d377ce6d2bdf854e22e44e81caaafcefa6",
       "identity": "publish-with-expo-terminal:011443f9a5c0651add3f67ad421c59f718e114b9b3e2221e2a63ef12039563db"
+    },
+    {
+      "id": "self-hosted-server-keeps-chat-files",
+      "digest": "8ed6462ae502bfe5abbd26a8fc2a106184d5f4108670fa512570333d568e981c",
+      "type": "minor",
+      "summary": "A Linux server you connected to your organization now keeps the files of chats without a repository between sessions, so they are there when the chat continues on it. `host join --session-files-gb` limits their size, and `host leave --keep-session-files` keeps them while you update the server.",
+      "sourceSha": "1bc2257258c1f731b2292e280ccfd543190e6974",
+      "identity": "self-hosted-server-keeps-chat-files:8ed6462ae502bfe5abbd26a8fc2a106184d5f4108670fa512570333d568e981c"
     }
   ],
   "consumedIntentIds": [
