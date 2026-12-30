@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "d6893acb2e24862bde26b1111e2214d45d49b8d9",
+  "cursorSha": "f7a542c1cb711c86f7d0708da1a2b4d7cf7fe8d7",
   "highWaterVersion": "1.776.3",
   "rows": [
     {
@@ -288037,6 +288037,13 @@
       "sourceSha": "d6893acb2e24862bde26b1111e2214d45d49b8d9",
       "sourcePackageVersion": "1.776.3",
       "intentIds": []
+    },
+    {
+      "sourceSha": "f7a542c1cb711c86f7d0708da1a2b4d7cf7fe8d7",
+      "sourcePackageVersion": "1.776.3",
+      "intentIds": [
+        "own-agent-messages-orchestrator:8c6ce9c63abf64128ce5b093aa4c932c063290e2934c6b371d5ae0726118d12f"
+      ]
     }
   ],
   "intents": [
@@ -310759,6 +310766,14 @@
       "summary": "In a cloud chat, a message about missing or unsaved files now shows in full, comes from CodePress, and is still there when you open the chat later.",
       "sourceSha": "dd3b353114475ea62d42346de6e7d3e430adf2f7",
       "identity": "chat-files-notice-terminal:11f7e9d8966de9f889244530922e7075b0acf4e2b3ef68d6baf6308ef2cd9c75"
+    },
+    {
+      "id": "own-agent-messages-orchestrator",
+      "digest": "8c6ce9c63abf64128ce5b093aa4c932c063290e2934c6b371d5ae0726118d12f",
+      "type": "patch",
+      "summary": "Orchestrators on this machine can now take a message from one of your own cloud chats. It wakes the Orchestrator and shows as \"From your agent\", and it never approves a plan or answers a question waiting for you.",
+      "sourceSha": "f7a542c1cb711c86f7d0708da1a2b4d7cf7fe8d7",
+      "identity": "own-agent-messages-orchestrator:8c6ce9c63abf64128ce5b093aa4c932c063290e2934c6b371d5ae0726118d12f"
     }
   ],
   "consumedIntentIds": [
