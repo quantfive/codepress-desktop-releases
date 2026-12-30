@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "60d2e5d5b2168e247e0c162175db3f1871bf37ae",
+  "cursorSha": "6a9cf9e46bfe3b6136569c9d0c637bf66763a1fc",
   "highWaterVersion": "1.775.2",
   "rows": [
     {
@@ -287462,6 +287462,13 @@
       "sourceSha": "60d2e5d5b2168e247e0c162175db3f1871bf37ae",
       "sourcePackageVersion": "1.775.2",
       "intentIds": []
+    },
+    {
+      "sourceSha": "6a9cf9e46bfe3b6136569c9d0c637bf66763a1fc",
+      "sourcePackageVersion": "1.775.2",
+      "intentIds": [
+        "design-canvas-server-never-answers:cd9c083b33aeafd31641fc486afb03fbd5c441b0d338560ae3c7f0e17a3f2fd7"
+      ]
     }
   ],
   "intents": [
@@ -310144,6 +310151,14 @@
       "summary": "The Design Kit canvas in CodePress App is ready for kits that store shared fonts and images once. Once your kit is stored that way, opening it downloads far less. Kits stored today open as before.",
       "sourceSha": "3c62a44bf76efd56ccef83c3539bd9dccb038a55",
       "identity": "design-canvas-reads-storage-app:ffc0ea36c70ad337216c0a1f7fcd593ceceb8ac7b2e9b035496ee7e124c182af"
+    },
+    {
+      "id": "design-canvas-server-never-answers",
+      "digest": "cd9c083b33aeafd31641fc486afb03fbd5c441b0d338560ae3c7f0e17a3f2fd7",
+      "type": "patch",
+      "summary": "The Design Kit canvas in CodePress App no longer leaves a screen blank when the App's local server doesn't answer. For kits that store shared fonts and images once, the screen opens from its own address after 3 seconds. Kits stored today open as before.",
+      "sourceSha": "6a9cf9e46bfe3b6136569c9d0c637bf66763a1fc",
+      "identity": "design-canvas-server-never-answers:cd9c083b33aeafd31641fc486afb03fbd5c441b0d338560ae3c7f0e17a3f2fd7"
     }
   ],
   "consumedIntentIds": [
