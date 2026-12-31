@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "2a1e77b5f039b1fce18360f071a81702a6edc51d",
-  "highWaterVersion": "1.779.0",
+  "highWaterVersion": "1.779.1",
   "rows": [
     {
       "schemaVersion": 1,
@@ -156398,6 +156398,49 @@
           "runId": "52909804891",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:2a1e77b5f039b1fce18360f071a81702a6edc51d",
+      "kind": "main",
+      "sequence": 3529,
+      "sourceSha": "2a1e77b5f039b1fce18360f071a81702a6edc51d",
+      "sourcePackageVersion": "1.779.0",
+      "version": "1.779.1",
+      "batch": {
+        "intentIds": [
+          "quieter-project-sync-terminal:d4a91ad3601de37817563d99cb6747e0e63bc5fa48fcdfa0cf9262658473f868"
+        ],
+        "notesIntentIds": [
+          "quieter-project-sync-terminal:d4a91ad3601de37817563d99cb6747e0e63bc5fa48fcdfa0cf9262658473f868"
+        ],
+        "throughSourceSha": "2a1e77b5f039b1fce18360f071a81702a6edc51d",
+        "previousThroughSourceSha": "f0e5e3b9deccad24f8d066926d6f6f455264e239",
+        "baselineVersion": "1.779.0",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-31T06:04:50.697Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "52912901911",
+          "attempt": 1
+        },
+        "leaseUntil": "2027-01-01T06:04:31.509Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -314093,7 +314136,8 @@
     "remote-desktop-post-quantum:b34e818dc6be2226fae5b2a093038452cac30ea851e091c249040ae8479e8071",
     "run-area-checks-app:217c8207e811d5ecb727219756c460b5bc6740d55511ec0006bad3302ef969ff",
     "revoked-machines-restore:d090d28e80eed5741044708aca806fd46b63979c898734160bea6a8fddf269f1",
-    "bugs-page-app:28df07fe0da959108a91476e8fe40bc3badf9a4d8edde8f5178ef10bd3d1efa9"
+    "bugs-page-app:28df07fe0da959108a91476e8fe40bc3badf9a4d8edde8f5178ef10bd3d1efa9",
+    "quieter-project-sync-terminal:d4a91ad3601de37817563d99cb6747e0e63bc5fa48fcdfa0cf9262658473f868"
   ],
-  "consumedThroughSha": "f0e5e3b9deccad24f8d066926d6f6f455264e239"
+  "consumedThroughSha": "2a1e77b5f039b1fce18360f071a81702a6edc51d"
 }
