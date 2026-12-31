@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "16a4ee920845de8b1d17b6f679294953ced504c1",
+  "cursorSha": "0c2f8f1e034255ef3a9081a1ee685e8e8960f4f2",
   "highWaterVersion": "1.776.5",
   "rows": [
     {
@@ -288216,6 +288216,13 @@
       "sourceSha": "16a4ee920845de8b1d17b6f679294953ced504c1",
       "sourcePackageVersion": "1.776.5",
       "intentIds": []
+    },
+    {
+      "sourceSha": "0c2f8f1e034255ef3a9081a1ee685e8e8960f4f2",
+      "sourcePackageVersion": "1.776.5",
+      "intentIds": [
+        "run-area-checks-app:217c8207e811d5ecb727219756c460b5bc6740d55511ec0006bad3302ef969ff"
+      ]
     }
   ],
   "intents": [
@@ -310954,6 +310961,14 @@
       "summary": "Remote Desktop's encrypted connection now also uses a post-quantum key exchange (ML-KEM-768) when both machines run this version and ML-KEM is available on both, so a recording of it can't be decrypted later by breaking today's encryption alone. Otherwise the connection uses the previous encryption. Video and input sent over a direct UDP connection keep their current encryption.",
       "sourceSha": "ccc4b21479865762a543e91d75a14f5b2976f94f",
       "identity": "remote-desktop-post-quantum:b34e818dc6be2226fae5b2a093038452cac30ea851e091c249040ae8479e8071"
+    },
+    {
+      "id": "run-area-checks-app",
+      "digest": "217c8207e811d5ecb727219756c460b5bc6740d55511ec0006bad3302ef969ff",
+      "type": "minor",
+      "summary": "Agents have one tool, `run_area_checks`, to call first when something isn't working. It checks an automation, App or website, integration, chat, machine or agent account in one call and says what is wrong, what fixes it and where, and which checks could not run.",
+      "sourceSha": "0c2f8f1e034255ef3a9081a1ee685e8e8960f4f2",
+      "identity": "run-area-checks-app:217c8207e811d5ecb727219756c460b5bc6740d55511ec0006bad3302ef969ff"
     }
   ],
   "consumedIntentIds": [
