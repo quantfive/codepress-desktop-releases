@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "df959e82625468dc3230361b878d7f175b876267",
+  "cursorSha": "aa53d86d5509c6321542c8f00651b2687b1bd8aa",
   "highWaterVersion": "1.781.0",
   "rows": [
     {
@@ -288802,6 +288802,13 @@
       "intentIds": [
         "help-chat-app:c168291636f329e6b5fc63903287391a9642e7e4355da62298d3ad0760742822"
       ]
+    },
+    {
+      "sourceSha": "aa53d86d5509c6321542c8f00651b2687b1bd8aa",
+      "sourcePackageVersion": "1.780.1",
+      "intentIds": [
+        "bug-progress-app:35f91e40462726100d5ff47260740b46481eb3ce5cf6886632fec4c594ef99f3"
+      ]
     }
   ],
   "intents": [
@@ -311596,6 +311603,14 @@
       "summary": "Help opens a chat about the page you are on: add `help=1` to a CodePress link and CodePress App starts a chat with that automation, app, integration or chat attached. You can remove it, and choose where the chat runs, its model, repository and visibility.",
       "sourceSha": "df959e82625468dc3230361b878d7f175b876267",
       "identity": "help-chat-app:c168291636f329e6b5fc63903287391a9642e7e4355da62298d3ad0760742822"
+    },
+    {
+      "id": "bug-progress-app",
+      "digest": "35f91e40462726100d5ff47260740b46481eb3ce5cf6886632fec4c594ef99f3",
+      "type": "patch",
+      "summary": "Bugs: a bug you reported or follow now moves to Fixed by itself once the fix is live, and you get a notification and an email. A fixed bug asks whether it works for you, and Still broken opens it again. When CodePress asks you something about a bug, you answer on its page. Settings → Preferences → Notifications has a new \"Bug updates\" switch.",
+      "sourceSha": "aa53d86d5509c6321542c8f00651b2687b1bd8aa",
+      "identity": "bug-progress-app:35f91e40462726100d5ff47260740b46481eb3ce5cf6886632fec4c594ef99f3"
     }
   ],
   "consumedIntentIds": [
