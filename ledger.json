@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "53537c24894a84822f52ee4f4617d617226fde0a",
+  "cursorSha": "df959e82625468dc3230361b878d7f175b876267",
   "highWaterVersion": "1.780.1",
   "rows": [
     {
@@ -288748,6 +288748,13 @@
       "sourceSha": "53537c24894a84822f52ee4f4617d617226fde0a",
       "sourcePackageVersion": "1.780.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "df959e82625468dc3230361b878d7f175b876267",
+      "sourcePackageVersion": "1.780.1",
+      "intentIds": [
+        "help-chat-app:c168291636f329e6b5fc63903287391a9642e7e4355da62298d3ad0760742822"
+      ]
     }
   ],
   "intents": [
@@ -311534,6 +311541,14 @@
       "summary": "With quieter syncing on, published artifacts, deletes and share links wait out a moment when your organization's copy settings cannot be read, and go within about a minute once they can.",
       "sourceSha": "6d40016651b62415cb80489c912ebf9fc523571a",
       "identity": "artifacts-unread-copy-settings:d3c116e747dfa0e29c1758905a3033a2a03cda43f34fe1c0b0531e8ceb86a19e"
+    },
+    {
+      "id": "help-chat-app",
+      "digest": "c168291636f329e6b5fc63903287391a9642e7e4355da62298d3ad0760742822",
+      "type": "minor",
+      "summary": "Help opens a chat about the page you are on: add `help=1` to a CodePress link and CodePress App starts a chat with that automation, app, integration or chat attached. You can remove it, and choose where the chat runs, its model, repository and visibility.",
+      "sourceSha": "df959e82625468dc3230361b878d7f175b876267",
+      "identity": "help-chat-app:c168291636f329e6b5fc63903287391a9642e7e4355da62298d3ad0760742822"
     }
   ],
   "consumedIntentIds": [
