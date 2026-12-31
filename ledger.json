@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "0c2f8f1e034255ef3a9081a1ee685e8e8960f4f2",
-  "highWaterVersion": "1.776.5",
+  "highWaterVersion": "1.777.0",
   "rows": [
     {
       "schemaVersion": 1,
@@ -156249,6 +156249,49 @@
           "runId": "52890814279",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:0c2f8f1e034255ef3a9081a1ee685e8e8960f4f2",
+      "kind": "main",
+      "sequence": 3526,
+      "sourceSha": "0c2f8f1e034255ef3a9081a1ee685e8e8960f4f2",
+      "sourcePackageVersion": "1.776.5",
+      "version": "1.777.0",
+      "batch": {
+        "intentIds": [
+          "run-area-checks-app:217c8207e811d5ecb727219756c460b5bc6740d55511ec0006bad3302ef969ff"
+        ],
+        "notesIntentIds": [
+          "run-area-checks-app:217c8207e811d5ecb727219756c460b5bc6740d55511ec0006bad3302ef969ff"
+        ],
+        "throughSourceSha": "0c2f8f1e034255ef3a9081a1ee685e8e8960f4f2",
+        "previousThroughSourceSha": "ccc4b21479865762a543e91d75a14f5b2976f94f",
+        "baselineVersion": "1.776.5",
+        "type": "minor"
+      },
+      "publicationDate": "2026-12-31T03:40:39.149Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "52895384090",
+          "attempt": 1
+        },
+        "leaseUntil": "2027-01-01T03:40:18.664Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -313813,7 +313856,8 @@
     "kept-chat-files-right-folder:cecf5c07d72fd9dac1452ca87cc7abc891757548ad57d268461a5d462f67a71d",
     "chat-files-notice-terminal:11f7e9d8966de9f889244530922e7075b0acf4e2b3ef68d6baf6308ef2cd9c75",
     "own-agent-messages-orchestrator:8c6ce9c63abf64128ce5b093aa4c932c063290e2934c6b371d5ae0726118d12f",
-    "remote-desktop-post-quantum:b34e818dc6be2226fae5b2a093038452cac30ea851e091c249040ae8479e8071"
+    "remote-desktop-post-quantum:b34e818dc6be2226fae5b2a093038452cac30ea851e091c249040ae8479e8071",
+    "run-area-checks-app:217c8207e811d5ecb727219756c460b5bc6740d55511ec0006bad3302ef969ff"
   ],
-  "consumedThroughSha": "ccc4b21479865762a543e91d75a14f5b2976f94f"
+  "consumedThroughSha": "0c2f8f1e034255ef3a9081a1ee685e8e8960f4f2"
 }
