@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "11aa00b5b05fae860d467f57e925e95da210ab1b",
-  "highWaterVersion": "1.780.0",
+  "highWaterVersion": "1.780.1",
   "rows": [
     {
       "schemaVersion": 1,
@@ -156508,6 +156508,49 @@
           "runId": "52927863748",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:11aa00b5b05fae860d467f57e925e95da210ab1b",
+      "kind": "main",
+      "sequence": 3531,
+      "sourceSha": "11aa00b5b05fae860d467f57e925e95da210ab1b",
+      "sourcePackageVersion": "1.780.0",
+      "version": "1.780.1",
+      "batch": {
+        "intentIds": [
+          "artifacts-unread-copy-settings:d3c116e747dfa0e29c1758905a3033a2a03cda43f34fe1c0b0531e8ceb86a19e"
+        ],
+        "notesIntentIds": [
+          "artifacts-unread-copy-settings:d3c116e747dfa0e29c1758905a3033a2a03cda43f34fe1c0b0531e8ceb86a19e"
+        ],
+        "throughSourceSha": "11aa00b5b05fae860d467f57e925e95da210ab1b",
+        "previousThroughSourceSha": "e66e937b11b9489230d53abf93f0eb85ee7f1fab",
+        "baselineVersion": "1.780.0",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-31T08:22:08.190Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "52930434804",
+          "attempt": 1
+        },
+        "leaseUntil": "2027-01-01T08:21:48.952Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -314295,7 +314338,8 @@
     "revoked-machines-restore:d090d28e80eed5741044708aca806fd46b63979c898734160bea6a8fddf269f1",
     "bugs-page-app:28df07fe0da959108a91476e8fe40bc3badf9a4d8edde8f5178ef10bd3d1efa9",
     "quieter-project-sync-terminal:d4a91ad3601de37817563d99cb6747e0e63bc5fa48fcdfa0cf9262658473f868",
-    "home-devices-cameras:c55973b9b114b738b989c5dfe78f68a8add63519575b09916e021b2c1f101c4a"
+    "home-devices-cameras:c55973b9b114b738b989c5dfe78f68a8add63519575b09916e021b2c1f101c4a",
+    "artifacts-unread-copy-settings:d3c116e747dfa0e29c1758905a3033a2a03cda43f34fe1c0b0531e8ceb86a19e"
   ],
-  "consumedThroughSha": "e66e937b11b9489230d53abf93f0eb85ee7f1fab"
+  "consumedThroughSha": "11aa00b5b05fae860d467f57e925e95da210ab1b"
 }
