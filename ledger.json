@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "e3c265aabbe955a04b18dc6195c104832356ae88",
+  "cursorSha": "387986b46f4a3d173f2c14476b2a028129c4c206",
   "highWaterVersion": "1.779.0",
   "rows": [
     {
@@ -288464,6 +288464,13 @@
       "sourceSha": "e3c265aabbe955a04b18dc6195c104832356ae88",
       "sourcePackageVersion": "1.778.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "387986b46f4a3d173f2c14476b2a028129c4c206",
+      "sourcePackageVersion": "1.778.0",
+      "intentIds": [
+        "quieter-project-sync-terminal:d4a91ad3601de37817563d99cb6747e0e63bc5fa48fcdfa0cf9262658473f868"
+      ]
     }
   ],
   "intents": [
@@ -311226,6 +311233,14 @@
       "summary": "A Bugs page shows what's broken in CodePress, how each fix is going and what has been fixed. You can say you have a bug too, report one with a screenshot, and follow your own reports.",
       "sourceSha": "f0e5e3b9deccad24f8d066926d6f6f455264e239",
       "identity": "bugs-page-app:28df07fe0da959108a91476e8fe40bc3badf9a4d8edde8f5178ef10bd3d1efa9"
+    },
+    {
+      "id": "quieter-project-sync-terminal",
+      "digest": "d4a91ad3601de37817563d99cb6747e0e63bc5fa48fcdfa0cf9262658473f868",
+      "type": "patch",
+      "summary": "The app keeps your projects in sync across machines with far fewer requests, and your machine list and usage ring stay in place when the server cannot answer for a moment. CodePress turns this on gradually.",
+      "sourceSha": "387986b46f4a3d173f2c14476b2a028129c4c206",
+      "identity": "quieter-project-sync-terminal:d4a91ad3601de37817563d99cb6747e0e63bc5fa48fcdfa0cf9262658473f868"
     }
   ],
   "consumedIntentIds": [
