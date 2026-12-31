@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "106b64a7baa3cbb15ab7f10736a6df786e50839b",
-  "highWaterVersion": "1.781.0",
+  "highWaterVersion": "1.781.1",
   "rows": [
     {
       "schemaVersion": 1,
@@ -156618,6 +156618,49 @@
           "runId": "52937142340",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:106b64a7baa3cbb15ab7f10736a6df786e50839b",
+      "kind": "main",
+      "sequence": 3533,
+      "sourceSha": "106b64a7baa3cbb15ab7f10736a6df786e50839b",
+      "sourcePackageVersion": "1.781.0",
+      "version": "1.781.1",
+      "batch": {
+        "intentIds": [
+          "bug-progress-app:35f91e40462726100d5ff47260740b46481eb3ce5cf6886632fec4c594ef99f3"
+        ],
+        "notesIntentIds": [
+          "bug-progress-app:35f91e40462726100d5ff47260740b46481eb3ce5cf6886632fec4c594ef99f3"
+        ],
+        "throughSourceSha": "106b64a7baa3cbb15ab7f10736a6df786e50839b",
+        "previousThroughSourceSha": "df959e82625468dc3230361b878d7f175b876267",
+        "baselineVersion": "1.781.0",
+        "type": "patch"
+      },
+      "publicationDate": "2026-12-31T09:32:49.766Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "52940159479",
+          "attempt": 1
+        },
+        "leaseUntil": "2027-01-01T09:32:27.975Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -314472,7 +314515,8 @@
     "quieter-project-sync-terminal:d4a91ad3601de37817563d99cb6747e0e63bc5fa48fcdfa0cf9262658473f868",
     "home-devices-cameras:c55973b9b114b738b989c5dfe78f68a8add63519575b09916e021b2c1f101c4a",
     "artifacts-unread-copy-settings:d3c116e747dfa0e29c1758905a3033a2a03cda43f34fe1c0b0531e8ceb86a19e",
-    "help-chat-app:c168291636f329e6b5fc63903287391a9642e7e4355da62298d3ad0760742822"
+    "help-chat-app:c168291636f329e6b5fc63903287391a9642e7e4355da62298d3ad0760742822",
+    "bug-progress-app:35f91e40462726100d5ff47260740b46481eb3ce5cf6886632fec4c594ef99f3"
   ],
-  "consumedThroughSha": "df959e82625468dc3230361b878d7f175b876267"
+  "consumedThroughSha": "106b64a7baa3cbb15ab7f10736a6df786e50839b"
 }
