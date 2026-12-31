@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "e66e937b11b9489230d53abf93f0eb85ee7f1fab",
+  "cursorSha": "6d40016651b62415cb80489c912ebf9fc523571a",
   "highWaterVersion": "1.780.0",
   "rows": [
     {
@@ -288643,6 +288643,18 @@
       "intentIds": [
         "home-devices-cameras:c55973b9b114b738b989c5dfe78f68a8add63519575b09916e021b2c1f101c4a"
       ]
+    },
+    {
+      "sourceSha": "e239e399a87b94a8137b53cc29af22936c097d7f",
+      "sourcePackageVersion": "1.779.1",
+      "intentIds": []
+    },
+    {
+      "sourceSha": "6d40016651b62415cb80489c912ebf9fc523571a",
+      "sourcePackageVersion": "1.779.1",
+      "intentIds": [
+        "artifacts-unread-copy-settings:d3c116e747dfa0e29c1758905a3033a2a03cda43f34fe1c0b0531e8ceb86a19e"
+      ]
     }
   ],
   "intents": [
@@ -311421,6 +311433,14 @@
       "summary": "App & device has a Home devices tab, where you add a camera at home and take a test photo with it. It is off until home checks are turned on for your organization.",
       "sourceSha": "e66e937b11b9489230d53abf93f0eb85ee7f1fab",
       "identity": "home-devices-cameras:c55973b9b114b738b989c5dfe78f68a8add63519575b09916e021b2c1f101c4a"
+    },
+    {
+      "id": "artifacts-unread-copy-settings",
+      "digest": "d3c116e747dfa0e29c1758905a3033a2a03cda43f34fe1c0b0531e8ceb86a19e",
+      "type": "patch",
+      "summary": "With quieter syncing on, published artifacts, deletes and share links wait out a moment when your organization's copy settings cannot be read, and go within about a minute once they can.",
+      "sourceSha": "6d40016651b62415cb80489c912ebf9fc523571a",
+      "identity": "artifacts-unread-copy-settings:d3c116e747dfa0e29c1758905a3033a2a03cda43f34fe1c0b0531e8ceb86a19e"
     }
   ],
   "consumedIntentIds": [
