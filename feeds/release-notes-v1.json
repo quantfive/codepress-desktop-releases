@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "v1.776.5",
+    "prerelease": true,
+    "published_at": "2026-12-31T02:50:50Z",
+    "body": "See the assets to download this desktop release.\n\nRemote Desktop's encrypted connection now also uses a post-quantum key exchange (ML-KEM-768) when both machines run this version and ML-KEM is available on both, so a recording of it can't be decrypted later by breaking today's encryption alone. Otherwise the connection uses the previous encryption. Video and input sent over a direct UDP connection keep their current encryption.\n\n<!-- terminal-release-run: 52887740895 -->\n<!-- terminal-delivery: {\"key\":\"batch:ccc4b21479865762a543e91d75a14f5b2976f94f\",\"sourceSha\":\"ccc4b21479865762a543e91d75a14f5b2976f94f\",\"version\":\"1.776.5\",\"publicationDate\":\"2026-12-31T02:39:31.277Z\",\"releaseId\":\"504822584\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:ccc4b21479865762a543e91d75a14f5b2976f94f\",\"sourceSha\":\"ccc4b21479865762a543e91d75a14f5b2976f94f\",\"version\":\"1.776.5\",\"publicationDate\":\"2026-12-31T02:39:31.277Z\",\"releaseId\":\"504822584\",\"releaseCommitSha\":\"762cbf3e90c93ddbbb83fba58223d60424596181\"} -->"
+  },
+  {
     "tag_name": "v1.776.4",
     "prerelease": false,
     "published_at": "2026-12-30T23:05:43Z",
@@ -592,11 +598,5 @@
     "prerelease": true,
     "published_at": "2026-12-26T22:46:39Z",
     "body": "See the assets to download this desktop release.\n\nWhen the background service pauses for a moment, its log now says why: which operation ran, memory clean-up, a wait for a database lock, or starting a program. Time your machine spent asleep is logged as sleep, not as a pause.\n\nAn open window reconnects by itself after the background service restarts on another port.\n\n<!-- terminal-release-run: 52018947649 -->\n<!-- terminal-delivery: {\"key\":\"batch:fa9a928e615adbabb7a07023305e90d2d58e3ca0\",\"sourceSha\":\"fa9a928e615adbabb7a07023305e90d2d58e3ca0\",\"version\":\"1.756.9\",\"publicationDate\":\"2026-12-26T22:35:41.548Z\",\"releaseId\":\"498933417\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:fa9a928e615adbabb7a07023305e90d2d58e3ca0\",\"sourceSha\":\"fa9a928e615adbabb7a07023305e90d2d58e3ca0\",\"version\":\"1.756.9\",\"publicationDate\":\"2026-12-26T22:35:41.548Z\",\"releaseId\":\"498933417\",\"releaseCommitSha\":\"3d8e1483ca4b31ec1c779212b859f502c7506de5\"} -->"
-  },
-  {
-    "tag_name": "v1.756.8",
-    "prerelease": true,
-    "published_at": "2026-12-26T22:19:44Z",
-    "body": "See the assets to download this desktop release.\n\nThe background service's log now has a line for each request it answers slowly, naming the route and where the time went. The lines hold no paths, IDs or keys. Routes that wait on purpose are left out.\n\n<!-- terminal-release-run: 52015833366 -->\n<!-- terminal-delivery: {\"key\":\"batch:0a709c619af87e3862d70dcf5959e0b7df056acd\",\"sourceSha\":\"0a709c619af87e3862d70dcf5959e0b7df056acd\",\"version\":\"1.756.8\",\"publicationDate\":\"2026-12-26T22:09:27.127Z\",\"releaseId\":\"498913387\"} -->\n<!-- terminal-delivery: {\"key\":\"batch:0a709c619af87e3862d70dcf5959e0b7df056acd\",\"sourceSha\":\"0a709c619af87e3862d70dcf5959e0b7df056acd\",\"version\":\"1.756.8\",\"publicationDate\":\"2026-12-26T22:09:27.127Z\",\"releaseId\":\"498913387\",\"releaseCommitSha\":\"714d715c8f021eb0b72f92c9589f0d287f43ac8b\"} -->"
   }
 ]
