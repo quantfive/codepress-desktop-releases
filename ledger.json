@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "4e3cf6ce8e0254f3a15c003aa814cc2a9a39e0d4",
+  "cursorSha": "ccc4b21479865762a543e91d75a14f5b2976f94f",
   "highWaterVersion": "1.776.4",
   "rows": [
     {
@@ -288134,6 +288134,13 @@
       "sourceSha": "4e3cf6ce8e0254f3a15c003aa814cc2a9a39e0d4",
       "sourcePackageVersion": "1.776.4",
       "intentIds": []
+    },
+    {
+      "sourceSha": "ccc4b21479865762a543e91d75a14f5b2976f94f",
+      "sourcePackageVersion": "1.776.4",
+      "intentIds": [
+        "remote-desktop-post-quantum:b34e818dc6be2226fae5b2a093038452cac30ea851e091c249040ae8479e8071"
+      ]
     }
   ],
   "intents": [
@@ -310864,6 +310871,14 @@
       "summary": "Orchestrators on this machine can now take a message from one of your own cloud chats. It wakes the Orchestrator and shows as \"From your agent\", and it never approves a plan or answers a question waiting for you.",
       "sourceSha": "f7a542c1cb711c86f7d0708da1a2b4d7cf7fe8d7",
       "identity": "own-agent-messages-orchestrator:8c6ce9c63abf64128ce5b093aa4c932c063290e2934c6b371d5ae0726118d12f"
+    },
+    {
+      "id": "remote-desktop-post-quantum",
+      "digest": "b34e818dc6be2226fae5b2a093038452cac30ea851e091c249040ae8479e8071",
+      "type": "patch",
+      "summary": "Remote Desktop's encrypted connection now also uses a post-quantum key exchange (ML-KEM-768) when both machines run this version and ML-KEM is available on both, so a recording of it can't be decrypted later by breaking today's encryption alone. Otherwise the connection uses the previous encryption. Video and input sent over a direct UDP connection keep their current encryption.",
+      "sourceSha": "ccc4b21479865762a543e91d75a14f5b2976f94f",
+      "identity": "remote-desktop-post-quantum:b34e818dc6be2226fae5b2a093038452cac30ea851e091c249040ae8479e8071"
     }
   ],
   "consumedIntentIds": [
