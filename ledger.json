@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "9993d1ffb511247eb321bc0b31030dff2c0bb3ec",
-  "highWaterVersion": "1.777.0",
+  "highWaterVersion": "1.778.0",
   "rows": [
     {
       "schemaVersion": 1,
@@ -156288,6 +156288,49 @@
           "runId": "52895384090",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:9993d1ffb511247eb321bc0b31030dff2c0bb3ec",
+      "kind": "main",
+      "sequence": 3527,
+      "sourceSha": "9993d1ffb511247eb321bc0b31030dff2c0bb3ec",
+      "sourcePackageVersion": "1.777.0",
+      "version": "1.778.0",
+      "batch": {
+        "intentIds": [
+          "revoked-machines-restore:d090d28e80eed5741044708aca806fd46b63979c898734160bea6a8fddf269f1"
+        ],
+        "notesIntentIds": [
+          "revoked-machines-restore:d090d28e80eed5741044708aca806fd46b63979c898734160bea6a8fddf269f1"
+        ],
+        "throughSourceSha": "9993d1ffb511247eb321bc0b31030dff2c0bb3ec",
+        "previousThroughSourceSha": "0c2f8f1e034255ef3a9081a1ee685e8e8960f4f2",
+        "baselineVersion": "1.777.0",
+        "type": "minor"
+      },
+      "publicationDate": "2026-12-31T04:00:43.974Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "52897807361",
+          "attempt": 1
+        },
+        "leaseUntil": "2027-01-01T04:00:24.372Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -313886,7 +313929,8 @@
     "chat-files-notice-terminal:11f7e9d8966de9f889244530922e7075b0acf4e2b3ef68d6baf6308ef2cd9c75",
     "own-agent-messages-orchestrator:8c6ce9c63abf64128ce5b093aa4c932c063290e2934c6b371d5ae0726118d12f",
     "remote-desktop-post-quantum:b34e818dc6be2226fae5b2a093038452cac30ea851e091c249040ae8479e8071",
-    "run-area-checks-app:217c8207e811d5ecb727219756c460b5bc6740d55511ec0006bad3302ef969ff"
+    "run-area-checks-app:217c8207e811d5ecb727219756c460b5bc6740d55511ec0006bad3302ef969ff",
+    "revoked-machines-restore:d090d28e80eed5741044708aca806fd46b63979c898734160bea6a8fddf269f1"
   ],
-  "consumedThroughSha": "0c2f8f1e034255ef3a9081a1ee685e8e8960f4f2"
+  "consumedThroughSha": "9993d1ffb511247eb321bc0b31030dff2c0bb3ec"
 }
