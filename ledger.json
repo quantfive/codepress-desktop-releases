@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "21270d5581ae64c0726e47add02f58072303c82b",
+  "cursorSha": "f43c2f43691e7a4108ddc0b4fe02f4b54a13eb0f",
   "highWaterVersion": "1.786.0",
   "rows": [
     {
@@ -290168,6 +290168,13 @@
       "sourceSha": "21270d5581ae64c0726e47add02f58072303c82b",
       "sourcePackageVersion": "1.786.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "f43c2f43691e7a4108ddc0b4fe02f4b54a13eb0f",
+      "sourcePackageVersion": "1.786.0",
+      "intentIds": [
+        "inline-media-any-size-terminal:ca1d30262bbc825b12cc4ec22f90de71e9ee5b95416c246ce349cfc3c5854b43"
+      ]
     }
   ],
   "intents": [
@@ -313066,6 +313073,14 @@
       "summary": "Report a bug → Add files: send up to 10 pictures, videos, PDFs or text files with a report. You can open them on your report and in the chat's bug card, and remove one later. Only you and CodePress can see them.",
       "sourceSha": "7821538ddb51e971088e769c24fab77287ee426e",
       "identity": "bug-report-files:e32be03e684f465cfdd3316f3951eb1e0ae5e5523f1da20e3820a6fd4978fc2a"
+    },
+    {
+      "id": "inline-media-any-size-terminal",
+      "digest": "ca1d30262bbc825b12cc4ec22f90de71e9ee5b95416c246ce349cfc3c5854b43",
+      "type": "patch",
+      "summary": "Large videos and audio now play right in the thread. On this machine, or with a cloud copy, they show their player at once, whatever their size. A file on another machine loads with one tap, showing progress and Cancel, up to 500 MB, and large images load the same way.",
+      "sourceSha": "f43c2f43691e7a4108ddc0b4fe02f4b54a13eb0f",
+      "identity": "inline-media-any-size-terminal:ca1d30262bbc825b12cc4ec22f90de71e9ee5b95416c246ce349cfc3c5854b43"
     }
   ],
   "consumedIntentIds": [
