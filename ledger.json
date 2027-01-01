@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "035e11a4544774f10cad86f8f7c1450fcdc5ccc6",
+  "cursorSha": "cf236e63eb4881fe9b5c7c57daa3455257a999da",
   "highWaterVersion": "1.787.0",
   "rows": [
     {
@@ -290652,6 +290652,13 @@
       "sourceSha": "035e11a4544774f10cad86f8f7c1450fcdc5ccc6",
       "sourcePackageVersion": "1.787.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "cf236e63eb4881fe9b5c7c57daa3455257a999da",
+      "sourcePackageVersion": "1.787.0",
+      "intentIds": [
+        "send-copy-back-to-github-terminal:d489498db14ad05a35a4cdad5d4ccab1d928ffaa13b33567e36a0db9bd5f194a"
+      ]
     }
   ],
   "intents": [
@@ -313598,6 +313605,14 @@
       "summary": "Repositories: a Pull requests tab shows what each agent wants to merge, what still stands in the way, and the proof for each point of its goal. Approve in the browser, and merge or close from either app.",
       "sourceSha": "947764f3b62183d906414d024caf8cd2e6909295",
       "identity": "codepress-git-pull-request-page:ea54d03743a73fda989f8f77be03f0ee4e709bf5deb61b1a9fd9944e88cf2864"
+    },
+    {
+      "id": "send-copy-back-to-github-terminal",
+      "digest": "d489498db14ad05a35a4cdad5d4ccab1d928ffaa13b33567e36a0db9bd5f194a",
+      "type": "patch",
+      "summary": "A website whose code was copied from GitHub into CodePress can send its published edits back as one pull request, and get the latest from GitHub as a change you preview. Both are on the \"Code on CodePress\" card in the App's settings.",
+      "sourceSha": "cf236e63eb4881fe9b5c7c57daa3455257a999da",
+      "identity": "send-copy-back-to-github-terminal:d489498db14ad05a35a4cdad5d4ccab1d928ffaa13b33567e36a0db9bd5f194a"
     }
   ],
   "consumedIntentIds": [
