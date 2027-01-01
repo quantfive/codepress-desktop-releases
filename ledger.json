@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "7821538ddb51e971088e769c24fab77287ee426e",
-  "highWaterVersion": "1.785.4",
+  "highWaterVersion": "1.786.0",
   "rows": [
     {
       "schemaVersion": 1,
@@ -157291,6 +157291,49 @@
           "runId": "53110049891",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:7821538ddb51e971088e769c24fab77287ee426e",
+      "kind": "main",
+      "sequence": 3545,
+      "sourceSha": "7821538ddb51e971088e769c24fab77287ee426e",
+      "sourcePackageVersion": "1.785.4",
+      "version": "1.786.0",
+      "batch": {
+        "intentIds": [
+          "bug-report-files:e32be03e684f465cfdd3316f3951eb1e0ae5e5523f1da20e3820a6fd4978fc2a"
+        ],
+        "notesIntentIds": [
+          "bug-report-files:e32be03e684f465cfdd3316f3951eb1e0ae5e5523f1da20e3820a6fd4978fc2a"
+        ],
+        "throughSourceSha": "7821538ddb51e971088e769c24fab77287ee426e",
+        "previousThroughSourceSha": "d63350ba9eef0e048d53ed51a7c40c775b1b793f",
+        "baselineVersion": "1.785.4",
+        "type": "minor"
+      },
+      "publicationDate": "2027-01-01T09:12:44.842Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "53117552476",
+          "attempt": 1
+        },
+        "leaseUntil": "2027-01-02T09:12:23.794Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -315864,7 +315907,8 @@
     "codepress-git-website-publish-terminal:ca6117da76c129b56287cc177cb825f5814e31929d91149f4c50c56ba05e7ba6",
     "hidden-secret-sent-message:f996e6d16cb5e50dfc8571c2d7535fb52c4ddb96787cbc239d97847d7363b28a",
     "bug-reports-fixable-app:72e51a8fc9a17b5fe82e6e9a46677ef483f40558c875adde972f3d87e7134ac6",
-    "phone-drags-keep-sidebar-shut-terminal:639d6903c28bf841843a1752da7481197ec350230cda2443521bb3c4cd18e49c"
+    "phone-drags-keep-sidebar-shut-terminal:639d6903c28bf841843a1752da7481197ec350230cda2443521bb3c4cd18e49c",
+    "bug-report-files:e32be03e684f465cfdd3316f3951eb1e0ae5e5523f1da20e3820a6fd4978fc2a"
   ],
-  "consumedThroughSha": "d63350ba9eef0e048d53ed51a7c40c775b1b793f"
+  "consumedThroughSha": "7821538ddb51e971088e769c24fab77287ee426e"
 }
