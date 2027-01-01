@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "ca573b963d677031ca69c837b9100f65df1bae6d",
-  "highWaterVersion": "1.786.2",
+  "highWaterVersion": "1.786.3",
   "rows": [
     {
       "schemaVersion": 1,
@@ -157458,6 +157458,49 @@
           "runId": "53129725735",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:ca573b963d677031ca69c837b9100f65df1bae6d",
+      "kind": "main",
+      "sequence": 3548,
+      "sourceSha": "ca573b963d677031ca69c837b9100f65df1bae6d",
+      "sourcePackageVersion": "1.786.2",
+      "version": "1.786.3",
+      "batch": {
+        "intentIds": [
+          "agent-bug-attachments:a5ad5255019073bd1d2b897f2047f087e4958e835dfa575a5f9f3a310b835c20"
+        ],
+        "notesIntentIds": [
+          "agent-bug-attachments:a5ad5255019073bd1d2b897f2047f087e4958e835dfa575a5f9f3a310b835c20"
+        ],
+        "throughSourceSha": "ca573b963d677031ca69c837b9100f65df1bae6d",
+        "previousThroughSourceSha": "0b2375aae1b8764fe54d0cac933d8e9a62949273",
+        "baselineVersion": "1.786.2",
+        "type": "patch"
+      },
+      "publicationDate": "2027-01-01T11:45:17.817Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "53133675567",
+          "attempt": 1
+        },
+        "leaseUntil": "2027-01-02T11:44:57.877Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -316125,7 +316168,8 @@
     "bug-report-files:e32be03e684f465cfdd3316f3951eb1e0ae5e5523f1da20e3820a6fd4978fc2a",
     "inline-media-any-size-terminal:ca1d30262bbc825b12cc4ec22f90de71e9ee5b95416c246ce349cfc3c5854b43",
     "bug-review-agent:06b1de9d13015ae9929a00cf4a2793964137f303255c87b8456bad4cd16d937a",
-    "thread-agent-message-card:341927484fab1a097c3dbdc1e2e64f179d1f39b425585eb5a28269b7548cb77f"
+    "thread-agent-message-card:341927484fab1a097c3dbdc1e2e64f179d1f39b425585eb5a28269b7548cb77f",
+    "agent-bug-attachments:a5ad5255019073bd1d2b897f2047f087e4958e835dfa575a5f9f3a310b835c20"
   ],
-  "consumedThroughSha": "0b2375aae1b8764fe54d0cac933d8e9a62949273"
+  "consumedThroughSha": "ca573b963d677031ca69c837b9100f65df1bae6d"
 }
