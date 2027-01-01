@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "729e143377a8366168b4ceef6f949f1fd10bd162",
+  "cursorSha": "3a839b1cd8122c4b6fa579cc642f7fd9f3256eca",
   "highWaterVersion": "1.786.1",
   "rows": [
     {
@@ -290234,6 +290234,13 @@
       "sourceSha": "729e143377a8366168b4ceef6f949f1fd10bd162",
       "sourcePackageVersion": "1.786.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "3a839b1cd8122c4b6fa579cc642f7fd9f3256eca",
+      "sourcePackageVersion": "1.786.0",
+      "intentIds": [
+        "thread-agent-message-card:341927484fab1a097c3dbdc1e2e64f179d1f39b425585eb5a28269b7548cb77f"
+      ]
     }
   ],
   "intents": [
@@ -313148,6 +313155,14 @@
       "summary": "Bugs: an agent now checks each new report. It publishes a bug once it has found nothing private in the text, so known bugs show up on the Bugs page sooner. CodePress staff review only what it could not decide.",
       "sourceSha": "ae34406ff0578f968ba338cc25fe9b814d627b1a",
       "identity": "bug-review-agent:06b1de9d13015ae9929a00cf4a2793964137f303255c87b8456bad4cd16d937a"
+    },
+    {
+      "id": "thread-agent-message-card",
+      "digest": "341927484fab1a097c3dbdc1e2e64f179d1f39b425585eb5a28269b7548cb77f",
+      "type": "patch",
+      "summary": "A message from one of your own agents, or from a teammate, now keeps its card in an Orchestrator's thread. It was drawn as a plain one-line note.",
+      "sourceSha": "3a839b1cd8122c4b6fa579cc642f7fd9f3256eca",
+      "identity": "thread-agent-message-card:341927484fab1a097c3dbdc1e2e64f179d1f39b425585eb5a28269b7548cb77f"
     }
   ],
   "consumedIntentIds": [
