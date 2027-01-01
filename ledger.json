@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "f43c2f43691e7a4108ddc0b4fe02f4b54a13eb0f",
-  "highWaterVersion": "1.786.0",
+  "highWaterVersion": "1.786.1",
   "rows": [
     {
       "schemaVersion": 1,
@@ -157346,6 +157346,49 @@
           "runId": "53119509594",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:f43c2f43691e7a4108ddc0b4fe02f4b54a13eb0f",
+      "kind": "main",
+      "sequence": 3546,
+      "sourceSha": "f43c2f43691e7a4108ddc0b4fe02f4b54a13eb0f",
+      "sourcePackageVersion": "1.786.0",
+      "version": "1.786.1",
+      "batch": {
+        "intentIds": [
+          "inline-media-any-size-terminal:ca1d30262bbc825b12cc4ec22f90de71e9ee5b95416c246ce349cfc3c5854b43"
+        ],
+        "notesIntentIds": [
+          "inline-media-any-size-terminal:ca1d30262bbc825b12cc4ec22f90de71e9ee5b95416c246ce349cfc3c5854b43"
+        ],
+        "throughSourceSha": "f43c2f43691e7a4108ddc0b4fe02f4b54a13eb0f",
+        "previousThroughSourceSha": "7821538ddb51e971088e769c24fab77287ee426e",
+        "baselineVersion": "1.786.0",
+        "type": "patch"
+      },
+      "publicationDate": "2027-01-01T10:30:43.275Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "53125747495",
+          "attempt": 1
+        },
+        "leaseUntil": "2027-01-02T10:30:22.502Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -315945,7 +315988,8 @@
     "hidden-secret-sent-message:f996e6d16cb5e50dfc8571c2d7535fb52c4ddb96787cbc239d97847d7363b28a",
     "bug-reports-fixable-app:72e51a8fc9a17b5fe82e6e9a46677ef483f40558c875adde972f3d87e7134ac6",
     "phone-drags-keep-sidebar-shut-terminal:639d6903c28bf841843a1752da7481197ec350230cda2443521bb3c4cd18e49c",
-    "bug-report-files:e32be03e684f465cfdd3316f3951eb1e0ae5e5523f1da20e3820a6fd4978fc2a"
+    "bug-report-files:e32be03e684f465cfdd3316f3951eb1e0ae5e5523f1da20e3820a6fd4978fc2a",
+    "inline-media-any-size-terminal:ca1d30262bbc825b12cc4ec22f90de71e9ee5b95416c246ce349cfc3c5854b43"
   ],
-  "consumedThroughSha": "7821538ddb51e971088e769c24fab77287ee426e"
+  "consumedThroughSha": "f43c2f43691e7a4108ddc0b4fe02f4b54a13eb0f"
 }
