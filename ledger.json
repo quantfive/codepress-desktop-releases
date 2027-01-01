@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "815acd4786fa0c4d58315915e5d54c0e1fe8b15b",
+  "cursorSha": "ca573b963d677031ca69c837b9100f65df1bae6d",
   "highWaterVersion": "1.786.2",
   "rows": [
     {
@@ -290321,6 +290321,13 @@
       "sourceSha": "815acd4786fa0c4d58315915e5d54c0e1fe8b15b",
       "sourcePackageVersion": "1.786.2",
       "intentIds": []
+    },
+    {
+      "sourceSha": "ca573b963d677031ca69c837b9100f65df1bae6d",
+      "sourcePackageVersion": "1.786.2",
+      "intentIds": [
+        "agent-bug-attachments:a5ad5255019073bd1d2b897f2047f087e4958e835dfa575a5f9f3a310b835c20"
+      ]
     }
   ],
   "intents": [
@@ -313243,6 +313250,14 @@
       "summary": "A message from one of your own agents, or from a teammate, now keeps its card in an Orchestrator's thread. It was drawn as a plain one-line note.",
       "sourceSha": "3a839b1cd8122c4b6fa579cc642f7fd9f3256eca",
       "identity": "thread-agent-message-card:341927484fab1a097c3dbdc1e2e64f179d1f39b425585eb5a28269b7548cb77f"
+    },
+    {
+      "id": "agent-bug-attachments",
+      "digest": "a5ad5255019073bd1d2b897f2047f087e4958e835dfa575a5f9f3a310b835c20",
+      "type": "patch",
+      "summary": "When an agent reports a CodePress bug for you, it now sends the pictures, videos and files you gave it for that problem, and a screenshot it took of the bug.",
+      "sourceSha": "ca573b963d677031ca69c837b9100f65df1bae6d",
+      "identity": "agent-bug-attachments:a5ad5255019073bd1d2b897f2047f087e4958e835dfa575a5f9f3a310b835c20"
     }
   ],
   "consumedIntentIds": [
