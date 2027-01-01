@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "809af9a9171abd304dbea523941bea8fd34d16dd",
+  "cursorSha": "462f2cad3888f149a025a26b2e67c6314c08d242",
   "highWaterVersion": "1.785.1",
   "rows": [
     {
@@ -289833,6 +289833,13 @@
       "sourceSha": "809af9a9171abd304dbea523941bea8fd34d16dd",
       "sourcePackageVersion": "1.785.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "462f2cad3888f149a025a26b2e67c6314c08d242",
+      "sourcePackageVersion": "1.785.1",
+      "intentIds": [
+        "hidden-secret-sent-message:f996e6d16cb5e50dfc8571c2d7535fb52c4ddb96787cbc239d97847d7363b28a"
+      ]
     }
   ],
   "intents": [
@@ -312699,6 +312706,14 @@
       "summary": "A website whose code is kept on CodePress can now be edited, previewed and published with only a CodePress login. In App settings, Access & ownership, a new \"Who can publish\" setting chooses between the App's creator, publishers and admins, and everyone who can edit.",
       "sourceSha": "681cf306311a268c1c25dab7136c2e2519e5029f",
       "identity": "codepress-git-website-publish-terminal:ca6117da76c129b56287cc177cb825f5814e31929d91149f4c50c56ba05e7ba6"
+    },
+    {
+      "id": "hidden-secret-sent-message",
+      "digest": "f996e6d16cb5e50dfc8571c2d7535fb52c4ddb96787cbc239d97847d7363b28a",
+      "type": "patch",
+      "summary": "In a cloud project, a message you send with a password or key in it now shows once with the secret hidden, instead of twice.",
+      "sourceSha": "462f2cad3888f149a025a26b2e67c6314c08d242",
+      "identity": "hidden-secret-sent-message:f996e6d16cb5e50dfc8571c2d7535fb52c4ddb96787cbc239d97847d7363b28a"
     }
   ],
   "consumedIntentIds": [
