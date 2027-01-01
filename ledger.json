@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "a327a5826c3aa9dc7e325f91eedf43a848735340",
+  "cursorSha": "88a0fc3c86a836f491365a4cc3bc306117e8732e",
   "highWaterVersion": "1.783.1",
   "rows": [
     {
@@ -289552,6 +289552,13 @@
       "sourceSha": "a327a5826c3aa9dc7e325f91eedf43a848735340",
       "sourcePackageVersion": "1.783.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "88a0fc3c86a836f491365a4cc3bc306117e8732e",
+      "sourcePackageVersion": "1.783.1",
+      "intentIds": [
+        "home-devices-microphone:e08d6c7d213d19d7e1386018d02f4b9565d7e4746c546711e265cf5c26eda4bb"
+      ]
     }
   ],
   "intents": [
@@ -312394,6 +312401,14 @@
       "summary": "On macOS, CodePress App now says why it asks to find devices on your local network. When a home camera does not answer, the message also says where to allow that.",
       "sourceSha": "63314476a3273809571b42bd3b1ece5b1cff8727",
       "identity": "home-camera-local-network:b6ecb349b998e1692417541361f9ea37880ceca69552e6b34d76f1a116463b93"
+    },
+    {
+      "id": "home-devices-microphone",
+      "digest": "e08d6c7d213d19d7e1386018d02f4b9565d7e4746c546711e265cf5c26eda4bb",
+      "type": "minor",
+      "summary": "The Home devices tab has a Microphone section. Add a microphone in your kitchen, then say its wake word and ask whether the kitchen is done, or tell it to check now, skip tonight or undo that. What it heard is saved as text in a private chat, and the sound is not kept. It is off until home checks are turned on for your organization.",
+      "sourceSha": "88a0fc3c86a836f491365a4cc3bc306117e8732e",
+      "identity": "home-devices-microphone:e08d6c7d213d19d7e1386018d02f4b9565d7e4746c546711e265cf5c26eda4bb"
     }
   ],
   "consumedIntentIds": [
