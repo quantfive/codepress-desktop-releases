@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "681cf306311a268c1c25dab7136c2e2519e5029f",
-  "highWaterVersion": "1.785.0",
+  "highWaterVersion": "1.785.1",
   "rows": [
     {
       "schemaVersion": 1,
@@ -157074,6 +157074,49 @@
           "runId": "53083225968",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:681cf306311a268c1c25dab7136c2e2519e5029f",
+      "kind": "main",
+      "sequence": 3541,
+      "sourceSha": "681cf306311a268c1c25dab7136c2e2519e5029f",
+      "sourcePackageVersion": "1.785.0",
+      "version": "1.785.1",
+      "batch": {
+        "intentIds": [
+          "codepress-git-website-publish-terminal:ca6117da76c129b56287cc177cb825f5814e31929d91149f4c50c56ba05e7ba6"
+        ],
+        "notesIntentIds": [
+          "codepress-git-website-publish-terminal:ca6117da76c129b56287cc177cb825f5814e31929d91149f4c50c56ba05e7ba6"
+        ],
+        "throughSourceSha": "681cf306311a268c1c25dab7136c2e2519e5029f",
+        "previousThroughSourceSha": "7c8c7ba64b98977c8ce6268cfac846e9398f33c9",
+        "baselineVersion": "1.785.0",
+        "type": "patch"
+      },
+      "publicationDate": "2027-01-01T05:13:08.748Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "53092707579",
+          "attempt": 1
+        },
+        "leaseUntil": "2027-01-02T05:12:48.346Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -315483,7 +315526,8 @@
     "help-and-bugs-app:43f0b10db1b03681b3ef86ec0d5a81d97737e6b0eed8779bbeab99b096dacd2d",
     "home-camera-local-network:b6ecb349b998e1692417541361f9ea37880ceca69552e6b34d76f1a116463b93",
     "home-devices-microphone:e08d6c7d213d19d7e1386018d02f4b9565d7e4746c546711e265cf5c26eda4bb",
-    "home-check-page:cff1f982e02d8cda19bbecce64fed0ea74f76dadf7b3f73922eb577bc17b1794"
+    "home-check-page:cff1f982e02d8cda19bbecce64fed0ea74f76dadf7b3f73922eb577bc17b1794",
+    "codepress-git-website-publish-terminal:ca6117da76c129b56287cc177cb825f5814e31929d91149f4c50c56ba05e7ba6"
   ],
-  "consumedThroughSha": "7c8c7ba64b98977c8ce6268cfac846e9398f33c9"
+  "consumedThroughSha": "681cf306311a268c1c25dab7136c2e2519e5029f"
 }
