@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "0b2375aae1b8764fe54d0cac933d8e9a62949273",
-  "highWaterVersion": "1.786.1",
+  "highWaterVersion": "1.786.2",
   "rows": [
     {
       "schemaVersion": 1,
@@ -157385,6 +157385,51 @@
           "runId": "53125747495",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:0b2375aae1b8764fe54d0cac933d8e9a62949273",
+      "kind": "main",
+      "sequence": 3547,
+      "sourceSha": "0b2375aae1b8764fe54d0cac933d8e9a62949273",
+      "sourcePackageVersion": "1.786.1",
+      "version": "1.786.2",
+      "batch": {
+        "intentIds": [
+          "bug-review-agent:06b1de9d13015ae9929a00cf4a2793964137f303255c87b8456bad4cd16d937a",
+          "thread-agent-message-card:341927484fab1a097c3dbdc1e2e64f179d1f39b425585eb5a28269b7548cb77f"
+        ],
+        "notesIntentIds": [
+          "bug-review-agent:06b1de9d13015ae9929a00cf4a2793964137f303255c87b8456bad4cd16d937a",
+          "thread-agent-message-card:341927484fab1a097c3dbdc1e2e64f179d1f39b425585eb5a28269b7548cb77f"
+        ],
+        "throughSourceSha": "0b2375aae1b8764fe54d0cac933d8e9a62949273",
+        "previousThroughSourceSha": "f43c2f43691e7a4108ddc0b4fe02f4b54a13eb0f",
+        "baselineVersion": "1.786.1",
+        "type": "patch"
+      },
+      "publicationDate": "2027-01-01T10:49:11.989Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "53127707895",
+          "attempt": 1
+        },
+        "leaseUntil": "2027-01-02T10:48:52.944Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -316033,7 +316078,9 @@
     "bug-reports-fixable-app:72e51a8fc9a17b5fe82e6e9a46677ef483f40558c875adde972f3d87e7134ac6",
     "phone-drags-keep-sidebar-shut-terminal:639d6903c28bf841843a1752da7481197ec350230cda2443521bb3c4cd18e49c",
     "bug-report-files:e32be03e684f465cfdd3316f3951eb1e0ae5e5523f1da20e3820a6fd4978fc2a",
-    "inline-media-any-size-terminal:ca1d30262bbc825b12cc4ec22f90de71e9ee5b95416c246ce349cfc3c5854b43"
+    "inline-media-any-size-terminal:ca1d30262bbc825b12cc4ec22f90de71e9ee5b95416c246ce349cfc3c5854b43",
+    "bug-review-agent:06b1de9d13015ae9929a00cf4a2793964137f303255c87b8456bad4cd16d937a",
+    "thread-agent-message-card:341927484fab1a097c3dbdc1e2e64f179d1f39b425585eb5a28269b7548cb77f"
   ],
-  "consumedThroughSha": "f43c2f43691e7a4108ddc0b4fe02f4b54a13eb0f"
+  "consumedThroughSha": "0b2375aae1b8764fe54d0cac933d8e9a62949273"
 }
