@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "ab2419fa1977d2f8d503d2c45239fe78b8b2699c",
+  "cursorSha": "7c8c7ba64b98977c8ce6268cfac846e9398f33c9",
   "highWaterVersion": "1.784.0",
   "rows": [
     {
@@ -289654,6 +289654,13 @@
       "sourceSha": "ab2419fa1977d2f8d503d2c45239fe78b8b2699c",
       "sourcePackageVersion": "1.784.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "7c8c7ba64b98977c8ce6268cfac846e9398f33c9",
+      "sourcePackageVersion": "1.784.0",
+      "intentIds": [
+        "home-check-page:cff1f982e02d8cda19bbecce64fed0ea74f76dadf7b3f73922eb577bc17b1794"
+      ]
     }
   ],
   "intents": [
@@ -312504,6 +312511,14 @@
       "summary": "The Home devices tab has a Microphone section. Add a microphone in your kitchen, then say its wake word and ask whether the kitchen is done, or tell it to check now, skip tonight or undo that. What it heard is saved as text in a private chat, and the sound is not kept. It is off until home checks are turned on for your organization.",
       "sourceSha": "88a0fc3c86a836f491365a4cc3bc306117e8732e",
       "identity": "home-devices-microphone:e08d6c7d213d19d7e1386018d02f4b9565d7e4746c546711e265cf5c26eda4bb"
+    },
+    {
+      "id": "home-check-page",
+      "digest": "cff1f982e02d8cda19bbecce64fed0ea74f76dadf7b3f73922eb577bc17b1794",
+      "type": "minor",
+      "summary": "Home checks have a page of their own under Automations: set one up with one or two cameras, see what is out, check now, skip tonight, pause, and look at or delete your clear photos. It shows for organizations that have home checks turned on.",
+      "sourceSha": "7c8c7ba64b98977c8ce6268cfac846e9398f33c9",
+      "identity": "home-check-page:cff1f982e02d8cda19bbecce64fed0ea74f76dadf7b3f73922eb577bc17b1794"
     }
   ],
   "consumedIntentIds": [
