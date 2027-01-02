@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "a252c040c7db6d216c21441fb4ad32490635bff8",
-  "highWaterVersion": "1.788.0",
+  "highWaterVersion": "1.788.1",
   "rows": [
     {
       "schemaVersion": 1,
@@ -157841,6 +157841,49 @@
           "runId": "53250048217",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:a252c040c7db6d216c21441fb4ad32490635bff8",
+      "kind": "main",
+      "sequence": 3555,
+      "sourceSha": "a252c040c7db6d216c21441fb4ad32490635bff8",
+      "sourcePackageVersion": "1.788.0",
+      "version": "1.788.1",
+      "batch": {
+        "intentIds": [
+          "remote-desktop-input-focus:d79063de2eaa3ff962d3b11d90c4fde1d5f678ff54ea5c6c944b247aade3912e"
+        ],
+        "notesIntentIds": [
+          "remote-desktop-input-focus:d79063de2eaa3ff962d3b11d90c4fde1d5f678ff54ea5c6c944b247aade3912e"
+        ],
+        "throughSourceSha": "a252c040c7db6d216c21441fb4ad32490635bff8",
+        "previousThroughSourceSha": "76ca039a0a9bce83193fe619b7219ee0f49f833b",
+        "baselineVersion": "1.788.0",
+        "type": "patch"
+      },
+      "publicationDate": "2027-01-02T06:15:02.535Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "53258687466",
+          "attempt": 1
+        },
+        "leaseUntil": "2027-01-03T06:14:42.729Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -316900,7 +316943,8 @@
     "send-copy-back-to-github-terminal:d489498db14ad05a35a4cdad5d4ccab1d928ffaa13b33567e36a0db9bd5f194a",
     "remote-desktop-keyframe-retry-terminal:b2f03f04060bf137ab3940025e9ef4efa34b7221aed438a491ad0aaf3cfe3ef0",
     "remote-desktop-late-pointer-moves:243bbedd0462b2e9b0e037886d1619c620ae43ecabfb71c3f56a927f15f77305",
-    "remote-desktop-pixel-scroll:f2c568bbbf8b4fc8f3b2b946851f09c78c73f37701e8b5528839cfa4f58327e8"
+    "remote-desktop-pixel-scroll:f2c568bbbf8b4fc8f3b2b946851f09c78c73f37701e8b5528839cfa4f58327e8",
+    "remote-desktop-input-focus:d79063de2eaa3ff962d3b11d90c4fde1d5f678ff54ea5c6c944b247aade3912e"
   ],
-  "consumedThroughSha": "76ca039a0a9bce83193fe619b7219ee0f49f833b"
+  "consumedThroughSha": "a252c040c7db6d216c21441fb4ad32490635bff8"
 }
