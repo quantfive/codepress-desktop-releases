@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "dc3ffb11dcb3f2a256a7cbfaf8c3ea6f237b1246",
+  "cursorSha": "a252c040c7db6d216c21441fb4ad32490635bff8",
   "highWaterVersion": "1.788.0",
   "rows": [
     {
@@ -291033,6 +291033,13 @@
       "sourceSha": "dc3ffb11dcb3f2a256a7cbfaf8c3ea6f237b1246",
       "sourcePackageVersion": "1.788.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "a252c040c7db6d216c21441fb4ad32490635bff8",
+      "sourcePackageVersion": "1.788.0",
+      "intentIds": [
+        "remote-desktop-input-focus:d79063de2eaa3ff962d3b11d90c4fde1d5f678ff54ea5c6c944b247aade3912e"
+      ]
     }
   ],
   "intents": [
@@ -314011,6 +314018,14 @@
       "summary": "Remote Desktop scrolls smoothly: the remote screen follows your finger or trackpad exactly. On a phone, drag one finger to scroll when the whole screen is in view, and flick to glide. Zoomed in, one finger moves the view where part of the screen is hidden and scrolls where none is; two fingers always scroll. In Trackpad mode, scroll with two fingers. The machine you control needs this version of CodePress App or newer.",
       "sourceSha": "1015b53badf343189b957308fc5561848251e566",
       "identity": "remote-desktop-pixel-scroll:f2c568bbbf8b4fc8f3b2b946851f09c78c73f37701e8b5528839cfa4f58327e8"
+    },
+    {
+      "id": "remote-desktop-input-focus",
+      "digest": "d79063de2eaa3ff962d3b11d90c4fde1d5f678ff54ea5c6c944b247aade3912e",
+      "type": "patch",
+      "summary": "Remote Desktop: a machine you control can now tell the connected device whether a text field has focus, so a later update can open the phone keyboard when you tap one. Nothing changes yet for the devices you connect from.",
+      "sourceSha": "a252c040c7db6d216c21441fb4ad32490635bff8",
+      "identity": "remote-desktop-input-focus:d79063de2eaa3ff962d3b11d90c4fde1d5f678ff54ea5c6c944b247aade3912e"
     }
   ],
   "consumedIntentIds": [
