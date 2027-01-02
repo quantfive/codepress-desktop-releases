@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "7bd67ab46e10d9033373f7c3e4ed6de137ccafd6",
+  "cursorSha": "fe096057030dffe87b65f74a497134cd8a81fe72",
   "highWaterVersion": "1.791.0",
   "rows": [
     {
@@ -291796,6 +291796,13 @@
       "sourceSha": "7bd67ab46e10d9033373f7c3e4ed6de137ccafd6",
       "sourcePackageVersion": "1.791.0",
       "intentIds": []
+    },
+    {
+      "sourceSha": "fe096057030dffe87b65f74a497134cd8a81fe72",
+      "sourcePackageVersion": "1.791.0",
+      "intentIds": [
+        "dialog-above-phone-keyboard:0b91f99ae632b45f698204599c5798431bdab158d4a310bed148b7050a0cdfe0"
+      ]
     }
   ],
   "intents": [
@@ -314846,6 +314853,14 @@
       "summary": "Files in an Orchestrator project can now make and save new files. Press Cmd+N (Ctrl+N on Windows and Linux) or + to start an untitled file, Cmd/Ctrl+S to choose where it goes, Cmd/Ctrl+Shift+S to save any text file under another name, and Cmd/Ctrl+O to open any file on your machine.",
       "sourceSha": "249d0f5c809cef0cf9312dac0544fc89d6513325",
       "identity": "files-new-open-save-as:bbe086190c9ce23ab34acf07e2fd987f4312011aa51019719c8305439e9d0c1f"
+    },
+    {
+      "id": "dialog-above-phone-keyboard",
+      "digest": "0b91f99ae632b45f698204599c5798431bdab158d4a310bed148b7050a0cdfe0",
+      "type": "patch",
+      "summary": "On a phone, a dialog now moves above the on-screen keyboard while you type in one of its fields, so the field stays in view, and it returns to its place when the keyboard closes.",
+      "sourceSha": "fe096057030dffe87b65f74a497134cd8a81fe72",
+      "identity": "dialog-above-phone-keyboard:0b91f99ae632b45f698204599c5798431bdab158d4a310bed148b7050a0cdfe0"
     }
   ],
   "consumedIntentIds": [
