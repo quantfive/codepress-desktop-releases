@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "d4cfb43c167d3f4421e790ce75c1fb719e2cc687",
+  "cursorSha": "abebbdab2ec8148b033653a6d2bce01de4c352e3",
   "highWaterVersion": "1.787.2",
   "rows": [
     {
@@ -290888,6 +290888,13 @@
       "sourceSha": "d4cfb43c167d3f4421e790ce75c1fb719e2cc687",
       "sourcePackageVersion": "1.787.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "abebbdab2ec8148b033653a6d2bce01de4c352e3",
+      "sourcePackageVersion": "1.787.1",
+      "intentIds": [
+        "remote-desktop-late-pointer-moves:243bbedd0462b2e9b0e037886d1619c620ae43ecabfb71c3f56a927f15f77305"
+      ]
     }
   ],
   "intents": [
@@ -313850,6 +313857,14 @@
       "summary": "Remote Desktop: on a direct connection, the picture recovers sooner after lost packets. The viewer now keeps asking for a fresh picture until one arrives, instead of asking once. On slow connections it waits longer between requests.",
       "sourceSha": "d98fd49d2aa96cf894d5a34126a31ce0ed6ed574",
       "identity": "remote-desktop-keyframe-retry-terminal:b2f03f04060bf137ab3940025e9ef4efa34b7221aed438a491ad0aaf3cfe3ef0"
+    },
+    {
+      "id": "remote-desktop-late-pointer-moves",
+      "digest": "243bbedd0462b2e9b0e037886d1619c620ae43ecabfb71c3f56a927f15f77305",
+      "type": "patch",
+      "summary": "Remote Desktop: on a direct connection, the pointer no longer jumps back after a click, drag or scroll when the network delivers an older move late.",
+      "sourceSha": "abebbdab2ec8148b033653a6d2bce01de4c352e3",
+      "identity": "remote-desktop-late-pointer-moves:243bbedd0462b2e9b0e037886d1619c620ae43ecabfb71c3f56a927f15f77305"
     }
   ],
   "consumedIntentIds": [
