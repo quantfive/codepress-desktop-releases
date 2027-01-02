@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "684407ce5b0f937566a05060bcb3a2a00b766830",
+  "cursorSha": "5298e94539d7ed537c3827932bb75608aaa6f711",
   "highWaterVersion": "1.790.0",
   "rows": [
     {
@@ -291522,6 +291522,13 @@
       "sourceSha": "684407ce5b0f937566a05060bcb3a2a00b766830",
       "sourcePackageVersion": "1.789.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "5298e94539d7ed537c3827932bb75608aaa6f711",
+      "sourcePackageVersion": "1.789.1",
+      "intentIds": [
+        "design-kit-build-places-terminal:3c9074c7c943c4dd8cb1e829fa32e66430df44d9ce06531ee0a43af934867d3d"
+      ]
     }
   ],
   "intents": [
@@ -314548,6 +314555,14 @@
       "summary": "On a phone, Remote Desktop opens the keyboard when you tap a text field on the remote machine, and closes it when you tap elsewhere. The field stays in view while you type. With the phone on its side, the screen and the keys use all the room while the keyboard is open. Where very little room is left, as in Chrome on Android held sideways, the keys show with the phone upright. Needs a current CodePress App on a macOS or Windows machine you control.",
       "sourceSha": "779b2367042df4f9924bb1216153986ec2165efd",
       "identity": "remote-desktop-phone-keyboard:07ea9af0268878b3d1d81f2fd00aa24bcd31f22f5080f3fc56eed6a519111bd0"
+    },
+    {
+      "id": "design-kit-build-places-terminal",
+      "digest": "3c9074c7c943c4dd8cb1e829fa32e66430df44d9ce06531ee0a43af934867d3d",
+      "type": "patch",
+      "summary": "Design kits: Workspace basics has a new setting for where they are built after an app changes: on members' machines (free, as before), by your own GitHub Actions, or on CodePress cloud (paid).",
+      "sourceSha": "5298e94539d7ed537c3827932bb75608aaa6f711",
+      "identity": "design-kit-build-places-terminal:3c9074c7c943c4dd8cb1e829fa32e66430df44d9ce06531ee0a43af934867d3d"
     }
   ],
   "consumedIntentIds": [
