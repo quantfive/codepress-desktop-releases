@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "abebbdab2ec8148b033653a6d2bce01de4c352e3",
-  "highWaterVersion": "1.787.2",
+  "highWaterVersion": "1.787.3",
   "rows": [
     {
       "schemaVersion": 1,
@@ -157723,6 +157723,50 @@
             "at": "2027-01-02T02:34:55.552Z"
           }
         ]
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:abebbdab2ec8148b033653a6d2bce01de4c352e3",
+      "kind": "main",
+      "sequence": 3553,
+      "sourceSha": "abebbdab2ec8148b033653a6d2bce01de4c352e3",
+      "sourcePackageVersion": "1.787.1",
+      "version": "1.787.3",
+      "batch": {
+        "intentIds": [
+          "remote-desktop-late-pointer-moves:243bbedd0462b2e9b0e037886d1619c620ae43ecabfb71c3f56a927f15f77305"
+        ],
+        "notesIntentIds": [
+          "remote-desktop-keyframe-retry-terminal:b2f03f04060bf137ab3940025e9ef4efa34b7221aed438a491ad0aaf3cfe3ef0",
+          "remote-desktop-late-pointer-moves:243bbedd0462b2e9b0e037886d1619c620ae43ecabfb71c3f56a927f15f77305"
+        ],
+        "throughSourceSha": "abebbdab2ec8148b033653a6d2bce01de4c352e3",
+        "previousThroughSourceSha": "d98fd49d2aa96cf894d5a34126a31ce0ed6ed574",
+        "baselineVersion": "1.787.2",
+        "type": "patch"
+      },
+      "publicationDate": "2027-01-02T04:09:47.633Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "53246172800",
+          "attempt": 1
+        },
+        "leaseUntil": "2027-01-03T04:09:28.157Z",
+        "dispatch": null,
+        "failures": []
       },
       "linux": {
         "status": "pending",
@@ -316737,7 +316781,8 @@
     "hosted-app-says-why-changes-are-off:1694a0471920a5b668b44b88fc0c9462dbb351aa380fb2729b0d04342335b273",
     "codepress-git-pull-request-page:ea54d03743a73fda989f8f77be03f0ee4e709bf5deb61b1a9fd9944e88cf2864",
     "send-copy-back-to-github-terminal:d489498db14ad05a35a4cdad5d4ccab1d928ffaa13b33567e36a0db9bd5f194a",
-    "remote-desktop-keyframe-retry-terminal:b2f03f04060bf137ab3940025e9ef4efa34b7221aed438a491ad0aaf3cfe3ef0"
+    "remote-desktop-keyframe-retry-terminal:b2f03f04060bf137ab3940025e9ef4efa34b7221aed438a491ad0aaf3cfe3ef0",
+    "remote-desktop-late-pointer-moves:243bbedd0462b2e9b0e037886d1619c620ae43ecabfb71c3f56a927f15f77305"
   ],
-  "consumedThroughSha": "d98fd49d2aa96cf894d5a34126a31ce0ed6ed574"
+  "consumedThroughSha": "abebbdab2ec8148b033653a6d2bce01de4c352e3"
 }
