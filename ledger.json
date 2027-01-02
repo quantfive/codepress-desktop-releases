@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "8f80674df99442e09a1dd6eeaf12453a79b89241",
-  "highWaterVersion": "1.790.0",
+  "highWaterVersion": "1.790.1",
   "rows": [
     {
       "schemaVersion": 1,
@@ -158160,6 +158160,49 @@
           "runId": "53298194746",
           "terminal": false
         },
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:8f80674df99442e09a1dd6eeaf12453a79b89241",
+      "kind": "main",
+      "sequence": 3561,
+      "sourceSha": "8f80674df99442e09a1dd6eeaf12453a79b89241",
+      "sourcePackageVersion": "1.789.1",
+      "version": "1.790.1",
+      "batch": {
+        "intentIds": [
+          "design-kit-build-places-terminal:3c9074c7c943c4dd8cb1e829fa32e66430df44d9ce06531ee0a43af934867d3d"
+        ],
+        "notesIntentIds": [
+          "design-kit-build-places-terminal:3c9074c7c943c4dd8cb1e829fa32e66430df44d9ce06531ee0a43af934867d3d"
+        ],
+        "throughSourceSha": "8f80674df99442e09a1dd6eeaf12453a79b89241",
+        "previousThroughSourceSha": "779b2367042df4f9924bb1216153986ec2165efd",
+        "baselineVersion": "1.790.0",
+        "type": "patch"
+      },
+      "publicationDate": "2027-01-02T12:54:44.144Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "53300077568",
+          "attempt": 1
+        },
+        "leaseUntil": "2027-01-03T12:54:24.662Z",
+        "dispatch": null,
         "failures": []
       },
       "linux": {
@@ -317453,7 +317496,8 @@
     "backend-second-address:a7b6b95ca4102658cfb725d371d2e772b7e2a5ddfee68783c112003cccef71e5",
     "app-builds-design-kits:863f3f693dec3e2e0bf74506683bf1787296a213203a2fc3f32127cadc55928e",
     "codepress-git-access-reasons:d1ddb54b78bcf89845ab51a92908700f772ba5a3b9607c7881f4fca7115385ce",
-    "remote-desktop-phone-keyboard:07ea9af0268878b3d1d81f2fd00aa24bcd31f22f5080f3fc56eed6a519111bd0"
+    "remote-desktop-phone-keyboard:07ea9af0268878b3d1d81f2fd00aa24bcd31f22f5080f3fc56eed6a519111bd0",
+    "design-kit-build-places-terminal:3c9074c7c943c4dd8cb1e829fa32e66430df44d9ce06531ee0a43af934867d3d"
   ],
-  "consumedThroughSha": "779b2367042df4f9924bb1216153986ec2165efd"
+  "consumedThroughSha": "8f80674df99442e09a1dd6eeaf12453a79b89241"
 }
