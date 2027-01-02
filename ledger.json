@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "269a89a8653b8af2ade9699ef990b3741c67bb25",
+  "cursorSha": "d98fd49d2aa96cf894d5a34126a31ce0ed6ed574",
   "highWaterVersion": "1.787.1",
   "rows": [
     {
@@ -290804,6 +290804,13 @@
       "sourceSha": "269a89a8653b8af2ade9699ef990b3741c67bb25",
       "sourcePackageVersion": "1.787.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "d98fd49d2aa96cf894d5a34126a31ce0ed6ed574",
+      "sourcePackageVersion": "1.787.1",
+      "intentIds": [
+        "remote-desktop-keyframe-retry-terminal:b2f03f04060bf137ab3940025e9ef4efa34b7221aed438a491ad0aaf3cfe3ef0"
+      ]
     }
   ],
   "intents": [
@@ -313758,6 +313765,14 @@
       "summary": "A website whose code was copied from GitHub into CodePress can send its published edits back as one pull request, and get the latest from GitHub as a change you preview. Both are on the \"Code on CodePress\" card in the App's settings.",
       "sourceSha": "cf236e63eb4881fe9b5c7c57daa3455257a999da",
       "identity": "send-copy-back-to-github-terminal:d489498db14ad05a35a4cdad5d4ccab1d928ffaa13b33567e36a0db9bd5f194a"
+    },
+    {
+      "id": "remote-desktop-keyframe-retry-terminal",
+      "digest": "b2f03f04060bf137ab3940025e9ef4efa34b7221aed438a491ad0aaf3cfe3ef0",
+      "type": "patch",
+      "summary": "Remote Desktop: on a direct connection, the picture recovers sooner after lost packets. The viewer now keeps asking for a fresh picture until one arrives, instead of asking once. On slow connections it waits longer between requests.",
+      "sourceSha": "d98fd49d2aa96cf894d5a34126a31ce0ed6ed574",
+      "identity": "remote-desktop-keyframe-retry-terminal:b2f03f04060bf137ab3940025e9ef4efa34b7221aed438a491ad0aaf3cfe3ef0"
     }
   ],
   "consumedIntentIds": [
