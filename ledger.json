@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "34fa9003416ad9525e59e14c47fca71734f8afdc",
+  "cursorSha": "90bf377cf249b2871d90fc6ac16ed27fb1c636d8",
   "highWaterVersion": "1.788.3",
   "rows": [
     {
@@ -291274,6 +291274,13 @@
       "sourceSha": "34fa9003416ad9525e59e14c47fca71734f8afdc",
       "sourcePackageVersion": "1.788.3",
       "intentIds": []
+    },
+    {
+      "sourceSha": "90bf377cf249b2871d90fc6ac16ed27fb1c636d8",
+      "sourcePackageVersion": "1.788.3",
+      "intentIds": [
+        "app-builds-design-kits:863f3f693dec3e2e0bf74506683bf1787296a213203a2fc3f32127cadc55928e"
+      ]
     }
   ],
   "intents": [
@@ -314276,6 +314283,14 @@
       "summary": "CodePress App can use a second CodePress server address for a chosen organization, and goes back to the usual one by itself when that address does not answer.",
       "sourceSha": "fb767e6256721e2f5a9086937b6b72ecd7403e9e",
       "identity": "backend-second-address:a7b6b95ca4102658cfb725d371d2e772b7e2a5ddfee68783c112003cccef71e5"
+    },
+    {
+      "id": "app-builds-design-kits",
+      "digest": "863f3f693dec3e2e0bf74506683bf1787296a213203a2fc3f32127cadc55928e",
+      "type": "minor",
+      "summary": "CodePress App now builds design kits in the background. When an app you work on changes, its design kit is rebuilt on this machine and uploaded as you, to your organization only. It waits while the machine is busy or on battery. Turn it off with \"Build design kits on this machine\" in Settings → Local agents → Automations, where a running build also has a Stop button.",
+      "sourceSha": "90bf377cf249b2871d90fc6ac16ed27fb1c636d8",
+      "identity": "app-builds-design-kits:863f3f693dec3e2e0bf74506683bf1787296a213203a2fc3f32127cadc55928e"
     }
   ],
   "consumedIntentIds": [
