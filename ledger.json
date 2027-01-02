@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
   "cursorSha": "fe096057030dffe87b65f74a497134cd8a81fe72",
-  "highWaterVersion": "1.791.0",
+  "highWaterVersion": "1.791.1",
   "rows": [
     {
       "schemaVersion": 1,
@@ -158341,6 +158341,49 @@
           "runId": "53311398649",
           "terminal": false
         },
+        "failures": []
+      }
+    },
+    {
+      "schemaVersion": 2,
+      "key": "batch:fe096057030dffe87b65f74a497134cd8a81fe72",
+      "kind": "main",
+      "sequence": 3564,
+      "sourceSha": "fe096057030dffe87b65f74a497134cd8a81fe72",
+      "sourcePackageVersion": "1.791.0",
+      "version": "1.791.1",
+      "batch": {
+        "intentIds": [
+          "dialog-above-phone-keyboard:0b91f99ae632b45f698204599c5798431bdab158d4a310bed148b7050a0cdfe0"
+        ],
+        "notesIntentIds": [
+          "dialog-above-phone-keyboard:0b91f99ae632b45f698204599c5798431bdab158d4a310bed148b7050a0cdfe0"
+        ],
+        "throughSourceSha": "fe096057030dffe87b65f74a497134cd8a81fe72",
+        "previousThroughSourceSha": "249d0f5c809cef0cf9312dac0544fc89d6513325",
+        "baselineVersion": "1.791.0",
+        "type": "patch"
+      },
+      "publicationDate": "2027-01-02T16:05:13.839Z",
+      "releaseId": null,
+      "mac": {
+        "status": "claimed",
+        "generation": 1,
+        "owner": {
+          "ownerId": "terminal-macos-delivery",
+          "runId": "53321741384",
+          "attempt": 1
+        },
+        "leaseUntil": "2027-01-03T16:04:54.033Z",
+        "dispatch": null,
+        "failures": []
+      },
+      "linux": {
+        "status": "pending",
+        "generation": 0,
+        "owner": null,
+        "leaseUntil": null,
+        "dispatch": null,
         "failures": []
       }
     }
@@ -317744,7 +317787,8 @@
     "remote-desktop-phone-keyboard:07ea9af0268878b3d1d81f2fd00aa24bcd31f22f5080f3fc56eed6a519111bd0",
     "design-kit-build-places-terminal:3c9074c7c943c4dd8cb1e829fa32e66430df44d9ce06531ee0a43af934867d3d",
     "remote-desktop-phone-touch-fixes:8b8fa8d07becf557c785c96b35047e35cbd31a8bda37917356c1fd7f4900491f",
-    "files-new-open-save-as:bbe086190c9ce23ab34acf07e2fd987f4312011aa51019719c8305439e9d0c1f"
+    "files-new-open-save-as:bbe086190c9ce23ab34acf07e2fd987f4312011aa51019719c8305439e9d0c1f",
+    "dialog-above-phone-keyboard:0b91f99ae632b45f698204599c5798431bdab158d4a310bed148b7050a0cdfe0"
   ],
-  "consumedThroughSha": "249d0f5c809cef0cf9312dac0544fc89d6513325"
+  "consumedThroughSha": "fe096057030dffe87b65f74a497134cd8a81fe72"
 }
