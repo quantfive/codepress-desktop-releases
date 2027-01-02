@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "abebbdab2ec8148b033653a6d2bce01de4c352e3",
+  "cursorSha": "1015b53badf343189b957308fc5561848251e566",
   "highWaterVersion": "1.787.3",
   "rows": [
     {
@@ -290943,6 +290943,13 @@
       "intentIds": [
         "remote-desktop-late-pointer-moves:243bbedd0462b2e9b0e037886d1619c620ae43ecabfb71c3f56a927f15f77305"
       ]
+    },
+    {
+      "sourceSha": "1015b53badf343189b957308fc5561848251e566",
+      "sourcePackageVersion": "1.787.1",
+      "intentIds": [
+        "remote-desktop-pixel-scroll:f2c568bbbf8b4fc8f3b2b946851f09c78c73f37701e8b5528839cfa4f58327e8"
+      ]
     }
   ],
   "intents": [
@@ -313913,6 +313920,14 @@
       "summary": "Remote Desktop: on a direct connection, the pointer no longer jumps back after a click, drag or scroll when the network delivers an older move late.",
       "sourceSha": "abebbdab2ec8148b033653a6d2bce01de4c352e3",
       "identity": "remote-desktop-late-pointer-moves:243bbedd0462b2e9b0e037886d1619c620ae43ecabfb71c3f56a927f15f77305"
+    },
+    {
+      "id": "remote-desktop-pixel-scroll",
+      "digest": "f2c568bbbf8b4fc8f3b2b946851f09c78c73f37701e8b5528839cfa4f58327e8",
+      "type": "minor",
+      "summary": "Remote Desktop scrolls smoothly: the remote screen follows your finger or trackpad exactly. On a phone, drag one finger to scroll when the whole screen is in view, and flick to glide. Zoomed in, one finger moves the view where part of the screen is hidden and scrolls where none is; two fingers always scroll. In Trackpad mode, scroll with two fingers. The machine you control needs this version of CodePress App or newer.",
+      "sourceSha": "1015b53badf343189b957308fc5561848251e566",
+      "identity": "remote-desktop-pixel-scroll:f2c568bbbf8b4fc8f3b2b946851f09c78c73f37701e8b5528839cfa4f58327e8"
     }
   ],
   "consumedIntentIds": [
