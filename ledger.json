@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "084b8ed129c98b5e4dbf55846c08c3cffd6e5eb2",
+  "cursorSha": "f1122342f5291717edd5088f27296e431a72ccda",
   "highWaterVersion": "1.788.1",
   "rows": [
     {
@@ -291105,6 +291105,13 @@
       "sourceSha": "084b8ed129c98b5e4dbf55846c08c3cffd6e5eb2",
       "sourcePackageVersion": "1.788.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "f1122342f5291717edd5088f27296e431a72ccda",
+      "sourcePackageVersion": "1.788.1",
+      "intentIds": [
+        "interactions-editor-checks:c852956daac95f0c7623b2ac535df734c11cca3cb19fe9d82702c1f41449b84a"
+      ]
     }
   ],
   "intents": [
@@ -314091,6 +314098,14 @@
       "summary": "Remote Desktop: a machine you control can now tell the connected device whether a text field has focus, so a later update can open the phone keyboard when you tap one. Nothing changes yet for the devices you connect from.",
       "sourceSha": "a252c040c7db6d216c21441fb4ad32490635bff8",
       "identity": "remote-desktop-input-focus:d79063de2eaa3ff962d3b11d90c4fde1d5f678ff54ea5c6c944b247aade3912e"
+    },
+    {
+      "id": "interactions-editor-checks",
+      "digest": "c852956daac95f0c7623b2ac535df734c11cca3cb19fe9d82702c1f41449b84a",
+      "type": "patch",
+      "summary": "Interactions now records when the Design page editor leaves an edit out of a save, or marks a page too early, which makes Next.js show an issue. You can pick both in the check filter on the Findings page.",
+      "sourceSha": "f1122342f5291717edd5088f27296e431a72ccda",
+      "identity": "interactions-editor-checks:c852956daac95f0c7623b2ac535df734c11cca3cb19fe9d82702c1f41449b84a"
     }
   ],
   "consumedIntentIds": [
