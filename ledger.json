@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "activationSha": "d0902284abcf4b8ca40d679b5b806de9fa7f039a",
-  "cursorSha": "5adcbe0f29344bca76ebd327b29bed7fe83cde32",
+  "cursorSha": "3edb12855b72eae685d8f6f0c01d83b1371a8604",
   "highWaterVersion": "1.791.2",
   "rows": [
     {
@@ -291982,6 +291982,13 @@
       "sourceSha": "5adcbe0f29344bca76ebd327b29bed7fe83cde32",
       "sourcePackageVersion": "1.791.1",
       "intentIds": []
+    },
+    {
+      "sourceSha": "3edb12855b72eae685d8f6f0c01d83b1371a8604",
+      "sourcePackageVersion": "1.791.1",
+      "intentIds": [
+        "remote-desktop-direct-media-track:4ae76f8b391540804846764069148c944cb165b8ae658af885181d3a0acc3057"
+      ]
     }
   ],
   "intents": [
@@ -315048,6 +315055,14 @@
       "summary": "In an Orchestrator project's Files, you can open another file while you type. Every letter now lands in the file you were editing or in the one you opened, and a file that is slow to open no longer comes over what you went to in the meantime.",
       "sourceSha": "378f92a923cc837d2fbd1941b3485a8287cdad49",
       "identity": "files-open-and-type:5cb987388ac3cff78a6cf216f02b01cb3149587399cdfd8bea6ccee31d58224c"
+    },
+    {
+      "id": "remote-desktop-direct-media-track",
+      "digest": "4ae76f8b391540804846764069148c944cb165b8ae658af885181d3a0acc3057",
+      "type": "patch",
+      "summary": "Remote Desktop: on a direct connection, the picture keeps moving when the network loses packets. Video now travels as a media track, which sends lost packets again, when both machines support it.",
+      "sourceSha": "3edb12855b72eae685d8f6f0c01d83b1371a8604",
+      "identity": "remote-desktop-direct-media-track:4ae76f8b391540804846764069148c944cb165b8ae658af885181d3a0acc3057"
     }
   ],
   "consumedIntentIds": [
